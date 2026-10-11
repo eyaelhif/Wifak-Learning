@@ -33,7 +33,7 @@ public class QuizService {
 
     public Quiz getById(Long id) {
         return quizRepository.findById(id)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Quiz not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Quiz introuvable."));
     }
 
     public List<Quiz> getByCourse(Long courseId) {
@@ -59,7 +59,7 @@ public class QuizService {
 
     private void applyDto(Quiz quiz, QuizRequestDTO dto) {
         Course course = courseRepository.findById(dto.courseId)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Course not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Cours introuvable."));
 
         quiz.setTitle(dto.title);
         quiz.setDescription(dto.description);

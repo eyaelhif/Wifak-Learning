@@ -1,54 +1,201 @@
 <div class="page-container">
+
+  <!-- ── En-tête : identité, niveau et points ── -->
   <section class="profile-hero">
     <div class="profile-hero-bg"></div>
+    <div class="profile-hero-photo" [style.backgroundImage]="'url(' + heroPhoto + ')'"></div>
     <div class="profile-hero-glow"></div>
+
     <div class="profile-hero-content">
-      <div class="avatar">{{ initials }}</div>
-      <div class="profile-info">
-        <div class="profile-role">{{ profiles }}</div>
-        <h1 class="profile-name">{{ currentUser?.fullName || 'Wifak Learner' }}</h1>
-        <div class="profile-meta">
-          <span>{{ currentUser?.email || 'connected@wifakbank.tn' }}</span>
-          <span>Wifak Bank Academy</span>
-          <span>{{ currentUser?.active === false ? 'Inactive' : 'Active' }}</span>
-        </div>
-      </div>
-      <button class="edit-btn" type="button">Edit profile</button>
-    </div>
-  </section>
-
-  <section class="quick-stats">
-    <div *ngFor="let stat of stats" class="quick-stat-card"
-      [style.borderTop]="'3px solid ' + stat.accent">
-      <div class="qs-icon">{{ stat.icon }}</div>
-      <div class="qs-value" [style.color]="stat.accent">{{ stat.value }}</div>
-      <div class="qs-label">{{ stat.label }}</div>
-    </div>
-  </section>
-
-  <div class="bottom-grid">
-    <div class="glass-card">
-      <h3 class="card-title">Badges Earned</h3>
-      <div class="badges-grid">
-        <div *ngFor="let badge of badges" class="badge-item">
-          <div class="badge-emoji">{{ badge.emoji }}</div>
-          <div class="badge-name">{{ badge.name }}</div>
-        </div>
-      </div>
-    </div>
-
-    <div class="glass-card">
-      <h3 class="card-title">Recent Activity</h3>
-      <div class="activity-list">
-        <div *ngFor="let act of activities" class="activity-item">
-          <div class="activity-dot"></div>
-          <div class="activity-body">
-            <div class="activity-type">{{ act.type }}</div>
-            <div class="activity-detail">{{ act.detail }}</div>
+      <div class="identity">
+        <div class="avatar-ring" [style.background]="ringStyle" [title]="points ? 'Progression vers le niveau suivant : ' + levelProgress + ' %' : ''">
+          <div class="avatar" [class.loading]="uploadingAvatar">
+            <img *ngIf="avatarUrl" [src]="avatarUrl" alt="Photo de profil">
+            <span *ngIf="!avatarUrl">{{ initials }}</span>
           </div>
-          <div class="activity-time">{{ act.time }}</div>
+          <label class="avatar-edit" title="Changer ma photo">
+            <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" (change)="onAvatarSelected($event)" [disabled]="uploadingAvatar">
+            <i class="fas fa-camera"></i>
+          </label>
+          <span class="level-pill" *ngIf="points">Niv. {{ points.level.index + 1 }}</span>
+        </div>
+
+        <div class="profile-info">
+          <div class="profile-role">{{ roleLabel }}</div>
+
+          <h1 class="profile-name" *ngIf="!editingName">
+            {{ fullName }}
+            <button type="button" class="name-edit" (click)="startEditName()" title="Modifier mon nom"><i class="fas fa-pen"></i></button>
+          </h1>
+          <form class="name-form" *ngIf="editingName" (ngSubmit)="saveName()">
+            <input name="fullName" [(ngModel)]="nameDraft" maxlength="100" required autofocus>
+            <button type="submit" class="btn-gold" [disabled]="savingName">{{ savingName ? '...' : 'Enregistrer' }}</button>
+            <button type="button" class="btn-ghost-light" (click)="editingName = false">Annuler</button>
+          </form>
+
+          <div class="profile-meta">
+            <span><i class="fas fa-envelope"></i>{{ profile?.email || currentUser?.email }}</span>
+            <span *ngIf="memberSince"><i class="fas fa-calendar-alt"></i>Membre depuis {{ memberSince }}</span>
+            <span><i class="fas fa-university"></i>Wifak Bank</span>
+          </div>
         </div>
       </div>
+
+      <!-- Niveau et progression -->
+      <div class="level-card" *ngIf="points">
+        <div class="level-top">
+          <div>
+            <span class="level-label">Niveau actuel</span>
+            <strong class="level-name">{{ points.level.name }}</strong>
+          </div>
+          <div class="points-total">
+            <strong>{{ formatNumber(points.total) }}</strong>
+            <span>points</span>
+          </div>
+        </div>
+        <div class="hero-badge" *ngIf="points.badge as b">
+          <span class="medal small" [style.background]="b.color"><i class="fas" [ngClass]="b.icon"></i></span>
+          <span>Badge <strong>{{ b.name }}</strong></span>
+        </div>
+        <div class="level-bar"><div class="level-fill" [style.width.%]="pointsToNext === null ? 100 : levelProgress"></div></div>
+        <small *ngIf="pointsToNext !== null">Encore <strong>{{ pointsToNext }} pts</strong> pour devenir <strong>{{ points.level.nextName }}</strong></small>
+        <small *ngIf="pointsToNext === null">Niveau maximum atteint, félicitations !</small>
+      </div>
     </div>
+  </section>
+
+  <div class="alert success" *ngIf="message">{{ message }}</div>
+  <div class="alert danger" *ngIf="error">{{ error }}</div>
+
+  <!-- ── Statistiques ── -->
+  <section class="stats-grid">
+    <div class="stat-card" *ngFor="let stat of stats">
+      <div class="stat-icon" [style.color]="stat.accent" [style.background]="stat.accent + '22'"><i class="fas" [ngClass]="stat.icon"></i></div>
+      <div>
+        <div class="stat-value">{{ stat.value }}</div>
+        <div class="stat-label">{{ stat.label }}</div>
+        <div class="stat-hint">{{ stat.hint }}</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="loading-box" *ngIf="loading">Chargement de votre profil...</div>
+
+  <div class="profile-grid" *ngIf="!loading">
+    <!-- Colonne principale -->
+    <div class="col-main">
+      <!-- Cours en cours -->
+      <section class="glass-card">
+        <div class="card-head">
+          <h3 class="card-title"><i class="fas fa-play-circle"></i> Mes cours en cours</h3>
+          <a routerLink="/frontoffice/progress" class="card-link">Toute ma progression →</a>
+        </div>
+        <div class="course-list" *ngIf="inProgress.length; else noCourse">
+          <a class="course-row" *ngFor="let c of inProgress" [routerLink]="['/frontoffice/courses', c.courseId, 'ai']">
+            <div class="course-info">
+              <span class="course-category">{{ c.courseCategory || 'Cours' }}</span>
+              <strong>{{ c.courseTitle }}</strong>
+              <small>Vu {{ relativeDate(c.lastAccessedAt) }}</small>
+            </div>
+            <div class="course-progress">
+              <div class="bar"><div [style.width.%]="c.progress"></div></div>
+              <span>{{ c.progress }} %</span>
+            </div>
+            <i class="fas fa-chevron-right go"></i>
+          </a>
+        </div>
+        <ng-template #noCourse>
+          <div class="empty">
+            <p>{{ completedCourses.length ? 'Bravo, vous avez terminé tous vos cours en cours !' : 'Vous n\'avez pas encore commencé de cours.' }}</p>
+            <a routerLink="/frontoffice/courses" class="btn-gold">Découvrir le catalogue</a>
+          </div>
+        </ng-template>
+      </section>
+
+      <!-- Badges de points (5 badges selon le total de points) -->
+      <section class="glass-card points-badges" *ngIf="points?.badges?.length">
+        <div class="card-head">
+          <h3 class="card-title"><i class="fas fa-medal"></i> Mes badges</h3>
+          <span class="card-count">{{ unlockedPointBadges }}/{{ points!.badges!.length }} obtenus</span>
+        </div>
+        <div class="medals">
+          <div class="medal-item" *ngFor="let b of points!.badges" [class.unlocked]="b.unlocked"
+               [class.current]="points!.badge?.code === b.code" [title]="b.description">
+            <span class="medal" [style.background]="b.unlocked ? b.color : null">
+              <i class="fas" [ngClass]="b.unlocked ? b.icon : 'fa-lock'"></i>
+            </span>
+            <strong>{{ b.name }}</strong>
+            <small>{{ b.unlocked ? b.description : formatNumber(b.min) + ' pts' }}</small>
+            <span class="current-tag" *ngIf="points!.badge?.code === b.code">Votre badge</span>
+          </div>
+        </div>
+        <div class="next-badge" *ngIf="points!.nextBadge as next">
+          <div class="next-top">
+            <span>Prochain badge : <strong>{{ next.name }}</strong></span>
+            <span>{{ formatNumber(points!.total) }} / {{ formatNumber(next.min) }} pts</span>
+          </div>
+          <div class="bar"><div [style.width.%]="nextBadgeProgress"></div></div>
+        </div>
+        <p class="all-badges" *ngIf="!points!.nextBadge">Félicitations : vous avez obtenu tous les badges !</p>
+      </section>
+
+      <!-- Succès (objectifs d'apprentissage) -->
+      <section class="glass-card">
+        <div class="card-head">
+          <h3 class="card-title"><i class="fas fa-award"></i> Mes succès</h3>
+          <span class="card-count">{{ unlockedBadges }}/{{ badges.length }} obtenus</span>
+        </div>
+        <div class="badges-grid">
+          <div class="badge-item" *ngFor="let badge of badges" [class.unlocked]="badge.unlocked" [title]="badge.description">
+            <div class="badge-icon"><i class="fas" [ngClass]="badge.icon"></i></div>
+            <div class="badge-name">{{ badge.name }}</div>
+            <div class="badge-desc">{{ badge.description }}</div>
+            <div class="badge-progress" *ngIf="!badge.unlocked"><div [style.width.%]="badge.progress"></div></div>
+            <div class="badge-state">{{ badge.progressLabel }}</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Colonne latérale -->
+    <aside class="col-side">
+      <!-- Domaines étudiés -->
+      <section class="glass-card">
+        <h3 class="card-title"><i class="fas fa-layer-group"></i> Mes domaines</h3>
+        <div class="domains" *ngIf="domains.length; else noDomain">
+          <div class="domain" *ngFor="let d of domains">
+            <div class="domain-top">
+              <span>{{ d.name }}</span>
+              <small>{{ d.completed }}/{{ d.count }} terminé{{ d.completed > 1 ? 's' : '' }}</small>
+            </div>
+            <div class="bar"><div [style.width.%]="d.count ? (d.completed / d.count) * 100 : 0"></div></div>
+          </div>
+        </div>
+        <ng-template #noDomain><p class="muted">Vos domaines apparaîtront dès votre premier cours.</p></ng-template>
+      </section>
+
+      <!-- Activité récente -->
+      <section class="glass-card">
+        <h3 class="card-title"><i class="fas fa-history"></i> Activité récente</h3>
+        <div class="activity-list" *ngIf="recentActivity.length; else noActivity">
+          <div class="activity-item" *ngFor="let act of recentActivity">
+            <div class="activity-points">+{{ act.points }}</div>
+            <div class="activity-body">
+              <div class="activity-detail">{{ act.reason }}</div>
+              <div class="activity-time">{{ relativeDate(act.createdAt) }}</div>
+            </div>
+          </div>
+        </div>
+        <ng-template #noActivity><p class="muted">Aucune activité pour le moment : ouvrez un cours pour gagner vos premiers points.</p></ng-template>
+      </section>
+
+      <!-- Comment gagner des points -->
+      <section class="glass-card rules" *ngIf="points?.rules?.length">
+        <h3 class="card-title"><i class="fas fa-lightbulb"></i> Gagner plus de points</h3>
+        <ul>
+          <li *ngFor="let rule of points!.rules.slice(0, 5)"><span>{{ rule.label }}</span><strong>+{{ rule.points }}</strong></li>
+        </ul>
+      </section>
+    </aside>
   </div>
 </div>

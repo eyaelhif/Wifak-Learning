@@ -35,10 +35,10 @@ public class EnrollmentService {
     public EnrollmentResponseDTO create(EnrollmentRequestDTO dto) {
 
         User user = userRepository.findById(dto.userId())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "User not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Utilisateur introuvable."));
 
         Course course = courseRepository.findById(dto.courseId())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Course not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Cours introuvable."));
 
         Enrollment enrollment = new Enrollment();
         enrollment.setUser(user);
@@ -56,24 +56,24 @@ public class EnrollmentService {
     @Transactional(readOnly = true)
     public EnrollmentResponseDTO getById(Long id) {
         Enrollment enrollment = enrollmentRepository.findById(id)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Enrollment not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Inscription introuvable."));
         return toDTO(enrollment);
     }
 
     public EnrollmentResponseDTO update(Long id, EnrollmentUpdateDTO dto) {
         Enrollment enrollment = enrollmentRepository.findById(id)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Enrollment not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Inscription introuvable."));
 
         if (dto.progress() != null) {
             if (dto.progress() < 0 || dto.progress() > 100) {
-                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Progress must be between 0 and 100");
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "La progression doit être comprise entre 0 et 100.");
             }
             enrollment.setProgress(dto.progress());
         }
 
         if (dto.timeSpentMinutes() != null) {
             if (dto.timeSpentMinutes() < 0) {
-                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "timeSpentMinutes must be >= 0");
+                throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Le temps passé doit être positif.");
             }
             enrollment.setTimeSpentMinutes(dto.timeSpentMinutes());
         }
@@ -84,7 +84,7 @@ public class EnrollmentService {
 
     public void delete(Long id) {
         if (!enrollmentRepository.existsById(id)) {
-            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Enrollment not found");
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Inscription introuvable.");
         }
         enrollmentRepository.deleteById(id);
     }

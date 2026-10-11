@@ -1,0 +1,14 @@
+{
+  "course_id": "ae2899ac-fe3b-450e-9c0f-1298e17fadec",
+  "source_file": "data_scannee.jpg",
+  "report": {
+    "n_generated": 0,
+    "n_valid": 0,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {},
+    "by_difficulty": {},
+    "rejected": []
+  },
+  "questions": []
+}

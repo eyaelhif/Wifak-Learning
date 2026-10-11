@@ -1,0 +1,251 @@
+<div class="wifak-bloom-page stats-page">
+  <a class="back-link" routerLink="/admin/users"><i class="ni ni-bold-left"></i> Retour aux utilisateurs</a>
+
+  <div class="alert alert-danger mt-3" *ngIf="error">{{ error }}</div>
+  <div class="wifak-bloom-card text-center py-5 mt-3" *ngIf="loading && !stats">Chargement des statistiques...</div>
+
+  <ng-container *ngIf="stats as s">
+    <!-- ── Identité ── -->
+    <section class="identity-band">
+      <span class="avatar-lg">{{ initials }}</span>
+      <div class="identity-main">
+        <p class="wifak-bloom-eyebrow">Statistiques de l'utilisateur</p>
+        <h1>{{ s.user.fullName }}</h1>
+        <div class="identity-meta">
+          <span>{{ s.user.email }}</span>
+          <span>{{ s.user.role === 'ADMIN' ? 'Administrateur' : 'Collaborateur' }}</span>
+          <span *ngIf="s.user.profils.length">Profils : {{ s.user.profils.join(', ') }}</span>
+          <span>Membre depuis le {{ formatDate(s.user.createdAt) }}</span>
+          <span class="status" [class.off]="!s.user.active">{{ s.user.active ? 'Compte actif' : 'Compte désactivé' }}</span>
+        </div>
+      </div>
+      <div class="identity-side">
+        <small>Dernière connexion</small>
+        <strong>{{ relative(s.user.lastLoginAt) }}</strong>
+        <small>{{ formatDate(s.user.lastLoginAt, true) }}</small>
+        <a class="btn btn-sm btn-neutral mt-2" [routerLink]="['/admin/users', s.user.id, 'edit']">Modifier le compte</a>
+      </div>
+    </section>
+
+    <!-- ── Connexions et assiduité ── -->
+    <h2 class="section-title">Connexions et assiduité</h2>
+    <div class="kpi-grid">
+      <div class="kpi">
+        <span class="kpi-label"><i class="ni ni-key-25"></i> Connexions</span>
+        <strong>{{ s.kpis.loginCount }}</strong>
+        <small>{{ s.kpis.logins30d }} sur les 30 derniers jours</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label"><i class="ni ni-calendar-grid-58"></i> Jours actifs (30 j)</span>
+        <strong>{{ s.kpis.activeDays30d }} <small class="inline">/ 30</small></strong>
+        <small>série actuelle : {{ s.kpis.streakDays }} jour{{ s.kpis.streakDays > 1 ? 's' : '' }}</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label"><i class="ni ni-time-alarm"></i> Temps de formation</span>
+        <strong>{{ duration(s.kpis.timeSpentSeconds) }}</strong>
+        <small>{{ duration(s.kpis.avgTimePerCourseSeconds) }} en moyenne par cours</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label"><i class="ni ni-user-run"></i> Dernière activité</span>
+        <strong class="small-value">{{ relative(s.kpis.lastActivityAt) }}</strong>
+        <small>connexion ou consultation d'un cours</small>
+      </div>
+    </div>
+
+    <!-- ── Apprentissage ── -->
+    <h2 class="section-title">Apprentissage</h2>
+    <div class="kpi-grid six">
+      <div class="kpi">
+        <span class="kpi-label">Cours commencés</span>
+        <strong>{{ s.kpis.coursesStarted }}</strong>
+        <small>{{ s.kpis.coursesInProgress }} en cours</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Cours terminés</span>
+        <strong>{{ s.kpis.coursesCompleted }}</strong>
+        <small>sur {{ s.kpis.coursesStarted }} commencés</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Progression moyenne</span>
+        <strong>{{ s.kpis.averageProgress !== null ? s.kpis.averageProgress + ' %' : '—' }}</strong>
+        <small>sur tous ses cours</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Réussite aux quiz</span>
+        <strong>{{ s.kpis.quizSuccessRate !== null ? s.kpis.quizSuccessRate + ' %' : '—' }}</strong>
+        <small>{{ s.kpis.quizCorrect }}/{{ s.kpis.quizAnswered }} bonnes réponses</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Points</span>
+        <strong>{{ formatNumber(s.kpis.points) }}</strong>
+        <small>niveau {{ s.level.name }} · +{{ s.kpis.pointsThisMonth }} ce mois</small>
+      </div>
+      <div class="kpi">
+        <span class="kpi-label">Avis donnés</span>
+        <strong>{{ s.kpis.reviews }}</strong>
+        <small>{{ s.kpis.averageRatingGiven !== null ? 'note moyenne ' + s.kpis.averageRatingGiven + ' ★' : 'aucun avis' }}</small>
+      </div>
+    </div>
+
+    <!-- ── Activité ── -->
+    <section class="wifak-bloom-card chart-card">
+      <div class="card-top">
+        <div>
+          <h3>Activité des 30 derniers jours</h3>
+          <small class="text-muted">Survolez une barre pour voir le détail du jour.</small>
+        </div>
+        <div class="seg-tabs" role="tablist">
+          <button type="button" *ngFor="let t of seriesTabs" [class.active]="series === t.key" (click)="series = t.key"
+                  role="tab" [attr.aria-selected]="series === t.key">{{ t.label }}</button>
+        </div>
+      </div>
+      <app-bar-chart [data]="currentSeries" [unit]="currentUnit" [height]="190"
+                     [ariaLabel]="s.user.fullName + ' : ' + currentUnit + ' par jour'"></app-bar-chart>
+      <p class="chart-note" *ngIf="series === 'courseAccess'">Jour de la dernière consultation de chaque cours.</p>
+    </section>
+
+    <!-- ── Cours suivis ── -->
+    <section class="wifak-bloom-card table-card">
+      <div class="card-top">
+        <div>
+          <h3>Cours suivis</h3>
+          <small class="text-muted">Progression, temps passé et résultats, cours par cours.</small>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table align-items-center table-flush stats-table">
+          <thead class="thead-light">
+            <tr>
+              <th>Cours</th>
+              <th>Progression</th>
+              <th>Temps passé</th>
+              <th class="text-right">Quiz</th>
+              <th class="text-right">Sa note</th>
+              <th>Commencé le</th>
+              <th>Dernière visite</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr *ngIf="!s.courses.length"><td colspan="7" class="text-center py-4 text-muted">Cet utilisateur n'a encore ouvert aucun cours.</td></tr>
+            <tr *ngFor="let c of s.courses | paginate:coursePage">
+              <td class="course-cell">
+                <strong [title]="c.title">{{ c.title }}</strong>
+                <small>{{ c.category || 'Cours' }}</small>
+              </td>
+              <td class="time-cell"><div class="time-wrap">
+                <div class="mini-track" [class.ok]="c.completed"><div [style.width.%]="c.progress"></div></div>
+                <span>{{ c.completed ? 'Terminé' : c.progress + ' %' }}</span>
+              </div></td>
+              <td class="time-cell"><div class="time-wrap">
+                <div class="mini-track"><div [style.width.%]="(c.timeSpentSeconds / maxCourseTime) * 100"></div></div>
+                <span>{{ duration(c.timeSpentSeconds) }}</span>
+              </div></td>
+              <td class="text-right">
+                <ng-container *ngIf="c.quizScore !== null && c.quizScore !== undefined; else noQuiz">
+                  <strong>{{ c.quizScore }} %</strong> <small class="text-muted">({{ c.quizCorrect }}/{{ c.quizTotal }})</small>
+                </ng-container>
+                <ng-template #noQuiz><span class="text-muted">—</span></ng-template>
+              </td>
+              <td class="text-right"><span class="stars" *ngIf="c.myRating; else noRate">{{ stars(c.myRating) }}</span><ng-template #noRate><span class="text-muted">—</span></ng-template></td>
+              <td>{{ formatDate(c.enrolledAt) }}</td>
+              <td>{{ relative(c.lastAccessedAt) }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <app-pagination [total]="s.courses.length" [(page)]="coursePage" label="cours"></app-pagination>
+    </section>
+
+    <div class="three-cols">
+      <!-- Connexions récentes -->
+      <section class="wifak-bloom-card">
+        <h3>Dernières connexions</h3>
+        <ul class="plain-list" *ngIf="s.recentLogins.length; else noLogin">
+          <li *ngFor="let d of s.recentLogins">
+            <i class="ni ni-key-25"></i>
+            <span>{{ formatDate(d, true) }}</span>
+            <small>{{ relative(d) }}</small>
+          </li>
+        </ul>
+        <ng-template #noLogin><p class="text-muted">Aucune connexion enregistrée.</p></ng-template>
+      </section>
+
+      <!-- Activité récente -->
+      <section class="wifak-bloom-card">
+        <h3>Activité récente</h3>
+        <ul class="plain-list activity" *ngIf="s.recentActivity.length; else noActivity">
+          <li *ngFor="let a of s.recentActivity">
+            <span class="pts">+{{ a.points }}</span>
+            <span>{{ a.reason }}</span>
+            <small>{{ relative(a.createdAt) }}</small>
+          </li>
+        </ul>
+        <ng-template #noActivity><p class="text-muted">Aucune activité pour le moment.</p></ng-template>
+      </section>
+
+      <!-- Points par type -->
+      <section class="wifak-bloom-card">
+        <h3>Origine des points</h3>
+        <div class="level-box">
+          <span>Niveau {{ s.level.index + 1 }} · <strong>{{ s.level.name }}</strong></span>
+          <div class="hbar-track"><div [style.width.%]="s.level.nextName ? s.level.progressToNext : 100"></div></div>
+          <small *ngIf="s.level.nextName">{{ s.level.progressToNext }} % vers « {{ s.level.nextName }} »</small>
+        </div>
+        <div class="hbar-list" *ngIf="pointsByType.length; else noPoints">
+          <div class="hbar" *ngFor="let p of pointsByType">
+            <div class="hbar-top"><span>{{ p.label }}</span><strong>{{ formatNumber(p.value) }}</strong></div>
+            <div class="hbar-track"><div [style.width.%]="(p.value / maxPointsType) * 100"></div></div>
+          </div>
+        </div>
+        <ng-template #noPoints><p class="text-muted">Aucun point gagné.</p></ng-template>
+      </section>
+    </div>
+
+    <!-- Avis -->
+    <section class="wifak-bloom-card table-card" *ngIf="s.reviews.length">
+      <div class="card-top"><h3>Avis laissés</h3></div>
+      <div class="table-responsive">
+        <table class="table align-items-center table-flush stats-table">
+          <thead class="thead-light"><tr><th>Cours</th><th>Note</th><th>Commentaire</th><th>Date</th></tr></thead>
+          <tbody>
+            <tr *ngFor="let r of s.reviews | paginate:reviewPage">
+              <td class="course-cell"><strong>{{ r.courseTitle }}</strong></td>
+              <td><span class="stars">{{ stars(r.rating) }}</span></td>
+              <td class="comment-cell">{{ r.comment || '—' }}</td>
+              <td>{{ formatDate(r.date) }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <app-pagination [total]="s.reviews.length" [(page)]="reviewPage" label="avis"></app-pagination>
+    </section>
+
+    <!-- Cours créés (formateurs) -->
+    <section class="wifak-bloom-card table-card" *ngIf="s.createdCourses.length">
+      <div class="card-top">
+        <div>
+          <h3>Cours créés</h3>
+          <small class="text-muted">{{ s.kpis.coursesCreated }} cours · {{ s.kpis.learnersOnMyCourses }} apprenants au total</small>
+        </div>
+      </div>
+      <div class="table-responsive">
+        <table class="table align-items-center table-flush stats-table">
+          <thead class="thead-light">
+            <tr><th>Cours</th><th>Statut</th><th class="text-right">Apprenants</th><th class="text-right">Terminés</th><th class="text-right">Note</th><th></th></tr>
+          </thead>
+          <tbody>
+            <tr *ngFor="let c of s.createdCourses | paginate:createdPage">
+              <td class="course-cell"><strong>{{ c.title }}</strong><small>{{ c.category || 'Cours' }}</small></td>
+              <td><span class="badge pub-status" [ngClass]="'pub-' + c.status">{{ publicationLabels[c.status] || c.status }}</span></td>
+              <td class="text-right">{{ c.learners }}</td>
+              <td class="text-right">{{ c.completed }} <small class="text-muted">({{ c.completionRate }} %)</small></td>
+              <td class="text-right">{{ c.averageRating !== null ? c.averageRating + ' ★' : '—' }}</td>
+              <td class="text-right"><a class="btn btn-sm btn-neutral" [routerLink]="['/admin/courses', c.id, 'details']">Détails</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <app-pagination [total]="s.createdCourses.length" [(page)]="createdPage" label="cours"></app-pagination>
+    </section>
+  </ng-container>
+</div>

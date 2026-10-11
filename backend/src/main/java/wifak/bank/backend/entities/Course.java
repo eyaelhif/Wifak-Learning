@@ -43,10 +43,15 @@ public class Course {
     @Column(nullable = false, length = 40)
     private CourseCategory category;
 
+    // Nom libre de la catégorie quand « Autre » (OTHER) est choisi dans le formulaire.
+    @Size(max = 80)
+    @Column(name = "custom_category", length = 80)
+    private String customCategory;
+
     @Column(nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
-    // rating 0..5
+    // note moyenne 0..5, calculée à partir des avis des apprenants (CourseReview)
     @NotNull
     @DecimalMin("0.0")
     @DecimalMax("5.0")
@@ -67,10 +72,105 @@ public class Course {
     @OneToMany(mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<Quiz> quizzes = new ArrayList<>();
 
+    // Avis des apprenants : supprimés avec le cours.
+    @OneToMany(mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    private List<CourseReview> reviews = new ArrayList<>();
+
+    // Inscriptions / progression des apprenants : supprimées avec le cours
+    // (sinon la suppression d'un cours déjà ouvert échouerait).
+    @OneToMany(mappedBy = "course", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    private List<Enrollment> enrollments = new ArrayList<>();
+
+    // ── Publication (validation par un administrateur) ──
+    // DRAFT -> PENDING_REVIEW -> PUBLISHED | CHANGES_REQUESTED | REJECTED
+    // Seuls les cours PUBLISHED sont visibles dans le frontoffice.
+    @Column(length = 30)
+    private String publicationStatus = "DRAFT";
+
+    // remarque de l'administrateur (modifications demandées / refus)
+    @Column(length = 2000)
+    private String publicationComment;
+
+    private LocalDateTime submittedAt;
+
+    private LocalDateTime reviewedAt;
+
+    @Column(length = 100)
+    private String reviewedByName;
+
+    private LocalDateTime publishedAt;
+
+    // ── Type de cours ──
+    // EMPTY : cours vide (chapitres saisis à la main), DOCUMENT : support PDF
+    // analysé par l'IA, VIDEO : vidéo importée par le formateur.
+    @Column(name = "content_type", length = 20)
+    private String contentType = "EMPTY";
+
+    // Vidéo du cours (fichier stocké sur le serveur, dossier app.video-dir)
+    @Column(name = "video_file", length = 255)
+    private String videoFile;
+
+    @Column(name = "video_original_name", length = 255)
+    private String videoOriginalName;
+
+    @Column(name = "video_mime", length = 100)
+    private String videoMime;
+
+    private Long videoSize;
+
+    private LocalDateTime videoUploadedAt;
+
     @PrePersist
     protected void onCreate() {
         this.createdAt = LocalDateTime.now();
+        if (this.publicationStatus == null) {
+            this.publicationStatus = "DRAFT";
+        }
     }
+
+    public String getPublicationStatus() { return publicationStatus; }
+    public void setPublicationStatus(String publicationStatus) { this.publicationStatus = publicationStatus; }
+
+    public String getPublicationComment() { return publicationComment; }
+    public void setPublicationComment(String publicationComment) { this.publicationComment = publicationComment; }
+
+    public LocalDateTime getSubmittedAt() { return submittedAt; }
+    public void setSubmittedAt(LocalDateTime submittedAt) { this.submittedAt = submittedAt; }
+
+    public LocalDateTime getReviewedAt() { return reviewedAt; }
+    public void setReviewedAt(LocalDateTime reviewedAt) { this.reviewedAt = reviewedAt; }
+
+    public String getReviewedByName() { return reviewedByName; }
+    public void setReviewedByName(String reviewedByName) { this.reviewedByName = reviewedByName; }
+
+    public LocalDateTime getPublishedAt() { return publishedAt; }
+    public void setPublishedAt(LocalDateTime publishedAt) { this.publishedAt = publishedAt; }
+
+    public String getContentType() { return contentType == null ? "EMPTY" : contentType; }
+    public void setContentType(String contentType) { this.contentType = contentType; }
+
+    public String getVideoFile() { return videoFile; }
+    public void setVideoFile(String videoFile) { this.videoFile = videoFile; }
+
+    public String getVideoOriginalName() { return videoOriginalName; }
+    public void setVideoOriginalName(String videoOriginalName) { this.videoOriginalName = videoOriginalName; }
+
+    public String getVideoMime() { return videoMime; }
+    public void setVideoMime(String videoMime) { this.videoMime = videoMime; }
+
+    public Long getVideoSize() { return videoSize; }
+    public void setVideoSize(Long videoSize) { this.videoSize = videoSize; }
+
+    public LocalDateTime getVideoUploadedAt() { return videoUploadedAt; }
+    public void setVideoUploadedAt(LocalDateTime videoUploadedAt) { this.videoUploadedAt = videoUploadedAt; }
+
+    /** Le cours a-t-il une vidéo importée ? */
+    public boolean hasVideo() { return videoFile != null && !videoFile.isBlank(); }
+
+    /** Faux pour les cours créés avant l'ajout du type (colonne encore vide). */
+    public boolean hasStoredContentType() { return contentType != null && !contentType.isBlank(); }
 
     public Long getId() {
         return id;
@@ -110,6 +210,33 @@ public class Course {
 
     public void setCategory(CourseCategory category) {
         this.category = category;
+    }
+
+    public String getCustomCategory() {
+        return customCategory;
+    }
+
+    public void setCustomCategory(String customCategory) {
+        this.customCategory = customCategory;
+    }
+
+    /**
+     * Libellé français de la catégorie, affiché dans le backoffice et le
+     * frontoffice. Pour « Autre », c'est le nom saisi par le formateur.
+     */
+    public String getCategoryLabel() {
+        if (category == null) {
+            return null;
+        }
+        return switch (category) {
+            case COMPLIANCE -> "Conformité";
+            case RISK -> "Gestion des risques";
+            case AML_KYC -> "LBA / KYC";
+            case CREDIT -> "Crédit";
+            case CUSTOMER_SERVICE -> "Service client";
+            case IT_SECURITY -> "Sécurité informatique";
+            case OTHER -> customCategory != null && !customCategory.isBlank() ? customCategory.trim() : "Autre";
+        };
     }
 
     public LocalDateTime getCreatedAt() {

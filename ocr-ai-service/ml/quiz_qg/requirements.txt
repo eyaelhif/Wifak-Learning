@@ -1,0 +1,18 @@
+# Voie B — fine-tuning d'un modèle de génération de questions (QG) en français.
+# Installer de préférence dans un environnement dédié (GPU).
+# PyTorch : installe la build correspondant à ta version CUDA depuis pytorch.org
+# (ex. CUDA 12.1) :
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+torch>=2.1
+transformers>=4.46
+datasets>=2.18
+sentencepiece
+protobuf
+accelerate>=0.29
+evaluate
+sacrebleu
+rouge_score
+# Optionnel : meilleure sélection des réponses candidates à l'inférence
+keybert
+# Assemblage du QCM (voie B complète) : distracteurs par embeddings + validation
+sentence-transformers

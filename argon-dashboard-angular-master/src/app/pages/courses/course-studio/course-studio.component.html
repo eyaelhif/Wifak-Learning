@@ -3,70 +3,194 @@
     <div class="header-body">
       <div class="row align-items-center">
         <div class="col-lg-8">
-          <h1 class="text-white mb-1">{{ course?.title || 'Course studio' }}</h1>
+          <span class="studio-mode" [ngClass]="'mode-' + mode">{{ modeLabel }}</span>
+          <h1 class="text-white mb-1">{{ course?.title || 'Studio du cours' }}</h1>
           <p class="text-white-50 mb-0">{{ course?.description }}</p>
         </div>
         <div class="col-lg-4 text-lg-right mt-3 mt-lg-0">
-          <a class="btn btn-sm btn-white" [routerLink]="['/admin/quizzes/new']" [queryParams]="{ courseId: courseId }" *appHasPermission="['CREATE_QUIZ', 'MANAGE_USERS']">Add quiz</a>
-          <a class="btn btn-sm btn-neutral" routerLink="/admin/courses">Back</a>
+          <a class="btn btn-sm btn-white" [routerLink]="['/admin/quizzes/new']" [queryParams]="{ courseId: courseId }" *appHasPermission="['CREATE_QUIZ', 'MANAGE_USERS']">Ajouter un quiz</a>
+          <a class="btn btn-sm btn-neutral" [routerLink]="['/admin/courses', courseId, 'details']">Détails</a>
+          <a class="btn btn-sm btn-neutral" routerLink="/admin/courses">Retour</a>
         </div>
       </div>
     </div>
   </div>
 </div>
 
-<div class="container-fluid mt--7">
-  <div class="row">
-    <div class="col-xl-4">
-      <div class="card shadow">
-        <div class="card-header">
-          <h3 class="mb-0">New chapter</h3>
+<!-- Carte « Publication » commune aux deux types de cours -->
+<ng-template #publicationCard>
+  <div class="card shadow studio-card" *ngIf="publication">
+    <div class="card-header d-flex justify-content-between align-items-center">
+      <h3 class="mb-0">Publication</h3>
+      <span class="badge pub-badge" [ngClass]="'pub-' + publication.status">{{ publicationLabel(publication.status) }}</span>
+    </div>
+    <div class="card-body">
+      <div class="publication-box mt-0" [ngClass]="'pub-' + publication.status">
+        <div class="publication-head">
+          <strong>{{ publicationLabel(publication.status) }}</strong>
+          <small *ngIf="publication.status === 'PENDING_REVIEW'">Demande envoyée le {{ publication.submittedAt | date:'dd/MM/yyyy HH:mm' }}</small>
+          <small *ngIf="publication.status === 'PUBLISHED'">Publié le {{ publication.publishedAt | date:'dd/MM/yyyy' }}<span *ngIf="publication.reviewedByName"> · validé par {{ publication.reviewedByName }}</span></small>
+          <small *ngIf="(publication.status === 'CHANGES_REQUESTED' || publication.status === 'REJECTED') && publication.reviewedByName">
+            Réponse de {{ publication.reviewedByName }} le {{ publication.reviewedAt | date:'dd/MM/yyyy HH:mm' }}
+          </small>
         </div>
-        <div class="card-body">
-          <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-          <div class="alert alert-success" *ngIf="success">{{ success }}</div>
-          <form (ngSubmit)="addChapter()" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
-            <div class="form-group">
-              <label class="form-control-label">Title</label>
-              <input class="form-control" name="chapterTitle" [(ngModel)]="chapterForm.title" required>
-            </div>
-            <div class="form-group">
-              <label class="form-control-label">Learning objective</label>
-              <textarea class="form-control" rows="5" name="chapterContent" [(ngModel)]="chapterForm.content" required></textarea>
-            </div>
-            <div class="form-group">
-              <label class="form-control-label">Order</label>
-              <input class="form-control" type="number" min="1" name="chapterOrder" [(ngModel)]="chapterForm.chapterOrder">
-            </div>
-            <button class="btn btn-primary btn-block" type="submit" [disabled]="saving">
-              {{ saving ? 'Saving...' : 'Add chapter' }}
-            </button>
-          </form>
+        <p class="publication-text" *ngIf="publication.status === 'DRAFT'">
+          Le cours n'est pas encore visible par les apprenants.
+          {{ isEmptyCourse ? 'Rédigez vos chapitres puis demandez sa publication.' : 'Vérifiez l\'analyse puis demandez sa publication.' }}
+        </p>
+        <p class="publication-text" *ngIf="publication.status === 'PENDING_REVIEW' && !publication.canReview">
+          Un administrateur a été notifié (notification et e-mail). Vous serez prévenu de sa décision.
+        </p>
+        <p class="publication-comment" *ngIf="publication.comment">« {{ publication.comment }} »</p>
+        <p class="publication-text" *ngIf="publication.status === 'CHANGES_REQUESTED'">
+          {{ isEmptyCourse ? 'Apportez les modifications demandées à vos chapitres, puis publiez à nouveau.' : 'Apportez les modifications demandées (nouvelle analyse du PDF si besoin), puis publiez à nouveau.' }}
+        </p>
+        <p class="publication-hint" *ngIf="publicationHint"><i class="ni ni-bulb-61"></i> {{ publicationHint }}</p>
+
+        <button class="btn btn-primary btn-block" type="button" *ngIf="publication.canSubmit"
+                [disabled]="publicationBusy" (click)="submitPublication()">
+          {{ publicationBusy ? 'Envoi...' : (publication.status === 'DRAFT' ? 'Publier' : 'Publier à nouveau') }}
+        </button>
+
+        <!-- Décision de l'administrateur -->
+        <div class="publication-review" *ngIf="publication.canReview">
+          <label for="reviewComment">Remarque pour le formateur</label>
+          <textarea id="reviewComment" class="form-control" rows="3" [(ngModel)]="reviewComment"
+                    placeholder="Obligatoire pour demander des modifications ou refuser"></textarea>
+          <div class="publication-buttons">
+            <button class="btn btn-sm btn-approve" type="button" [disabled]="publicationBusy" (click)="reviewPublication('APPROVE')">Valider et publier</button>
+            <button class="btn btn-sm btn-changes" type="button" [disabled]="publicationBusy" (click)="reviewPublication('CHANGES')">Modifications</button>
+            <button class="btn btn-sm btn-reject" type="button" [disabled]="publicationBusy" (click)="reviewPublication('REJECT')">Refuser</button>
+          </div>
         </div>
       </div>
+    </div>
+  </div>
+</ng-template>
 
-      <div class="card shadow mt-4" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
-        <div class="card-header d-flex justify-content-between align-items-center">
-          <div>
-            <h3 class="mb-0">AI OCR analysis</h3>
-            <small class="text-muted">Upload a PDF or image, then publish the generated analysis in the frontoffice.</small>
-          </div>
-          <span class="badge badge-success" *ngIf="aiAnalysis">Published</span>
+<!-- Carte « Avis des apprenants » commune -->
+<ng-template #reviewsCard>
+  <div class="card shadow studio-card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+      <h3 class="mb-0">Avis des apprenants</h3>
+      <span class="badge badge-primary" *ngIf="reviewSummary?.count">{{ reviewSummary?.count }} avis</span>
+    </div>
+    <div class="card-body">
+      <div class="rating-summary" *ngIf="reviewSummary?.count; else noReviews">
+        <strong>{{ reviewSummary?.average | number:'1.1-1' }}</strong>
+        <div>
+          <span class="stars">
+            <span *ngFor="let n of starValues" [class.on]="n <= (reviewSummary?.average || 0) + 0.25">★</span>
+          </span>
+          <small>Note moyenne sur 5</small>
+        </div>
+      </div>
+      <ng-template #noReviews>
+        <p class="text-muted mb-0">Aucun avis pour le moment. Les apprenants peuvent noter le cours à la fin de leur lecture.</p>
+      </ng-template>
+      <div class="review-row" *ngFor="let review of reviewSummary?.reviews?.slice(0, 5)">
+        <div class="review-row-head">
+          <strong>{{ review.userFullName }}</strong>
+          <span class="stars small"><span *ngFor="let n of starValues" [class.on]="n <= review.rating">★</span></span>
+        </div>
+        <p *ngIf="review.comment">{{ review.comment }}</p>
+        <small>{{ review.updatedAt | date:'mediumDate' }}</small>
+      </div>
+    </div>
+  </div>
+</ng-template>
+
+<div class="container-fluid mt--7">
+  <div class="studio-alerts" *ngIf="error || success">
+    <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+    <div class="alert alert-success" *ngIf="success">{{ success }}</div>
+  </div>
+
+  <div class="card shadow studio-card text-center py-5" *ngIf="loading && !course">Chargement du studio...</div>
+
+  <!-- ══════════════════ Cours vidéo ══════════════════ -->
+  <div class="card shadow studio-card" *ngIf="course && mode === 'VIDEO'">
+    <div class="card-body studio-notice">
+      <i class="ni ni-button-play"></i>
+      <div>
+        <h3>Ce cours est un cours vidéo</h3>
+        <p>La vidéo s'importe et se remplace depuis la page « Détails » du cours.</p>
+        <a class="btn btn-primary btn-sm" [routerLink]="['/admin/courses', courseId, 'details']">Gérer la vidéo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ Cours importé : uniquement l'import du PDF ══════════════════ -->
+  <div class="row" *ngIf="course && isImportedCourse">
+    <div class="col-xl-8">
+      <div class="card shadow studio-card" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
+        <div class="card-header">
+          <h3 class="mb-0">Importer le support du cours</h3>
+          <small class="text-muted">1. Déposez le PDF · 2. Lancez l'analyse IA · 3. Vérifiez puis cliquez sur « Publier ».</small>
         </div>
         <div class="card-body">
-          <div class="ai-upload-zone">
-            <input class="form-control" type="file" accept=".pdf,.jpg,.jpeg,.png" (change)="onAiFileSelected($event)">
+          <label class="doc-drop" [class.drag]="docDragOver" [class.has-file]="selectedAiFile" [class.disabled]="aiUploading"
+                 (dragover)="$event.preventDefault(); docDragOver = true" (dragleave)="docDragOver = false"
+                 (drop)="onDocumentDrop($event)">
+            <input type="file" accept=".pdf,.jpg,.jpeg,.png" (change)="onAiFileSelected($event)" [disabled]="aiUploading" hidden>
+            <span class="doc-drop-icon"><i class="ni ni-cloud-upload-96"></i></span>
+            <ng-container *ngIf="!selectedAiFile; else pickedFile">
+              <strong>Glissez votre PDF ici ou cliquez pour le choisir</strong>
+              <small>PDF (ou image JPG / PNG) · l'IA en tire les diapositives, le résumé, les fiches et le quiz</small>
+            </ng-container>
+            <ng-template #pickedFile>
+              <strong>{{ selectedAiFile?.name }}</strong>
+              <small>{{ formatSize(selectedAiFile?.size) }} · cliquez pour choisir un autre fichier</small>
+            </ng-template>
+          </label>
+
+          <div class="doc-actions">
+            <span class="text-muted text-sm" *ngIf="aiAnalysis && !aiUploading">Une nouvelle analyse remplace l'actuelle et remet le cours en brouillon.</span>
             <button class="btn btn-primary" type="button" [disabled]="aiUploading || !selectedAiFile" (click)="uploadAiCourse()">
-              {{ aiUploading ? 'Analyzing...' : 'Analyze and publish' }}
+              {{ aiUploading ? 'Analyse en cours...' : (aiAnalysis ? 'Analyser à nouveau' : 'Analyser le document') }}
             </button>
           </div>
-          <div class="text-muted mt-3" *ngIf="aiLoading">Loading existing AI analysis...</div>
+
+          <!-- Indicateur de progression de l'analyse : étapes + barre + temps restant -->
+          <div class="analysis-progress" *ngIf="aiProgress.state !== 'idle'"
+               [class.is-done]="aiProgress.state === 'done'" [class.is-failed]="aiProgress.state === 'failed'"
+               role="status" aria-live="polite">
+            <ol class="stepper">
+              <li *ngFor="let step of analysisSteps; let i = index"
+                  [class.done]="isStepDone(i)" [class.current]="isStepCurrent(i)"
+                  [class.failed]="aiProgress.state === 'failed' && isStepCurrent(i)">
+                <span class="step-circle">
+                  <svg *ngIf="isStepDone(i)" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
+                       stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                  <ng-container *ngIf="!isStepDone(i)">{{ i + 1 }}</ng-container>
+                </span>
+                <span class="step-label">{{ step.label }}</span>
+              </li>
+            </ol>
+
+            <div class="progress-track" [attr.aria-valuenow]="aiProgress.percent" aria-valuemin="0" aria-valuemax="100" role="progressbar">
+              <div class="progress-fill" [style.width.%]="aiProgress.percent"></div>
+            </div>
+            <div class="progress-percent">{{ aiProgress.percent }} %</div>
+
+            <p class="progress-message">{{ aiProgress.message }}</p>
+            <div class="progress-meta">
+              <span *ngIf="aiProgress.pages > 0 && aiProgress.state === 'running'">Page {{ aiProgress.page }} / {{ aiProgress.pages }}</span>
+              <span>Temps écoulé : {{ formatDuration(aiProgress.elapsedSeconds) }}</span>
+              <span *ngIf="aiProgress.state === 'running' && aiProgress.remainingSeconds !== null">
+                Reste environ {{ formatDuration(aiProgress.remainingSeconds) }}
+              </span>
+            </div>
+          </div>
+          <div class="text-muted mt-3" *ngIf="aiLoading">Chargement de l'analyse IA existante...</div>
+
           <div class="ai-analysis-preview" *ngIf="aiAnalysis">
+            <span class="preview-label">Résultat de l'analyse</span>
             <div class="ai-metrics">
               <span>{{ aiAnalysis.language | uppercase }}</span>
-              <span>{{ aiAnalysis.confidence }}% OCR</span>
-              <span>{{ aiAnalysis.analysis.chapters.length }} chapters</span>
-              <span>{{ aiAnalysis.analysis.quiz.length }} quiz questions</span>
+              <span>{{ aiAnalysis.confidence }} % OCR</span>
+              <span>{{ aiAnalysis.analysis.chapters.length }} chapitres</span>
+              <span>{{ aiAnalysis.analysis.quiz.length }} questions de quiz</span>
             </div>
             <h4>{{ aiAnalysis.title }}</h4>
             <p>{{ aiAnalysis.shortSummary }}</p>
@@ -78,63 +202,147 @@
       </div>
     </div>
 
-    <div class="col-xl-8">
-      <div class="card shadow">
-        <div class="card-header border-0">
-          <h3 class="mb-0">Chapters and lessons</h3>
+    <div class="col-xl-4 mt-4 mt-xl-0">
+      <ng-container *ngTemplateOutlet="publicationCard"></ng-container>
+      <div class="mt-4"><ng-container *ngTemplateOutlet="reviewsCard"></ng-container></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════ Cours vide : chapitres, leçons et images ══════════════════ -->
+  <div class="row" *ngIf="course && isEmptyCourse">
+    <div class="col-xl-4">
+      <div class="card shadow studio-card">
+        <div class="card-header">
+          <h3 class="mb-0">Nouveau chapitre</h3>
+          <small class="text-muted">Ajoutez ensuite des leçons et des images dans chaque chapitre.</small>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="addChapter()" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
+            <div class="form-group">
+              <label class="form-control-label">Titre</label>
+              <input class="form-control" name="chapterTitle" [(ngModel)]="chapterForm.title" required>
+            </div>
+            <div class="form-group">
+              <label class="form-control-label">Contenu / objectif pédagogique</label>
+              <textarea class="form-control" rows="5" name="chapterContent" [(ngModel)]="chapterForm.content" required
+                        placeholder="Ce que l'apprenant va découvrir dans ce chapitre (10 caractères minimum)"></textarea>
+            </div>
+            <div class="form-group">
+              <label class="form-control-label">Ordre</label>
+              <input class="form-control" type="number" min="1" name="chapterOrder" [(ngModel)]="chapterForm.chapterOrder">
+            </div>
+            <button class="btn btn-primary btn-block" type="submit" [disabled]="saving">
+              {{ saving ? 'Enregistrement...' : 'Ajouter le chapitre' }}
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="mt-4"><ng-container *ngTemplateOutlet="publicationCard"></ng-container></div>
+      <div class="mt-4"><ng-container *ngTemplateOutlet="reviewsCard"></ng-container></div>
+    </div>
+
+    <div class="col-xl-8 mt-4 mt-xl-0">
+      <div class="card shadow studio-card">
+        <div class="card-header border-0 d-flex justify-content-between align-items-center flex-wrap">
+          <h3 class="mb-0">Chapitres et leçons</h3>
+          <div class="studio-counts" *ngIf="chapters.length">
+            <span>{{ chapters.length }} chapitre{{ chapters.length > 1 ? 's' : '' }}</span>
+            <span>{{ totalImages }} image{{ totalImages > 1 ? 's' : '' }}</span>
+          </div>
         </div>
         <div class="card-body pt-0">
-          <div class="text-center py-5" *ngIf="loading">Loading studio...</div>
           <div class="empty-state" *ngIf="!loading && chapters.length === 0">
             <i class="ni ni-collection"></i>
-            <h3>No chapters yet</h3>
-            <p>Create the first chapter to start shaping this course.</p>
+            <h3>Aucun chapitre pour le moment</h3>
+            <p>Créez le premier chapitre pour commencer à structurer ce cours.</p>
           </div>
 
-          <div class="chapter-block" *ngFor="let chapter of chapters">
+          <div class="chapter-block" *ngFor="let chapter of chapters" [class.open]="openChapterId === chapter.id">
             <button class="chapter-head" type="button" (click)="setOpenChapter(chapter.id)">
               <span class="order">{{ chapter.chapterOrder }}</span>
               <span>
                 <strong>{{ chapter.title }}</strong>
                 <small>{{ chapter.content }}</small>
+                <span class="chapter-chips">
+                  <em>{{ (lessonsByChapter[chapter.id] || []).length }} leçon{{ (lessonsByChapter[chapter.id] || []).length > 1 ? 's' : '' }}</em>
+                  <em *ngIf="(imagesByChapter[chapter.id] || []).length"><i class="ni ni-image"></i> {{ (imagesByChapter[chapter.id] || []).length }}</em>
+                </span>
               </span>
               <i class="ni" [ngClass]="openChapterId === chapter.id ? 'ni-bold-up' : 'ni-bold-down'"></i>
             </button>
 
             <div class="chapter-body" *ngIf="openChapterId === chapter.id">
+              <!-- Leçons -->
+              <h4 class="section-title">Leçons</h4>
+              <p class="text-muted text-sm" *ngIf="!(lessonsByChapter[chapter.id] || []).length">Aucune leçon dans ce chapitre.</p>
               <div class="lesson-row" *ngFor="let lesson of lessonsByChapter[chapter.id] || []">
                 <div>
                   <strong>{{ lesson.orderIndex }}. {{ lesson.title }}</strong>
-                  <small>{{ lesson.durationMinutes }} min - {{ lesson.published ? 'Published' : 'Draft' }}</small>
+                  <small>{{ lesson.durationMinutes }} min - {{ lesson.published ? 'Publiée' : 'Brouillon' }}</small>
                   <p>{{ lesson.description }}</p>
                 </div>
-                <button class="btn btn-sm btn-outline-danger" type="button" (click)="deleteLesson(chapter.id, lesson)" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT']">Delete</button>
+                <button class="btn btn-sm btn-outline-danger" type="button" (click)="deleteLesson(chapter.id, lesson)" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT']">Supprimer</button>
               </div>
 
               <form class="lesson-form" (ngSubmit)="addLesson(chapter.id)" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
                 <div class="row">
                   <div class="col-md-6">
-                    <input class="form-control form-control-sm" name="lessonTitle{{ chapter.id }}" placeholder="Lesson title" [(ngModel)]="lessonForm.title" required>
+                    <input class="form-control form-control-sm" name="lessonTitle{{ chapter.id }}" placeholder="Titre de la leçon" [(ngModel)]="lessonForm.title" required>
                   </div>
                   <div class="col-md-3">
-                    <input class="form-control form-control-sm" type="number" min="1" name="lessonOrder{{ chapter.id }}" placeholder="Order" [(ngModel)]="lessonForm.orderIndex">
+                    <input class="form-control form-control-sm" type="number" min="1" name="lessonOrder{{ chapter.id }}" placeholder="Ordre" [(ngModel)]="lessonForm.orderIndex">
                   </div>
                   <div class="col-md-3">
                     <input class="form-control form-control-sm" type="number" min="1" name="lessonDuration{{ chapter.id }}" placeholder="Minutes" [(ngModel)]="lessonForm.durationMinutes">
                   </div>
                 </div>
-                <textarea class="form-control form-control-sm mt-3" rows="2" name="lessonDescription{{ chapter.id }}" placeholder="Lesson summary" [(ngModel)]="lessonForm.description" required></textarea>
+                <textarea class="form-control form-control-sm mt-3" rows="3" name="lessonDescription{{ chapter.id }}" placeholder="Contenu de la leçon" [(ngModel)]="lessonForm.description" required></textarea>
                 <div class="d-flex justify-content-between align-items-center mt-3">
                   <label class="custom-toggle mb-0">
-                    <input type="checkbox" name="lessonPublished{{ chapter.id }}" [(ngModel)]="lessonForm.published">
+                    <input type="checkbox" name="lessonPublished{{ chapter.id }}" [(ngModel)]="lessonForm.published" title="Leçon publiée">
                     <span class="custom-toggle-slider rounded-circle"></span>
                   </label>
-                  <button class="btn btn-sm btn-primary" type="submit" [disabled]="saving">Add lesson</button>
+                  <button class="btn btn-sm btn-primary" type="submit" [disabled]="saving">Ajouter la leçon</button>
                 </div>
               </form>
 
+              <!-- Images (facultatives) -->
+              <h4 class="section-title mt-4">Images <small>facultatif</small></h4>
+              <div class="image-grid" *ngIf="(imagesByChapter[chapter.id] || []).length">
+                <figure class="image-item" *ngFor="let image of imagesByChapter[chapter.id]">
+                  <a [href]="imageUrl(image)" target="_blank" rel="noopener" [title]="image.originalName || 'Image'">
+                    <img [src]="imageUrl(image)" [alt]="image.caption || image.originalName || 'Image du chapitre'" loading="lazy">
+                  </a>
+                  <figcaption>
+                    <input class="caption-input" #cap [value]="image.caption || ''" placeholder="Ajouter une légende"
+                           (blur)="saveImageCaption(image, cap.value)" (keydown.enter)="cap.blur()" aria-label="Légende de l'image">
+                    <button type="button" class="image-delete" (click)="deleteImage(chapter.id, image)" title="Supprimer l'image"
+                            *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
+                      <i class="ni ni-fat-remove"></i>
+                    </button>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <div class="image-upload" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT']">
+                <label class="image-drop" [class.drag]="imageDragOver === chapter.id"
+                       (dragover)="$event.preventDefault(); imageDragOver = chapter.id" (dragleave)="imageDragOver = null"
+                       (drop)="onImagesDrop(chapter.id, $event)">
+                  <input type="file" accept="image/jpeg,image/png,image/webp,image/gif" multiple hidden
+                         (change)="onImagesSelected(chapter.id, $event)">
+                  <i class="ni ni-image"></i>
+                  <span>
+                    <strong>{{ imageUploads[chapter.id] ? 'Envoi de ' + imageUploads[chapter.id] + ' image(s)...' : 'Ajouter des images' }}</strong>
+                    <small>Glissez-les ici ou cliquez · JPG, PNG, WebP ou GIF · 10 Mo max.</small>
+                  </span>
+                </label>
+                <input class="form-control form-control-sm" [(ngModel)]="imageCaption[chapter.id]" name="imageCaption{{ chapter.id }}"
+                       placeholder="Légende (facultatif, appliquée aux prochaines images)">
+              </div>
+
               <div class="text-right mt-3">
-                <button class="btn btn-sm btn-danger" type="button" (click)="deleteChapter(chapter)" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT']">Delete chapter</button>
+                <button class="btn btn-sm btn-danger" type="button" (click)="deleteChapter(chapter)" *appHasPermission="['MANAGE_USERS', 'VALIDATE_CONTENT']">Supprimer le chapitre</button>
               </div>
             </div>
           </div>

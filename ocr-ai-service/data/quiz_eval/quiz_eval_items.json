@@ -1,0 +1,1622 @@
+[
+ {
+  "id": "e1845dbe2da5",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 19,
+  "question": "According to the course (part “Task#1: Classification of documents in sentiment categories”), which term do the examples “fear, anger, joy” illustrate?",
+  "options": [
+   "Binary classification",
+   "Multi-class classification",
+   "Multi-label classification",
+   "Text classification"
+  ],
+  "answer_index": 1,
+  "source": "Multi-class classification (fear, anger, joy)",
+  "template": "association_examples",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "5ed62b596989",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 15,
+  "question": "Fill in the blank (course part “Inspiration : neural probabilistic language models”):\n“There are no cycles or loops in the network such as in _____.”",
+  "options": [
+   "BERT",
+   "CBOW",
+   "ML",
+   "RNN"
+  ],
+  "answer_index": 3,
+  "source": "There are no cycles or loops in the network such as in RNN.",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "6a526792d119",
+  "course": "DeepLearningIntro.pdf",
+  "set": "nouveau",
+  "page": 11,
+  "question": "Which term matches the following description?\n“another generalization of recurrent networks with deep tree”",
+  "options": [
+   "Use of recursive tensor networks",
+   "Database",
+   "NER",
+   "Train multilayer neural"
+  ],
+  "answer_index": 0,
+  "source": "Use of recursive tensor networks : another generalization of recurrent networks with deep tree",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "8894ae3d5aa5",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "Quel terme correspond à la description suivante ?\n« Code à vérifier manuellement »",
+  "options": [
+   "API",
+   "Security Hotspots",
+   "SOURCE",
+   "Première connexion"
+  ],
+  "answer_index": 1,
+  "source": "Security Hotspots Définition : Code à vérifier manuellement",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "339ea4d18a1a",
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "page": 10,
+  "question": "According to the course, what does “RandIndex” refer to?",
+  "options": [
+   "Percentage of correctly predicted",
+   "Harmonic mean between recall and precision",
+   "A sort of percentage of agreement between the two clustering.",
+   "Series of evaluations of computational semantic analysis systems including sentiment analysis tasks"
+  ],
+  "answer_index": 2,
+  "source": "RandIndex: a sort of percentage of agreement between the two clustering.",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "002287d69c99",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 1,
+  "question": "D'après le cours (partie « Tests Dynamiques vs Tests Statiques »), quel terme est associé à « Tests Dynamiques » ?",
+  "options": [
+   "Code en Exécution",
+   "recommandé par SonarQube",
+   "Code Sans Exécution",
+   "Test Dynamique"
+  ],
+  "answer_index": 0,
+  "source": "Tests Dynamiques (Code en Exécution)",
+  "template": "association_category",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "11b4b7a0f2b8",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 202,
+  "question": "Fill in the blank (course part “Subword models: Word Embeddings”):\n“Goal: to be as efficient as the popular _____ implementation, but to improve on one of its main weakness: rare words”",
+  "options": [
+   "LSTM",
+   "W2V",
+   "LMs",
+   "POS"
+  ],
+  "answer_index": 1,
+  "source": "Goal: to be as eﬃcient as the popular W2V implementation, but to improve on one of its main weakness: rare words",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "d68073750f54",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 52,
+  "question": "Which term matches the following description?\n“social or ethical appraisal of other’s behavior”",
+  "options": [
+   "APPR",
+   "Judgment",
+   "Training",
+   "Synonyms"
+  ],
+  "answer_index": 1,
+  "source": "Judgment : social or ethical appraisal of other’s behavior",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "06b668d33d25",
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "According to the course, what does “Classification” refer to?",
+  "options": [
+   "Creates a hierarchy of clusters",
+   "A form of unsupervised learning",
+   "A form of supervised learning",
+   "No labelling based on human expertise"
+  ],
+  "answer_index": 2,
+  "source": "Classification is a form of supervised learning",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0aab02857072",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "Complétez (partie « Exemple réel » du cours) :\n« Dans SonarQube : _____ Bugs détectés »",
+  "options": [
+   "2",
+   "6",
+   "12",
+   "3"
+  ],
+  "answer_index": 3,
+  "source": "*Dans SonarQube :** 3 Bugs détectés",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "21329c270757",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 17,
+  "question": "Complétez (partie « Configuration d’un projet - Freestyle » du cours) :\n« Un build est programmé toutes les _____ minutes »",
+  "options": [
+   "10",
+   "20",
+   "2",
+   "5"
+  ],
+  "answer_index": 3,
+  "source": "Un build est programmé toutes les 5 minutes",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "4cf2c940a1b7",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 41,
+  "question": "Which term matches the following description?\n“represents each document by a dense vector which is trained to predict words in the document”",
+  "options": [
+   "BERT",
+   "Doc2vec",
+   "Sentence embeddings",
+   "State of the art model"
+  ],
+  "answer_index": 1,
+  "source": "Doc2vec : represents each document by a dense vector which is trained to predict words in the document",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "2c0597b6fe8f",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 4,
+  "question": "Quel terme correspond à la description suivante ?\n« Jenkins, Travis-CI, Gitlab-CI, ... »",
+  "options": [
+   "outils leaders",
+   "pipeline Jenkins",
+   "Actions post-build",
+   "Actions pré-build"
+  ],
+  "answer_index": 0,
+  "source": "Les outils leaders : Jenkins, Travis-CI, Gitlab-CI, ...",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "7dc666369b7e",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 6,
+  "question": "Complétez (partie « b) Trop de paramètres » du cours) :\n« CODE SMELL : _____ paramètres ! »",
+  "options": [
+   "4",
+   "7",
+   "28",
+   "14"
+  ],
+  "answer_index": 1,
+  "source": "/ ❌ CODE SMELL : 7 paramètres !",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "HARD"
+ },
+ {
+  "id": "f892b595fc1c",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 41,
+  "question": "Fill in the blank (course part “Attention slices for explainability”):\n“Data: Asynchronous job interviews Large scale database obtained via a platform: _____ candidates, 558 hours”",
+  "options": [
+   "28380",
+   "7095",
+   "3548",
+   "14190"
+  ],
+  "answer_index": 1,
+  "source": "Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours",
+  "template": "cloze_number",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "714e4ae1d2d8",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 28,
+  "question": "Fill in the blank (course part “Recursive tensor network”):\n“Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of _____”",
+  "options": [
+   "NLP",
+   "LSTM",
+   "ABSA",
+   "RNN"
+  ],
+  "answer_index": 3,
+  "source": "Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "54087449a39a",
+  "course": "DeepLearningIntro.pdf",
+  "set": "nouveau",
+  "page": 11,
+  "question": "Which term matches the following description?\n“Treebank Sentiment sentences of movie reviews parsed with the Stanford parser”",
+  "options": [
+   "EMNLP",
+   "Database",
+   "POS",
+   "STEP"
+  ],
+  "answer_index": 1,
+  "source": "Database: Treebank Sentiment sentences of movie reviews parsed with the Stanford parser",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "61ce71a11bac",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 37,
+  "question": "D'après le cours, que désigne « Institut national de santé » ?",
+  "options": [
+   "Rendre publiques les données de la sécurité sociale",
+   "Définir la plateforme technique et les solutions logicielles adaptées.",
+   "Permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+   "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer"
+  ],
+  "answer_index": 3,
+  "source": "Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "50a5fd2d8dfa",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 56,
+  "question": "According to the course, what does “Intuition” refer to?",
+  "options": [
+   "Processed differently depending on their position",
+   "After the word 'the', our bigram model gave...",
+   "Window-based (as our language model: fixed sized -gram input !)",
+   "Topic classification, Sentiment classification, ..."
+  ],
+  "answer_index": 1,
+  "source": "Intuition: after the word 'the', our bigram model gave...",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "066825588061",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 40,
+  "question": "Which term matches the following description?\n“contextualized word embeddings”",
+  "options": [
+   "Doc2vec",
+   "BERT",
+   "State of the art model",
+   "Sentence embeddings"
+  ],
+  "answer_index": 2,
+  "source": "State of the art model : contextualized word embeddings",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "3b8a443f17b0",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 18,
+  "question": "Quel terme correspond à la description suivante ?\n« permet de configurer l’…. »",
+  "options": [
+   "Étapes du build",
+   "Actions post-build",
+   "Environnement du build",
+   "Actions pré-build"
+  ],
+  "answer_index": 2,
+  "source": "Environnement du build : permet de configurer l’environnement du build.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "5e6ae5f80917",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 16,
+  "question": "Which term matches the following description?\n“question answering, machine translation”",
+  "options": [
+   "Temporal explainability",
+   "Ten tasks",
+   "Labelled data",
+   "Context"
+  ],
+  "answer_index": 1,
+  "source": "Ten tasks : question answering, machine translation,",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "8c3ff17f904a",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 18,
+  "question": "According to the course (part “Various types of sentiment categories”), which term is associated with “Likes and dislikes”?",
+  "options": [
+   "mood",
+   "interpersonal stance",
+   "emotion",
+   "attitude"
+  ],
+  "answer_index": 3,
+  "source": "Likes and dislikes (attitude)",
+  "template": "association_category",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "2fe3ce5fcaee",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 11,
+  "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Un navigateur pour HDFS et _____ »",
+  "options": [
+   "Oozie",
+   "Hive",
+   "HBase",
+   "Hadoop"
+  ],
+  "answer_index": 2,
+  "source": "Un navigateur pour HDFS et HBase",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0803d5d2af98",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 30,
+  "question": "According to the course, which of these statements is an advantage of ML?",
+  "options": [
+   "annotating data in opinions is a difficult task",
+   "require a labelled dataset (big dataset for deep learning approaches)",
+   "difficult interpretation of trained models",
+   "few linguistic expertise is required to build the model from the annotated data"
+  ],
+  "answer_index": 3,
+  "source": "few linguistic expertise is required to build the model from the annotated data,",
+  "template": "evaluation_advantage",
+  "knowledge_type": "EVALUATION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "805942e26e70",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 124,
+  "question": "According to the course, what does “First approach” refer to?",
+  "options": [
+   "Processed differently depending on their position",
+   "Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioffe et al, 2015)",
+   "Lighter, faster - and we can apply filters on windows of various sizes !",
+   "Window-based (as our language model: fixed sized -gram input !)"
+  ],
+  "answer_index": 3,
+  "source": "First approach: window-based (as our language model: ﬁxed sized -gram input !)",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0ae5ccf3a40d",
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "page": 8,
+  "question": "Which term matches the following description?\n“harmonic mean between recall and precision”",
+  "options": [
+   "RandIndex",
+   "Semeval",
+   "Accuracy",
+   "F-score"
+  ],
+  "answer_index": 3,
+  "source": "F-score : harmonic mean between recall and precision",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "980d1dc8faef",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 19,
+  "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Docker ?",
+  "options": [
+   "Même les applications les plus complexes peuvent être conteneurisées.",
+   "La difficulté de gérer plusieurs conteneurs simultanément",
+   "Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.",
+   "Moins de dépendances avec la machine hôte."
+  ],
+  "answer_index": 1,
+  "source": "La difficulté de gérer plusieurs conteneurs simultanément",
+  "template": "evaluation_disadvantage",
+  "knowledge_type": "EVALUATION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "489f603de320",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 40,
+  "question": "Which term matches the following description?\n“first-order markov chain (the probability of a particular state depends only on the previous state)”",
+  "options": [
+   "POS tagging",
+   "Markov assumption",
+   "Syntactic categories (parts of speech)",
+   "PRO"
+  ],
+  "answer_index": 1,
+  "source": "Markov assumption : first-order markov chain (the probability of a particular state depends only on the previous state)",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "6a6ed5e06598",
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "Fill in the blank (course part “Text clustering”):\n“_____ : creates a flat set of clusters without any explicit structure that would relate clusters to each other”",
+  "options": [
+   "Text clustering",
+   "Key inputs",
+   "Hierarchical Clustering",
+   "Non hierarchical methods/Flat clustering"
+  ],
+  "answer_index": 3,
+  "source": "Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0351998d252e",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 6,
+  "question": "Quel terme correspond à la description suivante ?\n« Chaque VM intègre son propre système »",
+  "options": [
+   "Docker API",
+   "Isolation des applications",
+   "OS Intégré",
+   "Faiblement couplé"
+  ],
+  "answer_index": 2,
+  "source": "OS Intégré : Chaque VM intègre son propre système",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "d03b20533040",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 10,
+  "question": "D'après le cours, que désigne « Oozie » ?",
+  "options": [
+   "Planificateur et manager du workflow Hadoop",
+   "Langage de traitement de données",
+   "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+   "Framework de traitement des données distribuées"
+  ],
+  "answer_index": 0,
+  "source": "Oozie: Planificateur et manager du workflow Hadoop",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "75836c6d83da",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 22,
+  "question": "Which term matches the following description?\n“matrix representing a sentence”",
+  "options": [
+   "Pooling layer",
+   "Convolution Layer",
+   "CNN input for NLP",
+   "Bert representation"
+  ],
+  "answer_index": 2,
+  "source": "CNN input for NLP : matrix representing a sentence",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f68f78efd325",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 2,
+  "question": "Complétez (partie « Plan module » du cours) :\n« Langages de requête Hadoop :Pig, _____ »",
+  "options": [
+   "HBase",
+   "Hive",
+   "Oozie",
+   "MapReduce"
+  ],
+  "answer_index": 1,
+  "source": "Langages de requête Hadoop :Pig, Hive",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f3935abea2ba",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 52,
+  "question": "According to the course (part “Assign a category to the EVALUATION”), which statement is correct?",
+  "options": [
+   "From ADJ lexicon-> distinguish Affect, WordNet and Appreciation",
+   "From ADJ lexicon-> distinguish Affect, Synonyms and Appreciation",
+   "From ADJ lexicon-> distinguish Affect, Training and Appreciation",
+   "From ADJ lexicon-> distinguish Affect, Judgment and Appreciation"
+  ],
+  "answer_index": 3,
+  "source": "From ADJ lexicon-> distinguish Affect, Judgment and Appreciation",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "99d7394bc669",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 15,
+  "question": "D'après le cours, que désigne « Conteneur » ?",
+  "options": [
+   "Fichier texte de description d’une image",
+   "Dépôt public d’images mises à disposition par Docker",
+   "Dépôt privé d’images Docker",
+   "Une instance d’une image exécutée"
+  ],
+  "answer_index": 3,
+  "source": "Conteneur : Image exécutable d’un environnement complet incluant code,",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "37160b9d9156",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "D'après le cours, que désigne « Jenkins » ?",
+  "options": [
+   "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+   "Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+   "Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir",
+   "Une combinaison de plugins qui permettent de soutenir l'intégration"
+  ],
+  "answer_index": 0,
+  "source": "Jenkins : Un serveur open source écrit en Java qui automatise l'intégration continue.",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "059afae006ae",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "Complétez (partie « 2. Détection des Défauts Exemples réels de défauts détectés » du cours) :\n« Ce qui se passe : Téléchargement de l'image SonarQube Démarrage d'Elasticsearch (base de données) Lancement du serveur web sur le port _____ Attendre 2-3 minutes... »",
+  "options": [
+   "18000",
+   "9000",
+   "4500",
+   "36000"
+  ],
+  "answer_index": 1,
+  "source": "*Ce qui se passe :** Téléchargement de l'image SonarQube Démarrage d'Elasticsearch (base de données) Lancement du serveur web sur le port 9000 Attendre 2-3 minutes...",
+  "template": "cloze_number",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "f0ce2d679470",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 29,
+  "question": "Fill in the blank (course part “Machine/deep learning”):\n“OTE (Opinion Target Extraction), with _____ annotations”",
+  "options": [
+   "ABSA",
+   "NLP",
+   "ML",
+   "BIO"
+  ],
+  "answer_index": 3,
+  "source": "OTE (Opinion Target Extraction), with BIO annotations",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "323bf9ded363",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 8,
+  "question": "Quel terme correspond à la description suivante ?\n« HDFS (Hadoop Distributed File System) »",
+  "options": [
+   "complexité réduite",
+   "gestion des défaillances",
+   "Stockage des données",
+   "coût réduit"
+  ],
+  "answer_index": 2,
+  "source": "Stockage des données : HDFS (Hadoop Distributed File System)",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "fd79ec005555",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 2,
+  "question": "D'après le cours (partie « Plan du cours »), laquelle de ces affirmations est exacte ?",
+  "options": [
+   "Atelier 2 : Construction et configuartion de projets/jobs Plugins",
+   "Atelier 2 : Construction et configuartion de projets/jobs Freestyle",
+   "Atelier 2 : Construction et configuartion de projets/jobs Jenkins",
+   "Atelier 2 : Construction et configuartion de projets/jobs Pipeline"
+  ],
+  "answer_index": 2,
+  "source": "Atelier 2 : Construction et configuartion de projets/jobs Jenkins",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "c54a90c8ecd9",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 144,
+  "question": "Which term matches the following description?\n“… are lighter, faster - and we can apply filters on windows of various sizes !”",
+  "options": [
+   "First approach",
+   "Convolutional networks",
+   "Batch Normalization",
+   "Input words"
+  ],
+  "answer_index": 1,
+  "source": "Convolutional networks are lighter, faster - and we can apply ﬁlters on windows of various sizes !",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "34de34863772",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 22,
+  "question": "D'après le cours, que désigne « data architects » ?",
+  "options": [
+   "Prendront la suite en appliquant des algorithmes prédictifs",
+   "Permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+   "Des prévisions basées sur des données et des probabilités.",
+   "Définir la plateforme technique et les solutions logicielles adaptées."
+  ],
+  "answer_index": 3,
+  "source": "Les data architects : définir la plateforme technique et les solutions logicielles adaptées.",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "65be69499698",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 38,
+  "question": "Which term matches the following description?\n“… are small and summing is easier than multiplying: we do everything in logarithms !”",
+  "options": [
+   "Quantities",
+   "Intuition",
+   "pooling",
+   "Evaluation"
+  ],
+  "answer_index": 0,
+  "source": "Quantities are small and summing is easier than multiplying: we do everything in logarithms !",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0892d72008cd",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 4,
+  "question": "Fill in the blank (course part “Distributional semantics”):\n“Hypothesis : _____ words occurring in a same context have a semantic proximity”",
+  "options": [
+   "1",
+   "2",
+   "8",
+   "4"
+  ],
+  "answer_index": 1,
+  "source": "Hypothesis : 2 words occurring in a same context have a semantic proximity",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "61c7d09f9786",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 40,
+  "question": "According to the course, what does “BERT” refer to?",
+  "options": [
+   "Bi-directional Encoder Representations from Transformers",
+   "A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\"",
+   "Represents each document by a dense vector which is trained to predict words in the document",
+   "Contextualized word embeddings"
+  ],
+  "answer_index": 0,
+  "source": "BERT : Bi-directional Encoder Representations from Transformers",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "4d2ea9fbe2b6",
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "Which term matches the following description?\n“… is a form of unsupervised learning”",
+  "options": [
+   "POS",
+   "k-means",
+   "Classification",
+   "Clustering"
+  ],
+  "answer_index": 3,
+  "source": "Clustering is a form of unsupervised learning",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f0a882209562",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 22,
+  "question": "Quel terme correspond à la description suivante ?\n« prendront la suite en appliquant des algorithmes prédictifs »",
+  "options": [
+   "data analysts",
+   "data architects",
+   "Marketing prédictif",
+   "L’Open Data Santé"
+  ],
+  "answer_index": 0,
+  "source": "Les data analysts : prendront la suite en appliquant des algorithmes prédictifs",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "91c945d6b5ff",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 17,
+  "question": "Which term matches the following description?\n“short phenomenon, physiological reaction, appraisal of a major event (stimulus)”",
+  "options": [
+   "Agents",
+   "Emotion",
+   "Mood",
+   "Attitudes"
+  ],
+  "answer_index": 1,
+  "source": "Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "70a0abc08ea0",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 6,
+  "question": "Quel terme correspond à la description suivante ?\n« capacité d'analyse et de traitement des données à grande échelle. »",
+  "options": [
+   "complexité réduite",
+   "gestion des défaillances",
+   "coût réduit",
+   "Stockage des données"
+  ],
+  "answer_index": 0,
+  "source": "La complexité réduite : capacité d'analyse et de traitement des données à grande échelle.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "a4ee444ae9da",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 16,
+  "question": "Quel terme correspond à la description suivante ?\n« fichier texte de description d’une image »",
+  "options": [
+   "Léger",
+   "Dockerfile",
+   "Registry",
+   "Conteneur"
+  ],
+  "answer_index": 1,
+  "source": "Dockerfile : fichier texte de description d’une image",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "0899f5fb3918",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 13,
+  "question": "Quel terme correspond à la description suivante ?\n« … est une table avec des lignes et des colonnes »",
+  "options": [
+   "Département d’énergie",
+   "BD",
+   "relation",
+   "Marketing"
+  ],
+  "answer_index": 2,
+  "source": "Une relation est une table avec des lignes et des colonnes",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "ae71493b5d29",
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "Which term matches the following description?\n“series of evaluations of computational semantic analysis systems including sentiment analysis tasks”",
+  "options": [
+   "Accuracy",
+   "RandIndex",
+   "F-score",
+   "Semeval"
+  ],
+  "answer_index": 3,
+  "source": "Semeval : series of evaluations of computational semantic analysis systems including sentiment analysis tasks",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "1e852d864fa2",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 17,
+  "question": "According to the course, what does “Mood” refer to?",
+  "options": [
+   "Affective stance toward another person in a specific interaction",
+   "Diffuse non-caused low-intensity long-duration change in subjective feeling",
+   "Enduring, affectively colored beliefs, dispositions towards objects or persons",
+   "Short phenomenon, physiological reaction, appraisal of a major event (stimulus)"
+  ],
+  "answer_index": 1,
+  "source": "Mood: diffuse non-caused low-intensity long-duration change in subjective feeling",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "1e7e778dea37",
+  "course": "SentimentAnalysis_Data.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "Fill in the blank (course part “Examples”):\n“Reddit conversations labelled in _____ emotion categories (annoyance, nervousness, amusement, etc.)”",
+  "options": [
+   "27",
+   "14",
+   "54",
+   "108"
+  ],
+  "answer_index": 0,
+  "source": "Reddit conversations labelled in 27 emotion categories (annoyance, nervousness, amusement, etc.)",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "08a5f421dacd",
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "page": 8,
+  "question": "According to the course, which statement is correct?",
+  "options": [
+   "> RandIndex: harmonic mean between micro-recall and micro-precision",
+   "> Accuracy: harmonic mean between micro-recall and micro-precision",
+   "> micro-F1: harmonic mean between micro-recall and micro-precision",
+   "> F-score: harmonic mean between micro-recall and micro-precision"
+  ],
+  "answer_index": 2,
+  "source": "> micro-F1: harmonic mean between micro-recall and micro-precision",
+  "template": "statement_true",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "8b8032855a89",
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "According to the course, what does “Accuracy” refer to?",
+  "options": [
+   "Series of evaluations of computational semantic analysis systems including sentiment analysis tasks",
+   "Percentage of correctly predicted",
+   "A sort of percentage of agreement between the two clustering.",
+   "Harmonic mean between recall and precision"
+  ],
+  "answer_index": 1,
+  "source": "Accuracy : percentage of correctly predicted",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "32474d5ffc81",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 14,
+  "question": "Which term matches the following description?\n“different tasks/training objectives to integrate the sentiment information of tweets.”",
+  "options": [
+   "Context",
+   "Variants",
+   "Emo2Vec",
+   "SSWEu"
+  ],
+  "answer_index": 3,
+  "source": "SSWEu : different tasks/training objectives to integrate the sentiment information of tweets.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "4d0c454df0ad",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 3,
+  "question": "Complétez (partie « 2. Détection des Défauts Exemples réels de défauts détectés » du cours) :\n« _____ : SonarQube te demande de changer le mot de passe → Nouveau password : sonar (par exemple) Important : Redémarrer le Conteneur bash »",
+  "options": [
+   "BON",
+   "Première connexion",
+   "Security Hotspots",
+   "Word"
+  ],
+  "answer_index": 1,
+  "source": "*Première connexion :** SonarQube te demande de changer le mot de passe → Nouveau password : sonar (par exemple) Important : Redémarrer le Conteneur bash",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "9bfd2f1e3dff",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 2,
+  "question": "D'après le cours (partie « Plan module »), laquelle de ces affirmations est exacte ?",
+  "options": [
+   "Différences entre une CLIENT et une BD relationnelle",
+   "Différences entre une RFID et une BD relationnelle",
+   "Différences entre une BDNR et une BD relationnelle",
+   "Différences entre une OFFRES et une BD relationnelle"
+  ],
+  "answer_index": 2,
+  "source": "Différences entre une BDNR et une BD relationnelle",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "248f5b35ff64",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 11,
+  "question": "D'après le cours (partie « Création d’un projet - Job Jenkins »), laquelle de ces affirmations est exacte ?",
+  "options": [
+   "La construction (build) d’un projet est assurée par un Job dans Plugins.",
+   "La construction (build) d’un projet est assurée par un Job dans Pipeline.",
+   "La construction (build) d’un projet est assurée par un Job dans Jenkins.",
+   "La construction (build) d’un projet est assurée par un Job dans Freestyle."
+  ],
+  "answer_index": 2,
+  "source": "La construction (build) d’un projet est assurée par un Job dans Jenkins.",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "fef5f7b0ab26",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 49,
+  "question": "According to the course (part “Rules based on compositional approach”), which statement is correct?",
+  "options": [
+   "« The senators supporting the leader failed to praise his hopeless APPR prevention program »",
+   "« The senators supporting the leader failed to praise his hopeless POS prevention program »",
+   "« The senators supporting the leader failed to praise his hopeless PRO prevention program »",
+   "« The senators supporting the leader failed to praise his hopeless HIV prevention program »"
+  ],
+  "answer_index": 3,
+  "source": "« The senators supporting the leader failed to praise his hopeless HIV prevention program »",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "5b110b5603de",
+  "course": "DeepLearningIntro.pdf",
+  "set": "nouveau",
+  "page": 13,
+  "question": "Fill in the blank (course part “Train multilayer neural networks in an end-to-end fashion”):\n“_____ 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.”",
+  "options": [
+   "NLP",
+   "ML",
+   "STEP",
+   "NN"
+  ],
+  "answer_index": 2,
+  "source": "STEP 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "521a4b5d2ae0",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 6,
+  "question": "Quel terme correspond à la description suivante ?\n« garantie d’une … maximale. »",
+  "options": [
+   "complexité réduite",
+   "montée en charge",
+   "gestion des défaillances",
+   "Stockage des données"
+  ],
+  "answer_index": 1,
+  "source": "La montée en charge : garantie d’une montée en charge maximale.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f0909474b410",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 7,
+  "question": "Complétez (partie « Expansion volume de données » du cours) :\n« Plus de données créées dans les trois dernières années que dans les _____ années qui les ont précédé »",
+  "options": [
+   "200",
+   "100",
+   "50",
+   "400"
+  ],
+  "answer_index": 1,
+  "source": "Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "dc5ad1691ee2",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 164,
+  "question": "Fill in the blank (course part “Training RNN Language Models”):\n“Architectures dedicated to this issue: _____, GRU”",
+  "options": [
+   "NLP",
+   "MLE",
+   "LSTM",
+   "CNN"
+  ],
+  "answer_index": 2,
+  "source": "Architectures dedicated to this issue: LSTM, GRU",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "2e71ae8af81f",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 9,
+  "question": "D'après le cours, que désigne « Isolation au niveau des conteneurs » ?",
+  "options": [
+   "Chaque application est séparée des autres pour éviter les conflits.",
+   "Une méthode légère et agile pour gérer la virtualisation.",
+   "Fournit tout ce dont une application a besoin",
+   "Isole les applications les unes des autres"
+  ],
+  "answer_index": 3,
+  "source": "Isolation au niveau des conteneurs : Isole les applications les unes des autres,",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "dfb4271d24c7",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 12,
+  "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Connexion du _____ à partir d’outils externes »",
+  "options": [
+   "BD",
+   "SQL",
+   "CDH",
+   "HDFS"
+  ],
+  "answer_index": 3,
+  "source": "Connexion du HDFS à partir d’outils externes",
+  "template": "cloze_term",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "cbb42c9caeb5",
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "page": 5,
+  "question": "Which term matches the following description?\n“creates a hierarchy of clusters”",
+  "options": [
+   "Hierarchical Clustering",
+   "Unsupervised learning",
+   "Classification",
+   "Non hierarchical methods/Flat clustering"
+  ],
+  "answer_index": 0,
+  "source": "Hierarchical Clustering : creates a hierarchy of clusters",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "d6ad1e3edbc1",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 18,
+  "question": "Quel terme correspond à la description suivante ?\n« Même les applications les plus complexes peuvent être conteneurisées. »",
+  "options": [
+   "Flexible",
+   "Évolutif",
+   "Léger",
+   "Conteneur"
+  ],
+  "answer_index": 0,
+  "source": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "e94f74bbce5a",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 7,
+  "question": "D'après le cours, que désigne « Pipeline » ?",
+  "options": [
+   "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+   "Une combinaison de plugins qui permettent de soutenir l'intégration",
+   "Permet de configurer les étapes de construction Maven.",
+   "Permet de gérer nombreux outils de build pour plusieurs langages"
+  ],
+  "answer_index": 1,
+  "source": "Un Pipeline est une combinaison de plugins qui permettent de soutenir l'intégration",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "c3ff498d2690",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 15,
+  "question": "According to the course, what does “Emo2Vec” refer to?",
+  "options": [
+   "Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+   "Learning generalized emotion representation by multitask training.",
+   "A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+   "Aspect-level sentiment classification : given"
+  ],
+  "answer_index": 1,
+  "source": "Emo2Vec: Learning generalized emotion representation by multitask training.",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "d924ccb7db80",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 112,
+  "question": "Which term matches the following description?\n“Topic classification, Sentiment classification, ...”",
+  "options": [
+   "Continuous feature vectors",
+   "Assigning labels to sequences",
+   "usual evaluation measure perplexity",
+   "Assigning labels to words"
+  ],
+  "answer_index": 1,
+  "source": "Assigning labels to sequences: Topic classiﬁcation, Sentiment classiﬁcation, ...",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "e19c53a6666f",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 24,
+  "question": "D'après le cours, que désigne « Marketing » ?",
+  "options": [
+   "Une table avec des lignes et des colonnes",
+   "Prédiction basée sur l'intuition et l'irrationnel",
+   "Des prévisions basées sur des données et des probabilités.",
+   "Prendront la suite en appliquant des algorithmes prédictifs"
+  ],
+  "answer_index": 1,
+  "source": "Marketing : Prédiction basée sur l'intuition et l'irrationnel",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "1f0183f9165e",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 19,
+  "question": "According to the course (part “Task#1: Classification of documents in sentiment categories”), which term do the examples “positive, negative” illustrate?",
+  "options": [
+   "Binary classification",
+   "Multi-class classification",
+   "Text classification",
+   "Multi-label classification"
+  ],
+  "answer_index": 0,
+  "source": "Binary classification (positive, negative)",
+  "template": "association_examples",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "b3d63e0a6500",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 9,
+  "question": "D'après le cours, que désigne « conteneurisation » ?",
+  "options": [
+   "Isole les applications les unes des autres",
+   "Fournit tout ce dont une application a besoin",
+   "Une méthode légère et agile pour gérer la virtualisation.",
+   "Un logiciel créé par Solomon Hykes et développé par Docker, Inc."
+  ],
+  "answer_index": 2,
+  "source": "La conteneurisation est une méthode légère et agile pour gérer la virtualisation.",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "c41a8951f655",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 1,
+  "question": "Complétez la phrase du cours :\n« Analogie : C'est comme un correcteur orthographique pour ton code _____ souligne les fautes d'orthographe SonarQube souligne les fautes de code »",
+  "options": [
+   "SOURCE",
+   "API",
+   "SMELL",
+   "Word"
+  ],
+  "answer_index": 3,
+  "source": "Analogie : C'est comme un correcteur orthographique pour ton code Word souligne les fautes d'orthographe ❌ SonarQube souligne les fautes de code ❌",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "db436bebac0f",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 24,
+  "question": "Fill in the blank (course part “Rules for knowledge-driven features”):\n“_____ : « #PREP_DE » « #NEG »”",
+  "options": [
+   "Markov assumption",
+   "POS tagging",
+   "Syntactic categories (parts of speech)",
+   "of lexical affinity"
+  ],
+  "answer_index": 2,
+  "source": "Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »",
+  "template": "cloze_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "6cbb794170a4",
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "page": 8,
+  "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de VMs ?",
+  "options": [
+   "Optimisation des ressources",
+   "Division d'une machine physique",
+   "Portabilité d’application n’est pas garantie",
+   "Facilité de mise à l'échelle"
+  ],
+  "answer_index": 2,
+  "source": "Portabilité d’application n’est pas garantie",
+  "template": "evaluation_disadvantage",
+  "knowledge_type": "EVALUATION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "937af1f99d20",
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "nouveau",
+  "page": 35,
+  "question": "Complétez (partie « Big Data et crime » du cours) :\n« Le vol de véhicules motorisés a chuté de _____ ! »",
+  "options": [
+   "55%",
+   "45%",
+   "65%",
+   "28%"
+  ],
+  "answer_index": 0,
+  "source": "Le vol de véhicules motorisés a chuté de 55% !",
+  "template": "cloze_number",
+  "knowledge_type": "FACT",
+  "difficulty": "MEDIUM"
+ },
+ {
+  "id": "5cc00e11662d",
+  "course": "Chap2_Hadoop.pdf",
+  "set": "nouveau",
+  "page": 10,
+  "question": "D'après le cours, que désigne « MapReduce » ?",
+  "options": [
+   "Planificateur et manager du workflow Hadoop",
+   "Langage de traitement de données",
+   "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+   "Framework de traitement des données distribuées"
+  ],
+  "answer_index": 3,
+  "source": "MapReduce : framework de traitement des données distribuées",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "6217d9bc10ab",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 30,
+  "question": "According to the course, what does “Training step” refer to?",
+  "options": [
+   "Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree",
+   "Attention slices tend to occur at the beginning and at the end of an answer",
+   "Learning g function that compute the upper outputs in the binary tree",
+   "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions."
+  ],
+  "answer_index": 2,
+  "source": "Training step : learning g function that compute the upper outputs in the binary tree",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "844b2e89b5d5",
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "page": 21,
+  "question": "Quel terme correspond à la description suivante ?\n« … est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative. »",
+  "options": [
+   "pipeline Jenkins",
+   "Actions pré-build",
+   "Méthode pipeline",
+   "Amélioration Continue"
+  ],
+  "answer_index": 0,
+  "source": "Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f7b2124b95a5",
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "page": 15,
+  "question": "Which term matches the following description?\n“words that are interchangeable in some context without changing the truth value of the proposition”",
+  "options": [
+   "Training",
+   "Synonyms",
+   "Judgment",
+   "POS"
+  ],
+  "answer_index": 1,
+  "source": "Synonyms : words that are interchangeable in some context without changing the truth value of the proposition",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "74b69e3b0618",
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "page": 21,
+  "question": "According to the course, what does “Pooling layer” refer to?",
+  "options": [
+   "Features characterizing the attention slices",
+   "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions.",
+   "Learning g function that compute the upper outputs in the binary tree",
+   "Gather representations into a global representation"
+  ],
+  "answer_index": 3,
+  "source": "Pooling layer : to perform dimension reduction",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "6c12aa04056e",
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "page": 18,
+  "question": "According to the course (part “Various types of sentiment categories”), which term is associated with “Condescension”?",
+  "options": [
+   "emotion",
+   "personality traits",
+   "attitude",
+   "interpersonal stance"
+  ],
+  "answer_index": 3,
+  "source": "Condescension (interpersonal stance)",
+  "template": "association_category",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "f78d3eaa7dd3",
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "page": 1,
+  "question": "D'après le cours (partie « Tests Dynamiques vs Tests Statiques »), laquelle de ces affirmations est exacte ?",
+  "options": [
+   "Définition : Analyser le code SOURCE sans le lancer",
+   "Définition : Analyser le code BON sans le lancer",
+   "Définition : Analyser le code SMELL sans le lancer",
+   "Définition : Analyser le code JAMAIS sans le lancer"
+  ],
+  "answer_index": 0,
+  "source": "Définition : Analyser le code SOURCE sans le lancer",
+  "template": "statement_true",
+  "knowledge_type": "FACT",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "9876b895a4ad",
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "page": 41,
+  "question": "Which term matches the following description?\n“A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\"”",
+  "options": [
+   "Doc2vec",
+   "BERT",
+   "State of the art model",
+   "Sentence embeddings"
+  ],
+  "answer_index": 3,
+  "source": "Sentence embeddings: A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\"",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "d93dd86668bd",
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "page": 2,
+  "question": "Which term matches the following description?\n“no labelling based on human expertise”",
+  "options": [
+   "Hierarchical Clustering",
+   "Non hierarchical methods/Flat clustering",
+   "Unsupervised learning",
+   "Classification"
+  ],
+  "answer_index": 2,
+  "source": "Unsupervised learning : no labelling based on human expertise",
+  "template": "definition_term",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ },
+ {
+  "id": "72294e508e3b",
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "nouveau",
+  "page": 147,
+  "question": "According to the course, what does “Input words” refer to?",
+  "options": [
+   "After the word 'the', our bigram model gave...",
+   "Lighter, faster - and we can apply filters on windows of various sizes !",
+   "Processed differently depending on their position",
+   "Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioffe et al, 2015)"
+  ],
+  "answer_index": 2,
+  "source": "Input words are processed diﬀerently depending on their position",
+  "template": "definition_meaning",
+  "knowledge_type": "DEFINITION",
+  "difficulty": "EASY"
+ }
+]

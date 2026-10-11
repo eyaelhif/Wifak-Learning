@@ -1,0 +1,226 @@
+// Cours vidéo — charte Wifak Bank (bleu nuit, bleu, rouge, gris).
+$navy: #0F1C3F;
+$navy-2: #1F436A;
+$blue: #1C4E8B;
+$red: #CF293E;
+$muted: #667085;
+
+.page-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 640px) { padding: 1.25rem 0.25rem; }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: $blue;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 1rem;
+
+  &:hover { text-decoration: underline; }
+}
+
+.loading-box,
+.error-box {
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  background: white;
+  color: $muted;
+}
+
+.error-box {
+  background: #fff4f2;
+  color: #9F2834;
+  border: 1px solid rgba(207, 41, 62, 0.25);
+}
+
+.video-hero {
+  border-radius: 1.5rem;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 2rem 2.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 16px 40px rgba(15, 28, 63, 0.25);
+
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: rgba(255, 255, 255, 0.75);
+
+    i { margin-right: 0.3rem; }
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0.5rem 0 0.9rem;
+    line-height: 1.2;
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+
+  span {
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    i { margin-right: 0.3rem; opacity: 0.85; }
+  }
+}
+
+.video-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+
+  @media (min-width: 1024px) { grid-template-columns: minmax(0, 1fr) 320px; }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 30px rgba(15, 28, 63, 0.08);
+  padding: 1.25rem;
+
+  h3 { color: $navy; font-size: 1.05rem; font-weight: 800; margin-bottom: 0.6rem; }
+}
+
+.player-wrap {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: #0b1626;
+
+  video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    max-height: 560px;
+    background: #0b1626;
+  }
+}
+
+.resume {
+  position: absolute;
+  left: 1rem;
+  bottom: 4rem;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  background: $red;
+  color: white;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+  i { margin-right: 0.35rem; }
+}
+
+.about {
+  padding: 1.25rem 0.25rem 0.25rem;
+
+  p { color: $muted; line-height: 1.6; white-space: pre-line; }
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.progress-card {
+  .label { font-size: 11px; letter-spacing: 0.25em; font-weight: 700; color: #808B8C; }
+
+  .progress-value {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: $navy;
+    line-height: 1.1;
+    margin: 0.35rem 0 0.6rem;
+
+    small { font-size: 1.1rem; color: $muted; }
+  }
+
+  .bar {
+    height: 10px;
+    border-radius: 999px;
+    background: rgba(15, 28, 63, 0.08);
+    overflow: hidden;
+    margin-bottom: 0.75rem;
+
+    div {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, $navy-2, $blue);
+      transition: width 0.4s ease;
+
+      &.done { background: linear-gradient(90deg, $blue, $red); }
+    }
+  }
+
+  p { color: $muted; font-size: 0.85rem; line-height: 1.5; }
+  .done-text { color: $blue; font-weight: 700; }
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  textarea {
+    width: 100%;
+    border: 1px solid rgba(15, 28, 63, 0.12);
+    border-radius: 0.9rem;
+    padding: 0.7rem 0.85rem;
+    font-family: inherit;
+    font-size: 0.88rem;
+    resize: vertical;
+    outline: none;
+
+    &:focus { border-color: $blue; box-shadow: 0 0 0 3px rgba(28, 78, 139, 0.12); }
+  }
+}
+
+.star-input button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.6rem;
+  color: #D0D5DD;
+  padding: 0 0.1rem;
+  transition: transform 0.15s;
+
+  &.on { color: $red; }
+  &:hover { transform: scale(1.15); }
+}
+
+.btn-primary {
+  border: 0;
+  border-radius: 0.9rem;
+  padding: 0.7rem 1rem;
+  background: linear-gradient(135deg, $navy, $blue);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:disabled { opacity: 0.6; }
+}
+
+.review-message { color: $muted; font-size: 0.8rem; }

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Validation en aveugle — round 3 — Wifak Learning</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1d2330;--muted:#6b7280;--line:#e3e6ec;--accent:#2f5bd3;
+--accent-soft:#e8eefc;--ok:#1f8a4c;--ok-soft:#e5f5ec;--warn:#b45309;--warn-soft:#fdf1e3;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line);
+padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:16px;margin:0;font-weight:600}
+.bar{flex:1;min-width:160px;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok);width:0}
+.count{font-variant-numeric:tabular-nums;color:var(--muted);font-size:13px;white-space:nowrap}
+button{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);
+border-radius:8px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+main{max-width:980px;margin:0 auto;padding:16px}
+.meta{color:var(--muted);font-size:13px;margin-bottom:6px;display:flex;gap:10px;flex-wrap:wrap}
+.meta b{color:var(--ink);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:12px}
+.ctx{color:var(--muted);font-size:14px;margin:4px 0}
+.sentence{font-size:20px;line-height:1.45;margin:10px 0;padding:12px 14px;border-left:4px solid var(--accent);
+background:var(--accent-soft);border-radius:6px;word-wrap:break-word}
+.sugg{font-size:13px;color:var(--muted);margin-top:8px}
+.sugg span{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:1px 7px;margin-right:4px}
+.group{margin:14px 0}
+.group h2{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:0 0 6px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opts button{min-width:110px;text-align:left}
+.opts button kbd{float:right;margin-left:10px;color:var(--muted);font:12px ui-monospace,Consolas,monospace}
+.opts button.sel{background:var(--accent);border-color:var(--accent);color:#fff}
+.opts button.sel kbd{color:#dfe6fb}
+input[type=text]{font:inherit;width:100%;max-width:420px;padding:7px 10px;border:1px solid var(--line);border-radius:8px}
+.nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.status{font-size:13px;padding:2px 8px;border-radius:6px}
+.status.done{background:var(--ok-soft);color:var(--ok)}
+.status.todo{background:var(--warn-soft);color:var(--warn)}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px}
+details summary{cursor:pointer;font-weight:600}
+details li{margin:3px 0}
+.note{font-size:13px;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.05em;padding:2px 8px;border-radius:6px;
+background:var(--warn-soft);color:var(--warn);border:1px solid #f3d3ad;margin-bottom:4px}
+.badge[hidden]{display:none}
+@media (max-width:600px){.sentence{font-size:17px}.opts button{min-width:0;flex:1 1 45%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Validation en aveugle — round 3</h1>
+  <div class="bar"><i id="barFill"></i></div>
+  <span class="count" id="count"></span>
+  <button id="btnNext0" title="Aller à la première phrase non annotée">Prochaine à faire</button>
+  <button class="primary" id="btnExport">Exporter le CSV</button>
+  <label><button id="btnImport" type="button">Importer…</button>
+    <input id="fileImport" type="file" accept=".csv" hidden></label>
+</header>
+<main>
+  <div class="card">
+    <div class="meta"><span>Ligne <b id="pos"></b></span><span>Document <b id="src"></b></span>
+      <span>Page <b id="page"></b></span><span>Section <b id="sec"></b></span>
+      <span class="status" id="status"></span></div>
+    <div class="ctx" id="prevCtx"></div>
+    <div id="titleBadge" class="badge" hidden title="Cette phrase est un titre ou un sous-titre du cours">TITRE</div>
+    <div class="sentence" id="text"></div>
+    <div class="ctx" id="nextCtx"></div>
+    <div class="sugg" id="sugg"></div>
+
+    <div class="group"><h2>Importance</h2><div class="opts" id="g_importance"></div></div>
+    <div class="group"><h2>Type de connaissance</h2><div class="opts" id="g_knowledge_type"></div></div>
+    <div class="group" id="grp_difficulty"><h2>Difficulté</h2><div class="opts" id="g_difficulty"></div></div>
+    <div class="group"><h2>Concept (1 à 3 mots)</h2>
+      <input type="text" id="concept" autocomplete="off" placeholder="ex. Docker, K-means, word2vec">
+    </div>
+    <div class="nav">
+      <button id="btnPrev">← Précédente</button>
+      <button class="primary" id="btnNext">Suivante →</button>
+      <button id="btnSugg" title="Recopier les suggestions (à vérifier !)">Reprendre les suggestions</button>
+      <button id="btnClear">Effacer cette ligne</button>
+    </div>
+  </div>
+
+  <details>
+    <summary>Guide et raccourcis clavier</summary>
+    <ul>
+      <li><b>Importance</b> : <kbd>1</kbd> IMPORTANT (on peut écrire une question de quiz dont la réponse est dans la phrase, avec seulement la phrase et le titre de section) · <kbd>2</kbd> NON_IMPORTANT (titre, question du cours, transition, fragment, étiquette, sujet introuvable, données, code/URL). Détails : <code>docs\ANNOTATION_GUIDELINES.md</code>.</li>
+      <li>Un badge <b>TITRE</b> au-dessus de la phrase signale un titre ou un sous-titre : toujours NON_IMPORTANT.</li>
+      <li><b>Type</b> : <kbd>D</kbd> DEFINITION · <kbd>F</kbd> FACT · <kbd>P</kbd> PROCESS (étapes) · <kbd>C</kbd> COMPARISON · <kbd>A</kbd> ADVANTAGE · <kbd>L</kbd> DISADVANTAGE (limite) · <kbd>U</kbd> APPLICATION (usage).</li>
+      <li class="diffhelp"><b>Difficulté</b> : <kbd>E</kbd> EASY (à retenir tel quel) · <kbd>M</kbd> MEDIUM (demande de comprendre) · <kbd>H</kbd> HARD (relie plusieurs notions).</li>
+      <li><b>Concept</b> : clique dans la case et tape 1 à 3 mots ; <kbd>Entrée</kbd> valide et passe à la suivante.</li>
+      <li><kbd>→</kbd> / <kbd>Entrée</kbd> suivante · <kbd>←</kbd> précédente · <kbd>S</kbd> reprendre les suggestions.</li>
+      <li>Pour une phrase NON_IMPORTANT, les autres champs peuvent rester vides.</li>
+    </ul>
+    <p class="note">Ta progression est gardée automatiquement dans ce navigateur. Par sécurité, clique
+      régulièrement sur <b>Exporter le CSV</b> : le fichier téléchargé
+      (<code>validation_v3_human.csv</code>) est à placer dans <code>ocr-ai-service\data\datasets\</code> — c'est
+      lui que lira l'entraînement. <b>Importer…</b> permet de reprendre à partir d'un CSV exporté.</p>
+    <p class="note">Outil 100 % local : aucune donnée n'est envoyée sur Internet.</p>
+  </details>
+</main>
+
+<script>
+const ROWS = [{"row_id": "16b86834-0f64-40dd-a24c-682dbaa73d28::0090", "course_id": "16b86834-0f64-40dd-a24c-682dbaa73d28", "source_file": "Chapitre 2 - CI-Jenkins.pdf", "language": "fr", "section_id": "25", "section_title": "Configuration d’un projet - Pipeline", "page": "21", "block_type": "list", "n_merged_blocks": "1", "text": "Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.", "char_count": "132", "word_count": "20", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "1", "position_in_section": "0.333", "position_in_course": "0.756", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Configuration d’un projet - Pipeline", "ctx_next": "Il résout ce problème en introduisant un nouveau langage basé sur Groovy pour configurer les tâches."}, {"row_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0012", "course_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e", "source_file": "Evaluation.pdf", "language": "en", "section_id": "6", "section_title": "Accuracy", "page": "5", "block_type": "list", "n_merged_blocks": "1", "text": "Confusion Matrix in case of pos/neg classification", "char_count": "50", "word_count": "7", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.3", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Evaluation metrics for classification systems", "ctx_next": "Accuracy : percentage of correctly predicted"}, {"row_id": "555f0be8-7455-414a-8dac-1a921093f6e0::0073", "course_id": "555f0be8-7455-414a-8dac-1a921093f6e0", "source_file": "LectureSentimentAnalysis_Intro.pdf", "language": "en", "section_id": "32", "section_title": "Task#1: Classification of documents in sentiment categories", "page": "19", "block_type": "list", "n_merged_blocks": "1", "text": "Multi-label classification (emotion, topic)", "char_count": "43", "word_count": "4", "is_title": "0", "is_bold": "0", "indent_level": "1", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.624", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Multi-class classification (fear, anger, joy)", "ctx_next": "Task#2: Extract sentiment spans"}, {"row_id": "07ac935e-3abb-4120-920f-2bf7e71d298c::0005", "course_id": "07ac935e-3abb-4120-920f-2bf7e71d298c", "source_file": "Clustering.pdf", "language": "en", "section_id": "3", "section_title": "Text clustering", "page": "2", "block_type": "definition", "n_merged_blocks": "1", "text": "Require the definition of criteria to evaluate the quality of the partitionning", "char_count": "79", "word_count": "12", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.071", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Problem of partitioning documents", "ctx_next": "Clustering vs. classification"}, {"row_id": "07ac935e-3abb-4120-920f-2bf7e71d298c::0057", "course_id": "07ac935e-3abb-4120-920f-2bf7e71d298c", "source_file": "Clustering.pdf", "language": "en", "section_id": "23", "section_title": "Introduction", "page": "14", "block_type": "list", "n_merged_blocks": "1", "text": "Assign the N documents to the cluster with the closest cluster center (assignment function fi: D -> {1,…,K} )", "char_count": "109", "word_count": "19", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "1", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.814", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "to define the K initial cluster centers = the seeds", "ctx_next": "Calculation of the centroid of each cluster as the barycenter of the current members of the cluster:"}, {"row_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0016", "course_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e", "source_file": "Evaluation.pdf", "language": "en", "section_id": "8", "section_title": "Introduction", "page": "6", "block_type": "list", "n_merged_blocks": "1", "text": "R = (number of system’s correct assignments to class c)", "char_count": "55", "word_count": "10", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.4", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "> Not appropriate for imbalanced data sets", "ctx_next": "(number of documents labelled c)"}, {"row_id": "16b86834-0f64-40dd-a24c-682dbaa73d28::0008", "course_id": "16b86834-0f64-40dd-a24c-682dbaa73d28", "source_file": "Chapitre 2 - CI-Jenkins.pdf", "language": "fr", "section_id": "5", "section_title": "Qu'est-ce que l'intégration continue ?", "page": "3", "block_type": "subchapter_title", "n_merged_blocks": "1", "text": "Qu'est-ce que l'intégration continue ?", "char_count": "38", "word_count": "5", "is_title": "1", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.067", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Atelier 2 : Construction et configuartion de projets/jobs Jenkins", "ctx_next": "Les développeurs soumettent régulièrement leur"}, {"row_id": "555f0be8-7455-414a-8dac-1a921093f6e0::0085", "course_id": "555f0be8-7455-414a-8dac-1a921093f6e0", "source_file": "LectureSentimentAnalysis_Intro.pdf", "language": "en", "section_id": "35", "section_title": "Comes from systemic functional linguistics", "page": "21", "block_type": "list", "n_merged_blocks": "1", "text": "an appraisal expression is a source who evaluates a target -> 3 components.", "char_count": "75", "word_count": "13", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "1", "has_definition_cue": "0", "position_in_section": "0.667", "position_in_course": "0.726", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Appraisal theory [Martin and White, 2005]:", "ctx_next": "Je suis satisfait des contacts"}, {"row_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0049", "course_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb", "source_file": "LectureSentimentAnalysis_HybridMethods.pdf", "language": "en", "section_id": "14", "section_title": "Pre-processing for sentiment analysis", "page": "10", "block_type": "list", "n_merged_blocks": "1", "text": "best performance is achieved by applying all the preprocessing techniques, except stopwords removal", "char_count": "99", "word_count": "13", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.222", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Study of the impact of general (spellcheck, stop word removal, stemming) and specific preprocessing on performance", "ctx_next": "Knowledge-driven features- Example"}, {"row_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0203", "course_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb", "source_file": "LectureSentimentAnalysis_HybridMethods.pdf", "language": "en", "section_id": "68", "section_title": "Assign a category to the EVALUATION", "page": "52", "block_type": "list", "n_merged_blocks": "1", "text": "Appreciation : evaluation of phenomena", "char_count": "38", "word_count": "5", "is_title": "0", "is_bold": "0", "indent_level": "3", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.727", "position_in_course": "0.919", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "adjective referring to ethical norm", "ctx_next": "‘It was wonderful talking to you the other day’"}, {"row_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0017", "course_id": "25331e96-74d3-46d2-a615-c3c86f710ebe", "source_file": "SentimentAnalysis_Data.pdf", "language": "en", "section_id": "7", "section_title": "Data collection - Different types of sources", "page": "7", "block_type": "list", "n_merged_blocks": "1", "text": "Ex GoEmotions retrieved from reddit", "char_count": "35", "word_count": "5", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.385", "position_in_course": "0.172", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Open data available on the web and on social networks", "ctx_next": "Data collected within companies"}, {"row_id": "555f0be8-7455-414a-8dac-1a921093f6e0::0115", "course_id": "555f0be8-7455-414a-8dac-1a921093f6e0", "source_file": "LectureSentimentAnalysis_Intro.pdf", "language": "en", "section_id": "44", "section_title": "ML drawback", "page": "30", "block_type": "list", "n_merged_blocks": "1", "text": "annotating data in opinions is a difficult task", "char_count": "47", "word_count": "8", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.5", "position_in_course": "0.983", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "require a labelled dataset (big dataset for deep learning approaches) while:", "ctx_next": "difficult interpretation of trained models"}, {"row_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0068", "course_id": "1f513327-38d4-462e-96a7-c3d4fa81131a", "source_file": "SonarQube.pdf", "language": "fr", "section_id": "9", "section_title": "Exemple réel :", "page": "5", "block_type": "list", "n_merged_blocks": "1", "text": "Security Hotspots Définition : Code à vérifier manuellement", "char_count": "59", "word_count": "8", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "1", "position_in_section": "1.0", "position_in_course": "0.553", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "/ ✅ CORRIGÉ public void saveUser(User user) { String password = System.getenv(\"DB_PASSWORD\"); String hashed = BCrypt.hashpw(password, BCrypt.gensalt()); user.setPassword(hashed);", "ctx_next": "Exemple :"}, {"row_id": "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0043", "course_id": "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3", "source_file": "DevOps 3 - Livraison continue_Docker.pdf", "language": "fr", "section_id": "11", "section_title": "La virtualisation légère : la conteneurisation", "page": "9", "block_type": "paragraph", "n_merged_blocks": "1", "text": "même OS et de partager la mémoire pour économiser les ressources.", "char_count": "65", "word_count": "11", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.394", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Partage d'OS et d'espace mémoire : Permet aux applications de coexister sur le", "ctx_next": "Qu’est ce qu’un Conteneur ?"}, {"row_id": "07ac935e-3abb-4120-920f-2bf7e71d298c::0018", "course_id": "07ac935e-3abb-4120-920f-2bf7e71d298c", "source_file": "Clustering.pdf", "language": "en", "section_id": "8", "section_title": "Introduction", "page": "5", "block_type": "list", "n_merged_blocks": "1", "text": "Hierarchical Clustering : creates a hierarchy of clusters", "char_count": "57", "word_count": "8", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.5", "position_in_course": "0.257", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "The different types of clustering methods", "ctx_next": "Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other"}, {"row_id": "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0151", "course_id": "9dc81f75-c04c-4e90-88e8-09aa4b80d576", "source_file": "BackToDeepLearning.pdf", "language": "en", "section_id": "37", "section_title": "Meta-learning for data-efficiency", "page": "33", "block_type": "paragraph", "n_merged_blocks": "1", "text": "Gaël Guibon, Matthieu Labeau, Hélène Flamein, Luce Lefeuvre and Chloé Clavel, Meta-learning for", "char_count": "95", "word_count": "13", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.125", "position_in_course": "0.657", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Meta-learning for data-efficiency", "ctx_next": "Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories, Workshop"}, {"row_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0003", "course_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8", "source_file": "georgieva.pdf", "language": "fr", "section_id": "1", "section_title": "LE COMMERCE MONDIAL PEUT ENCORE ÊTRE UN FACTEUR DE PROSPÉRITÉ", "page": "1", "block_type": "paragraph", "n_merged_blocks": "1", "text": "Aujourd’hui, moins d’une per- sonne sur dix dans le monde est pauvre, soit une division par quatre depuis 1990, alors que les pays à faible revenu et les pays à revenu intermédiaire ont doublé leur part dans le commerce mondial.", "char_count": "228", "word_count": "40", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "1", "has_definition_cue": "0", "position_in_section": "0.13", "position_in_course": "0.042", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Dans l’ensemble, les résultats obtenus après la Seconde Guerre mondiale ont été remarquables.", "ctx_next": "Une multiplication par vingt des échanges interna- tionaux depuis 1960 a joué un rôle décisif dans cette progres- sion des revenus mondiaux."}, {"row_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0011", "course_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e", "source_file": "Evaluation.pdf", "language": "en", "section_id": "5", "section_title": "Evaluation metrics for classification systems", "page": "4", "block_type": "chapter_title", "n_merged_blocks": "1", "text": "Evaluation metrics for classification systems", "char_count": "45", "word_count": "5", "is_title": "1", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.275", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Semeval : series of evaluations of computational semantic analysis systems including sentiment analysis tasks", "ctx_next": "Confusion Matrix in case of pos/neg classification"}, {"row_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0030", "course_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8", "source_file": "georgieva.pdf", "language": "fr", "section_id": "2", "section_title": "Les conséquences de la fragmentation", "page": "1", "block_type": "paragraph", "n_merged_blocks": "2", "text": "Il est important de renforcer le système commercial pour en préserver les avantages et éviter les pertes.", "char_count": "105", "word_count": "17", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.261", "position_in_course": "0.423", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Les pays émergents et les pays à faible revenu seraient particulièrement exposés en raison du déficit de transfert de connaissances.", "ctx_next": "Il existe néanmoins aussi un projet prometteur de politique commerciale tourné vers l’avenir qui tient compte du devenir du commerce inter- national, lequel sera inclusif, vert et de plus en plus axé sur le numérique et les services selon nous."}, {"row_id": "55e85d0f-641a-4bbc-8076-0771abe75769::0068", "course_id": "55e85d0f-641a-4bbc-8076-0771abe75769", "source_file": "DeepLearning_WordEmbeddings.pdf", "language": "en", "section_id": "20", "section_title": "Training the NN for CBOW", "page": "21", "block_type": "paragraph", "n_merged_blocks": "1", "text": "I Input of the network : one hot vectors of the context words :", "char_count": "63", "word_count": "14", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.5", "position_in_course": "0.562", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Training the NN for CBOW", "ctx_next": "I Wanted outputs of the network : y one hot vector of the target I The model learns W et W 0 so that the output of the NN, ˆy, matches y"}, {"row_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0056", "course_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8", "source_file": "georgieva.pdf", "language": "fr", "section_id": "4", "section_title": "COMMERCE : LA CASSURE ?", "page": "2", "block_type": "paragraph", "n_merged_blocks": "2", "text": "ILLUSTRATION : FMI abaisseraient les coûts induits par le respect de la réglementa- tion qui pèsent en général le plus sur les plus petites entreprises.", "char_count": "152", "word_count": "25", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.062", "position_in_course": "0.789", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "COMMERCE : LA CASSURE ?", "ctx_next": "De même, une coopération multilatérale et des normes communes pourraient accélérer la transition écologique tout en empêchant la fragmentation des marchés et en limitant autant que possible les retombées négatives sur les autres pays."}, {"row_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0028", "course_id": "25331e96-74d3-46d2-a615-c3c86f710ebe", "source_file": "SentimentAnalysis_Data.pdf", "language": "en", "section_id": "8", "section_title": "Data Annotation: defining labels", "page": "10", "block_type": "list", "n_merged_blocks": "1", "text": "Emotion, opinion/sentiment, mood, attitude, interpersonal stance, personality traits, affect, judgment, appreciation, argumentation, engagement, are different phenomena", "char_count": "168", "word_count": "16", "is_title": "0", "is_bold": "0", "indent_level": "2", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.4", "position_in_course": "0.283", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Data Annotation: defining labels", "ctx_next": "Opinions and emotions and other phenomena are often mixed in natural interactions (e.g."}, {"row_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0209", "course_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb", "source_file": "LectureSentimentAnalysis_HybridMethods.pdf", "language": "en", "section_id": "69", "section_title": "Target/Source/EVALUATION structures", "page": "53", "block_type": "paragraph", "n_merged_blocks": "1", "text": "‘I am sad’ ‘This travel was a mistake’", "char_count": "38", "word_count": "8", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.4", "position_in_course": "0.946", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Target/Source/EVALUATION structures can take many different forms", "ctx_next": "Identify the target/source/EVALUATION tokens in the previous sentences."}, {"row_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0084", "course_id": "1f513327-38d4-462e-96a7-c3d4fa81131a", "source_file": "SonarQube.pdf", "language": "fr", "section_id": "13", "section_title": "b) Trop de paramètres", "page": "6", "block_type": "list", "n_merged_blocks": "1", "text": "import java.util.HashMap; // ← Jamais utilisé !", "char_count": "47", "word_count": "7", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.667", "position_in_course": "0.683", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "/ ❌ CODE SMELL import java.util.ArrayList; // ← Jamais utilisé !", "ctx_next": "public class User { private String name;"}, {"row_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0077", "course_id": "1f513327-38d4-462e-96a7-c3d4fa81131a", "source_file": "SonarQube.pdf", "language": "fr", "section_id": "12", "section_title": "Exemples réels : a) Fonction trop longue", "page": "5", "block_type": "list", "n_merged_blocks": "1", "text": "/ ✅ MIEUX : Découper en petites fonctions public void processOrder() { validateOrder(); calculateTotal(); applyDiscount(); sendConfirmation();", "char_count": "142", "word_count": "16", "is_title": "0", "is_bold": "1", "indent_level": "1", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.626", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "/ ❌ CODE SMELL : 200 lignes dans une fonction public void processOrder() {", "ctx_next": "b) Trop de paramètres"}, {"row_id": "555f0be8-7455-414a-8dac-1a921093f6e0::0093", "course_id": "555f0be8-7455-414a-8dac-1a921093f6e0", "source_file": "LectureSentimentAnalysis_Intro.pdf", "language": "en", "section_id": "36", "section_title": "Source-target sentiment model", "page": "23", "block_type": "paragraph", "n_merged_blocks": "2", "text": "Overview of sentiment analysis methods", "char_count": "38", "word_count": "5", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.795", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Note: identifying the source and the target can be tricky", "ctx_next": "By hand"}, {"row_id": "07ac935e-3abb-4120-920f-2bf7e71d298c::0049", "course_id": "07ac935e-3abb-4120-920f-2bf7e71d298c", "source_file": "Clustering.pdf", "language": "en", "section_id": "18", "section_title": "Focus on k-means", "page": "12", "block_type": "chapter_title", "n_merged_blocks": "1", "text": "Focus on k-means", "char_count": "16", "word_count": "3", "is_title": "1", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.0", "position_in_course": "0.7", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "NB : the algo has also to identify the best K", "ctx_next": "Objective function to minimize"}, {"row_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0063", "course_id": "c250cc47-c65f-4992-8e22-a65e4d19bdf8", "source_file": "georgieva.pdf", "language": "fr", "section_id": "4", "section_title": "COMMERCE : LA CASSURE ?", "page": "2", "block_type": "paragraph", "n_merged_blocks": "2", "text": "Il est difficile de piloter les politiques commerciales au cours de la période actuelle de turbulences.", "char_count": "103", "word_count": "16", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "0.5", "position_in_course": "0.887", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "Et les récents travaux de nos institutions mettent en avant une solution pour apaiser les tensions dans des domaines sensibles comme les subventions grâce à des données, des analyses et un consensus sur l’élaboration des politiques.", "ctx_next": "Toutefois, il sera capital de préserver l’ouverture commerciale et de chercher de nou- velles possibilités de coopération plus étroite afin de mettre à profit les progrès accomplis et de concevoir des solutions au changement climatique et à d’autres problèmes mondiaux."}, {"row_id": "555f0be8-7455-414a-8dac-1a921093f6e0::0108", "course_id": "555f0be8-7455-414a-8dac-1a921093f6e0", "source_file": "LectureSentimentAnalysis_Intro.pdf", "language": "en", "section_id": "41", "section_title": "Machine/deep learning", "page": "29", "block_type": "paragraph", "n_merged_blocks": "2", "text": "Language independent sequence labelling for opinion target extraction.", "char_count": "70", "word_count": "8", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "0", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.923", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "OTE (Opinion Target Extraction), with BIO annotations", "ctx_next": "ML vs. Rule-based"}, {"row_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0192", "course_id": "84ed9c0d-778b-4de1-a9d1-43570a0d9afb", "source_file": "LectureSentimentAnalysis_HybridMethods.pdf", "language": "en", "section_id": "66", "section_title": "Syntactic patterns", "page": "50", "block_type": "paragraph", "n_merged_blocks": "2", "text": "3/Assign a category to the APPR (affect, appreciation)", "char_count": "54", "word_count": "8", "is_title": "0", "is_bold": "0", "indent_level": "0", "has_number": "1", "has_definition_cue": "0", "position_in_section": "1.0", "position_in_course": "0.869", "importance_suggested": "", "knowledge_type_suggested": "", "difficulty_suggested": "", "concept_suggested": "", "importance": "", "knowledge_type": "", "difficulty": "", "concept": "", "annotator": "", "ctx_prev": "2/Identify chunk semantic roles (SOURCE/TARGET/APPR)", "ctx_next": "Retrieve expressions using syntactic patterns and Identify chunk semantic roles"}];
+const COLUMNS = ["row_id", "course_id", "source_file", "language", "section_id", "section_title", "page", "block_type", "n_merged_blocks", "text", "char_count", "word_count", "is_title", "is_bold", "indent_level", "has_number", "has_definition_cue", "position_in_section", "position_in_course", "importance_suggested", "knowledge_type_suggested", "difficulty_suggested", "concept_suggested", "importance", "knowledge_type", "difficulty", "concept", "annotator"];
+const OPTIONS = {"importance": ["IMPORTANT", "NON_IMPORTANT"], "knowledge_type": ["DEFINITION", "FACT", "PROCESS", "COMPARISON", "ADVANTAGE", "DISADVANTAGE", "APPLICATION"], "difficulty": ["EASY", "MEDIUM", "HARD"]};
+const KEY = "wifak_validation_v3";
+const EXPORT_NAME = "validation_v3_human.csv";
+const ANNOTATOR = "human";
+const HIDE_SUGG = true;
+const ASK_DIFF = false;
+const SHORT = {importance:{"1":"IMPORTANT","2":"NON_IMPORTANT"},
+  knowledge_type:{"d":"DEFINITION","f":"FACT","p":"PROCESS","c":"COMPARISON","a":"ADVANTAGE","l":"DISADVANTAGE","u":"APPLICATION"},
+  difficulty:{"e":"EASY","m":"MEDIUM","h":"HARD"}};
+const LABELS = ["importance","knowledge_type","difficulty","concept"];
+
+let labels = {};   // row_id -> {importance, knowledge_type, difficulty, concept}
+let idx = 0;
+
+function load(){
+  try{ const s = localStorage.getItem(KEY); if(s){ const d = JSON.parse(s); labels = d.labels||{}; idx = d.idx||0; } }catch(e){}
+  // labels déjà présents dans les données (CSV réimporté) :
+  for(const r of ROWS){ if(!labels[r.row_id] && (r.importance||r.knowledge_type||r.difficulty||r.concept)){
+    labels[r.row_id] = {importance:r.importance||"",knowledge_type:r.knowledge_type||"",difficulty:r.difficulty||"",concept:r.concept||""}; } }
+  if(idx<0||idx>=ROWS.length) idx = 0;
+}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify({labels, idx})); }catch(e){} }
+function lab(i){ const id = ROWS[i].row_id; if(!labels[id]) labels[id] = {importance:"",knowledge_type:"",difficulty:"",concept:""}; return labels[id]; }
+function isDone(l){ if(!l||!l.importance) return false; if(l.importance==="NON_IMPORTANT") return true; return !!(l.knowledge_type&&(l.difficulty||!ASK_DIFF)); }
+function isTitle(r){ return r.is_title==="1" || /title/i.test(r.block_type||""); }
+const GROUPS = ASK_DIFF ? ["importance","knowledge_type","difficulty"] : ["importance","knowledge_type"];
+function doneCount(){ let n=0; for(const r of ROWS) if(isDone(labels[r.row_id])) n++; return n; }
+
+function buildGroup(name){
+  const box = document.getElementById("g_"+name); box.innerHTML = "";
+  const keyOf = {}; for(const [k,v] of Object.entries(SHORT[name])) keyOf[v]=k;
+  for(const v of OPTIONS[name]){
+    const b = document.createElement("button"); b.type="button"; b.dataset.value=v;
+    b.innerHTML = v + (keyOf[v] ? ' <kbd>'+keyOf[v].toUpperCase()+'</kbd>' : '');
+    b.onclick = () => setLabel(name, v); box.appendChild(b);
+  }
+}
+function setLabel(name, v){
+  const l = lab(idx); l[name] = (l[name]===v) ? "" : v; save(); render();
+}
+function esc(s){ return String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function sameDoc(i){ return i>=0 && i<ROWS.length && ROWS[i].source_file===ROWS[idx].source_file; }
+
+function render(){
+  const r = ROWS[idx], l = lab(idx);
+  document.getElementById("pos").textContent = (idx+1)+" / "+ROWS.length;
+  document.getElementById("src").textContent = r.source_file||"—";
+  document.getElementById("page").textContent = r.page||"—";
+  document.getElementById("sec").textContent = r.section_title||"—";
+  document.getElementById("text").textContent = r.text;
+  document.getElementById("titleBadge").hidden = !isTitle(r);
+  // contexte : fourni explicitement (échantillon mélangé) ou lignes voisines du même document
+  const pc = ("ctx_prev" in r) ? r.ctx_prev : (sameDoc(idx-1) ? ROWS[idx-1].text : "");
+  const nc = ("ctx_next" in r) ? r.ctx_next : (sameDoc(idx+1) ? ROWS[idx+1].text : "");
+  document.getElementById("prevCtx").textContent = pc ? "… "+pc : "";
+  document.getElementById("nextCtx").textContent = nc ? nc+" …" : "";
+  document.getElementById("sugg").innerHTML = HIDE_SUGG ? "" : "Suggestions automatiques (à vérifier) : "
+    + ["importance_suggested","knowledge_type_suggested","difficulty_suggested","concept_suggested"]
+      .map(k=>r[k]?'<span>'+esc(r[k])+'</span>':"").join("");
+  for(const g of GROUPS)
+    for(const b of document.querySelectorAll("#g_"+g+" button")) b.classList.toggle("sel", b.dataset.value===l[g]);
+  const c = document.getElementById("concept"); if(document.activeElement!==c) c.value = l.concept||"";
+  const st = document.getElementById("status"); const d = isDone(l);
+  st.textContent = d ? "annotée" : "à faire"; st.className = "status "+(d?"done":"todo");
+  const n = doneCount();
+  document.getElementById("count").textContent = n+" / "+ROWS.length+" annotées ("+Math.round(100*n/ROWS.length)+" %)";
+  document.getElementById("barFill").style.width = (100*n/ROWS.length)+"%";
+}
+function go(i){ idx = Math.max(0, Math.min(ROWS.length-1, i)); save(); render(); }
+function nextTodo(){ for(let k=1;k<=ROWS.length;k++){ const i=(idx+k)%ROWS.length; if(!isDone(labels[ROWS[i].row_id])){ go(i); return; } } alert("Tout est annoté 🎉 — pense à exporter le CSV."); }
+function takeSuggestions(){ if(HIDE_SUGG) return; const r=ROWS[idx], l=lab(idx);
+  l.importance=r.importance_suggested||l.importance; l.knowledge_type=r.knowledge_type_suggested||l.knowledge_type;
+  l.difficulty=r.difficulty_suggested||l.difficulty; if(!l.concept) l.concept=r.concept_suggested||""; save(); render(); }
+
+function csvCell(v){ v = String(v??""); return /[",\n\r;]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }
+function exportCsv(){
+  const lines = [COLUMNS.join(",")];
+  for(const r of ROWS){ const l = labels[r.row_id]||{}; const row = {...r};
+    for(const k of LABELS) row[k] = l[k]||"";
+    if("annotator" in row || COLUMNS.includes("annotator")) row.annotator = (l.importance ? ANNOTATOR : "");
+    lines.push(COLUMNS.map(c=>csvCell(row[c])).join(",")); }
+  const blob = new Blob(["﻿"+lines.join("\r\n")], {type:"text/csv;charset=utf-8"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = EXPORT_NAME;
+  document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href); a.remove();}, 500);
+}
+function parseCsv(text){
+  text = text.replace(/^﻿/,""); const rows=[]; let row=[], cell="", q=false;
+  for(let i=0;i<text.length;i++){ const ch=text[i];
+    if(q){ if(ch==='"'){ if(text[i+1]==='"'){cell+='"';i++;} else q=false; } else cell+=ch; }
+    else if(ch==='"') q=true; else if(ch===','){row.push(cell);cell="";}
+    else if(ch==='\n'||ch==='\r'){ if(ch==='\r'&&text[i+1]==='\n') i++; row.push(cell); rows.push(row); row=[]; cell=""; }
+    else cell+=ch; }
+  if(cell!==""||row.length){ row.push(cell); rows.push(row); }
+  return rows;
+}
+function importCsv(file){
+  const fr = new FileReader();
+  fr.onload = () => { const rows = parseCsv(fr.result); const h = rows.shift()||[];
+    const id = h.indexOf("row_id"); let n=0;
+    if(id<0){ alert("Fichier non reconnu (pas de colonne row_id)."); return; }
+    for(const vals of rows){ const rid = vals[id]; if(!rid) continue; const l={};
+      for(const k of LABELS){ const j=h.indexOf(k); l[k] = j>=0 ? (vals[j]||"") : ""; }
+      if(l.importance||l.knowledge_type||l.difficulty||l.concept){ labels[rid]=l; n++; } }
+    save(); render(); alert(n+" lignes annotées importées."); };
+  fr.readAsText(file, "utf-8");
+}
+
+document.addEventListener("keydown", e => {
+  const inInput = document.activeElement && document.activeElement.id==="concept";
+  if(inInput){ if(e.key==="Enter"){ e.preventDefault(); document.activeElement.blur(); go(idx+1); } return; }
+  if(e.ctrlKey||e.metaKey||e.altKey) return;
+  const k = e.key.toLowerCase();
+  if(k==="arrowright"||k==="enter"){ e.preventDefault(); go(idx+1); return; }
+  if(k==="arrowleft"){ e.preventDefault(); go(idx-1); return; }
+  if(k==="s"){ takeSuggestions(); return; }
+  for(const g of GROUPS)
+    if(SHORT[g][k]){ e.preventDefault(); setLabel(g, SHORT[g][k]); return; }
+});
+document.getElementById("concept").addEventListener("input", e => { lab(idx).concept = e.target.value.trim(); save(); });
+document.getElementById("btnPrev").onclick = () => go(idx-1);
+document.getElementById("btnNext").onclick = () => go(idx+1);
+document.getElementById("btnNext0").onclick = nextTodo;
+document.getElementById("btnSugg").onclick = takeSuggestions;
+document.getElementById("btnClear").onclick = () => { labels[ROWS[idx].row_id] = {importance:"",knowledge_type:"",difficulty:"",concept:""}; save(); render(); };
+document.getElementById("btnExport").onclick = exportCsv;
+document.getElementById("btnImport").onclick = () => document.getElementById("fileImport").click();
+document.getElementById("fileImport").onchange = e => { if(e.target.files[0]) importCsv(e.target.files[0]); e.target.value=""; };
+
+if(HIDE_SUGG) document.getElementById("btnSugg").style.display = "none";
+if(!ASK_DIFF){ document.getElementById("grp_difficulty").style.display = "none";
+  for(const li of document.querySelectorAll(".diffhelp")) li.style.display = "none"; }
+load(); for(const g of GROUPS) buildGroup(g); render();
+</script>
+</body>
+</html>

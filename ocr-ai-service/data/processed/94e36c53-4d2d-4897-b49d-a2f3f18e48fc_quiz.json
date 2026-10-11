@@ -1,0 +1,438 @@
+{
+  "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+  "source_file": "1.Langage SQL.pdf",
+  "report": {
+    "n_generated": 13,
+    "n_valid": 13,
+    "rejections": {},
+    "warnings": {
+      "W3": 4
+    },
+    "by_template": {
+      "cloze_term": 6,
+      "definition_term": 4,
+      "definition_meaning": 2,
+      "statement_true": 1
+    },
+    "by_difficulty": {
+      "MEDIUM": 3,
+      "EASY": 9,
+      "HARD": 1
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "18c1eebdfc46",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Le langage SQL » du cours) :\n« Une commande SQL écrite dans un environnement Windows sous _____ peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix... »",
+      "options": [
+        "ASC",
+        "SELECT",
+        "ACCESS",
+        "CAST"
+      ],
+      "answer": "ACCESS",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 1, « Le langage SQL ») : « Une commande SQL écrite dans un environnement Windows sous ACCESS peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix... »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0004",
+      "section_id": 1,
+      "section_title": "Le langage SQL",
+      "page": 1,
+      "source_text": "Une commande SQL écrite dans un environnement Windows sous ACCESS peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix...",
+      "concept": "langage SQL",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3945c9dc891a",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Synonyme d'un nom de table ou de colonne. »",
+      "options": [
+        "Sélection",
+        "Alias",
+        "Conditions",
+        "Projection"
+      ],
+      "answer": "Alias",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 2, « Conventions syntaxiques ») : « Alias : Synonyme d'un nom de table ou de colonne. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0013",
+      "section_id": 2,
+      "section_title": "Conventions syntaxiques",
+      "page": 2,
+      "source_text": "Alias : Synonyme d'un nom de table ou de colonne.",
+      "concept": "Alias",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6e1eb64d79ca",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Conditions » ?",
+      "options": [
+        "Expression contenant une sous-interrogation.",
+        "Expression prenant la valeur vraie ou fausse.",
+        "Synonyme d'un nom de table ou de colonne.",
+        "Les parenthèses et les virgules doivent être saisies comme présenté."
+      ],
+      "answer": "Expression prenant la valeur vraie ou fausse.",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 2, « Conventions syntaxiques ») : « Conditions : Expression prenant la valeur vraie ou fausse. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0014",
+      "section_id": 2,
+      "section_title": "Conventions syntaxiques",
+      "page": 2,
+      "source_text": "Conditions : Expression prenant la valeur vraie ou fausse.",
+      "concept": "Conditions",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "23665671b7e3",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Expression contenant une sous-interrogation. »",
+      "options": [
+        "Sous conditions",
+        "Fonctions statistiques",
+        "Alias de colonne Syntaxe",
+        "Alias de table Syntaxe"
+      ],
+      "answer": "Sous conditions",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 2, « Conventions syntaxiques ») : « Sous conditions : Expression contenant une sous-interrogation. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0015",
+      "section_id": 2,
+      "section_title": "Conventions syntaxiques",
+      "page": 2,
+      "source_text": "Sous conditions : Expression contenant une sous-interrogation.",
+      "concept": "Sous conditions",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c0ded90e5499",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « ( ) » ?",
+      "options": [
+        "Expression contenant une sous-interrogation.",
+        "Synonyme d'un nom de table ou de colonne.",
+        "Les parenthèses et les virgules doivent être saisies comme présenté.",
+        "Expression prenant la valeur vraie ou fausse."
+      ],
+      "answer": "Les parenthèses et les virgules doivent être saisies comme présenté.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 2, « Conventions syntaxiques ») : « ( ) : Les parenthèses et les virgules doivent être saisies comme présenté. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0020",
+      "section_id": 2,
+      "section_title": "Conventions syntaxiques",
+      "page": 2,
+      "source_text": "( ) : Les parenthèses et les virgules doivent être saisies comme présenté.",
+      "concept": "Conventions syntaxiques",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e63b0c55a010",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Projection » du cours) :\n« Les colonnes sont données après la clause _____. »",
+      "options": [
+        "ORDER",
+        "GROUP",
+        "SELECT",
+        "SQL"
+      ],
+      "answer": "SELECT",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 2, « Projection ») : « Les colonnes sont données après la clause SELECT. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0026",
+      "section_id": 4,
+      "section_title": "Projection",
+      "page": 2,
+      "source_text": "Les colonnes sont données après la clause SELECT.",
+      "concept": "Projection",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "04b58f6b5ab8",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Sélection » du cours) :\n« Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête _____. »",
+      "options": [
+        "SQL",
+        "CAST",
+        "ACCESS",
+        "ORACLE"
+      ],
+      "answer": "SQL",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 3, « Sélection ») : « Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0035",
+      "section_id": 5,
+      "section_title": "Sélection",
+      "page": 3,
+      "source_text": "Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL.",
+      "concept": "Sélection",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5d5dc60e1f0a",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Conversion des données et traitement des dates »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Il faut alors utiliser la fonction de conversion de données \"SQL\" et l'on peut alors faire des calculs.",
+        "Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs.",
+        "Il faut alors utiliser la fonction de conversion de données \"SELECT\" et l'on peut alors faire des calculs.",
+        "Il faut alors utiliser la fonction de conversion de données \"GROUP\" et l'on peut alors faire des calculs."
+      ],
+      "answer": "Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs.",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 3, « Conversion des données et traitement des dates ») : « Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0043",
+      "section_id": 6,
+      "section_title": "Conversion des données et traitement des dates",
+      "page": 3,
+      "source_text": "Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs.",
+      "concept": "Conversion des données",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "CAST",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "b32669239872",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Conversion des données et traitement des dates » du cours) :\n« '09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser _____('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système. »",
+      "options": [
+        "MAX",
+        "MIN",
+        "SELECT",
+        "CAST"
+      ],
+      "answer": "CAST",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 3, « Conversion des données et traitement des dates ») : « '09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser CAST('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0047",
+      "section_id": 6,
+      "section_title": "Conversion des données et traitement des dates",
+      "page": 3,
+      "source_text": "'09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser CAST('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système.",
+      "concept": "Conversion des données",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "HARD",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e040634775e6",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Col1 AS \"Nom de la colonne\". »",
+      "options": [
+        "Alias de table Syntaxe",
+        "Alias de colonne Syntaxe",
+        "Sous conditions",
+        "Clause ORDER"
+      ],
+      "answer": "Alias de colonne Syntaxe",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 4, « Notions d'alias ») : « Alias de colonne Syntaxe : Col1 AS \"Nom de la colonne\". »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0064",
+      "section_id": 9,
+      "section_title": "Notions d'alias",
+      "page": 4,
+      "source_text": "Alias de colonne Syntaxe : Col1 AS \"Nom de la colonne\".",
+      "concept": "Alias de colonne",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "ea54b5e59daf",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Table1 Alias1 Dans une requête, Alias1 sera identique à Table1 »",
+      "options": [
+        "Alias de colonne Syntaxe",
+        "Fonctions statistiques",
+        "Alias de table Syntaxe",
+        "Sous conditions"
+      ],
+      "answer": "Alias de table Syntaxe",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 4, « Notions d'alias ») : « Alias de table Syntaxe : Table1 Alias1 Dans une requête, Alias1 sera identique à Table1 »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0067",
+      "section_id": 9,
+      "section_title": "Notions d'alias",
+      "page": 4,
+      "source_text": "Alias de table Syntaxe : Table1 Alias1 Dans une requête, Alias1 sera identique à Table1",
+      "concept": "Alias de table",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "a78aebf0b3fd",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Fonctions statistiques et clause GROUP BY » du cours) :\n« D'une manière générale, lorsqu'un attribut est sélectionné dans une clause _____ le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur. »",
+      "options": [
+        "SQL",
+        "SELECT",
+        "GROUP",
+        "ORDER"
+      ],
+      "answer": "SELECT",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 6, « Fonctions statistiques et clause GROUP BY ») : « D'une manière générale, lorsqu'un attribut est sélectionné dans une clause SELECT le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur. »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0075",
+      "section_id": 10,
+      "section_title": "Fonctions statistiques et clause GROUP BY",
+      "page": 6,
+      "source_text": "D'une manière générale, lorsqu'un attribut est sélectionné dans une clause SELECT le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur.",
+      "concept": "Fonctions statistiques",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "c87aba4fed22",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Fonctions statistiques et clause GROUP BY » du cours) :\n« L'ordre _____ suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : \"Invalid column reference\" »",
+      "options": [
+        "CAST",
+        "GROUP",
+        "SELECT",
+        "COUNT"
+      ],
+      "answer": "SELECT",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 6, « Fonctions statistiques et clause GROUP BY ») : « L'ordre SELECT suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : \"Invalid column reference\" »",
+      "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+      "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0076",
+      "section_id": 10,
+      "section_title": "Fonctions statistiques et clause GROUP BY",
+      "page": 6,
+      "source_text": "L'ordre SELECT suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : \"Invalid column reference\"",
+      "concept": "Fonctions statistiques",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

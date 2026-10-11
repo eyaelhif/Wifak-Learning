@@ -27,6 +27,7 @@ public class CourseAiAnalysisService {
     private final CourseService courseService;
     private final CourseAiAnalysisRepository repository;
     private final ObjectMapper objectMapper;
+    private final CoursePublicationService publicationService;
     private final RestTemplate restTemplate = new RestTemplate();
 
     @Value("${ocr.ai.service-url:http://127.0.0.1:8001/api/v1}")
@@ -34,15 +35,21 @@ public class CourseAiAnalysisService {
 
     public CourseAiAnalysisService(CourseService courseService,
                                    CourseAiAnalysisRepository repository,
-                                   ObjectMapper objectMapper) {
+                                   ObjectMapper objectMapper,
+                                   CoursePublicationService publicationService) {
         this.courseService = courseService;
+        this.publicationService = publicationService;
         this.repository = repository;
         this.objectMapper = objectMapper;
     }
 
     public CourseAiAnalysisResponseDTO analyzeCourse(Long courseId, MultipartFile file, String username) {
+        return analyzeCourse(courseId, file, username, null);
+    }
+
+    public CourseAiAnalysisResponseDTO analyzeCourse(Long courseId, MultipartFile file, String username, String jobId) {
         Course course = courseService.getCourseById(courseId);
-        JsonNode analysis = callPythonAnalyze(courseId, file, username);
+        JsonNode analysis = callPythonAnalyze(courseId, file, username, jobId);
 
         CourseAiAnalysis entity = repository.findByCourseId(courseId).orElseGet(CourseAiAnalysis::new);
         entity.setCourse(course);
@@ -56,20 +63,44 @@ public class CourseAiAnalysisService {
         entity.setAnalysisJson(analysis.toString());
         entity.setVectorIndexed(analysis.path("metadata").path("vector_indexed").asBoolean(false));
 
-        return CourseAiAnalysisResponseDTO.fromEntity(repository.save(entity), objectMapper);
+        CourseAiAnalysis saved = repository.save(entity);
+        // Nouveau contenu : il doit être publié puis validé par un administrateur
+        // avant d'être visible dans le frontoffice.
+        publicationService.markAsDraftAfterNewAnalysis(course);
+        return CourseAiAnalysisResponseDTO.fromEntity(saved, objectMapper);
+    }
+
+    /**
+     * Progression d'une analyse, lue auprès du service Python. Si le service
+     * ne répond pas (il est occupé ou pas encore joignable), on renvoie un état
+     * « inconnu » plutôt qu'une erreur : le backoffice réessaie simplement.
+     */
+    @Transactional(readOnly = true)
+    public JsonNode getProgress(String jobId) {
+        if (jobId == null || !jobId.matches("[A-Za-z0-9_-]{6,64}")) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Identifiant d'analyse invalide.");
+        }
+        try {
+            return restTemplate.getForObject(ocrAiServiceUrl + "/courses/progress/" + jobId, JsonNode.class);
+        } catch (Exception ex) {
+            return objectMapper.createObjectNode()
+                    .put("job_id", jobId)
+                    .put("status", "UNKNOWN")
+                    .put("message", "Progression momentanément indisponible");
+        }
     }
 
     @Transactional(readOnly = true)
     public CourseAiAnalysisResponseDTO getAnalysis(Long courseId) {
         CourseAiAnalysis analysis = repository.findByCourseId(courseId)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "AI analysis not found for this course"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Aucune analyse IA pour ce cours."));
         return CourseAiAnalysisResponseDTO.fromEntity(analysis, objectMapper);
     }
 
     @Transactional(readOnly = true)
     public JsonNode search(Long courseId, String query, int topK) {
         CourseAiAnalysis analysis = repository.findByCourseId(courseId)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "AI analysis not found for this course"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Aucune analyse IA pour ce cours."));
         String url = UriComponentsBuilder.fromHttpUrl(ocrAiServiceUrl)
                 .path("/courses/{pythonCourseId}/search")
                 .queryParam("query", query)
@@ -82,12 +113,12 @@ public class CourseAiAnalysisService {
     @Transactional(readOnly = true)
     public JsonNode ask(Long courseId, Map<String, Object> request) {
         CourseAiAnalysis analysis = repository.findByCourseId(courseId)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "AI analysis not found for this course"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Aucune analyse IA pour ce cours."));
         String url = ocrAiServiceUrl + "/courses/" + analysis.getPythonCourseId() + "/ask";
         return restTemplate.postForObject(url, request, JsonNode.class);
     }
 
-    private JsonNode callPythonAnalyze(Long courseId, MultipartFile file, String username) {
+    private JsonNode callPythonAnalyze(Long courseId, MultipartFile file, String username, String jobId) {
         try {
             HttpHeaders headers = new HttpHeaders();
             headers.setContentType(MediaType.MULTIPART_FORM_DATA);
@@ -103,6 +134,9 @@ public class CourseAiAnalysisService {
             body.add("file", new HttpEntity<>(fileResource, fileHeaders));
             body.add("source_course_id", String.valueOf(courseId));
             body.add("created_by", username == null ? "backoffice" : username);
+            if (jobId != null && jobId.matches("[A-Za-z0-9_-]{6,64}")) {
+                body.add("job_id", jobId);
+            }
             ResponseEntity<String> response = restTemplate.exchange(
                     ocrAiServiceUrl + "/courses/analyze",
                     HttpMethod.POST,
@@ -111,9 +145,9 @@ public class CourseAiAnalysisService {
             );
             return objectMapper.readTree(response.getBody());
         } catch (IOException ex) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Unable to read uploaded file", ex);
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Impossible de lire le fichier envoyé.", ex);
         } catch (Exception ex) {
-            throw new ResponseStatusException(HttpStatus.BAD_GATEWAY, "OCR AI service is unavailable: " + ex.getMessage(), ex);
+            throw new ResponseStatusException(HttpStatus.BAD_GATEWAY, "Le service d'analyse IA est indisponible : " + ex.getMessage(), ex);
         }
     }
 

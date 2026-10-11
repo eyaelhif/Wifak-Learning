@@ -1,0 +1,600 @@
+{
+  "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+  "source_file": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+  "report": {
+    "n_generated": 21,
+    "n_valid": 17,
+    "rejections": {
+      "E10": 4
+    },
+    "warnings": {
+      "W3": 4
+    },
+    "by_template": {
+      "cloze_term": 6,
+      "definition_term": 4,
+      "statement_true": 3,
+      "definition_meaning": 2,
+      "evaluation_disadvantage": 1,
+      "evaluation_advantage": 1
+    },
+    "by_difficulty": {
+      "EASY": 14,
+      "MEDIUM": 3
+    },
+    "rejected": [
+      {
+        "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0169",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Problème ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0170",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Problème ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0207",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de MVC ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0208",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de MVC ?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "71dc59ecd597",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « La réutilisabilité* » du cours) :\n« Réutiliser le code (code source ou _____) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application »",
+      "options": [
+        "IHM",
+        "API",
+        "SQL",
+        "GL"
+      ],
+      "answer": "API",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 6, « La réutilisabilité* ») : « Réutiliser le code (code source ou API) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0016",
+      "section_id": 8,
+      "section_title": "La réutilisabilité*",
+      "page": 6,
+      "source_text": "Réutiliser le code (code source ou API) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application",
+      "concept": "réutilisabilité",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ede5f701fb88",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Niveaux conceptuels » du cours) :\n« Fournir pour chaque _____ une description de la manière dont les fonctions ou les services sont réalisés : structures de données, algorithmes, etc. »",
+      "options": [
+        "d’architectures",
+        "machine",
+        "contrôleur",
+        "composant"
+      ],
+      "answer": "composant",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 8, « Niveaux conceptuels ») : « Fournir pour chaque composant une description de la manière dont les fonctions ou les services sont réalisés : structures de données, algorithmes, etc. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0030",
+      "section_id": 11,
+      "section_title": "Niveaux conceptuels",
+      "page": 8,
+      "source_text": "Fournir pour chaque composant une description de la manière dont les fonctions ou les services sont réalisés : structures de données, algorithmes, etc.",
+      "concept": "Niveaux conceptuels",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8d2cb657cbe1",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques. »",
+      "options": [
+        "MVC",
+        "couche Applicative",
+        "composant",
+        "couche Métier"
+      ],
+      "answer": "composant",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 10, « Types d’architectures ») : « Un composant est une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0044",
+      "section_id": 15,
+      "section_title": "Types d’architectures",
+      "page": 10,
+      "source_text": "Un composant est une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques.",
+      "concept": "composant",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "10802db2fdbb",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Types d’architectures »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Les fonctionnalités d’un machine peuvent être appelées depuis une entité externe.",
+        "Les fonctionnalités d’un Modèle peuvent être appelées depuis une entité externe.",
+        "Les fonctionnalités d’un contrôleur peuvent être appelées depuis une entité externe.",
+        "Les fonctionnalités d’un composant peuvent être appelées depuis une entité externe."
+      ],
+      "answer": "Les fonctionnalités d’un composant peuvent être appelées depuis une entité externe.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 10, « Types d’architectures ») : « Les fonctionnalités d’un composant peuvent être appelées depuis une entité externe. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0046",
+      "section_id": 15,
+      "section_title": "Types d’architectures",
+      "page": 10,
+      "source_text": "Les fonctionnalités d’un composant peuvent être appelées depuis une entité externe.",
+      "concept": "d’architectures",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "composant",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a9b644d2d3df",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Types d’architectures » du cours) :\n« Pour pouvoir être utilisé, le _____ fournit une interface : l’ensemble de fonctions lui permettant de communiquer avec l’entité cliente. »",
+      "options": [
+        "contrôleur",
+        "Modèle",
+        "machine",
+        "composant"
+      ],
+      "answer": "composant",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 10, « Types d’architectures ») : « Pour pouvoir être utilisé, le composant fournit une interface : l’ensemble de fonctions lui permettant de communiquer avec l’entité cliente. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0047",
+      "section_id": 15,
+      "section_title": "Types d’architectures",
+      "page": 10,
+      "source_text": "Pour pouvoir être utilisé, le composant fournit une interface : l’ensemble de fonctions lui permettant de communiquer avec l’entité cliente.",
+      "concept": "d’architectures",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e837f9ee56e1",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Découpage en couches – Modèle en 3 couches »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « MVC » et « Métier »",
+        "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « BD » et « Métier »",
+        "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « IHM » et « Métier »",
+        "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « API » et « Métier »"
+      ],
+      "answer": "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « IHM » et « Métier »",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 15, « Découpage en couches – Modèle en 3 couches ») : « L’architecture en 3 couches définit une dépendance bidirectionnelle entre « IHM » et « Métier » »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0066",
+      "section_id": 22,
+      "section_title": "Découpage en couches – Modèle en 3 couches",
+      "page": 15,
+      "source_text": "L’architecture en 3 couches définit une dépendance bidirectionnelle entre « IHM » et « Métier »",
+      "concept": "Modèle en 3",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "swapped_term": "IHM",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "81d6c06ecccb",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Modèle en 5 couches »",
+      "options": [
+        "Autre découpage en couches",
+        "architecture 2-niveaux (2-tiers)",
+        "couche Applicative",
+        "couche Métier"
+      ],
+      "answer": "Autre découpage en couches",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 21, « Découpage en couches – Modèle en 5 couches ») : « Autre découpage en couches : Modèle en 5 couches »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0103",
+      "section_id": 31,
+      "section_title": "Découpage en couches – Modèle en 5 couches",
+      "page": 21,
+      "source_text": "Autre découpage en couches : Modèle en 5 couches",
+      "concept": "Autre découpage en",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "ba6da92ed71e",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Découpage en couches – Modèle en 5 couches » du cours) :\n« _____ couches + couches intermédiaires : logique applicative + accès données. »",
+      "options": [
+        "Modèle en 3",
+        "Modèle en 5",
+        "Autre découpage en couches",
+        "couche Applicative"
+      ],
+      "answer": "Modèle en 3",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 21, « Découpage en couches – Modèle en 5 couches ») : « Modèle en 3 couches + couches intermédiaires : logique applicative + accès données. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0104",
+      "section_id": 31,
+      "section_title": "Découpage en couches – Modèle en 5 couches",
+      "page": 21,
+      "source_text": "Modèle en 3 couches + couches intermédiaires : logique applicative + accès données.",
+      "concept": "Modèle en 5",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "f239226e6a72",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Gérer le dialogue Humain- »",
+      "options": [
+        "couche Métier",
+        "couche Applicative",
+        "couche IHM (Présentation)",
+        "architecture 2-niveaux (2-tiers)"
+      ],
+      "answer": "couche IHM (Présentation)",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 22, « Découpage en couches – Modèle en 5 couches ») : « La couche IHM (Présentation) : Gérer le dialogue Humain- »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0106",
+      "section_id": 32,
+      "section_title": "Découpage en couches – Modèle en 5 couches",
+      "page": 22,
+      "source_text": "La couche IHM (Présentation) : Gérer le dialogue Humain-",
+      "concept": "couche IHM Présentation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c3d73f524f22",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « MVC » ?",
+      "options": [
+        "Une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques.",
+        "Gérer le dialogue Humain-",
+        "Modèle en 5 couches",
+        "Le plus connu des patrons d’architecture."
+      ],
+      "answer": "Le plus connu des patrons d’architecture.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 28, « Patron d’architecture : MVC ») : « MVC : le plus connu des patrons d’architecture. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0133",
+      "section_id": 40,
+      "section_title": "Patron d’architecture : MVC",
+      "page": 28,
+      "source_text": "MVC : le plus connu des patrons d’architecture.",
+      "concept": "MVC",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6d8efcdf08e2",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … sont des observateurs »",
+      "options": [
+        "contrôleur et la vue",
+        "couche IHM (Présentation)",
+        "architecture 2-niveaux (2-tiers)",
+        "Autre découpage en couches"
+      ],
+      "answer": "contrôleur et la vue",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 29, « Exemple de patron d’architecture ») : « Le contrôleur et la vue sont des observateurs, »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0142",
+      "section_id": 41,
+      "section_title": "Exemple de patron d’architecture",
+      "page": 29,
+      "source_text": "Le contrôleur et la vue sont des observateurs,",
+      "concept": "contrôleur",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c0d5a7f789e4",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « L’architecture physique » du cours) :\n« Les architecture physique 1-niveau (1-tiers) : Toutes les couches logiques sont situées sur la même _____ (Exemple : un mainfarme avec des postes passifs). »",
+      "options": [
+        "machine",
+        "Modèle",
+        "composant",
+        "d’architectures"
+      ],
+      "answer": "machine",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 34, « L’architecture physique ») : « Les architecture physique 1-niveau (1-tiers) : Toutes les couches logiques sont situées sur la même machine (Exemple : un mainfarme avec des postes passifs). »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0158",
+      "section_id": 46,
+      "section_title": "L’architecture physique",
+      "page": 34,
+      "source_text": "Les architecture physique 1-niveau (1-tiers) : Toutes les couches logiques sont situées sur la même machine (Exemple : un mainfarme avec des postes passifs).",
+      "concept": "L’architecture physique",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "110fcd2483ac",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « architecture 2-niveaux (2-tiers) » ?",
+      "options": [
+        "Modèle en 5 couches",
+        "Les couches logiques sont séparés sur deux sites",
+        "Gérer le dialogue Humain-",
+        "Une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques."
+      ],
+      "answer": "Les couches logiques sont séparés sur deux sites",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 34, « L’architecture physique ») : « Les architecture 2-niveaux (2-tiers) : Les couches logiques sont séparés sur deux sites : »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0159",
+      "section_id": 46,
+      "section_title": "L’architecture physique",
+      "page": 34,
+      "source_text": "Les architecture 2-niveaux (2-tiers) : Les couches logiques sont séparés sur deux sites :",
+      "concept": "architecture 2-niveaux 2-tiers",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "34eefe7a026d",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Patron d’architecture : MVC »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Ne connait ni l’IHM du contrôleur, ni le modèle.",
+        "Ne connait ni l’MVC du contrôleur, ni le modèle.",
+        "Ne connait ni l’BD du contrôleur, ni le modèle.",
+        "Ne connait ni l’API du contrôleur, ni le modèle."
+      ],
+      "answer": "Ne connait ni l’API du contrôleur, ni le modèle.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 30, « Patron d’architecture : MVC ») : « Ne connait ni l’API du contrôleur, ni le modèle. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0146",
+      "section_id": 42,
+      "section_title": "Patron d’architecture : MVC",
+      "page": 30,
+      "source_text": "Ne connait ni l’API du contrôleur, ni le modèle.",
+      "concept": "MVC",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "API",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5f12db5277c4",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « d’utilisation) demandés par l’utilisateur » du cours) :\n« Sollicitée la plupart du temps par l’_____. »",
+      "options": [
+        "MVC",
+        "IHM",
+        "API",
+        "BD"
+      ],
+      "answer": "IHM",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 23, « d’utilisation) demandés par l’utilisateur : ») : « Sollicitée la plupart du temps par l’IHM. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::0115",
+      "section_id": 35,
+      "section_title": "d’utilisation) demandés par l’utilisateur :",
+      "page": 23,
+      "source_text": "Sollicitée la plupart du temps par l’IHM.",
+      "concept": "d’utilisation demandés",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "774a656149bd",
+      "template": "evaluation_disadvantage",
+      "target": null,
+      "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Problème ?",
+      "options": [
+        "Il peut y avoir plusieurs vues sur le même modèle.",
+        "Toutes les vues seront notifiées des modifications.",
+        "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+        "Plusieurs contrôleurs peuvent modifier le même modèle."
+      ],
+      "answer": "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 27, « Patron d’architecture : MVC ») : « Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0168",
+      "section_id": "blk39",
+      "section_title": "Patron d’architecture : MVC",
+      "page": 27,
+      "source_text": "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+      "concept": "Problème",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b1b84d576dc1",
+      "template": "evaluation_advantage",
+      "target": null,
+      "question": "D'après le cours, laquelle de ces propositions est un avantage de MVC ?",
+      "options": [
+        "Il peut y avoir plusieurs vues sur le même modèle.",
+        "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+        "Le modèle peut être modifié à partir de n’importe laquelle de ces vues.",
+        "Quand le modèle est modifié, toutes les vues doivent être rafraichies."
+      ],
+      "answer": "Il peut y avoir plusieurs vues sur le même modèle.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 32, « Patron d’architecture : MVC ») : « Il peut y avoir plusieurs vues sur le même modèle. »",
+      "course_id": "8f899d6b-5984-4a9c-8349-9364817afb74",
+      "sentence_id": "8f899d6b-5984-4a9c-8349-9364817afb74::blk0206",
+      "section_id": "blk44",
+      "section_title": "Patron d’architecture : MVC",
+      "page": 32,
+      "source_text": "Il peut y avoir plusieurs vues sur le même modèle.",
+      "concept": "MVC",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

@@ -21,7 +21,7 @@ public class ProfilController {
     private final ProfilService profilService;
 
     @GetMapping
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<List<ProfilResponseDto>> getAllProfils() {
 
         return ResponseEntity.ok(
@@ -30,7 +30,7 @@ public class ProfilController {
     }
 
     @GetMapping("/{id}")
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<ProfilResponseDto> getProfilById(
             @PathVariable Long id
     ) {
@@ -41,7 +41,7 @@ public class ProfilController {
     }
 
     @PostMapping
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<ProfilResponseDto> createProfil(
             @Valid @RequestBody CreateProfilRequestDto request
     ) {
@@ -53,7 +53,7 @@ public class ProfilController {
     }
 
     @PutMapping("/{id}")
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<ProfilResponseDto> updateProfil(
             @PathVariable Long id,
             @Valid @RequestBody UpdateProfilRequestDto request
@@ -65,7 +65,7 @@ public class ProfilController {
     }
 
     @DeleteMapping("/{id}")
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<Void> deleteProfil(
             @PathVariable Long id
     ) {
@@ -76,7 +76,7 @@ public class ProfilController {
     }
 
     @PutMapping("/{id}/permissions")
-    @PreAuthorize("hasAuthority('MANAGE_USERS')")
+    @PreAuthorize("hasAnyAuthority('MANAGE_USERS', 'MANAGE_PROFILS')")
     public ResponseEntity<Void> assignPermissionsToProfil(
             @PathVariable Long id,
             @RequestBody List<Long> permissionIds

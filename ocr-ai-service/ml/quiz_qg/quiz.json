@@ -1,0 +1,162 @@
+[
+  {
+    "question": "Complétez : Le modèle _____ décrit les communications réseau en sept couches.",
+    "options": [
+      "standard",
+      "suivant",
+      "réseau",
+      "OSI"
+    ],
+    "answer": "OSI",
+    "answer_index": 3,
+    "correct_letter": "D",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Le modèle OSI décrit les communications réseau en sept couches."
+  },
+  {
+    "question": "Complétez : Chaque couche a un rôle précis et communique avec les _____ adjacentes.",
+    "options": [
+      "structures",
+      "parties",
+      "couches",
+      "cellules"
+    ],
+    "answer": "couches",
+    "answer_index": 2,
+    "correct_letter": "C",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Chaque couche a un rôle précis et communique avec les couches adjacentes."
+  },
+  {
+    "question": "Complétez : La couche physique transporte les bits, tandis que la _____ fournit les services aux programmes de l'utilisateur.",
+    "options": [
+      "mémoire",
+      "console",
+      "machine",
+      "couche application"
+    ],
+    "answer": "couche application",
+    "answer_index": 3,
+    "correct_letter": "D",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "La couche physique transporte les bits, tandis que la couche application fournit les services aux programmes de l'utilisateur."
+  },
+  {
+    "question": "Complétez : Le protocole _____ garantit la livraison des paquets dans l'ordre et sans perte.",
+    "options": [
+      "SSL",
+      "sécurisé",
+      "TCP",
+      "crypté"
+    ],
+    "answer": "TCP",
+    "answer_index": 2,
+    "correct_letter": "C",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Le protocole TCP garantit la livraison des paquets dans l'ordre et sans perte."
+  },
+  {
+    "question": "Complétez : Il établit une connexion fiable entre l'émetteur et le récepteur avant d'_____, grâce à un mécanisme d'accusé de réception.",
+    "options": [
+      "émettre",
+      "envoyer",
+      "arriver",
+      "échanger des données"
+    ],
+    "answer": "échanger des données",
+    "answer_index": 3,
+    "correct_letter": "D",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Il établit une connexion fiable entre l'émetteur et le récepteur avant d'échanger des données, grâce à un mécanisme d'accusé de réception."
+  },
+  {
+    "question": "Complétez : Le protocole _____ est plus rapide que TCP mais ne garantit ni l'ordre ni la livraison des paquets.",
+    "options": [
+      "SSL",
+      "Ethernet",
+      "HTTP",
+      "UDP"
+    ],
+    "answer": "UDP",
+    "answer_index": 3,
+    "correct_letter": "D",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Le protocole UDP est plus rapide que TCP mais ne garantit ni l'ordre ni la livraison des paquets."
+  },
+  {
+    "question": "Complétez : Il est utilisé pour la voix sur _____ et le streaming vidéo, où la vitesse compte plus que la fiabilité.",
+    "options": [
+      "ordinateur",
+      "Internet",
+      "IP",
+      "CD"
+    ],
+    "answer": "IP",
+    "answer_index": 2,
+    "correct_letter": "C",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Il est utilisé pour la voix sur IP et le streaming vidéo, où la vitesse compte plus que la fiabilité."
+  },
+  {
+    "question": "Complétez : Une adresse _____ identifie de façon unique une machine sur un réseau.",
+    "options": [
+      "MAC",
+      "Internet",
+      "IP",
+      "électronique"
+    ],
+    "answer": "IP",
+    "answer_index": 2,
+    "correct_letter": "C",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Une adresse IP identifie de façon unique une machine sur un réseau."
+  },
+  {
+    "question": "Quelle valeur complète : « La version IPv4 utilise des adresses de _____, alors que la version IPv6 utilise des adresses de 128 bits pour répondre à la pénurie d'adresses. » ?",
+    "options": [
+      "32 bits",
+      "16 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "answer": "32 bits",
+    "answer_index": 0,
+    "correct_letter": "A",
+    "type": "factuelle",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "La version IPv4 utilise des adresses de 32 bits, alors que la version IPv6 utilise des adresses de 128 bits pour répondre à la pénurie d'adresses."
+  },
+  {
+    "question": "Complétez : Le système _____ traduit les noms de domaine lisibles par l'humain, comme exemple.com, en adresses IP numériques que les machines utilisent pour se connecter.",
+    "options": [
+      "HTTP",
+      "PHP",
+      "DNS",
+      "SSL"
+    ],
+    "answer": "DNS",
+    "answer_index": 2,
+    "correct_letter": "C",
+    "type": "cloze",
+    "engine": "extractive",
+    "answer_f1": null,
+    "context": "Le système DNS traduit les noms de domaine lisibles par l'humain, comme exemple.com, en adresses IP numériques que les machines utilisent pour se connecter."
+  }
+]

@@ -26,7 +26,12 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+from fastapi.staticfiles import StaticFiles
+
+api_router = api_router # keep reference
+
 app.include_router(api_router, prefix="/api/v1")
+app.mount("/storage", StaticFiles(directory="storage"), name="storage")
 
 
 @app.exception_handler(AppError)

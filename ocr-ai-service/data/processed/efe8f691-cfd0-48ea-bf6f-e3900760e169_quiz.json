@@ -1,0 +1,610 @@
+{
+  "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+  "source_file": "Sequence_Modeling_Part1.pdf",
+  "report": {
+    "n_generated": 28,
+    "n_valid": 15,
+    "rejections": {
+      "E6": 8,
+      "E12": 1,
+      "E10": 2,
+      "E5": 3
+    },
+    "warnings": {
+      "W3": 3
+    },
+    "by_template": {
+      "definition_term": 8,
+      "definition_meaning": 1,
+      "statement_true": 2,
+      "cloze_term": 3,
+      "cloze_number": 1
+    },
+    "by_difficulty": {
+      "EASY": 10,
+      "MEDIUM": 5
+    },
+    "rejected": [
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0014",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “What is language modeling ?”):\n“P(_____ is language planning) > P(What is language acquisition)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0022",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language) = P(What is)P(language |What, is)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0024",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language) = P(What)P(is | What)P(language |What, is)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0026",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language) = P(What)P(is | What)P(language |What, is)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0027",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language)P(modeling|What, is, language )”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0029",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language) = P(What)P(is | What)P(language |What, is)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0030",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____)P(is | What)P(language | What, is)P(modeling|What, is, language )”",
+        "errors": [
+          "E6",
+          "E12"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0032",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “A central task: Language Modeling”):\n“P(_____ is language) = P(What)P(is | What)P(language |What, is)”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0172",
+        "template": "definition_term",
+        "question": "Which term matches the following description?\n“Each word is represented by a continuous feature vector of dimension d ≪∣V∣ Continuous probability function: The probability of the next word is expressed as a continuous function of the features of the word in the current context - using a feedforward neural network”",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0175",
+        "template": "definition_term",
+        "question": "Which term matches the following description?\n“Each word is represented by a continuous feature vector of dimension d ≪∣V∣ Continuous probability function: The probability of the next word is expressed as a continuous function of the features of the word in the current context - using a feedforward neural network Joint learning: Both the parameters of the word representation and of the probability function are learnt jointly.”",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::blk0038",
+        "template": "association_category",
+        "question": "According to the course (part “A central task: Language Modeling”), which term is associated with “P”?",
+        "errors": [
+          "E5"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::blk0039",
+        "template": "association_category",
+        "question": "According to the course (part “A central task: Language Modeling”), which term is associated with “P”?",
+        "errors": [
+          "E5"
+        ]
+      },
+      {
+        "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::blk0039",
+        "template": "association_category",
+        "question": "According to the course (part “A central task: Language Modeling”), which term is associated with “P”?",
+        "errors": [
+          "E5"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "f72fc27694fe",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“… are small and summing is easier than multiplying: we do everything in logarithms !”",
+      "options": [
+        "Quantities",
+        "Intuition",
+        "pooling",
+        "Evaluation"
+      ],
+      "answer": "Quantities",
+      "answer_index": 0,
+      "explanation": "From the course (p. 38, “N-gram models: practical difficulties”): “Quantities are small and summing is easier than multiplying: we do everything in logarithms !”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0105",
+      "section_id": 63,
+      "section_title": "N-gram models: practical difficulties",
+      "page": 38,
+      "source_text": "Quantities are small and summing is easier than multiplying: we do everything in logarithms !",
+      "concept": "Quantities",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ef8629908e0a",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Intuition” refer to?",
+      "options": [
+        "Lighter, faster - and we can apply filters on windows of various sizes !",
+        "After the word 'the', our bigram model gave...",
+        "We use Backpropagation Through Time",
+        "Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioffe et al, 2015)"
+      ],
+      "answer": "After the word 'the', our bigram model gave...",
+      "answer_index": 1,
+      "explanation": "From the course (p. 56, “N-gram models: the idea of Smoothing”): “Intuition: after the word 'the', our bigram model gave...”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0149",
+      "section_id": 83,
+      "section_title": "N-gram models: the idea of Smoothing",
+      "page": 56,
+      "source_text": "Intuition: after the word 'the', our bigram model gave...",
+      "concept": "Intuition",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c7d3eddcee33",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Each word is represented by a continuous feature vector of dimension d ≪∣V∣”",
+      "options": [
+        "Batch Normalization",
+        "usual evaluation measure perplexity",
+        "Continuous feature vectors",
+        "Convolutional networks"
+      ],
+      "answer": "Continuous feature vectors",
+      "answer_index": 2,
+      "explanation": "From the course (p. 67, “Main ideas:”): “Continuous feature vectors: Each word is represented by a continuous feature vector of dimension d ≪∣V∣”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0169",
+      "section_id": 97,
+      "section_title": "Main ideas:",
+      "page": 67,
+      "source_text": "Continuous feature vectors: Each word is represented by a continuous feature vector of dimension d ≪∣V∣",
+      "concept": "Continuous feature vectors",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "d6beb515ef32",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Applying -gram based Neural models to sequential tasks”), which statement is correct?",
+      "options": [
+        "However, for SRL, the correct tag for a word may easily depend on a word outside of the current window",
+        "However, for ASGD, the correct tag for a word may easily depend on a word outside of the current window",
+        "However, for POS, the correct tag for a word may easily depend on a word outside of the current window",
+        "However, for NLP, the correct tag for a word may easily depend on a word outside of the current window"
+      ],
+      "answer": "However, for SRL, the correct tag for a word may easily depend on a word outside of the current window",
+      "answer_index": 0,
+      "explanation": "From the course (p. 126, “Applying -gram based Neural models to sequential tasks”): “However, for SRL, the correct tag for a word may easily depend on a word outside of the current window”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0272",
+      "section_id": 167,
+      "section_title": "Applying -gram based Neural models to sequential tasks",
+      "page": 126,
+      "source_text": "However, for SRL, the correct tag for a word may easily depend on a word outside of the current window",
+      "concept": "Applying -gram based",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "swapped_term": "SRL",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "0d0506575d2b",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Convolutional approach in general”):\n“Compute representations for each window ( = possible subsequence of a certain length) convolution Group them together into a global representation _____”",
+      "options": [
+        "Quantities",
+        "pooling",
+        "Evaluation",
+        "Intuition"
+      ],
+      "answer": "pooling",
+      "answer_index": 1,
+      "explanation": "From the course (p. 134, “Convolutional approach in general”): “Compute representations for each window ( = possible subsequence of a certain length) convolution Group them together into a global representation pooling”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0286",
+      "section_id": 175,
+      "section_title": "Convolutional approach in general",
+      "page": 134,
+      "source_text": "Compute representations for each window ( = possible subsequence of a certain length) convolution Group them together into a global representation pooling",
+      "concept": "Convolutional approach",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "192758543d9e",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“… are lighter, faster - and we can apply filters on windows of various sizes !”",
+      "options": [
+        "Batch Normalization",
+        "Convolutional networks",
+        "Continuous feature vectors",
+        "reccurent links"
+      ],
+      "answer": "Convolutional networks",
+      "answer_index": 1,
+      "explanation": "From the course (p. 144, “CNN for NLP: Applications”): “Convolutional networks are lighter, faster - and we can apply filters on windows of various sizes !”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0302",
+      "section_id": 185,
+      "section_title": "CNN for NLP: Applications",
+      "page": 144,
+      "source_text": "Convolutional networks are lighter, faster - and we can apply ﬁlters on windows of various sizes !",
+      "concept": "Convolutional networks",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "4647835eae60",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Towards RNN sequence models”):\n“To some extent, _____ can be used to solve these issues, but are not designed for it: they are great at extracting features into a fixed sized representation.”",
+      "options": [
+        "POS",
+        "CNN",
+        "LSTM",
+        "NLP"
+      ],
+      "answer": "CNN",
+      "answer_index": 1,
+      "explanation": "From the course (p. 147, “Towards RNN sequence models”): “To some extent, CNN can be used to solve these issues, but are not designed for it: they are great at extracting features into a fixed sized representation.”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0313",
+      "section_id": 188,
+      "section_title": "Towards RNN sequence models",
+      "page": 147,
+      "source_text": "To some extent, CNN can be used to solve these issues, but are not designed for it: they are great at extracting features into a ﬁxed sized representation.",
+      "concept": "Towards RNN sequence",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "453d2800d70b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“we use Backpropagation Through Time”",
+      "options": [
+        "reccurent links",
+        "Convolutional networks",
+        "Continuous feature vectors",
+        "Batch Normalization"
+      ],
+      "answer": "reccurent links",
+      "answer_index": 0,
+      "explanation": "From the course (p. 163, “Training RNN Language Models”): “reccurent links: we use Backpropagation Through Time”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0336",
+      "section_id": 205,
+      "section_title": "Training RNN Language Models",
+      "page": 163,
+      "source_text": "reccurent links: we use Backpropagation Through Time",
+      "concept": "reccurent links",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "169cd5c8aa4d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Scaling the output of the activation function to have zero mean and unit variance - …: Accelerating deep network training by reducing internal covariate shift (Ioffe et al, 2015)”",
+      "options": [
+        "Continuous feature vectors",
+        "Convolutional networks",
+        "Batch Normalization",
+        "reccurent links"
+      ],
+      "answer": "Batch Normalization",
+      "answer_index": 2,
+      "explanation": "From the course (p. 175, “Supplementary innovations used in NLP”): “Batch Normalization: Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioffe et al, 2015)”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0361",
+      "section_id": 220,
+      "section_title": "Supplementary innovations used in NLP",
+      "page": 175,
+      "source_text": "→ Batch Normalization: Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioﬀe et al, 2015)",
+      "concept": "Batch Normalization",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3f337bdd4358",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“window-based (as our language model: fixed sized -gram input !)”",
+      "options": [
+        "Convolutional networks",
+        "reccurent links",
+        "Batch Normalization",
+        "First approach"
+      ],
+      "answer": "First approach",
+      "answer_index": 3,
+      "explanation": "From the course (p. 124, “Applying -gram based Neural models to sequential tasks”): “First approach: window-based (as our language model: fixed sized -gram input !)”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0268",
+      "section_id": 165,
+      "section_title": "Applying -gram based Neural models to sequential tasks",
+      "page": 124,
+      "source_text": "First approach: window-based (as our language model: ﬁxed sized -gram input !)",
+      "concept": "First approach",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e8f083c3824c",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank (course part “Supplementary references”):\n“Chapters _____ and 10 - but look at the rest !”",
+      "options": [
+        "7,9",
+        "31,6",
+        "3,95",
+        "15,8"
+      ],
+      "answer": "7,9",
+      "answer_index": 0,
+      "explanation": "From the course (p. 204, “Supplementary references:”): “Chapters 7,9 and 10 - but look at the rest !”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0441",
+      "section_id": 251,
+      "section_title": "Supplementary references:",
+      "page": 204,
+      "source_text": "Chapters 7,9 and 10 - but look at the rest !",
+      "concept": "Supplementary references",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "af478f1081c7",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Training RNN Language Models”):\n“Architectures dedicated to this issue: _____, GRU”",
+      "options": [
+        "NLP",
+        "MLE",
+        "LSTM",
+        "CNN"
+      ],
+      "answer": "LSTM",
+      "answer_index": 2,
+      "explanation": "From the course (p. 164, “Training RNN Language Models”): “Architectures dedicated to this issue: LSTM, GRU”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0338",
+      "section_id": 206,
+      "section_title": "Training RNN Language Models",
+      "page": 164,
+      "source_text": "Architectures dedicated to this issue: LSTM, GRU",
+      "concept": "Architectures dedicated",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "253ead6da89c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“… are processed differently depending on their position”",
+      "options": [
+        "reccurent links",
+        "Continuous feature vectors",
+        "Input words",
+        "Batch Normalization"
+      ],
+      "answer": "Input words",
+      "answer_index": 2,
+      "explanation": "From the course (p. 147, “Towards RNN sequence models”): “Input words are processed differently depending on their position”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0312",
+      "section_id": 188,
+      "section_title": "Towards RNN sequence models",
+      "page": 147,
+      "source_text": "Input words are processed diﬀerently depending on their position",
+      "concept": "Input words",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "faabbd7cec6a",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Subword models: Word Embeddings”), which statement is correct?",
+      "options": [
+        "Goal: to be as efficient as the popular LSTM implementation, but to improve on one of its main weakness: rare words",
+        "Goal: to be as efficient as the popular W2V implementation, but to improve on one of its main weakness: rare words",
+        "Goal: to be as efficient as the popular LMs implementation, but to improve on one of its main weakness: rare words",
+        "Goal: to be as efficient as the popular POS implementation, but to improve on one of its main weakness: rare words"
+      ],
+      "answer": "Goal: to be as efficient as the popular W2V implementation, but to improve on one of its main weakness: rare words",
+      "answer_index": 1,
+      "explanation": "From the course (p. 202, “Subword models: Word Embeddings”): “Goal: to be as efficient as the popular W2V implementation, but to improve on one of its main weakness: rare words”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0433",
+      "section_id": 248,
+      "section_title": "Subword models: Word Embeddings",
+      "page": 202,
+      "source_text": "Goal: to be as eﬃcient as the popular W2V implementation, but to improve on one of its main weakness: rare words",
+      "concept": "Word Embeddings",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "W2V",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "2f1b550b869d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“decompose in smaller parts”",
+      "options": [
+        "reccurent links",
+        "Batch Normalization",
+        "Chain rule",
+        "Convolutional networks"
+      ],
+      "answer": "Chain rule",
+      "answer_index": 2,
+      "explanation": "From the course (p. 8, “A central task: Language Modeling”): “Chain rule: decompose in smaller parts”",
+      "course_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169",
+      "sentence_id": "efe8f691-cfd0-48ea-bf6f-e3900760e169::0020",
+      "section_id": 16,
+      "section_title": "A central task: Language Modeling",
+      "page": 8,
+      "source_text": "Chain rule: decompose in smaller parts",
+      "concept": "Chain rule",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

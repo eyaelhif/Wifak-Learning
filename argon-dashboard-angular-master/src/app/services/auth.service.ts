@@ -18,7 +18,35 @@ export class AuthService {
   private currentUserSubject = new BehaviorSubject<User | null>(this.readStoredUser());
   currentUser$ = this.currentUserSubject.asObservable();
 
-  constructor(private http: HttpClient, private router: Router) {}
+  constructor(private http: HttpClient, private router: Router) {
+    this.acceptTransferredSession();
+  }
+
+  /**
+   * Session transmise par le frontoffice (bouton « Backoffice ») :
+   * http://localhost:4201/?token=…&user=…#/admin/dashboard
+   * Le jeton est enregistré puis retiré de l'adresse.
+   */
+  private acceptTransferredSession(): void {
+    const params = new URLSearchParams(window.location.search);
+    const token = params.get('token');
+    const userParam = params.get('user');
+    if (!token || !userParam) {
+      return;
+    }
+    try {
+      const user = JSON.parse(userParam) as User;
+      sessionStorage.removeItem(this.tokenKey);
+      sessionStorage.removeItem(this.userKey);
+      localStorage.setItem(this.tokenKey, token);
+      localStorage.setItem(this.userKey, JSON.stringify(user));
+      localStorage.setItem(this.rememberKey, 'true');
+      this.currentUserSubject.next(user);
+    } catch {
+      // paramètres invalides : on garde la session existante
+    }
+    window.history.replaceState({}, document.title, window.location.pathname + window.location.hash);
+  }
 
   login(email: string, password: string, remember = false): Observable<AuthResponse> {
     return this.http.post<AuthResponse>(`${API_BASE_URL}/auth/login`, { email, password }).pipe(
@@ -47,7 +75,28 @@ export class AuthService {
   }
 
   isAuthenticated(): boolean {
-    return !!this.getToken();
+    const token = this.getToken();
+    if (!token) {
+      return false;
+    }
+    // Jeton expiré : on ferme la session au lieu de laisser chaque appel
+    // à l'API échouer (c'est ce qui donnait l'impression que les CRUD ne
+    // marchaient plus).
+    if (this.isTokenExpired(token)) {
+      this.clearSession();
+      return false;
+    }
+    return true;
+  }
+
+  /** Lit la date d'expiration (« exp ») contenue dans le JWT. */
+  private isTokenExpired(token: string): boolean {
+    try {
+      const payload = JSON.parse(atob(token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));
+      return typeof payload.exp === 'number' && payload.exp * 1000 <= Date.now();
+    } catch {
+      return false;
+    }
   }
 
   getToken(): string | null {
@@ -79,11 +128,17 @@ export class AuthService {
     const backofficeProfils = ['ADMIN', 'ADMINISTRATEUR', 'PROF', 'PROFESSEUR', 'ENSEIGNANT', 'FORMATEUR', 'TUTEUR'];
     const backofficePermissions = [
       'MANAGE_USERS',
+      'MANAGE_PROFILS',
+      'VIEW_COURSES',
+      'CREATE_COURSE',
+      'EDIT_COURSE',
+      'DELETE_COURSE',
       'VALIDATE_CONTENT',
       'GENERATE_AI_CONTENT',
       'CREATE_QUIZ',
       'EDIT_QUIZ',
-      'DELETE_QUIZ'
+      'DELETE_QUIZ',
+      'VIEW_STATISTICS'
     ];
 
     return role === 'ADMIN' ||

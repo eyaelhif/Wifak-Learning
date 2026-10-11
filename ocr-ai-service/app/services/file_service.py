@@ -12,6 +12,12 @@ ALLOWED_CONTENT_TYPES = {
     "application/pdf",
     "image/jpeg",
     "image/png",
+    # Type générique renvoyé par certains clients (Postman avec un fichier
+    # référencé par chemin, proxies d'entreprise, etc.) quand ils ne
+    # devinent pas le vrai type MIME -> sans risque de le tolérer ici,
+    # puisque l'EXTENSION du fichier (seul signal réellement fiable) est
+    # déjà validée juste au-dessus, avant ce contrôle.
+    "application/octet-stream",
 }
 
 

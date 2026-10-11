@@ -1,0 +1,595 @@
+{
+  "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+  "source_file": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "report": {
+    "n_generated": 20,
+    "n_valid": 17,
+    "rejections": {
+      "E6": 1,
+      "E12": 2
+    },
+    "warnings": {
+      "W1": 3,
+      "W3": 2
+    },
+    "by_template": {
+      "definition_term": 6,
+      "definition_meaning": 5,
+      "cloze_term": 3,
+      "statement_true": 2,
+      "cloze_number": 1
+    },
+    "by_difficulty": {
+      "EASY": 12,
+      "MEDIUM": 3,
+      "HARD": 2
+    },
+    "rejected": [
+      {
+        "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0084",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “LIWC”):\n“_____ (Linguistic Inquiry and Word Count) - Pennebaker, J.W., Booth, R.J., & Francis, M.E.”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0210",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “Target/Source/Appraisal structures”):\n“TARGET-EVALUATION (_____) ‘This travel was a mistake’”",
+        "errors": [
+          "E12"
+        ]
+      },
+      {
+        "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0211",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “Target/Source/Appraisal structures”):\n“SOURCE-TARGET-EVALUATION (_____) ‘I see it as beautiful’”",
+        "errors": [
+          "E12"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "52c995cc904a",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“set of synonyms”",
+      "options": [
+        "Synsets",
+        "Judgment",
+        "window",
+        "Affect"
+      ],
+      "answer": "Synsets",
+      "answer_index": 0,
+      "explanation": "From the course (p. 14, “WordNet”): “Synsets : set of synonyms”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0071",
+      "section_id": 16,
+      "section_title": "WordNet",
+      "page": 14,
+      "source_text": "Synsets : set of synonyms",
+      "concept": "Synsets",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "cb58ba0a695f",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Synonyms” refer to?",
+      "options": [
+        "Set of synonyms",
+        "Words that are interchangeable in some context without changing the truth value of the proposition",
+        "Personal emotional state",
+        "A meronym of building"
+      ],
+      "answer": "Words that are interchangeable in some context without changing the truth value of the proposition",
+      "answer_index": 1,
+      "explanation": "From the course (p. 15, “WordNet”): “Synonyms : words that are interchangeable in some context without changing the truth value of the proposition”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0072",
+      "section_id": 17,
+      "section_title": "WordNet",
+      "page": 15,
+      "source_text": "Synonyms : words that are interchangeable in some context without changing the truth value of the proposition",
+      "concept": "Synonyms",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "9b8e7ba0c101",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “WordNet”):\n“_____ include simplex words as well as collocations like \"eat out\" and \"car pool.“”",
+      "options": [
+        "Synonyms",
+        "WordNet",
+        "Synsets",
+        "Appreciation"
+      ],
+      "answer": "Synsets",
+      "answer_index": 2,
+      "explanation": "From the course (p. 15, “WordNet”): “Synsets include simplex words as well as collocations like \"eat out\" and \"car pool.“”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0073",
+      "section_id": 17,
+      "section_title": "WordNet",
+      "page": 15,
+      "source_text": "Synsets include simplex words as well as collocations like \"eat out\" and \"car pool.“",
+      "concept": "WordNet",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c27fefece0fd",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“… is a meronym of building”",
+      "options": [
+        "Synsets",
+        "Synonyms",
+        "Chunking",
+        "window"
+      ],
+      "answer": "window",
+      "answer_index": 3,
+      "explanation": "From the course (p. 16, “WordNet”): “window is a meronym of building”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0077",
+      "section_id": 18,
+      "section_title": "WordNet",
+      "page": 16,
+      "source_text": "window is a meronym of building",
+      "concept": "window",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "fad29d02830d",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Hedging appropriately” refer to?",
+      "options": [
+        "Set of synonyms",
+        "Evaluation of phenomena",
+        "A pragmatic competence.",
+        "First-order markov chain (the probability of a particular state depends only on the previous state)"
+      ],
+      "answer": "A pragmatic competence.",
+      "answer_index": 2,
+      "explanation": "From the course (p. 29, “Ex: hedging detection”): “Hedging appropriately is a pragmatic competence.”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0112",
+      "section_id": 30,
+      "section_title": "Ex: hedging detection",
+      "page": 29,
+      "source_text": "Hedging appropriately is a pragmatic competence.",
+      "concept": "Hedging appropriately",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c792756d79a6",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)”",
+      "options": [
+        "Markov assumption",
+        "Syntactic patterns",
+        "Hedging appropriately",
+        "Application context"
+      ],
+      "answer": "Application context",
+      "answer_index": 3,
+      "explanation": "From the course (p. 29, “Ex: hedging detection”): “Application context: education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0113",
+      "section_id": 30,
+      "section_title": "Ex: hedging detection",
+      "page": 29,
+      "source_text": "Application context: education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)",
+      "concept": "Application context",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "45b62fa84394",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Chunking” refer to?",
+      "options": [
+        "Social or ethical appraisal of other’s behavior",
+        "NP (Noun Phrase) = DET ADJ NN ADJ",
+        "Evaluation of phenomena",
+        "Personal emotional state"
+      ],
+      "answer": "NP (Noun Phrase) = DET ADJ NN ADJ",
+      "answer_index": 1,
+      "explanation": "From the course (p. 38, “Modelling linguistic expertise for POS tagging/chunking/dependency parsing”): “Chunking: NP (Noun Phrase) = DET ADJ NN ADJ”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0138",
+      "section_id": 40,
+      "section_title": "Modelling linguistic expertise for POS tagging/chunking/dependency parsing",
+      "page": 38,
+      "source_text": "Chunking: NP (Noun Phrase) = DET ADJ* NN ADJ*",
+      "concept": "Chunking",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9387220d8c3c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“first-order markov chain (the probability of a particular state depends only on the previous state)”",
+      "options": [
+        "POS tagging",
+        "Markov assumption",
+        "Application context",
+        "PRO"
+      ],
+      "answer": "Markov assumption",
+      "answer_index": 1,
+      "explanation": "From the course (p. 40, “POS tagging with Hidden Markov Models”): “Markov assumption : first-order markov chain (the probability of a particular state depends only on the previous state)”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0147",
+      "section_id": 42,
+      "section_title": "POS tagging with Hidden Markov Models",
+      "page": 40,
+      "source_text": "Markov assumption : first-order markov chain (the probability of a particular state depends only on the previous state)",
+      "concept": "Markov assumption",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "bff240551afc",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Training” refer to?",
+      "options": [
+        "Learning the model λ = (A, B, П) from a labeled corpus",
+        "Evaluation of phenomena",
+        "Personal emotional state",
+        "NP (Noun Phrase) = DET ADJ NN ADJ"
+      ],
+      "answer": "Learning the model λ = (A, B, П) from a labeled corpus",
+      "answer_index": 0,
+      "explanation": "From the course (p. 41, “POS tagging with Hidden Markov Models”): “Training : learning the model λ = (A, B, П) from a labeled corpus”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0150",
+      "section_id": 43,
+      "section_title": "POS tagging with Hidden Markov Models",
+      "page": 41,
+      "source_text": "Training : learning the model λ = (A, B, П) from a labeled corpus",
+      "concept": "Training",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "e50682994aac",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Rules based on compositional approach”):\n“patterns 2/Identify chunk semantic roles (SOURCE/TARGET/_____)”",
+      "options": [
+        "CLAUSE",
+        "ABSA",
+        "APPR",
+        "NN"
+      ],
+      "answer": "APPR",
+      "answer_index": 2,
+      "explanation": "From the course (p. 50, “Rules based on compositional approach”): “patterns 2/Identify chunk semantic roles (SOURCE/TARGET/APPR)”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0182",
+      "section_id": 51,
+      "section_title": "Rules based on compositional approach",
+      "page": 50,
+      "source_text": "patterns 2/Identify chunk semantic roles (SOURCE/TARGET/APPR)",
+      "concept": "Rules based",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "29bfd491c793",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Assign a category to the EVALUATION”), which statement is correct?",
+      "options": [
+        "From ADJ lexicon-> distinguish Affect, Judgment and WordNet",
+        "From ADJ lexicon-> distinguish Affect, Judgment and Training",
+        "From ADJ lexicon-> distinguish Affect, Judgment and Chunking",
+        "From ADJ lexicon-> distinguish Affect, Judgment and Appreciation"
+      ],
+      "answer": "From ADJ lexicon-> distinguish Affect, Judgment and Appreciation",
+      "answer_index": 3,
+      "explanation": "From the course (p. 52, “Assign a category to the EVALUATION”): “From ADJ lexicon-> distinguish Affect, Judgment and Appreciation”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0190",
+      "section_id": 54,
+      "section_title": "Assign a category to the EVALUATION",
+      "page": 52,
+      "source_text": "From ADJ lexicon-> distinguish Affect, Judgment and Appreciation",
+      "concept": "Assign a category",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "Appreciation",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3ccb77280e7f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“personal emotional state”",
+      "options": [
+        "Affect",
+        "Judgment",
+        "Synonyms",
+        "Appreciation"
+      ],
+      "answer": "Affect",
+      "answer_index": 0,
+      "explanation": "From the course (p. 52, “Assign a category to the EVALUATION”): “Affect : personal emotional state”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0191",
+      "section_id": 54,
+      "section_title": "Assign a category to the EVALUATION",
+      "page": 52,
+      "source_text": "Affect : personal emotional state",
+      "concept": "Affect",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b7d1184a335b",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Judgment” refer to?",
+      "options": [
+        "Set of synonyms",
+        "Social or ethical appraisal of other’s behavior",
+        "Evaluation of phenomena",
+        "Personal emotional state"
+      ],
+      "answer": "Social or ethical appraisal of other’s behavior",
+      "answer_index": 1,
+      "explanation": "From the course (p. 52, “Assign a category to the EVALUATION”): “Judgment : social or ethical appraisal of other’s behavior”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0194",
+      "section_id": 54,
+      "section_title": "Assign a category to the EVALUATION",
+      "page": 52,
+      "source_text": "Judgment : social or ethical appraisal of other’s behavior",
+      "concept": "Judgment",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "6b094f912691",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“evaluation of phenomena”",
+      "options": [
+        "Appreciation",
+        "Judgment",
+        "Synonyms",
+        "Affect"
+      ],
+      "answer": "Appreciation",
+      "answer_index": 0,
+      "explanation": "From the course (p. 52, “Assign a category to the EVALUATION”): “Appreciation : evaluation of phenomena”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0197",
+      "section_id": 54,
+      "section_title": "Assign a category to the EVALUATION",
+      "page": 52,
+      "source_text": "Appreciation : evaluation of phenomena",
+      "concept": "Appreciation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5045bce65629",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Rules for knowledge-driven features”), which statement is correct?",
+      "options": [
+        "Syntactic categories (parts of speech) : « #PREP_DE » « #CLAUSE »",
+        "Syntactic categories (parts of speech) : « #PREP_DE » « #HMM »",
+        "Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »",
+        "Syntactic categories (parts of speech) : « #PREP_DE » « #PRO »"
+      ],
+      "answer": "Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »",
+      "answer_index": 2,
+      "explanation": "From the course (p. 24, “Rules for knowledge-driven features”): “Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0094",
+      "section_id": 26,
+      "section_title": "Rules for knowledge-driven features",
+      "page": 24,
+      "source_text": "Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »",
+      "concept": "Syntactic categories parts",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "swapped_term": "NEG",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "92964de74468",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank (course part “Limitations”):\n“Ex: ‘accident’ _____ probability to be negative”",
+      "options": [
+        "75%",
+        "38%",
+        "300%",
+        "150%"
+      ],
+      "answer": "75%",
+      "answer_index": 0,
+      "explanation": "From the course (p. 5, “Limitations”): “Ex: ‘accident’ 75% probability to be negative”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0020",
+      "section_id": 5,
+      "section_title": "Limitations",
+      "page": 5,
+      "source_text": "Ex: ‘accident’ 75% probability to be negative",
+      "concept": "",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b804de0824fe",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Retrieve expressions using syntactic patterns and Identify chunk seman”):\n“Ex1 of syntactic patterns : It-LinkVb-ADJ-_____”",
+      "options": [
+        "CLAUSE",
+        "ABSA",
+        "DET",
+        "NEG"
+      ],
+      "answer": "CLAUSE",
+      "answer_index": 0,
+      "explanation": "From the course (p. 51, “Retrieve expressions using syntactic patterns and Identify chunk semantic roles”): “Ex1 of syntactic patterns : It-LinkVb-ADJ-CLAUSE”",
+      "course_id": "7612d493-458d-442c-892e-4f704a423a5f",
+      "sentence_id": "7612d493-458d-442c-892e-4f704a423a5f::0188",
+      "section_id": 53,
+      "section_title": "Retrieve expressions using syntactic patterns and Identify chunk semantic roles",
+      "page": 51,
+      "source_text": "Ex1 of syntactic patterns : It-LinkVb-ADJ-CLAUSE",
+      "concept": "Ex1 of syntactic",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

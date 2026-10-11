@@ -4,6 +4,7 @@ import { Router } from '@angular/router';
 import { finalize } from 'rxjs';
 
 import { AuthService } from '../../services/auth.service';
+import { PASSWORD_RULES, PasswordRule, passwordAlertMessage, strongPasswordValidator } from '../../validators/password.validator';
 
 @Component({
   selector: 'app-register',
@@ -14,6 +15,7 @@ export class RegisterComponent implements OnInit {
   form: FormGroup;
   loading = false;
   error = '';
+  readonly passwordRules = PASSWORD_RULES;
 
   constructor(
     private fb: FormBuilder,
@@ -23,7 +25,7 @@ export class RegisterComponent implements OnInit {
     this.form = this.fb.group({
       fullName: ['', Validators.required],
       email: ['', [Validators.required, Validators.email]],
-      password: ['', [Validators.required, Validators.minLength(6)]],
+      password: ['', [Validators.required, strongPasswordValidator()]],
       terms: [false, Validators.requiredTrue]
     });
   }
@@ -31,8 +33,25 @@ export class RegisterComponent implements OnInit {
   ngOnInit() {
   }
 
+  ruleOk(rule: PasswordRule): boolean {
+    return rule.test(this.form.get('password')?.value || '');
+  }
+
   register(): void {
+    const typedPassword = this.form.get('password')?.value || '';
+    const passwordError = typedPassword ? passwordAlertMessage(typedPassword) : 'Le mot de passe est obligatoire.';
+    if (passwordError) {
+      this.error = passwordError;
+      this.form.markAllAsTouched();
+      return;
+    }
+    if (this.form.get('terms')?.invalid) {
+      this.error = 'Vous devez accepter la politique de confidentialité.';
+      this.form.markAllAsTouched();
+      return;
+    }
     if (this.form.invalid) {
+      this.error = 'Veuillez renseigner un nom et une adresse e-mail valide.';
       this.form.markAllAsTouched();
       return;
     }
@@ -47,21 +66,21 @@ export class RegisterComponent implements OnInit {
       next: () => this.router.navigate(['/dashboard']),
       error: (err) => {
         if (err?.status === 0) {
-          this.error = 'Backend server is not responding. Start Spring Boot on http://localhost:8089.';
+          this.error = 'Le serveur ne répond pas. Démarrez Spring Boot sur http://localhost:8089.';
           return;
         }
 
         if (err?.status === 400) {
-          this.error = err?.error?.message || err?.error?.error || 'Email already exists or the information is invalid.';
+          this.error = err?.error?.message || err?.error?.error || 'Cet e-mail est déjà utilisé ou les informations sont invalides.';
           return;
         }
 
         if (err?.status === 500) {
-          this.error = err?.error?.message || 'Backend error while creating the account.';
+          this.error = err?.error?.message || 'Erreur du serveur lors de la création du compte.';
           return;
         }
 
-        this.error = 'Unable to create account. Please check your information.';
+        this.error = 'Impossible de créer le compte. Vérifiez vos informations.';
       }
     });
   }

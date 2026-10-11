@@ -1,0 +1,407 @@
+{
+  "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+  "source_file": "Chap1_Introduction_Big_Data.pdf",
+  "report": {
+    "n_generated": 13,
+    "n_valid": 12,
+    "rejections": {
+      "E6": 1
+    },
+    "warnings": {},
+    "by_template": {
+      "cloze_number": 3,
+      "definition_term": 4,
+      "definition_meaning": 4,
+      "statement_true": 1
+    },
+    "by_difficulty": {
+      "MEDIUM": 4,
+      "EASY": 8
+    },
+    "rejected": [
+      {
+        "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0046",
+        "template": "cloze_term",
+        "question": "Complétez (partie « La science de données » du cours) :\n« _____ :extraction intelligentes et efficace des connaissances à partir des big data »",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "a5fb413c6258",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Expansion volume de données » du cours) :\n« Plus de données créées dans les trois dernières années que dans les _____ années qui les ont précédé »",
+      "options": [
+        "200",
+        "100",
+        "50",
+        "400"
+      ],
+      "answer": "100",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 7, « Expansion volume de données ») : « Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0018",
+      "section_id": 8,
+      "section_title": "Expansion volume de données",
+      "page": 7,
+      "source_text": "Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé",
+      "concept": "Expansion volume",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3be958313703",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est une table avec des lignes et des colonnes »",
+      "options": [
+        "Département d’énergie",
+        "BD",
+        "relation",
+        "Marketing"
+      ],
+      "answer": "relation",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 13, « Données structurées : Relation ») : « Une relation est une table avec des lignes et des colonnes »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0033",
+      "section_id": 14,
+      "section_title": "Données structurées : Relation",
+      "page": 13,
+      "source_text": "Une relation est une table avec des lignes et des colonnes",
+      "concept": "relation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a2f09dbaba39",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « data architects » ?",
+      "options": [
+        "Prendront la suite en appliquant des algorithmes prédictifs",
+        "Permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+        "Des prévisions basées sur des données et des probabilités.",
+        "Définir la plateforme technique et les solutions logicielles adaptées."
+      ],
+      "answer": "Définir la plateforme technique et les solutions logicielles adaptées.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 22, « Un nouveau métier : le Data Scientist ») : « Les data architects : définir la plateforme technique et les solutions logicielles adaptées. »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0056",
+      "section_id": 24,
+      "section_title": "Un nouveau métier : le Data Scientist",
+      "page": 22,
+      "source_text": "Les data architects : définir la plateforme technique et les solutions logicielles adaptées.",
+      "concept": "data architects",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "09f9c12ef79b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« prendront la suite en appliquant des algorithmes prédictifs »",
+      "options": [
+        "data analysts",
+        "data architects",
+        "Marketing prédictif",
+        "L’Open Data Santé"
+      ],
+      "answer": "data analysts",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 22, « Un nouveau métier : le Data Scientist ») : « Les data analysts : prendront la suite en appliquant des algorithmes prédictifs »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0057",
+      "section_id": 24,
+      "section_title": "Un nouveau métier : le Data Scientist",
+      "page": 22,
+      "source_text": "Les data analysts : prendront la suite en appliquant des algorithmes prédictifs",
+      "concept": "data analysts",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b950a710a54e",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Marketing » ?",
+      "options": [
+        "Une table avec des lignes et des colonnes",
+        "Prédiction basée sur l'intuition et l'irrationnel",
+        "Des prévisions basées sur des données et des probabilités.",
+        "Prendront la suite en appliquant des algorithmes prédictifs"
+      ],
+      "answer": "Prédiction basée sur l'intuition et l'irrationnel",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 24, « Big Data & Marketing prédictif ») : « Marketing : Prédiction basée sur l'intuition et l'irrationnel »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0060",
+      "section_id": 26,
+      "section_title": "Big Data & Marketing prédictif",
+      "page": 24,
+      "source_text": "Marketing : Prédiction basée sur l'intuition et l'irrationnel",
+      "concept": "Marketing",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "4e8104875e50",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« des prévisions basées sur des données et des probabilités. »",
+      "options": [
+        "data analysts",
+        "Marketing prédictif",
+        "Département d’énergie",
+        "data architects"
+      ],
+      "answer": "Marketing prédictif",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 24, « Big Data & Marketing prédictif ») : « Marketing prédictif : des prévisions basées sur des données et des probabilités. »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0062",
+      "section_id": 26,
+      "section_title": "Big Data & Marketing prédictif",
+      "page": 24,
+      "source_text": "Marketing prédictif : des prévisions basées sur des données et des probabilités.",
+      "concept": "Marketing prédictif",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "22c1dc78c892",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Institut national de santé » ?",
+      "options": [
+        "Rendre publiques les données de la sécurité sociale",
+        "Définir la plateforme technique et les solutions logicielles adaptées.",
+        "Permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+        "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer"
+      ],
+      "answer": "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 37, « Autres exemples : ») : « Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0102",
+      "section_id": 39,
+      "section_title": "Autres exemples :",
+      "page": 37,
+      "source_text": "Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+      "concept": "Institut national",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "f78032a88065",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« permettre d'obtenir des observations précises des phénomènes atmosphériques. »",
+      "options": [
+        "data analysts",
+        "data architects",
+        "Marketing prédictif",
+        "Département d’énergie"
+      ],
+      "answer": "Département d’énergie",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 37, « Autres exemples : ») : « Département d’énergie : permettre d'obtenir des observations précises des phénomènes atmosphériques. »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0103",
+      "section_id": 39,
+      "section_title": "Autres exemples :",
+      "page": 37,
+      "source_text": "Département d’énergie : permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+      "concept": "Département d’énergie",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "628f8a8cfdbe",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « L’Open Data Santé » ?",
+      "options": [
+        "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+        "Prendront la suite en appliquant des algorithmes prédictifs",
+        "Définir la plateforme technique et les solutions logicielles adaptées.",
+        "Rendre publiques les données de la sécurité sociale"
+      ],
+      "answer": "Rendre publiques les données de la sécurité sociale",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 41, « Challenges : Sécurité ») : « L’Open Data Santé : rendre publiques les données de la sécurité sociale »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0112",
+      "section_id": 43,
+      "section_title": "Challenges : Sécurité",
+      "page": 41,
+      "source_text": "L’Open Data Santé : rendre publiques les données de la sécurité sociale",
+      "concept": "L’Open Data Santé",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8690f020decb",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Big Data et crime » du cours) :\n« Le vol de véhicules motorisés a chuté de _____ ! »",
+      "options": [
+        "55%",
+        "45%",
+        "65%",
+        "28%"
+      ],
+      "answer": "55%",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 35, « Big Data et crime ») : « Le vol de véhicules motorisés a chuté de 55% ! »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0098",
+      "section_id": 37,
+      "section_title": "Big Data et crime",
+      "page": 35,
+      "source_text": "Le vol de véhicules motorisés a chuté de 55% !",
+      "concept": "Big Data",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b6a8b14a801c",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Expansion volume de données » du cours) :\n« _____ des données dans le monde ont été créées au cours des deux dernières années. »",
+      "options": [
+        "100%",
+        "90%",
+        "80%",
+        "45%"
+      ],
+      "answer": "90%",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 7, « Expansion volume de données ») : « 90% des données dans le monde ont été créées au cours des deux dernières années. »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0020",
+      "section_id": 8,
+      "section_title": "Expansion volume de données",
+      "page": 7,
+      "source_text": "90% des données dans le monde ont été créées au cours des deux dernières années.",
+      "concept": "Expansion volume",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "62499231eae2",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Plan module »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Différences entre une CLIENT et une BD relationnelle",
+        "Différences entre une RFID et une BD relationnelle",
+        "Différences entre une BDNR et une BD relationnelle",
+        "Différences entre une OFFRES et une BD relationnelle"
+      ],
+      "answer": "Différences entre une BDNR et une BD relationnelle",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 2, « Plan module ») : « Différences entre une BDNR et une BD relationnelle »",
+      "course_id": "c16db420-0bd0-4549-9253-02a0871f1614",
+      "sentence_id": "c16db420-0bd0-4549-9253-02a0871f1614::0003",
+      "section_id": 2,
+      "section_title": "Plan module",
+      "page": 2,
+      "source_text": "Différences entre une BDNR et une BD relationnelle",
+      "concept": "BDNR",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "swapped_term": "BDNR",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

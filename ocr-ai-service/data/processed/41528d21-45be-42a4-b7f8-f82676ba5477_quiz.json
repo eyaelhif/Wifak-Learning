@@ -1,0 +1,856 @@
+{
+  "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+  "source_file": "BackToDeepLearning.pdf",
+  "report": {
+    "n_generated": 27,
+    "n_valid": 26,
+    "rejections": {
+      "E10": 1
+    },
+    "warnings": {
+      "W3": 3,
+      "W1": 1
+    },
+    "by_template": {
+      "definition_term": 12,
+      "definition_meaning": 8,
+      "cloze_term": 1,
+      "cloze_number": 2,
+      "statement_true": 3
+    },
+    "by_difficulty": {
+      "EASY": 22,
+      "HARD": 1,
+      "MEDIUM": 3
+    },
+    "rejected": [
+      {
+        "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0097",
+        "template": "definition_meaning",
+        "question": "According to the course, what does “Pooling layer” refer to?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "1de0b23dc80f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“different tasks/training objectives to integrate the sentiment information of tweets.”",
+      "options": [
+        "Context",
+        "Variants",
+        "Emo2Vec",
+        "SSWEu"
+      ],
+      "answer": "SSWEu",
+      "answer_index": 3,
+      "explanation": "From the course (p. 14, “Example for sentiment analysis”): “SSWEu : different tasks/training objectives to integrate the sentiment information of tweets.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0056",
+      "section_id": 22,
+      "section_title": "Example for sentiment analysis",
+      "page": 14,
+      "source_text": "SSWEu : different tasks/training objectives to integrate the sentiment information of tweets.",
+      "concept": "SSWEu",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6dcfa7638e20",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Syntactic” refer to?",
+      "options": [
+        "Optimize the prediction of language model score (probability of the n-gram)",
+        "Recruiter assessments of hirability on the platform",
+        "Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+        "Different tasks/training objectives to integrate the sentiment information of tweets."
+      ],
+      "answer": "Optimize the prediction of language model score (probability of the n-gram)",
+      "answer_index": 0,
+      "explanation": "From the course (p. 14, “Example for sentiment analysis”): “Syntactic : Optimize the prediction of language model score (probability of the n-gram)”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0057",
+      "section_id": 22,
+      "section_title": "Example for sentiment analysis",
+      "page": 14,
+      "source_text": "Syntactic : Optimize the prediction of language model score (probability of the n- gram)",
+      "concept": "Syntactic",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ef89b83addfb",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Optimize the prediction of … score of the n-gram so that it should be consistent with the gold polarity annotation of sentence”",
+      "options": [
+        "Syntactic",
+        "Sentiment",
+        "Database",
+        "SSWEu"
+      ],
+      "answer": "Sentiment",
+      "answer_index": 1,
+      "explanation": "From the course (p. 14, “Example for sentiment analysis”): “Sentiment : Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0058",
+      "section_id": 22,
+      "section_title": "Example for sentiment analysis",
+      "page": 14,
+      "source_text": "Sentiment : Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+      "concept": "Sentiment",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "aa0fd9ceec38",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Emo2Vec” refer to?",
+      "options": [
+        "Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+        "Learning generalized emotion representation by multitask training.",
+        "A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+        "Aspect-level sentiment classification : given"
+      ],
+      "answer": "Learning generalized emotion representation by multitask training.",
+      "answer_index": 1,
+      "explanation": "From the course (p. 15, “Other references for sentiment word embeddings”): “Emo2Vec: Learning generalized emotion representation by multitask training.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0064",
+      "section_id": 23,
+      "section_title": "Other references for sentiment word embeddings",
+      "page": 15,
+      "source_text": "Emo2Vec: Learning generalized emotion representation by multitask training.",
+      "concept": "Emo2Vec",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9f22f2b2bc9b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“question answering, machine translation”",
+      "options": [
+        "Temporal explainability",
+        "Ten tasks",
+        "Labelled data",
+        "Context"
+      ],
+      "answer": "Ten tasks",
+      "answer_index": 1,
+      "explanation": "From the course (p. 16, “Another example of multi-task learning for NLP”): “Ten tasks : question answering, machine translation,”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0069",
+      "section_id": 24,
+      "section_title": "Another example of multi-task learning for NLP",
+      "page": 16,
+      "source_text": "Ten tasks : question answering, machine translation,",
+      "concept": "Ten tasks",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d1b4f2213461",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Context” refer to?",
+      "options": [
+        "A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+        "Question answering, machine translation",
+        "Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+        "Aspect-level sentiment classification : given"
+      ],
+      "answer": "A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+      "answer_index": 0,
+      "explanation": "From the course (p. 16, “Another example of multi-task learning for NLP”): “Context : A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0073",
+      "section_id": 24,
+      "section_title": "Another example of multi-task learning for NLP",
+      "page": 16,
+      "source_text": "Context : A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+      "concept": "Context",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "dddeaf35db28",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window”",
+      "options": [
+        "Labelled data",
+        "Convolution Layer",
+        "Ten tasks",
+        "Pooling layer"
+      ],
+      "answer": "Convolution Layer",
+      "answer_index": 1,
+      "explanation": "From the course (p. 21, “Convolutional Neural Networks for NLP”): “Convolution Layer : result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0088",
+      "section_id": 29,
+      "section_title": "Convolutional Neural Networks for NLP",
+      "page": 21,
+      "source_text": "Convolution Layer : result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window",
+      "concept": "Convolution Layer",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "90b7e7efd1e3",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Pooling layer” refer to?",
+      "options": [
+        "Features characterizing the attention slices",
+        "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions.",
+        "Learning g function that compute the upper outputs in the binary tree",
+        "Gather representations into a global representation"
+      ],
+      "answer": "Gather representations into a global representation",
+      "answer_index": 3,
+      "explanation": "From the course (p. 21, “Convolutional Neural Networks for NLP”): “Pooling layer : to perform dimension reduction”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0091",
+      "section_id": 29,
+      "section_title": "Convolutional Neural Networks for NLP",
+      "page": 21,
+      "source_text": "Pooling layer : to perform dimension reduction",
+      "concept": "Pooling layer",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5651602a30ef",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“matrix representing a sentence”",
+      "options": [
+        "Pooling layer",
+        "Convolution Layer",
+        "CNN input for NLP",
+        "Bert representation"
+      ],
+      "answer": "CNN input for NLP",
+      "answer_index": 2,
+      "explanation": "From the course (p. 22, “Convolutional Neural Networks for NLP”): “CNN input for NLP : matrix representing a sentence”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0093",
+      "section_id": 30,
+      "section_title": "Convolutional Neural Networks for NLP",
+      "page": 22,
+      "source_text": "CNN input for NLP : matrix representing a sentence",
+      "concept": "CNN input",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "261434e07802",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Aspect-level sentiment classification : given”",
+      "options": [
+        "Context",
+        "Task",
+        "Emo2Vec",
+        "SSWEu"
+      ],
+      "answer": "Task",
+      "answer_index": 1,
+      "explanation": "From the course (p. 25, “CNN and Aspect-Based Sentiment Analysis”): “Task : Aspect-level sentiment classification : given”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0102",
+      "section_id": 33,
+      "section_title": "CNN and Aspect-Based Sentiment Analysis",
+      "page": 25,
+      "source_text": "Task : Aspect-level sentiment classification : given",
+      "concept": "Task",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "46dda30055dc",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)”",
+      "options": [
+        "Sentiment",
+        "Context",
+        "Variants",
+        "SSWEu"
+      ],
+      "answer": "Variants",
+      "answer_index": 2,
+      "explanation": "From the course (p. 26, “Recurrent Neural Networks”): “Variants : LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0110",
+      "section_id": 34,
+      "section_title": "Recurrent Neural Networks",
+      "page": 26,
+      "source_text": "Variants : LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)",
+      "concept": "Variants",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "39f6824b4d49",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Recursive tensor network”):\n“Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of _____”",
+      "options": [
+        "NLP",
+        "LSTM",
+        "ABSA",
+        "RNN"
+      ],
+      "answer": "RNN",
+      "answer_index": 3,
+      "explanation": "From the course (p. 28, “Recursive tensor network”): “Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0117",
+      "section_id": 36,
+      "section_title": "Recursive tensor network",
+      "page": 28,
+      "source_text": "Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN",
+      "concept": "Recursive tensor network",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "4dcea3a90740",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree”",
+      "options": [
+        "Context",
+        "Database",
+        "Task",
+        "SSWEu"
+      ],
+      "answer": "Database",
+      "answer_index": 1,
+      "explanation": "From the course (p. 29, “Recursive deep models”): “Database : Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0120",
+      "section_id": 37,
+      "section_title": "Recursive deep models",
+      "page": 29,
+      "source_text": "Database : Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree",
+      "concept": "Database",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5f559a0cfe40",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Training step” refer to?",
+      "options": [
+        "Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree",
+        "Attention slices tend to occur at the beginning and at the end of an answer",
+        "Learning g function that compute the upper outputs in the binary tree",
+        "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions."
+      ],
+      "answer": "Learning g function that compute the upper outputs in the binary tree",
+      "answer_index": 2,
+      "explanation": "From the course (p. 30, “Recursive deep models”): “Training step : learning g function that compute the upper outputs in the binary tree”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0122",
+      "section_id": 37,
+      "section_title": "Recursive deep models",
+      "page": 30,
+      "source_text": "Training step : learning g function that compute the upper outputs in the binary tree",
+      "concept": "Training step",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "7ca9641ed644",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“our SNCF partner provides a large dataset of chat conversations without emotion labels.”",
+      "options": [
+        "Emo2Vec",
+        "Task",
+        "Motivation",
+        "Database"
+      ],
+      "answer": "Motivation",
+      "answer_index": 2,
+      "explanation": "From the course (p. 33, “Meta-learning for data-efficiency”): “Motivation : our SNCF partner provides a large dataset of chat conversations without emotion labels.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0131",
+      "section_id": 40,
+      "section_title": "Meta-learning for data-efficiency",
+      "page": 33,
+      "source_text": "Motivation : our SNCF partner provides a large dataset of chat conversations without emotion labels.",
+      "concept": "Motivation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1163bf9d72af",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Labelled data” refer to?",
+      "options": [
+        "Features characterizing the attention slices",
+        "Question answering, machine translation",
+        "Attention slices tend to occur at the beginning and at the end of an answer",
+        "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions."
+      ],
+      "answer": "Not in a sufficient quantity to be able to fine-tune the model for the classification of emotions.",
+      "answer_index": 3,
+      "explanation": "From the course (p. 33, “Meta-learning for data-efficiency”): “Labelled data are not in a sufficient quantity to be able to fine-tune the model for the classification of emotions.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0133",
+      "section_id": 40,
+      "section_title": "Meta-learning for data-efficiency",
+      "page": 33,
+      "source_text": "Labelled data are not in a sufficient quantity to be able to fine- tune the model for the classification of emotions.",
+      "concept": "Labelled data",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "132429d07a22",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“contextualized word embeddings”",
+      "options": [
+        "Bert representation",
+        "Labelled data",
+        "Context",
+        "Pooling layer"
+      ],
+      "answer": "Bert representation",
+      "answer_index": 0,
+      "explanation": "From the course (p. 39, “Explainability of learned representations”): “Bert representation : contextualized word embeddings”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0155",
+      "section_id": 46,
+      "section_title": "Explainability of learned representations",
+      "page": 39,
+      "source_text": "Bert representation : contextualized word embeddings",
+      "concept": "Bert representation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "7f12ace351db",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank (course part “Attention slices for explainability”):\n“Data: Asynchronous job interviews Large scale database obtained via a platform: _____ candidates, 558 hours”",
+      "options": [
+        "28380",
+        "7095",
+        "3548",
+        "14190"
+      ],
+      "answer": "7095",
+      "answer_index": 1,
+      "explanation": "From the course (p. 41, “Attention slices for explainability”): “Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0167",
+      "section_id": 48,
+      "section_title": "Attention slices for explainability",
+      "page": 41,
+      "source_text": "Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours",
+      "concept": "Attention slices",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8fbecad561f4",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Labels” refer to?",
+      "options": [
+        "Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree",
+        "Recruiter assessments of hirability on the platform",
+        "Optimize the prediction of language model score (probability of the n-gram)",
+        "Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence"
+      ],
+      "answer": "Recruiter assessments of hirability on the platform",
+      "answer_index": 1,
+      "explanation": "From the course (p. 41, “Attention slices for explainability”): “Labels : recruiter assessments of hirability on the platform”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0168",
+      "section_id": 48,
+      "section_title": "Attention slices for explainability",
+      "page": 41,
+      "source_text": "Labels : recruiter assessments of hirability on the platform",
+      "concept": "Labels",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "80329d8bc944",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview”",
+      "options": [
+        "Method for explainability",
+        "Temporal explainability",
+        "Labelled data",
+        "Convolution Layer"
+      ],
+      "answer": "Method for explainability",
+      "answer_index": 0,
+      "explanation": "From the course (p. 43, “Attention slices for explainability”): “Method for explainability: analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0176",
+      "section_id": 50,
+      "section_title": "Attention slices for explainability",
+      "page": 43,
+      "source_text": "Method for explainability: analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview",
+      "concept": "Method for explainability",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "df31c74c9113",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Temporal explainability” refer to?",
+      "options": [
+        "Features characterizing the attention slices",
+        "Analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview",
+        "Attention slices tend to occur at the beginning and at the end of an answer",
+        "Question answering, machine translation"
+      ],
+      "answer": "Attention slices tend to occur at the beginning and at the end of an answer",
+      "answer_index": 2,
+      "explanation": "From the course (p. 43, “Attention slices for explainability”): “Temporal explainability: Attention slices tend to occur at the beginning and at the end of an answer”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0179",
+      "section_id": 50,
+      "section_title": "Attention slices for explainability",
+      "page": 43,
+      "source_text": "Temporal explainability: Attention slices tend to occur at the beginning and at the end of an answer",
+      "concept": "Temporal explainability",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "215d0d7bb503",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“features characterizing the attention slices”",
+      "options": [
+        "Method for explainability",
+        "Convolution Layer",
+        "Social cues",
+        "Temporal explainability"
+      ],
+      "answer": "Social cues",
+      "answer_index": 2,
+      "explanation": "From the course (p. 44, “Attention slices for explainability”): “Social cues : features characterizing the attention slices”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0181",
+      "section_id": 51,
+      "section_title": "Attention slices for explainability",
+      "page": 44,
+      "source_text": "Social cues : features characterizing the attention slices",
+      "concept": "Social cues",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "7c9b08d3e403",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Other references for sentiment word embeddings”), which statement is correct?",
+      "options": [
+        "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Context and Social Media Analysis, ACL 2018.",
+        "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Task and Social Media Analysis, ACL 2018.",
+        "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, SSWEu and Social Media Analysis, ACL 2018.",
+        "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018."
+      ],
+      "answer": "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018.",
+      "answer_index": 3,
+      "explanation": "From the course (p. 15, “Other references for sentiment word embeddings”): “In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018.”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0065",
+      "section_id": 23,
+      "section_title": "Other references for sentiment word embeddings",
+      "page": 15,
+      "source_text": "In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018.",
+      "concept": "Other references",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "Sentiment",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "28058a94217f",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Convolutional Neural Networks for NLP”), which statement is correct?",
+      "options": [
+        "+ ICASSP can model semantic clues in contextual windows",
+        "+ EMNLP can model semantic clues in contextual windows",
+        "+ BERT can model semantic clues in contextual windows",
+        "+ CNN can model semantic clues in contextual windows"
+      ],
+      "answer": "+ CNN can model semantic clues in contextual windows",
+      "answer_index": 3,
+      "explanation": "From the course (p. 23, “Convolutional Neural Networks for NLP”): “+ CNN can model semantic clues in contextual windows”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0098",
+      "section_id": 31,
+      "section_title": "Convolutional Neural Networks for NLP",
+      "page": 23,
+      "source_text": "+ CNN can model semantic clues in contextual windows",
+      "concept": "Convolutional Neural Networks",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "swapped_term": "CNN",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "250c095c4292",
+      "template": "statement_true",
+      "target": null,
+      "question": "According to the course (part “Fine-tune vectors on your data - unsupervised transfer learning”), which statement is correct?",
+      "options": [
+        "Data : 1,813,934 chat dialogues from ACL company → Method : word2vec using the original pre-training objective",
+        "Data : 1,813,934 chat dialogues from BERT company → Method : word2vec using the original pre-training objective",
+        "Data : 1,813,934 chat dialogues from NN company → Method : word2vec using the original pre-training objective",
+        "Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective"
+      ],
+      "answer": "Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective",
+      "answer_index": 3,
+      "explanation": "From the course (p. 7, “Fine-tune vectors on your data - unsupervised transfer learning”): “Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0025",
+      "section_id": 11,
+      "section_title": "Fine-tune vectors on your data - unsupervised transfer learning",
+      "page": 7,
+      "source_text": "→ Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective",
+      "concept": "EDF",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "EDF",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "e4f6bd5f2b8d",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank (course part “Fine-tune vectors on your data - unsupervised transfer learning”):\n“Data : _____ millions of conversations (OpenSubtitles)”",
+      "options": [
+        "55",
+        "110",
+        "28",
+        "220"
+      ],
+      "answer": "55",
+      "answer_index": 0,
+      "explanation": "From the course (p. 8, “Fine-tune vectors on your data - unsupervised transfer learning”): “Data : 55 millions of conversations (OpenSubtitles)”",
+      "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+      "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0028",
+      "section_id": 12,
+      "section_title": "Fine-tune vectors on your data - unsupervised transfer learning",
+      "page": 8,
+      "source_text": "Data : 55 millions of conversations (OpenSubtitles)",
+      "concept": "",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

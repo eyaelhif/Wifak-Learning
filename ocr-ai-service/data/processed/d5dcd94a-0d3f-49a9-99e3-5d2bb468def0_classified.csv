@@ -1,0 +1,57 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0000,1,Chapitre2 – Ecosystème Hadoop,NON_IMPORTANT,0.004,,,,Ecosystème Hadoop,Chapitre2 – Ecosystème Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0001,2,Plan module,NON_IMPORTANT,0.002,,,,,Plan module
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0002,2,Plan module,NON_IMPORTANT,0.436,,,,Langages de requête,"Langages de requête Hadoop :Pig, Hive"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0003,2,Plan module,NON_IMPORTANT,0.206,,,,BDNR,Différences entre une BDNR et une BD relationnelle
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0004,2,Plan module,NON_IMPORTANT,0.163,,,,BD,Typologies des BD non relationnelles
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0005,2,Plan module,NON_IMPORTANT,0.112,,,,Etude d’un SGBDNR,Etude d’un SGBDNR : HBase
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0006,4,Histoire de Hadoop,NON_IMPORTANT,0.002,,,,Histoire de Hadoop,Histoire de Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0007,5,Hadoop,NON_IMPORTANT,0.396,,,,Hadoop,Stockage et traitement de données volumineuses
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0008,5,Hadoop,IMPORTANT,0.855,FACT,FACT,MEDIUM,Hadoop,"Bien qu'il peut aussi bien fonctionner sur une seule machine, sa vraie puissance n'est visible qu'à partir d'un environnement composé de plusieurs ordinateurs."
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0009,5,Hadoop,IMPORTANT,0.717,FACT,FACT,EASY,Hadoop,La multiplication de l'espace disque ne va pas avec l'accélération de la lecture des données.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0010,5,Diviser les données en plusieurs parties pour les stocker sur plusieurs machines.,NON_IMPORTANT,0.153,,,,,Diviser les données en plusieurs parties pour les stocker sur plusieurs machines.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0011,6,Atouts de Hadoop,NON_IMPORTANT,0.002,,,,Atouts de Hadoop,Atouts de Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0012,6,Atouts de Hadoop,IMPORTANT,0.99,DEFINITION,DEFINITION,EASY,gestion des défaillances,"La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance."
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0013,6,Atouts de Hadoop,IMPORTANT,0.926,DEFINITION,DEFINITION,EASY,Atouts de Hadoop,La sécurité et persistance des données : il n’y a plus de soucis de perte de données.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0014,6,Atouts de Hadoop,IMPORTANT,0.863,DEFINITION,DEFINITION,EASY,montée en charge,La montée en charge : garantie d’une montée en charge maximale.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0015,6,Atouts de Hadoop,IMPORTANT,0.909,DEFINITION,DEFINITION,EASY,complexité réduite,La complexité réduite : capacité d'analyse et de traitement des données à grande échelle.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0016,6,Atouts de Hadoop,IMPORTANT,0.918,DEFINITION,DEFINITION,EASY,coût réduit,"Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0017,7,Hadoop,IMPORTANT,0.879,FACT,FACT,EASY,Hadoop,Hadoop n’est pas conçu pour des requêtes temps réel ou de faible latence.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0018,7,Hadoop,IMPORTANT,0.869,FACT,FACT,EASY,Hadoop,Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0019,7,Hadoop,IMPORTANT,0.892,DEFINITION,DEFINITION,EASY,Hadoop,Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0020,8,Hadoop,NON_IMPORTANT,0.422,,,,projet Hadoop,Le projet Hadoop consiste essentiellement en deux grandes parties:
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0021,8,Hadoop,IMPORTANT,0.847,DEFINITION,DEFINITION,EASY,Stockage des données,Stockage des données : HDFS (Hadoop Distributed File System)
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0022,8,Hadoop,NON_IMPORTANT,0.373,,,,Traitement des données,Traitement des données : MapReduce
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0023,8,Hadoop,IMPORTANT,0.581,FACT,FACT,EASY,Hadoop,"Les sauvegarder sur une collection de machines, appelées cluster"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0024,8,Hadoop,IMPORTANT,0.942,DEFINITION,DEFINITION,EASY,Hadoop,"Traiter les données directement là où elles sont stockées, plutôt que de les copier à partir d’un serveur distribué"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0025,8,Hadoop,IMPORTANT,0.538,FACT,FACT,EASY,Hadoop,"Il est possible d’ajouter des machines au cluster, au fur et à mesure que les données augmentent"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0026,9,Ecosystème Hadoop,NON_IMPORTANT,0.003,,,,Ecosystème Hadoop,Ecosystème Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0027,10,Ecosystème Hadoop,NON_IMPORTANT,0.003,,,,Ecosystème Hadoop,Ecosystème Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0028,10,Ecosystème Hadoop,IMPORTANT,0.715,FACT,FACT,EASY,Ecosystème Hadoop,"Au début, Hadoop a été connu par ses deux principaux composants"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0029,10,Ecosystème Hadoop,NON_IMPORTANT,0.438,,,,HDFS,HDFS : Hadoop Distributed FileSystem
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0030,10,Ecosystème Hadoop,IMPORTANT,0.873,DEFINITION,DEFINITION,EASY,MapReduce,MapReduce : framework de traitement des données distribuées
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0031,10,Ecosystème Hadoop,NON_IMPORTANT,0.14,,,,Ecosystème Hadoop,"Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants :"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0032,10,Ecosystème Hadoop,IMPORTANT,0.564,DEFINITION,DEFINITION,EASY,HBase,HBase: base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0033,10,Ecosystème Hadoop,IMPORTANT,0.751,DEFINITION,DEFINITION,EASY,Oozie,Oozie: Planificateur et manager du workflow Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0034,10,Ecosystème Hadoop,IMPORTANT,0.524,DEFINITION,DEFINITION,EASY,Pig,Pig: Langage de traitement de données
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0035,10,Ecosystème Hadoop,IMPORTANT,0.673,DEFINITION,DEFINITION,EASY,Hive,Hive: Data warehouse avec interface SQL.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0036,11,Ecosystème Hadoop,NON_IMPORTANT,0.004,,,,Ecosystème Hadoop,Ecosystème Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0037,11,Ecosystème Hadoop,NON_IMPORTANT,0.29,,,,Ecosystème Hadoop,Front-end graphique pour le cluster
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0038,11,Ecosystème Hadoop,NON_IMPORTANT,0.208,,,,Ecosystème Hadoop,Un navigateur pour HDFS et HBase
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0039,11,Ecosystème Hadoop,NON_IMPORTANT,0.388,,,,Ecosystème Hadoop,"Des éditeurs pour Hive, Pig, Impala et Sqoop"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0040,11,Ecosystème Hadoop,IMPORTANT,0.628,FACT,FACT,EASY,Ecosystème Hadoop,Déterminer des éléments qu’un utilisateur pourra apprécier selon son comportement
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0041,11,Ecosystème Hadoop,NON_IMPORTANT,0.446,,,,Ecosystème Hadoop,Affecter automatiquement des catégories aux documents
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0042,12,Ecosystème Hadoop,NON_IMPORTANT,0.004,,,,Ecosystème Hadoop,Ecosystème Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0043,12,Ecosystème Hadoop,IMPORTANT,0.631,FACT,FACT,EASY,Ecosystème Hadoop,Connexion du HDFS à partir d’outils externes
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0044,12,Ecosystème Hadoop,IMPORTANT,0.936,FACT,FACT,MEDIUM,Ecosystème Hadoop,"Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0045,12,Ecosystème Hadoop,IMPORTANT,0.827,FACT,FACT,EASY,Ecosystème Hadoop,"Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le HDFS"
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0046,13,Distribution Hadoop,NON_IMPORTANT,0.004,,,,Distribution Hadoop,Distribution Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0047,13,Distribution Hadoop,IMPORTANT,0.902,EVALUATION,DISADVANTAGE,EASY,Distribution Hadoop,Les Distributions Hadoop vise a résoudre les problèmes d’incompatibilité des versions.
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0048,13,Distribution Hadoop,NON_IMPORTANT,0.087,,,,vendeurs des distributions,Les vendeurs des distributions vont :
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0049,13,Distribution Hadoop,NON_IMPORTANT,0.45,,,,Distribution Hadoop,Intégrer un jeu de test du produit Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0050,13,Distribution Hadoop,IMPORTANT,0.568,FACT,FACT,EASY,Distribution Hadoop,Packager les produits Hadoop dans divers format d’installation
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0051,13,Distribution Hadoop,IMPORTANT,0.605,FACT,FACT,EASY,Distribution Hadoop,Les distributions peuvent fournir des scripts additionnels pour exécuter Hadoop
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0052,13,Distribution Hadoop,IMPORTANT,0.751,FACT,FACT,EASY,Distribution Hadoop,Quelques vendeurs peuvent choisir de reporter les fonctionnalités et les bugs corrigés faites par Apache
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0053,14,Vendeurs de distribution,NON_IMPORTANT,0.006,,,,Vendeurs de distribution,Vendeurs de distribution
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0054,14,Vendeurs de distribution,NON_IMPORTANT,0.267,,,,Vendeurs de distribution,Cloudera Distribution for Hadoop (CDH)
+d5dcd94a-0d3f-49a9-99e3-5d2bb468def0::0055,14,Vendeurs de distribution,NON_IMPORTANT,0.134,,,,Vendeurs de distribution,Hortonworks Data Platform (HDP)

@@ -1,0 +1,81 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0000,1,Le langage SQL,NON_IMPORTANT,0.001,,,,langage SQL,Le langage SQL
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0001,1,Le langage SQL,NON_IMPORTANT,0.234,,,,langage SQL,"Note : Toutes les interrogations se rapportent à la base de données ""ETUDIANTS"" dont le schéma conceptuel est le suivant :"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0002,1,Le langage SQL,IMPORTANT,0.928,DEFINITION,DEFINITION,EASY,langage SQL,"SQL (Structured Query Language) est le langage unique qui permet de décrire, de manipuler, de contrôler l'accès et d’interroger les bases de données relationnelles."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0003,1,Le langage SQL,IMPORTANT,0.922,DEFINITION,DEFINITION,EASY,langage SQL,"C'est un langage déclaratif, qui s'adresse à la fois aux utilisateurs ""novices"" et aux programmeurs confirmés."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0004,1,Le langage SQL,IMPORTANT,0.654,FACT,FACT,MEDIUM,langage SQL,"Une commande SQL écrite dans un environnement Windows sous ACCESS peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix..."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0005,1,Le langage SQL,NON_IMPORTANT,0.093,,,,langage SQL,Nous ne traiterons dans ce cours que des commandes liées à l'interrogation de données :
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0006,1,Le langage SQL,NON_IMPORTANT,0.056,,,,langage SQL,Syntaxe de la commande SELECT
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0007,1,Le langage SQL,NON_IMPORTANT,0.141,,,,langage SQL,"SELECT [DISTINCT] {* | expr [AS alias], ..."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0008,1,Le langage SQL,NON_IMPORTANT,0.105,,,,langage SQL,"} FROM table [alias], ..."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0009,1,Le langage SQL,NON_IMPORTANT,0.039,,,,langage SQL,"[WHERE { conditions | sous conditions} ] [GROUP BY expr, ...] [HAVING conditions] [ORDER BY {expr | num}{ASC | DESC}, ...];"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0010,2,Conventions syntaxiques,NON_IMPORTANT,0.003,,,,Conventions syntaxiques,Conventions syntaxiques
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0011,2,Conventions syntaxiques,NON_IMPORTANT,0.469,,,,Italique,"Italique : colonne, table."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0012,2,Conventions syntaxiques,IMPORTANT,0.65,FACT,FACT,EASY,Conventions syntaxiques,Paramètre devant être remplacé par la valeur appropriée.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0013,2,Conventions syntaxiques,IMPORTANT,0.654,DEFINITION,DEFINITION,EASY,Alias,Alias : Synonyme d'un nom de table ou de colonne.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0014,2,Conventions syntaxiques,IMPORTANT,0.78,DEFINITION,DEFINITION,EASY,Conditions,Conditions : Expression prenant la valeur vraie ou fausse.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0015,2,Conventions syntaxiques,IMPORTANT,0.668,DEFINITION,DEFINITION,EASY,Sous conditions,Sous conditions : Expression contenant une sous-interrogation.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0016,2,Conventions syntaxiques,NON_IMPORTANT,0.305,,,,Expr,"Expr : Colonne, ou attribut calculé (+, -, *, /)"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0017,2,Conventions syntaxiques,NON_IMPORTANT,0.08,,,,num,num : Numéro de colonne { } : Ex {ON|OFF}.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0018,2,Conventions syntaxiques,IMPORTANT,0.551,FACT,FACT,EASY,Conventions syntaxiques,Une des valeurs séparées par '|' doit obligatoirement être saisie.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0019,2,Conventions syntaxiques,NON_IMPORTANT,0.258,,,,Conventions syntaxiques,[ ] : Valeur optionnelle.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0020,2,Conventions syntaxiques,IMPORTANT,0.558,DEFINITION,DEFINITION,EASY,Conventions syntaxiques,( ) : Les parenthèses et les virgules doivent être saisies comme présenté.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0021,2,Conventions syntaxiques,NON_IMPORTANT,0.407,,,,Conventions syntaxiques,: Les valeurs précédentes peuvent être répétées plusieurs fois
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0022,2,Conventions syntaxiques,NON_IMPORTANT,0.475,,,,Souligné,Souligné : Indique la valeur par défaut.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0023,2,1. Projection et Sélection,NON_IMPORTANT,0.004,,,,1. Projection,1. Projection et Sélection
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0024,2,Projection,IMPORTANT,0.972,DEFINITION,DEFINITION,EASY,L'opération de projection,L'opération de projection consiste à choisir le nom des colonnes de la (ou des) table(s) que l'on souhaite voir apparaître dans la réponse.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0025,2,Projection,IMPORTANT,0.79,FACT,FACT,EASY,Projection,"Si l'on veut afficher toutes les colonnes, il faut utiliser ""*""."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0026,2,Projection,IMPORTANT,0.747,DEFINITION,DEFINITION,EASY,Projection,Les colonnes sont données après la clause SELECT.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0027,2,Projection,IMPORTANT,0.617,FACT,FACT,EASY,Projection,Afficher les Numéros et les Noms des étudiants.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0028,2,Projection,NON_IMPORTANT,0.093,,,,Projection,"SELECT Numetu, Nometu FROM ETUDIANT;"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0029,3,Projection,NON_IMPORTANT,0.152,,,,Projection,Afficher le Contenu de la table ETUDIANT SELECT * FROM ETUDIANT;
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0030,3,Sélection,IMPORTANT,0.88,DEFINITION,DEFINITION,EASY,L'opération de sélection,"L'opération de sélection consiste à sélectionner des lignes (n-uplets, tuples) d'une (ou plusieurs)"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0031,3,Sélection,NON_IMPORTANT,0.232,,,,Sélection,table(s) qui satisfont certaines conditions.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0032,3,Sélection,IMPORTANT,0.779,DEFINITION,DEFINITION,EASY,Sélection,Les conditions sont exprimées après la clause WHERE.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0033,3,Sélection,IMPORTANT,0.688,FACT,FACT,MEDIUM,Sélection,Afficher la liste des matières dont le coefficient est 2.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0034,3,Sélection,NON_IMPORTANT,0.076,,,,Sélection,SELECT * FROM MATIERE WHERE Coeff = 2;
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0035,3,Sélection,IMPORTANT,0.745,FACT,FACT,EASY,Sélection,Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0036,3,Sélection,NON_IMPORTANT,0.193,,,,Sélection,"Afficher les numéros et les noms des étudiants nés en 2001 SELECT Numetu, Nometu FROM ETUDIANT WHERE Dtnaiss>='01-01-2001' AND Dtnaiss<='12-31-2001';"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0037,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.032,,,,Conversion des données,Conversion des données et traitement des dates
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0038,3,Conversion des données et traitement des dates,IMPORTANT,0.747,FACT,FACT,EASY,Conversion des données,Une date particulière doit être exprimée sous la forme Américaine : mm-jj-aaaa.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0039,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.021,,,,On peut,On peut la considérer soit :
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0040,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.298,,,,Conversion des données,Comme une chaîne de caractères.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0041,3,Conversion des données et traitement des dates,IMPORTANT,0.503,FACT,FACT,MEDIUM,Conversion des données,Par exemple '09-20-2001' (le 20 septembre 2001).
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0042,3,Conversion des données et traitement des dates,IMPORTANT,0.818,FACT,FACT,EASY,Conversion des données,On ne peut pas dans ce cas faire de calcul mais on peut faire des comparaisons.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0043,3,Conversion des données et traitement des dates,IMPORTANT,0.663,FACT,FACT,EASY,Conversion des données,"Il faut alors utiliser la fonction de conversion de données ""CAST"" et l'on peut alors faire des calculs."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0044,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.027,,,,Conversion des données,Syntaxe de la fonction de transtypage CAST :
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0045,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.191,,,,col>,col> : Nom de colonne ou valeur.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0046,3,Conversion des données et traitement des dates,NON_IMPORTANT,0.236,,,,Datatype>,Datatype> : {Integer | Decimal | Char | Date | ...}
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0047,3,Conversion des données et traitement des dates,IMPORTANT,0.804,DEFINITION,DEFINITION,HARD,Conversion des données,"'09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser CAST('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0048,3,Clause ORDER BY,NON_IMPORTANT,0.002,,,,Clause ORDER,Clause ORDER BY
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0049,3,Clause ORDER BY,IMPORTANT,0.644,FACT,FACT,MEDIUM,Clause ORDER,"Il est possible, grâce à la clause ORDER BY, d'ordonner les résultats d'une requête en fonction de la valeur de certains attributs (colonnes)."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0050,4,Clause ORDER BY,IMPORTANT,0.918,FACT,FACT,EASY,Clause ORDER,Afficher la liste des enseignants par grade et par ordre alphabétique décroissant des noms.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0051,4,Clause ORDER BY,NON_IMPORTANT,0.206,,,,Clause ORDER,"SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY Grade, Nomens DESC;"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0052,4,Clause ORDER BY,IMPORTANT,0.938,FACT,FACT,MEDIUM,Clause ORDER,"La requête précédente, qui utilise les noms des colonnes, est équivalente à la requête suivante qui utilise les numéros des colonnes qui servent à ordonner les résultats."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0053,4,Clause ORDER BY,NON_IMPORTANT,0.059,,,,Clause ORDER,"SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY 1, 2 DESC;"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0054,4,2. Jointure,NON_IMPORTANT,0.003,,,,2. Jointure,2. Jointure
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0055,4,2. Jointure,IMPORTANT,0.959,DEFINITION,DEFINITION,EASY,2. Jointure,"C'est une opération fondamentale lorsque l'on manipule des bases de données et qui permet de réunir, 2 par 2, des tables."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0056,4,2. Jointure,IMPORTANT,0.737,FACT,FACT,HARD,2. Jointure,"Il faut préciser, après la clause FROM, le nom des tables qui vont intervenir et, après la clause WHERE, les conditions qui vont permettre de réaliser la jointure."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0057,4,2. Jointure,IMPORTANT,0.951,DEFINITION,DEFINITION,EASY,2. Jointure,Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0058,4,2. Jointure,NON_IMPORTANT,0.112,,,,2. Jointure,"SELECT Nomate FROM ENSEIGNANT, MATIERE WHERE ENSEIGNANT.Numens = MATIERE.Numens"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0059,4,2. Jointure,NON_IMPORTANT,0.059,,,,2. Jointure,And Grade = ‘Professeur’;
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0060,4,Notions d'alias,NON_IMPORTANT,0.004,,,,Notions d'alias,Notions d'alias
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0061,4,Notions d'alias,IMPORTANT,0.731,DEFINITION,DEFINITION,EASY,Notions d'alias,Un alias permet de renommer une colonne ou une table.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0062,4,Notions d'alias,IMPORTANT,0.959,FACT,FACT,MEDIUM,Notions d'alias,"Cette opération est utile lorsque l'on veut qu'une colonne ait un nom plus ""parlant"" ou qu'une table puisse être manipulée plus facilement notamment quand il existe différentes conditions de jointure."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0063,4,Notions d'alias,IMPORTANT,0.814,FACT,FACT,EASY,Notions d'alias,Donner un nom d'alias à une table est indispensable en cas d’auto-jointure
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0064,4,Notions d'alias,IMPORTANT,0.875,DEFINITION,DEFINITION,EASY,Alias de colonne,"Alias de colonne Syntaxe : Col1 AS ""Nom de la colonne""."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0065,4,Notions d'alias,IMPORTANT,0.879,FACT,FACT,MEDIUM,Notions d'alias,"Dans le résultat de la requête correspondante, Col1 sera remplacée par ""Nom de la colonne""."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0066,4,Notions d'alias,IMPORTANT,0.937,DEFINITION,DEFINITION,EASY,Notions d'alias,Les guillemets ne sont obligatoires que si le nom d'alias comporte des espaces.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0067,4,Notions d'alias,IMPORTANT,0.734,DEFINITION,DEFINITION,EASY,Alias de table,"Alias de table Syntaxe : Table1 Alias1 Dans une requête, Alias1 sera identique à Table1"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0068,4,Notions d'alias,IMPORTANT,0.948,DEFINITION,DEFINITION,EASY,Notions d'alias,Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0069,4,Notions d'alias,NON_IMPORTANT,0.215,,,,Notions d'alias,"SELECT Nomate AS ""Matiere Ens Prof"" FROM ENSEIGNANT E, MATIERE M WHERE E.Numens = M.Numens"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0070,6,Notions d'alias,IMPORTANT,0.916,FACT,FACT,EASY,Notions d'alias,Afficher la date de naissance de l'étudiant le plus jeune et de l'étudiant le plus âgé.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0071,6,Notions d'alias,NON_IMPORTANT,0.227,,,,Notions d'alias,"SELECT MIN(Dtnaiss) AS ""Plus jeune"", MAX(Dtnaiss) AS ""Plus âgé"" FROM ETUDIANT;"
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0072,6,Notions d'alias,NON_IMPORTANT,0.129,,,,Notions d'alias,Afficher le nombre total d'étudiants SELECT COUNT(*) FROM ETUDIANT;
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0073,6,Fonctions statistiques et clause GROUP BY,NON_IMPORTANT,0.02,,,,Fonctions statistiques,Fonctions statistiques et clause GROUP BY
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0074,6,Fonctions statistiques et clause GROUP BY,IMPORTANT,0.883,FACT,FACT,EASY,Fonctions statistiques,Les fonctions statistiques opèrent sur un ensemble de données et renvoient une valeur unique.
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0075,6,Fonctions statistiques et clause GROUP BY,IMPORTANT,0.984,FACT,FACT,MEDIUM,Fonctions statistiques,"D'une manière générale, lorsqu'un attribut est sélectionné dans une clause SELECT le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur."
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0076,6,Fonctions statistiques et clause GROUP BY,IMPORTANT,0.897,FACT,FACT,MEDIUM,Fonctions statistiques,"L'ordre SELECT suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : ""Invalid column reference"""
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0077,6,Fonctions statistiques et clause GROUP BY,NON_IMPORTANT,0.022,,,,formulation correcte est,La formulation correcte est :
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0078,6,Fonctions statistiques et clause GROUP BY,NON_IMPORTANT,0.03,,,,Fonctions statistiques,FROM NOTES GROUP BY Numetu;
+94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0079,6,Fonctions statistiques et clause GROUP BY,IMPORTANT,0.864,FACT,FACT,EASY,Fonctions statistiques,"Dans ce cas, un sous-ensemble va être créé pour chaque numéro étudiant et la moyenne sera calculée au niveau du sous-ensemble."

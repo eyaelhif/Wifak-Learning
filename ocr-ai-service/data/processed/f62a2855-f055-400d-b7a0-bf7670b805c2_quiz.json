@@ -1,0 +1,308 @@
+{
+  "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+  "source_file": "LectureSentimentAnalysis_Intro.pdf",
+  "report": {
+    "n_generated": 11,
+    "n_valid": 9,
+    "rejections": {
+      "E12": 1,
+      "E11": 1
+    },
+    "warnings": {
+      "W3": 2
+    },
+    "by_template": {
+      "cloze_term": 2,
+      "definition_term": 7
+    },
+    "by_difficulty": {
+      "EASY": 8,
+      "MEDIUM": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0060",
+        "template": "cloze_term",
+        "question": "Fill in the blank:\n“_____, mood, attitude, are different phenomena...”",
+        "errors": [
+          "E12"
+        ]
+      },
+      {
+        "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0112",
+        "template": "cloze_term",
+        "question": "Fill in the blank:\n“Source/Evaluation/Target with _____ (Beginning Inside Outside) coding”",
+        "errors": [
+          "E11"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "2d70a4d47fbd",
+      "template": "cloze_term",
+      "question": "Fill in the blank:\n“You will master the main linguistic issues for _____ and sentiment analysis”",
+      "options": [
+        "ABSA",
+        "NLP",
+        "ML",
+        "OTE"
+      ],
+      "answer": "NLP",
+      "answer_index": 1,
+      "explanation": "From the course (p. 11, “At the end of the course...”): “You will master the main linguistic issues for NLP and sentiment analysis”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0036",
+      "section_id": 11,
+      "section_title": "At the end of the course...",
+      "page": 11,
+      "source_text": "You will master the main linguistic issues for NLP and sentiment analysis",
+      "concept": "At the end",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "965876bdd5d5",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“short phenomenon, physiological reaction, appraisal of a major event (stimulus)”",
+      "options": [
+        "appraisal expression",
+        "Mood",
+        "Emotion",
+        "Attitudes"
+      ],
+      "answer": "Emotion",
+      "answer_index": 2,
+      "explanation": "From the course (p. 17, “Emotion, mood, attitude, are different phenomena…”): “Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0065",
+      "section_id": 17,
+      "section_title": "Emotion, mood, attitude, are different phenomena…",
+      "page": 17,
+      "source_text": "Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+      "concept": "Emotion",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "042a08bd9f7b",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“diffuse non-caused low-intensity long-duration change in subjective feeling”",
+      "options": [
+        "Attitudes",
+        "Interpersonal stances",
+        "Emotion",
+        "Mood"
+      ],
+      "answer": "Mood",
+      "answer_index": 3,
+      "explanation": "From the course (p. 17, “Emotion, mood, attitude, are different phenomena…”): “Mood: diffuse non-caused low-intensity long-duration change in subjective feeling”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0066",
+      "section_id": 17,
+      "section_title": "Emotion, mood, attitude, are different phenomena…",
+      "page": 17,
+      "source_text": "Mood: diffuse non-caused low-intensity long-duration change in subjective feeling",
+      "concept": "Mood",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "60af44ed2d77",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“affective stance toward another person in a specific interaction”",
+      "options": [
+        "Attitudes",
+        "appraisal expression",
+        "Personality traits",
+        "Interpersonal stances"
+      ],
+      "answer": "Interpersonal stances",
+      "answer_index": 3,
+      "explanation": "From the course (p. 17, “Emotion, mood, attitude, are different phenomena…”): “Interpersonal stances: affective stance toward another person in a specific interaction”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0067",
+      "section_id": 17,
+      "section_title": "Emotion, mood, attitude, are different phenomena…",
+      "page": 17,
+      "source_text": "Interpersonal stances: affective stance toward another person in a specific interaction",
+      "concept": "Interpersonal stances",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "f4eedead9877",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“enduring, affectively colored beliefs, dispositions towards objects or persons”",
+      "options": [
+        "Emotion",
+        "Interpersonal stances",
+        "Attitudes",
+        "Mood"
+      ],
+      "answer": "Attitudes",
+      "answer_index": 2,
+      "explanation": "From the course (p. 17, “Emotion, mood, attitude, are different phenomena…”): “Attitudes: enduring, affectively colored beliefs, dispositions towards objects or persons”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0068",
+      "section_id": 17,
+      "section_title": "Emotion, mood, attitude, are different phenomena…",
+      "page": 17,
+      "source_text": "Attitudes: enduring, affectively colored beliefs, dispositions towards objects or persons",
+      "concept": "Attitudes",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c060a88bd52e",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“stable personality dispositions and typical behavior tendencies”",
+      "options": [
+        "appraisal expression",
+        "Personality traits",
+        "Attitudes",
+        "Interpersonal stances"
+      ],
+      "answer": "Personality traits",
+      "answer_index": 1,
+      "explanation": "From the course (p. 17, “Emotion, mood, attitude, are different phenomena…”): “Personality traits: stable personality dispositions and typical behavior tendencies”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0069",
+      "section_id": 17,
+      "section_title": "Emotion, mood, attitude, are different phenomena…",
+      "page": 17,
+      "source_text": "Personality traits: stable personality dispositions and typical behavior tendencies",
+      "concept": "Personality traits",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "99f4793c5480",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“… is a source who evaluates a target -> 3 components.”",
+      "options": [
+        "Interpersonal stances",
+        "annotating data in opinions",
+        "Personality traits",
+        "appraisal expression"
+      ],
+      "answer": "appraisal expression",
+      "answer_index": 3,
+      "explanation": "From the course (p. 21, “Source-target sentiment model”): “an appraisal expression is a source who evaluates a target -> 3 components.”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0091",
+      "section_id": 21,
+      "section_title": "Source-target sentiment model",
+      "page": 21,
+      "source_text": "an appraisal expression is a source who evaluates a target -> 3 components.",
+      "concept": "appraisal expression",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5be0df38bdf4",
+      "template": "cloze_term",
+      "question": "Fill in the blank:\n“OTE (Opinion Target Extraction), with _____ annotations”",
+      "options": [
+        "ABSA",
+        "ML",
+        "NLP",
+        "BIO"
+      ],
+      "answer": "BIO",
+      "answer_index": 3,
+      "explanation": "From the course (p. 29, “Machine/deep learning”): “OTE (Opinion Target Extraction), with BIO annotations”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0113",
+      "section_id": 28,
+      "section_title": "Machine/deep learning",
+      "page": 29,
+      "source_text": "OTE (Opinion Target Extraction), with BIO annotations",
+      "concept": "Machine/deep learning",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ae3a8fcbd11a",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“… is a difficult task”",
+      "options": [
+        "annotating data in opinions",
+        "Interpersonal stances",
+        "Personality traits",
+        "appraisal expression"
+      ],
+      "answer": "annotating data in opinions",
+      "answer_index": 0,
+      "explanation": "From the course (p. 30, “ML vs. Rule-based”): “annotating data in opinions is a difficult task”",
+      "course_id": "f62a2855-f055-400d-b7a0-bf7670b805c2",
+      "sentence_id": "f62a2855-f055-400d-b7a0-bf7670b805c2::0120",
+      "section_id": 29,
+      "section_title": "ML vs. Rule-based",
+      "page": 30,
+      "source_text": "annotating data in opinions is a difficult task",
+      "concept": "annotating data",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

@@ -4,6 +4,7 @@ import { Router } from '@angular/router';
 import { finalize } from 'rxjs';
 
 import { AuthService } from '../../services/auth.service';
+import { PASSWORD_RULES, PasswordRule, passwordAlertMessage, strongPasswordValidator } from '../../validators/password.validator';
 
 @Component({
   selector: 'app-login',
@@ -16,6 +17,7 @@ export class LoginComponent implements OnInit, OnDestroy {
   loading = false;
   error = '';
   showRegister = false;
+  readonly passwordRules = PASSWORD_RULES;
 
   constructor(
     private fb: FormBuilder,
@@ -31,7 +33,7 @@ export class LoginComponent implements OnInit, OnDestroy {
     this.registerForm = this.fb.group({
       fullName: ['', [Validators.required, Validators.minLength(2)]],
       email: ['', [Validators.required, Validators.email]],
-      password: ['', [Validators.required, Validators.minLength(6)]],
+      password: ['', [Validators.required, strongPasswordValidator()]],
       terms: [false, Validators.requiredTrue]
     });
   }
@@ -55,8 +57,13 @@ export class LoginComponent implements OnInit, OnDestroy {
     this.error = '';
   }
 
+  ruleOk(rule: PasswordRule): boolean {
+    return rule.test(this.registerForm.get('password')?.value || '');
+  }
+
   login(): void {
     if (this.form.invalid) {
+      this.error = 'Saisissez votre adresse e-mail et votre mot de passe.';
       this.form.markAllAsTouched();
       return;
     }
@@ -71,14 +78,27 @@ export class LoginComponent implements OnInit, OnDestroy {
       next: () => this.redirectAfterLogin(),
       error: (err) => {
         this.error = err?.status === 0
-          ? 'Backend server is not responding. Start Spring Boot on http://localhost:8089.'
-          : 'Invalid email or password.';
+          ? 'Le serveur ne répond pas. Démarrez Spring Boot sur http://localhost:8089.'
+          : (err?.error?.message || 'E-mail ou mot de passe incorrect.');
       }
     });
   }
 
   register(): void {
+    const typedPassword = this.registerForm.get('password')?.value || '';
+    const passwordError = typedPassword ? passwordAlertMessage(typedPassword) : 'Le mot de passe est obligatoire.';
+    if (passwordError) {
+      this.error = passwordError;
+      this.registerForm.markAllAsTouched();
+      return;
+    }
+    if (this.registerForm.get('terms')?.invalid) {
+      this.error = 'Vous devez accepter la politique de confidentialité.';
+      this.registerForm.markAllAsTouched();
+      return;
+    }
     if (this.registerForm.invalid) {
+      this.error = 'Veuillez renseigner un nom et une adresse e-mail valide.';
       this.registerForm.markAllAsTouched();
       return;
     }
@@ -96,8 +116,8 @@ export class LoginComponent implements OnInit, OnDestroy {
       },
       error: (err) => {
         this.error = err?.status === 0
-          ? 'Backend server is not responding. Start Spring Boot on http://localhost:8089.'
-          : 'Registration failed. Please try again.';
+          ? 'Le serveur ne répond pas. Démarrez Spring Boot sur http://localhost:8089.'
+          : (err?.error?.message || 'L\'inscription a échoué. Veuillez réessayer.');
       }
     });
   }

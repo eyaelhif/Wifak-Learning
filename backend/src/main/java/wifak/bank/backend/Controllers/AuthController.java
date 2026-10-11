@@ -14,8 +14,11 @@ import wifak.bank.backend.Dtos.Auth.RegisterRequestDTO;
 import wifak.bank.backend.Dtos.User.UserResponseDTO;
 import wifak.bank.backend.entities.User;
 import wifak.bank.backend.entities.enums.RoleType;
+import wifak.bank.backend.Repositories.LoginEventRepository;
 import wifak.bank.backend.Repositories.UserRepository;
+import wifak.bank.backend.entities.LoginEvent;
 import wifak.bank.backend.Security.JwtService;
+import wifak.bank.backend.Services.PasswordPolicy;
 
 @RestController
 @RequestMapping("/api/auth")
@@ -23,6 +26,7 @@ import wifak.bank.backend.Security.JwtService;
 public class AuthController {
 
     private final UserRepository userRepository;
+    private final LoginEventRepository loginEventRepository;
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
     private final AuthenticationManager authenticationManager;
@@ -31,8 +35,10 @@ public class AuthController {
     public AuthResponseDTO register(@Valid @RequestBody RegisterRequestDTO dto) {
 
         if (userRepository.existsByEmail(dto.getEmail())) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Email already exists");
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Cet e-mail est déjà utilisé par un autre compte.");
         }
+        // Mot de passe : 6 caractères min., une minuscule, une majuscule et un chiffre.
+        PasswordPolicy.check(dto.getPassword());
 
         User user = new User();
         user.setFullName(dto.getFullName());
@@ -58,7 +64,17 @@ public class AuthController {
         );
 
         User user = userRepository.findByEmail(dto.getEmail())
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "User not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Utilisateur introuvable."));
+
+        if (Boolean.FALSE.equals(user.getActive())) {
+            throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Ce compte est désactivé.");
+        }
+
+        // Date de dernière connexion (affichée dans la liste des utilisateurs).
+        user.setLastLoginAt(java.time.LocalDateTime.now());
+        userRepository.save(user);
+        // Historique des connexions (page Statistiques).
+        loginEventRepository.save(new LoginEvent(user));
 
         String token = jwtService.generateToken(user.getEmail());
         return new AuthResponseDTO(token, UserResponseDTO.fromEntity(user));

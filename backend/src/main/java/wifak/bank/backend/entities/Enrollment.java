@@ -38,6 +38,38 @@ public class Enrollment {
     @Column(nullable = false)
     private Integer timeSpentMinutes;
 
+    // ── Suivi de lecture (frontoffice) ──
+    // Colonnes facultatives : les inscriptions existantes restent valides.
+
+    // dernière page (slide) consultée, pour reprendre la lecture
+    private Integer lastSlideIndex;
+
+    // page la plus avancée atteinte (sert au calcul de la progression)
+    private Integer maxSlideIndex;
+
+    // nombre total de pages du cours au moment de la lecture
+    private Integer totalSlides;
+
+    // temps passé en secondes (plus précis que timeSpentMinutes)
+    private Long timeSpentSeconds;
+
+    // dernière consultation du cours
+    private LocalDateTime lastAccessedAt;
+
+    // date à laquelle le cours a été lu jusqu'au bout
+    private LocalDateTime completedAt;
+
+    // ── Quiz IA du cours (réponses de l'apprenant) ──
+    // réponses choisies, au format JSON {"indexQuestion": "option choisie"}
+    @Lob
+    @Column(columnDefinition = "TEXT")
+    private String quizAnswersJson;
+
+    private Integer quizTotal;
+    private Integer quizAnswered;
+    private Integer quizCorrect;
+    private LocalDateTime quizUpdatedAt;
+
     public Enrollment() {
         this.enrolledAt = LocalDateTime.now();
         this.progress = 0;
@@ -93,4 +125,37 @@ public class Enrollment {
     public void setTimeSpentMinutes(Integer timeSpentMinutes) {
         this.timeSpentMinutes = timeSpentMinutes;
     }
+
+    public Integer getLastSlideIndex() { return lastSlideIndex; }
+    public void setLastSlideIndex(Integer lastSlideIndex) { this.lastSlideIndex = lastSlideIndex; }
+
+    public Integer getMaxSlideIndex() { return maxSlideIndex; }
+    public void setMaxSlideIndex(Integer maxSlideIndex) { this.maxSlideIndex = maxSlideIndex; }
+
+    public Integer getTotalSlides() { return totalSlides; }
+    public void setTotalSlides(Integer totalSlides) { this.totalSlides = totalSlides; }
+
+    public Long getTimeSpentSeconds() { return timeSpentSeconds; }
+    public void setTimeSpentSeconds(Long timeSpentSeconds) { this.timeSpentSeconds = timeSpentSeconds; }
+
+    public LocalDateTime getLastAccessedAt() { return lastAccessedAt; }
+    public void setLastAccessedAt(LocalDateTime lastAccessedAt) { this.lastAccessedAt = lastAccessedAt; }
+
+    public LocalDateTime getCompletedAt() { return completedAt; }
+    public void setCompletedAt(LocalDateTime completedAt) { this.completedAt = completedAt; }
+
+    public String getQuizAnswersJson() { return quizAnswersJson; }
+    public void setQuizAnswersJson(String quizAnswersJson) { this.quizAnswersJson = quizAnswersJson; }
+
+    public Integer getQuizTotal() { return quizTotal; }
+    public void setQuizTotal(Integer quizTotal) { this.quizTotal = quizTotal; }
+
+    public Integer getQuizAnswered() { return quizAnswered; }
+    public void setQuizAnswered(Integer quizAnswered) { this.quizAnswered = quizAnswered; }
+
+    public Integer getQuizCorrect() { return quizCorrect; }
+    public void setQuizCorrect(Integer quizCorrect) { this.quizCorrect = quizCorrect; }
+
+    public LocalDateTime getQuizUpdatedAt() { return quizUpdatedAt; }
+    public void setQuizUpdatedAt(LocalDateTime quizUpdatedAt) { this.quizUpdatedAt = quizUpdatedAt; }
 }

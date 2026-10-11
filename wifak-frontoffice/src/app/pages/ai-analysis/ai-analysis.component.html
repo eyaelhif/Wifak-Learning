@@ -1,125 +1,529 @@
 <div class="ai-page">
   <section class="ai-header">
-    <div>
-      <div class="section-label">AI COURSE INTELLIGENCE</div>
-      <h1>Analyse OCR intelligente</h1>
+    <div class="header-left">
+      <div class="section-label">Cours interactif · Intelligence artificielle</div>
+      <h1>Studio de diapositives Wifak Learning</h1>
       <p>
-        Depose un cours PDF ou une image pour generer automatiquement resume, chapitres, flashcards, quiz et recherche semantique.
+        Apprends plus efficacement grâce à des diapositives interactives générées automatiquement à partir de ton cours.
       </p>
     </div>
-    <div class="status-panel">
+    <div class="status-panel" *ngIf="analysis">
       <span class="status-dot"></span>
       <div>
-        <strong>FastAPI OCR</strong>
-        <small>http://127.0.0.1:8001</small>
+        <strong>{{ analysis.confidence }}% Précision OCR</strong>
+        <small>{{ analysis.metadata['pages'] || 1 }} Page(s) traitée(s)</small>
       </div>
     </div>
   </section>
 
   <div *ngIf="error" class="error-box">{{ error }}</div>
+  <div *ngIf="previewOnly && analysis" class="preview-banner">
+    Aperçu : ce cours n'est pas encore publié. Les apprenants ne le verront qu'après validation par un administrateur.
+  </div>
 
   <section *ngIf="loading" class="loading-state">
     <div class="loader"></div>
     <div>
-      <strong>Lecture et comprehension du document</strong>
-      <p>Conversion PDF, pretraitement image, OCR, extraction pedagogique et generation IA.</p>
+      <strong>Lecture du cours en cours...</strong>
+      <p>Extraction des concepts clés, des chapitres et des images pour générer vos diapositives interactives.</p>
     </div>
   </section>
 
   <ng-container *ngIf="analysis">
-    <section class="summary-grid">
-      <article class="summary-main">
-        <div class="summary-meta">
-          <span>{{ analysis.language | uppercase }}</span>
-          <span>{{ analysis.confidence }}% OCR</span>
-          <span>{{ analysis.metadata['pages'] || 1 }} page(s)</span>
-        </div>
-        <h2>{{ analysis.title }}</h2>
-        <p>{{ analysis.short_summary }}</p>
-      </article>
-
-      <article class="summary-side">
-        <h3>Mots-cles</h3>
-        <div class="keyword-list">
-          <span *ngFor="let keyword of analysis.keywords">{{ keyword }}</span>
-        </div>
-      </article>
-    </section>
-
-    <section class="smart-tools">
-      <div class="tool-box">
-        <h3>Recherche semantique</h3>
-        <div class="inline-form">
-          <input [(ngModel)]="searchQuery" placeholder="Ex: risque, conformite, KYC..." />
-          <button type="button" [disabled]="searching" (click)="search()">{{ searching ? '...' : 'Chercher' }}</button>
-        </div>
-        <div *ngIf="searchResponse" class="result-list">
-          <p *ngFor="let result of searchResponse.results">{{ result.content }}</p>
-        </div>
-      </div>
-
-      <div class="tool-box">
-        <h3>Question au cours</h3>
-        <div class="inline-form">
-          <input [(ngModel)]="question" placeholder="Pose une question sur ce document..." />
-          <button type="button" [disabled]="asking" (click)="ask()">{{ asking ? '...' : 'Demander' }}</button>
-        </div>
-        <div *ngIf="askResponse" class="answer-box">
-          {{ askResponse.answer }}
-        </div>
-      </div>
-    </section>
-
+    <!-- Tabs Navigation -->
     <nav class="tabs">
-      <button type="button" [class.active]="activeTab === 'chapters'" (click)="activeTab = 'chapters'">Chapitres</button>
-      <button type="button" [class.active]="activeTab === 'flashcards'" (click)="activeTab = 'flashcards'">Flashcards</button>
-      <button type="button" [class.active]="activeTab === 'quiz'" (click)="activeTab = 'quiz'">Quiz</button>
-      <button type="button" [class.active]="activeTab === 'content'" (click)="activeTab = 'content'">Contenu</button>
+      <button type="button" [class.active]="activeTab === 'slides'" (click)="activeTab = 'slides'">
+        <i class="fas fa-desktop"></i> Diapositives interactives
+      </button>
+      <button type="button" [class.active]="activeTab === 'flashcards'" (click)="activeTab = 'flashcards'">
+        <i class="fas fa-clone"></i> Fiches de révision
+      </button>
+      <button type="button" [class.active]="activeTab === 'assistant'" (click)="activeTab = 'assistant'">
+        <i class="fas fa-comments"></i> Assistant IA
+        <span class="tab-count" *ngIf="chat.length">{{ chat.length }}</span>
+      </button>
+      <button type="button" [class.active]="activeTab === 'search'" (click)="activeTab = 'search'">
+        <i class="fas fa-search-plus"></i> Recherche avancée
+      </button>
     </nav>
 
-    <section class="tab-panel" *ngIf="activeTab === 'chapters'">
-      <article class="chapter-card" *ngFor="let chapter of analysis.chapters">
-        <div class="chapter-order">{{ chapter.order }}</div>
-        <div>
-          <h3>{{ chapter.title }}</h3>
-          <p>{{ chapter.summary || chapter.content }}</p>
-          <ul *ngIf="chapter.important_points.length">
-            <li *ngFor="let point of chapter.important_points">{{ point }}</li>
-          </ul>
+    <!-- TAB 1: SLIDES INTERACTIVES -->
+    <div class="tab-content" *ngIf="activeTab === 'slides'">
+      <div class="slides-container">
+        
+        <!-- Slide Progress Bar -->
+        <div class="slides-progress">
+          <div class="progress-bar" [style.width.%]="((currentSlideIndex + 1) / slides.length) * 100"></div>
+          <span class="progress-text">Diapositive {{ currentSlideIndex + 1 }} sur {{ slides.length }}</span>
         </div>
-      </article>
-    </section>
 
-    <section class="cards-grid" *ngIf="activeTab === 'flashcards'">
-      <article class="flashcard" *ngFor="let card of analysis.flashcards">
-        <strong>{{ card.question }}</strong>
-        <p>{{ card.answer }}</p>
-      </article>
-    </section>
+        <!-- Accès direct : sommaire + numéro de page, au lieu de tourner les
+             pages une à une avec « Suivant » / « Précédent ». -->
+        <div class="slide-jump">
+          <label class="jump-toc">
+            <span class="jump-label">Sommaire</span>
+            <select [ngModel]="currentSlideIndex" (ngModelChange)="goToSlide($event)" aria-label="Aller à une partie du cours">
+              <option *ngFor="let s of slides; let idx = index" [ngValue]="idx">{{ slideLabel(s, idx) }}</option>
+            </select>
+          </label>
+          <form class="jump-page" (ngSubmit)="jumpToPage(pageBox.value)">
+            <span class="jump-label">Page</span>
+            <input #pageBox type="number" min="1" [max]="slides.length" [value]="currentSlideIndex + 1"
+                   aria-label="Numéro de page" (change)="jumpToPage(pageBox.value)" />
+            <span class="jump-total">/ {{ slides.length }}</span>
+            <button type="submit">Aller</button>
+          </form>
+        </div>
 
-    <section class="quiz-list" *ngIf="activeTab === 'quiz'">
-      <article class="quiz-card" *ngFor="let item of analysis.quiz; let i = index; trackBy: trackByIndex">
-        <h3>{{ i + 1 }}. {{ item.question }}</h3>
-        <div class="quiz-options">
-          <button
-            type="button"
-            *ngFor="let option of item.options"
-            [class.selected]="selectedAnswers[i] === option"
-            [class.correct]="selectedAnswers[i] && isCorrect(i, option)"
-            [class.wrong]="selectedAnswers[i] === option && !isCorrect(i, option)"
-            (click)="chooseAnswer(i, option)">
-            {{ option }}
+        <!-- Reprise de la lecture à la dernière page consultée -->
+        <div class="resume-banner" *ngIf="resumedAtSlide !== null">
+          <span>Reprise à la page {{ resumedAtSlide + 1 }}, là où tu t'étais arrêté.</span>
+          <button type="button" (click)="restartCourse()">Recommencer depuis le début</button>
+        </div>
+
+        <!-- Current Slide View -->
+        <div class="slide-card animate-slide" *ngIf="slides[currentSlideIndex] as slide">
+          
+          <!-- Slide Type Badges -->
+          <div class="slide-badge" [ngClass]="slide.type">
+            {{ badgeLabel(slide.type) }}
+          </div>
+
+          <!-- Slide content: INTRO -->
+          <div class="slide-content intro-slide" *ngIf="slide.type === 'intro'">
+            <!-- Bandeau de titre du cours, présenté avant le cours lui-même. -->
+            <div class="intro-hero">
+              <span class="hero-eyebrow">Cours</span>
+              <h2 class="main-title">{{ slide.title }}</h2>
+              <p class="hero-subtitle" *ngIf="slide.subtitle">{{ slide.subtitle }}</p>
+              <div class="hero-chips">
+                <span class="chip chip-accent">{{ analysis.language | uppercase }}</span>
+                <span class="chip" *ngIf="contentSlideCount">
+                  {{ contentSlideCount }} diapositive<span *ngIf="contentSlideCount > 1">s</span>
+                </span>
+                <span class="chip" *ngIf="analysis.metadata?.['pages']">
+                  {{ analysis.metadata['pages'] }} page<span *ngIf="analysis.metadata['pages'] > 1">s</span>
+                </span>
+                <span class="chip">{{ analysis.created_at | date:'shortDate' }}</span>
+                <span class="chip chip-rating" *ngIf="reviewSummary?.count">
+                  ★ {{ reviewSummary!.average | number:'1.1-1' }} · {{ reviewSummary!.count }} avis
+                </span>
+              </div>
+            </div>
+            <div class="intro-grid">
+              <div class="intro-summary">
+                <h3>Résumé du cours</h3>
+                <ng-template #segs let-segments>
+                  <ng-container *ngFor="let seg of segments"><strong *ngIf="seg.bold">{{ seg.text }}</strong><ng-container *ngIf="!seg.bold">{{ seg.text }}</ng-container></ng-container>
+                </ng-template>
+                <ng-container *ngIf="summaryBlocks.length; else plainSummary">
+                  <ng-container *ngFor="let block of summaryBlocks">
+                    <p class="summary-brief" *ngIf="block.kind === 'brief'">
+                      <span class="brief-label">En bref</span>
+                      <ng-container *ngTemplateOutlet="segs; context: { $implicit: block.segments }"></ng-container>
+                    </p>
+                    <h4 class="summary-heading" *ngIf="block.kind === 'heading'" [ngClass]="'tone-' + block.tone">
+                      <i class="fas" [ngClass]="block.icon"></i> {{ block.text }}
+                    </h4>
+                    <ul class="summary-list" *ngIf="block.kind === 'list'">
+                      <li *ngFor="let item of block.items">
+                        <ng-container *ngTemplateOutlet="segs; context: { $implicit: item }"></ng-container>
+                      </li>
+                    </ul>
+                    <p class="summary-para" *ngIf="block.kind === 'para'">
+                      <ng-container *ngTemplateOutlet="segs; context: { $implicit: block.segments }"></ng-container>
+                    </p>
+                  </ng-container>
+                </ng-container>
+                <ng-template #plainSummary><p>{{ slide.content }}</p></ng-template>
+              </div>
+              <div class="intro-concepts" *ngIf="slide.important_points.length">
+                <h3>Mots-clés du cours</h3>
+                <div class="tag-cloud">
+                  <span class="tag" *ngFor="let point of slide.important_points">{{ point }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide content: CHAPTER / SUBCHAPTER -->
+          <div class="slide-content normal-slide" *ngIf="slide.type === 'chapter' || slide.type === 'subchapter'">
+            <div class="slide-header">
+              <h4 class="parent-title" *ngIf="slide.subtitle">{{ slide.subtitle }}</h4>
+              <h2 class="slide-title">{{ slide.title }}</h2>
+            </div>
+
+            <!-- Rendu FIDÈLE : texte, listes, images et formules dans l'ordre du
+                 cours ; chaque image/formule est placée SOUS la phrase concernée. -->
+            <div class="slide-flow" *ngIf="slide.rows && slide.rows.length; else legacyGrid">
+              <!-- Chaque rangee restitue la disposition d'origine : une seule
+                   colonne = flux vertical habituel ; plusieurs colonnes = des
+                   elements qui etaient reellement cote a cote dans le PDF
+                   (texte en regard du schema qu'il commente). -->
+              <ng-container *ngFor="let row of slide.rows">
+                <ng-container *ngIf="row.columns.length === 1; else sideBySide">
+                  <ng-container *ngFor="let b of row.columns[0].blocks">
+                    <ng-container *ngTemplateOutlet="blockTpl; context: { $implicit: b, inRow: false }"></ng-container>
+                  </ng-container>
+                </ng-container>
+                <ng-template #sideBySide>
+                  <div class="slide-row">
+                    <div class="slide-col" *ngFor="let col of row.columns"
+                         [style.flexGrow]="col.width" [style.flexBasis.%]="col.width * 100">
+                      <ng-container *ngFor="let b of col.blocks">
+                        <ng-container *ngTemplateOutlet="blockTpl; context: { $implicit: b, inRow: true }"></ng-container>
+                      </ng-container>
+                    </div>
+                  </div>
+                </ng-template>
+              </ng-container>
+            </div>
+
+            <!-- Rendu d'un bloc, commun au flux vertical et aux rangees.
+                 `inRow` indique que le bloc est dans une colonne cote a cote :
+                 la colonne porte deja la proportion de largeur d'origine, il
+                 ne faut donc pas l'appliquer une seconde fois au visuel. -->
+            <ng-template #blockTpl let-b let-inRow="inRow">
+                <!-- Le texte est placé, comme les images, à l'emplacement et
+                     sur la largeur qu'il occupait dans le PDF d'origine. -->
+                <p *ngIf="b.kind === 'text'" class="flow-text" [class.is-bold]="b.isBold"
+                   [class.has-real-place]="textWidth(b, inRow) !== null"
+                   [style.width.%]="textWidth(b, inRow)"
+                   [style.marginLeft.%]="textLeft(b, inRow)">
+                  <ng-container *ngFor="let seg of b.segments"><strong *ngIf="seg.bold">{{ seg.text }}</strong><ng-container *ngIf="!seg.bold">{{ seg.text }}</ng-container></ng-container>
+                </p>
+                <!-- Pour une puce, la position réelle mesurée dans le PDF
+                     exprime déjà son niveau d'imbrication : `listMargin` évite
+                     de cumuler les deux retraits (cf. composant). -->
+                <p *ngIf="b.kind === 'list'" class="flow-list" [class.is-bold]="b.isBold"
+                   [class.is-numbered]="b.isNumbered" [class.has-marker]="!!b.marker"
+                   [class.has-real-place]="textWidth(b, inRow) !== null"
+                   [attr.data-indent]="b.indentLevel || 1"
+                   [style.width.%]="textWidth(b, inRow)"
+                   [style.marginLeft]="listMargin(b, inRow)">
+                  <span class="list-marker" *ngIf="b.marker">{{ b.marker }}</span>
+                  <ng-container *ngFor="let seg of b.segments"><strong *ngIf="seg.bold">{{ seg.text }}</strong><ng-container *ngIf="!seg.bold">{{ seg.text }}</ng-container></ng-container>
+                </p>
+                <p *ngIf="b.kind === 'definition'" class="flow-def" [class.is-bold]="b.isBold"
+                   [class.has-real-place]="textWidth(b, inRow) !== null"
+                   [style.width.%]="textWidth(b, inRow)"
+                   [style.marginLeft.%]="textLeft(b, inRow)">
+                  <strong *ngIf="b.title">{{ b.title }} : </strong>
+                  <ng-container *ngFor="let seg of b.segments"><strong *ngIf="seg.bold">{{ seg.text }}</strong><ng-container *ngIf="!seg.bold">{{ seg.text }}</ng-container></ng-container>
+                </p>
+                <p *ngIf="b.kind === 'example'" class="flow-example" [class.is-bold]="b.isBold"
+                   [class.has-real-place]="textWidth(b, inRow) !== null"
+                   [style.width.%]="textWidth(b, inRow)"
+                   [style.marginLeft.%]="textLeft(b, inRow)">
+                  <ng-container *ngFor="let seg of b.segments"><strong *ngIf="seg.bold">{{ seg.text }}</strong><ng-container *ngIf="!seg.bold">{{ seg.text }}</ng-container></ng-container>
+                </p>
+                <!-- Taille et alignement repris du PDF d'origine : une image
+                     qui occupait un tiers de la largeur, collée à gauche, est
+                     rendue sur un tiers de la largeur, collée à gauche. -->
+                <figure *ngIf="b.kind === 'image' || b.kind === 'formula'"
+                        class="flow-figure" [class.is-formula]="b.kind === 'formula'"
+                        [class.has-real-size]="hasRealSize(b, inRow)"
+                        [style.width.%]="figureWidth(b, inRow)"
+                        [style.marginLeft.%]="figureLeft(b, inRow)">
+                  <img [src]="getImageUrl(b.image!)" [alt]="b.kind === 'formula' ? 'Formule' : 'Schéma du cours'" />
+                </figure>
+                <!-- Tableau (grille réelle détectée dans le PDF) : recadré tel
+                     quel en image, en pleine taille, pour ne perdre aucune
+                     cellule ni alignement. -->
+                <figure *ngIf="b.kind === 'table'" class="flow-figure flow-table"
+                        [class.has-real-size]="hasRealSize(b, inRow)"
+                        [style.width.%]="figureWidth(b, inRow)"
+                        [style.marginLeft.%]="figureLeft(b, inRow)">
+                  <figcaption *ngIf="b.title">{{ b.title }}</figcaption>
+                  <img [src]="getImageUrl(b.image!)" alt="Tableau du cours" />
+                </figure>
+                <!-- Encadré (définition/exemple/remarque/attention) : rôle
+                     préservé dans le titre, contenu affiché tel quel (image). -->
+                <figure *ngIf="b.kind === 'box'" class="flow-figure flow-box"
+                        [class.has-real-size]="hasRealSize(b, inRow)"
+                        [style.width.%]="figureWidth(b, inRow)"
+                        [style.marginLeft.%]="figureLeft(b, inRow)">
+                  <figcaption *ngIf="b.title">{{ b.title }}</figcaption>
+                  <img [src]="getImageUrl(b.image!)" alt="Encadré du cours" />
+                </figure>
+              </ng-template>
+
+            <!-- Repli (anciennes analyses sans structured_content) -->
+            <ng-template #legacyGrid>
+              <div class="slide-grid" [class.has-images]="slide.images && slide.images.length">
+                <div class="slide-text">
+                  <div class="content-body">
+                    <p>{{ slide.content }}</p>
+                  </div>
+                  <div class="key-points" *ngIf="slide.important_points.length">
+                    <h3>À retenir :</h3>
+                    <ul>
+                      <li *ngFor="let pt of slide.important_points">{{ pt }}</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="slide-images" *ngIf="slide.images && slide.images.length">
+                  <h3>Schémas & Graphiques associés</h3>
+                  <div class="images-gallery">
+                    <div class="image-wrapper" *ngFor="let img of slide.images">
+                      <img [src]="getImageUrl(img)" alt="Schéma de cours" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ng-template>
+          </div>
+
+          <!-- Slide content: QUIZ (At the end of all slides) -->
+          <div class="slide-content quiz-slide" *ngIf="slide.type === 'quiz'">
+            <h2 class="slide-title">{{ slide.title }}</h2>
+            <p class="quiz-intro-text">{{ slide.content }}</p>
+
+            <div class="quiz-questions-scroll">
+              <article class="quiz-card" *ngFor="let item of analysis.quiz; let i = index; trackBy: trackByIndex">
+                <div class="quiz-card-header">
+                  <span class="q-num">Question {{ i + 1 }}</span>
+                  <span class="q-diff">{{ item.difficulty | uppercase }}</span>
+                </div>
+                <h3>{{ item.question }}</h3>
+                <div class="quiz-options" [class.locked]="isAnswered(i)">
+                  <button
+                    type="button"
+                    *ngFor="let option of item.options"
+                    [disabled]="isAnswered(i)"
+                    [attr.aria-pressed]="selectedAnswers[i] === option"
+                    [class.selected]="selectedAnswers[i] === option"
+                    [class.correct]="selectedAnswers[i] && isCorrect(i, option)"
+                    [class.wrong]="selectedAnswers[i] === option && !isCorrect(i, option)"
+                    (click)="chooseAnswer(i, option)">
+                    {{ option }}
+                  </button>
+                </div>
+                <div class="explanation-box" *ngIf="selectedAnswers[i]">
+                  <span class="status-indicator" [class.correct]="isCorrect(i, selectedAnswers[i])">
+                    {{ isCorrect(i, selectedAnswers[i]) ? 'Correct !' : 'Incorrect' }}
+                  </span>
+                  <p>{{ item.explanation }}</p>
+                  <small class="locked-note"><i class="fas fa-lock"></i> Réponse enregistrée : elle ne peut plus être modifiée.</small>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Slide content: AVIS & NOTE (toute dernière page du cours) -->
+          <div class="slide-content review-slide course-review" *ngIf="slide.type === 'review'">
+              <div class="review-head">
+                <div>
+                  <span class="section-label">Fin du cours</span>
+                  <h2 class="slide-title">{{ myReview ? 'Ton avis sur ce cours' : 'Bravo, tu as terminé le cours !' }}</h2>
+                  <p *ngIf="!myReview">Note le cours de 1 à 5 étoiles et laisse un commentaire pour aider les autres apprenants.</p>
+                </div>
+                <div class="review-average" *ngIf="reviewSummary?.count">
+                  <strong>{{ reviewSummary!.average | number:'1.1-1' }}</strong>
+                  <span class="stars-static" [attr.aria-label]="reviewSummary!.average + ' sur 5'">
+                    <span *ngFor="let n of starValues" [class.on]="n <= (reviewSummary!.average + 0.25)">★</span>
+                  </span>
+                  <small>{{ reviewSummary!.count }} avis</small>
+                </div>
+              </div>
+
+              <!-- Avis déjà publié -->
+              <div class="my-review" *ngIf="myReview && !editingReview">
+                <div class="stars-static big">
+                  <span *ngFor="let n of starValues" [class.on]="n <= myReview.rating">★</span>
+                </div>
+                <p *ngIf="myReview.comment">« {{ myReview.comment }} »</p>
+                <p class="muted" *ngIf="!myReview.comment">Aucun commentaire.</p>
+                <div class="review-actions">
+                  <span class="review-ok" *ngIf="reviewSaved">Merci ! Ton avis a été enregistré.</span>
+                  <button type="button" class="btn-ghost" (click)="startEditReview()">Modifier mon avis</button>
+                </div>
+              </div>
+
+              <!-- Formulaire de notation -->
+              <form class="review-form" *ngIf="!myReview || editingReview" (ngSubmit)="submitReview()">
+                <div class="star-input" role="radiogroup" aria-label="Note du cours" (mouseleave)="hoverRating = 0">
+                  <button type="button" *ngFor="let n of starValues" role="radio"
+                          [attr.aria-checked]="reviewRating === n" [attr.aria-label]="n + ' sur 5'"
+                          [class.on]="n <= (hoverRating || reviewRating)"
+                          (mouseenter)="hoverRating = n" (click)="reviewRating = n">★</button>
+                  <span class="rating-label">{{ ratingLabel }}</span>
+                </div>
+                <textarea name="reviewComment" [(ngModel)]="reviewComment" maxlength="1000" rows="3"
+                          placeholder="Qu'as-tu pensé du cours ? (facultatif)"></textarea>
+                <div class="review-actions">
+                  <span class="review-error" *ngIf="reviewError">{{ reviewError }}</span>
+                  <button type="button" class="btn-ghost" *ngIf="editingReview" (click)="cancelEditReview()">Annuler</button>
+                  <button type="submit" class="btn-primary" [disabled]="!reviewRating || savingReview">
+                    {{ savingReview ? 'Envoi...' : (myReview ? 'Mettre à jour' : 'Publier mon avis') }}
+                  </button>
+                </div>
+              </form>
+
+              <!-- Avis des autres apprenants -->
+              <div class="review-list" *ngIf="otherReviews.length">
+                <h4>Avis des apprenants</h4>
+                <article class="review-item" *ngFor="let r of otherReviews">
+                  <div class="review-item-head">
+                    <strong>{{ r.userFullName }}</strong>
+                    <span class="stars-static"><span *ngFor="let n of starValues" [class.on]="n <= r.rating">★</span></span>
+                    <small>{{ r.updatedAt | date:'shortDate' }}</small>
+                  </div>
+                  <p *ngIf="r.comment">{{ r.comment }}</p>
+                </article>
+              </div>
+          </div>
+
+        </div>
+
+        <!-- Slide Controls -->
+        <div class="slides-controls">
+          <button type="button" class="btn-control" [disabled]="currentSlideIndex === 0" (click)="prevSlide()">
+            <i class="fas fa-chevron-left"></i> Précédent
+          </button>
+          
+          <div class="slide-dots">
+            <span 
+              *ngFor="let s of slides; let idx = index" 
+              class="dot" 
+              [class.active]="idx === currentSlideIndex"
+              (click)="goToSlide(idx)">
+            </span>
+          </div>
+
+          <button type="button" class="btn-control" [disabled]="currentSlideIndex === slides.length - 1" (click)="nextSlide()">
+            Suivant <i class="fas fa-chevron-right"></i>
           </button>
         </div>
-        <p *ngIf="selectedAnswers[i]" class="explanation">{{ item.explanation }}</p>
-      </article>
-    </section>
+        <p class="slides-hint">Astuce : utilise les flèches ← → du clavier pour changer de page.</p>
 
-    <section class="content-grid" *ngIf="activeTab === 'content'">
-      <article class="content-block" *ngFor="let block of analysis.structured_content.slice(0, 80)">
-        <span>{{ block.type }}</span>
-        <p>{{ block.content }}</p>
-      </article>
-    </section>
+
+      </div>
+    </div>
+
+    <!-- TAB 2: FLASHCARDS -->
+    <div class="tab-content" *ngIf="activeTab === 'flashcards'">
+      <div class="cards-grid">
+        <article class="flashcard" *ngFor="let card of analysis.flashcards">
+          <div class="flashcard-inner">
+            <div class="flashcard-front">
+              <span class="card-badge">{{ card.source | uppercase }}</span>
+              <p class="question">{{ card.question }}</p>
+              <span class="flip-hint">Cliquer pour voir la réponse</span>
+            </div>
+            <div class="flashcard-back">
+              <p class="answer">{{ card.answer }}</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <!-- TAB 3: ASSISTANT IA (conversation) -->
+    <div class="tab-content" *ngIf="activeTab === 'assistant'">
+      <section class="assistant">
+        <header class="assistant-hero" [class.compact]="chat.length">
+          <app-assistant-orb [size]="chat.length ? 110 : 180" [active]="asking"></app-assistant-orb>
+          <h2 class="assistant-name">Assistant Wifak Learning</h2>
+          <p class="assistant-tagline">Posez vos questions sur le cours en toute simplicité</p>
+        </header>
+
+        <!-- Suggestions quand la conversation est vide -->
+        <div class="assistant-suggestions" *ngIf="!chat.length">
+          <button type="button" *ngFor="let q of suggestedQuestions" (click)="askSuggestion(q)">{{ q }}</button>
+        </div>
+
+        <!-- Fil de la conversation : chaque question reste affichée avec sa réponse -->
+        <div class="assistant-thread" *ngIf="chat.length">
+          <article class="turn" *ngFor="let turn of chat; let i = index; let last = last; trackBy: trackByTurn"
+                   [class.is-current]="last">
+            <div class="turn-question">
+              <span class="turn-label">{{ last ? 'Question actuelle' : 'Question ' + (i + 1) }}</span>
+              <h3>« {{ turn.question }} »</h3>
+            </div>
+
+            <div class="answer-card" [class.is-error]="turn.status === 'error'">
+              <div class="answer-card-head">
+                <span class="bot-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+                </span>
+                <strong>Réponse de l'Assistant Wifak</strong>
+                <span class="verified" *ngIf="turn.status === 'done' && turn.sources.length">Extraits vérifiés</span>
+              </div>
+
+              <div class="typing" *ngIf="turn.status === 'pending'" aria-label="L'assistant réfléchit">
+                <span></span><span></span><span></span>
+              </div>
+
+              <div class="answer-body" *ngIf="turn.status === 'done'">
+                <ng-container *ngFor="let part of turn.parts">
+                  <p *ngIf="part.kind === 'p'">{{ part.text }}</p>
+                  <ul *ngIf="part.kind === 'ul'">
+                    <li *ngFor="let item of part.items">{{ item }}</li>
+                  </ul>
+                </ng-container>
+              </div>
+
+              <div class="answer-error" *ngIf="turn.status === 'error'">
+                <p>{{ turn.answer }}</p>
+                <button type="button" class="btn-ghost" (click)="retry(turn)">Réessayer</button>
+              </div>
+
+              <details class="answer-sources" *ngIf="turn.status === 'done' && turn.sources.length">
+                <summary>Sources de référence ({{ turn.sources.length }})</summary>
+                <ul>
+                  <li *ngFor="let src of turn.sources">
+                    <button type="button" class="page-chip" *ngIf="src.page != null"
+                            [disabled]="!hasPageNumbers" (click)="openSourcePage(src.page)"
+                            title="Ouvrir cette page du cours">Page {{ src.page }}</button>
+                    <span>{{ src.content | slice:0:150 }}{{ src.content.length > 150 ? '…' : '' }}</span>
+                  </li>
+                </ul>
+              </details>
+            </div>
+          </article>
+          <div #chatEnd></div>
+        </div>
+
+        <!-- Zone de saisie -->
+        <form class="assistant-composer" (ngSubmit)="ask()">
+          <input name="question" [(ngModel)]="question" autocomplete="off"
+                 placeholder="Pose ta question sur le cours..." [disabled]="asking" />
+          <button type="submit" [disabled]="asking || question.trim().length < 3" aria-label="Envoyer la question">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
+          </button>
+        </form>
+        <div class="assistant-footer" *ngIf="chat.length">
+          <button type="button" class="btn-ghost" (click)="clearChat()" [disabled]="asking">Nouvelle conversation</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAB 4: RECHERCHE AVANCÉE -->
+    <div class="tab-content" *ngIf="activeTab === 'search'">
+      <section class="smart-tools single">
+        <div class="tool-box">
+          <div class="tool-header">
+            <i class="fas fa-search"></i>
+            <h3>Recherche avancée</h3>
+          </div>
+          <p>Trouve des informations ou concepts clés directement dans le contenu du cours.</p>
+          <div class="inline-form">
+            <input [(ngModel)]="searchQuery" placeholder="Ex: Docker vs VM, livraison continue..." (keyup.enter)="search()" />
+            <button type="button" [disabled]="searching" (click)="search()">
+              {{ searching ? 'Recherche...' : 'Chercher' }}
+            </button>
+          </div>
+          <div *ngIf="searchResponse" class="result-list">
+            <h4>Résultats trouvés :</h4>
+            <div class="result-item" *ngFor="let result of searchResponse.results">
+              <button type="button" class="page-badge" [disabled]="!hasPageNumbers" (click)="openSourcePage(result.page)">Page {{ result.page }}</button>
+              <p>{{ result.content }}</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
   </ng-container>
 </div>

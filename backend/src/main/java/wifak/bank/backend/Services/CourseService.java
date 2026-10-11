@@ -4,6 +4,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
+import wifak.bank.backend.Repositories.CourseAiAnalysisRepository;
 import wifak.bank.backend.Repositories.CourseRepository;
 import wifak.bank.backend.Repositories.UserRepository;
 import wifak.bank.backend.entities.Course;
@@ -17,23 +18,51 @@ public class CourseService {
 
     private final CourseRepository courseRepository;
     private final CurrentUserService currentUserService;
+    private final CourseAiAnalysisRepository courseAiAnalysisRepository;
 
 
     public CourseService(CourseRepository courseRepository,
-                         CurrentUserService currentUserService) {
+                         CurrentUserService currentUserService,
+                         CourseAiAnalysisRepository courseAiAnalysisRepository) {
         this.courseRepository = courseRepository;
         this.currentUserService = currentUserService;
+        this.courseAiAnalysisRepository = courseAiAnalysisRepository;
     }
 
-    // 🔍 GET ALL
+    // 🔍 GET ALL : un administrateur voit tous les cours, les autres
+    // utilisateurs du backoffice uniquement les cours qu'ils ont créés.
     public List<Course> getAllCourses() {
-        return courseRepository.findAll();
+        User currentUser = currentUserService.getCurrentUser();
+        if (currentUserService.isAdmin(currentUser)) {
+            return courseRepository.findAll();
+        }
+        return courseRepository.findByCreatorId(currentUser.getId());
     }
+
+    /** Nombre de cours mis en ligne par chaque utilisateur (page Utilisateurs). */
+    @Transactional(readOnly = true)
+    public java.util.Map<Long, CreatorCourseCount> countByCreator() {
+        java.util.Map<Long, CreatorCourseCount> counts = new java.util.HashMap<>();
+        for (Course course : courseRepository.findAll()) {
+            if (course.getCreator() == null) {
+                continue;
+            }
+            CreatorCourseCount current = counts.getOrDefault(course.getCreator().getId(), new CreatorCourseCount(0, 0, 0));
+            String status = course.getPublicationStatus() == null ? "DRAFT" : course.getPublicationStatus();
+            counts.put(course.getCreator().getId(), new CreatorCourseCount(
+                    current.total() + 1,
+                    current.published() + ("PUBLISHED".equals(status) ? 1 : 0),
+                    current.pending() + ("PENDING_REVIEW".equals(status) ? 1 : 0)));
+        }
+        return counts;
+    }
+
+    public record CreatorCourseCount(int total, int published, int pending) {}
 
     // 🔍 GET BY ID
     public Course getCourseById(Long id) {
         return courseRepository.findById(id)
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Course not found"));
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Cours introuvable."));
     }
 
     // 🔍 GET BY CREATOR
@@ -59,13 +88,14 @@ public class CourseService {
         User currentUser = currentUserService.getCurrentUser();
 
         // 🔐 RBAC + ownership check
-        assertAdminOrCreator(currentUser, existing);
+        assertAdminOrCreator(currentUser, existing, "EDIT_COURSE");
 
         existing.setTitle(updated.getTitle());
         existing.setDescription(updated.getDescription());
         existing.setImage(updated.getImage());
         existing.setCategory(updated.getCategory());
-        existing.setStars(updated.getStars());
+        existing.setCustomCategory(updated.getCustomCategory());
+        // stars = moyenne des avis apprenants : jamais écrasée par le formulaire.
 
         // ❌ NEVER change creator
         // existing.setCreator(...);
@@ -87,21 +117,32 @@ public class CourseService {
         User currentUser = currentUserService.getCurrentUser();
 
         // 🔐 security check
-        assertAdminOrCreator(currentUser, course);
+        assertAdminOrCreator(currentUser, course, "DELETE_COURSE");
+
+        // L'analyse IA référence le cours : on la supprime d'abord, sinon la
+        // suppression d'un cours analysé échouait (contrainte de clé étrangère).
+        courseAiAnalysisRepository.findByCourseId(id).ifPresent(courseAiAnalysisRepository::delete);
+        courseAiAnalysisRepository.flush();
 
         courseRepository.delete(course);
     }
 
     // 🔐 SECURITY METHOD
-    private void assertAdminOrCreator(User currentUser, Course course) {
+    private void assertAdminOrCreator(User currentUser, Course course, String permission) {
 
         // ADMIN → always allowed
         if (currentUser.getRole().name().equals("ADMIN")) return;
+
+        // Permission dédiée (EDIT_COURSE / DELETE_COURSE) ou gestion globale
+        boolean hasPermission = currentUser.getProfils().stream()
+                .flatMap(profil -> profil.getPermissions().stream())
+                .anyMatch(p -> p.getName().equals(permission) || p.getName().equals("MANAGE_USERS"));
+        if (hasPermission) return;
 
         // CREATOR → allowed
         if (course.getCreator().getId().equals(currentUser.getId())) return;
 
         // otherwise → forbidden
-        throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Forbidden");
+        throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Seul l'auteur du cours ou un administrateur peut effectuer cette action.");
     }
 }

@@ -27,7 +27,7 @@ public class ChapterService {
 
     public Chapter getById(Long id) {
         return chapterRepository.findById(id)
-                .orElseThrow(() -> new IllegalArgumentException("Chapter not found with id: " + id));
+                .orElseThrow(() -> new IllegalArgumentException("Chapitre introuvable (id : " + id + ")"));
     }
 
     public List<Chapter> getByCourse(Long courseId) {
@@ -36,7 +36,7 @@ public class ChapterService {
 
     public Chapter create(Chapter chapter, Long courseId) {
         Course course = courseRepository.findById(courseId)
-                .orElseThrow(() -> new IllegalArgumentException("Course not found with id: " + courseId));
+                .orElseThrow(() -> new IllegalArgumentException("Cours introuvable (id : " + courseId + ")"));
         chapter.setCourse(course);
         return chapterRepository.save(chapter);
     }
@@ -45,7 +45,7 @@ public class ChapterService {
         Chapter existing = getById(id);
 
         Course course = courseRepository.findById(courseId)
-                .orElseThrow(() -> new IllegalArgumentException("Course not found with id: " + courseId));
+                .orElseThrow(() -> new IllegalArgumentException("Cours introuvable (id : " + courseId + ")"));
 
         existing.setTitle(updated.getTitle());
         existing.setContent(updated.getContent());

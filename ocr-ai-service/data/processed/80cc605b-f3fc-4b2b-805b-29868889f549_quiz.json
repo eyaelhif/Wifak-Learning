@@ -1,0 +1,287 @@
+{
+  "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+  "source_file": "DeepLearning_WordEmbeddings.pdf",
+  "report": {
+    "n_generated": 11,
+    "n_valid": 8,
+    "rejections": {
+      "E7": 1,
+      "E11": 2
+    },
+    "warnings": {
+      "W3": 1
+    },
+    "by_template": {
+      "cloze_number": 3,
+      "cloze_term": 2,
+      "definition_term": 3
+    },
+    "by_difficulty": {
+      "EASY": 5,
+      "MEDIUM": 2,
+      "HARD": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0029",
+        "template": "cloze_number",
+        "question": "Fill in the blank:\n“cooccurrenceMatrix(i,j) = number of cooccurrences of word_i and word_j in a window of size n (more common _____-10) ⇒ captures both syntactic and semantic information”",
+        "errors": [
+          "E7"
+        ]
+      },
+      {
+        "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0037",
+        "template": "cloze_term",
+        "question": "Fill in the blank:\n“use _____ – Singular Value Decomposition of cooccurrence matrix”",
+        "errors": [
+          "E11"
+        ]
+      },
+      {
+        "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0038",
+        "template": "cloze_term",
+        "question": "Fill in the blank:\n“_____ – Singular Value Decomposition of cooccurrence matrix”",
+        "errors": [
+          "E11"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "74e215055458",
+      "template": "cloze_number",
+      "question": "Fill in the blank:\n“Hypothesis : _____ words occurring in a same context have a semantic proximity”",
+      "options": [
+        "4",
+        "2",
+        "1",
+        "8"
+      ],
+      "answer": "2",
+      "answer_index": 1,
+      "explanation": "From the course (p. 4, “Distributional semantics”): “Hypothesis : 2 words occurring in a same context have a semantic proximity”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0010",
+      "section_id": 4,
+      "section_title": "Distributional semantics",
+      "page": 4,
+      "source_text": "Hypothesis : 2 words occurring in a same context have a semantic proximity",
+      "concept": "Distributional semantics",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "fb9637d1579f",
+      "template": "cloze_number",
+      "question": "Fill in the blank:\n“Store most of the important information in a fixed, small number of dimensions : a dense vector (usually _____-1000 dimensions)”",
+      "options": [
+        "50",
+        "25",
+        "100",
+        "12"
+      ],
+      "answer": "25",
+      "answer_index": 1,
+      "explanation": "From the course (p. 11, “Solution to the dimensionality issue”): “Store most of the important information in a fixed, small number of dimensions : a dense vector (usually 25-1000 dimensions)”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0036",
+      "section_id": 11,
+      "section_title": "Solution to the dimensionality issue",
+      "page": 11,
+      "source_text": "Store most of the important information in a fixed, small number of dimensions : a dense vector (usually 25-1000 dimensions)",
+      "concept": "dimensionality issue",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "639b83902b29",
+      "template": "cloze_term",
+      "question": "Fill in the blank:\n“There are no cycles or loops in the network such as in _____.”",
+      "options": [
+        "BERT",
+        "RNN",
+        "ML",
+        "CBOW"
+      ],
+      "answer": "RNN",
+      "answer_index": 1,
+      "explanation": "From the course (p. 15, “Inspiration : neural probabilistic language models”): “There are no cycles or loops in the network such as in RNN.”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0053",
+      "section_id": 14,
+      "section_title": "Inspiration : neural probabilistic language models",
+      "page": 15,
+      "source_text": "There are no cycles or loops in the network such as in RNN.",
+      "concept": "There",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0335206dc9f5",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“y one hot vector of the target I The model learns W et W 0 so that the output of the NN, ˆy, matches y”",
+      "options": [
+        "Wanted outputs of the network",
+        "Doc2vec",
+        "BERT",
+        "neural probabilistic language"
+      ],
+      "answer": "Wanted outputs of the network",
+      "answer_index": 0,
+      "explanation": "From the course (p. 21, “Training the NN for CBOW”): “Wanted outputs of the network : y one hot vector of the target I The model learns W et W 0 so that the output of the NN, ˆy, matches y”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0069",
+      "section_id": 20,
+      "section_title": "Training the NN for CBOW",
+      "page": 21,
+      "source_text": "I Wanted outputs of the network : y one hot vector of the target I The model learns W et W 0 so that the output of the NN, ˆy, matches y",
+      "concept": "Wanted outputs",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "63f521212f46",
+      "template": "cloze_number",
+      "question": "Fill in the blank:\n“FORWARD : we need to compute all the outputs of the m − _____ layer to compute the outputs of the m layer.”",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "answer": "1",
+      "answer_index": 1,
+      "explanation": "From the course (p. 29, “Reminder : ML NN Layers”): “FORWARD : we need to compute all the outputs of the m − 1 layer to compute the outputs of the m layer.”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0085",
+      "section_id": 27,
+      "section_title": "Reminder : ML NN Layers",
+      "page": 29,
+      "source_text": "FORWARD : we need to compute all the outputs of the m − 1 layer to compute the outputs of the m layer.",
+      "concept": "ML NN Layers",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "824b91e5fc47",
+      "template": "cloze_term",
+      "question": "Complete this step:\n“_____ learns embeddings by starting with an initial set of embedding vectors and then iteratively shifting the embedding of each word w”",
+      "options": [
+        "Word2vec",
+        "CBOW",
+        "Doc2vec",
+        "NN"
+      ],
+      "answer": "Word2vec",
+      "answer_index": 0,
+      "explanation": "From the course (p. 34, “Training and backpropagation algorithm”): “Word2vec learns embeddings by starting with an initial set of embedding vectors and then iteratively shifting the embedding of each word w”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0093",
+      "section_id": 32,
+      "section_title": "Training and backpropagation algorithm",
+      "page": 34,
+      "source_text": "Word2vec learns embeddings by starting with an initial set of embedding vectors and then iteratively shifting the embedding of each word w",
+      "concept": "Training and backpropagation",
+      "knowledge_type": "PROCESS",
+      "knowledge_subtype": "PROCESS",
+      "difficulty": "HARD",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "842a47e930a7",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“Bi-directional Encoder Representations from Transformers”",
+      "options": [
+        "NN",
+        "Doc2vec",
+        "BERT",
+        "Wanted outputs of the network"
+      ],
+      "answer": "BERT",
+      "answer_index": 2,
+      "explanation": "From the course (p. 40, “BERT”): “BERT : Bi-directional Encoder Representations from Transformers”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0114",
+      "section_id": 38,
+      "section_title": "BERT",
+      "page": 40,
+      "source_text": "BERT : Bi-directional Encoder Representations from Transformers",
+      "concept": "BERT",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a1bd3a385022",
+      "template": "definition_term",
+      "question": "Which term matches the following description?\n“represents each document by a dense vector which is trained to predict words in the document”",
+      "options": [
+        "BERT",
+        "Word2vec",
+        "Doc2vec",
+        "Wanted outputs of the network"
+      ],
+      "answer": "Doc2vec",
+      "answer_index": 2,
+      "explanation": "From the course (p. 41, “Document level specific representations”): “Doc2vec : represents each document by a dense vector which is trained to predict words in the document”",
+      "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+      "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0117",
+      "section_id": 39,
+      "section_title": "Document level specific representations",
+      "page": 41,
+      "source_text": "Doc2vec : represents each document by a dense vector which is trained to predict words in the document",
+      "concept": "Doc2vec",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

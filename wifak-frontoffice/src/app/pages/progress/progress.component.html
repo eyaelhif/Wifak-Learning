@@ -2,78 +2,137 @@
 
   <!-- Header -->
   <div class="page-header">
-    <div class="section-label">YOUR JOURNEY</div>
+    <div class="section-label">TON PARCOURS</div>
     <h1 class="page-title">
-      Progress & <span class="text-gold">Mastery</span>
+      Ma <span class="text-gold">progression</span>
     </h1>
+    <p class="page-subtitle">Les cours que tu as ouverts, ceux que tu as terminés et le temps que tu y as consacré.</p>
   </div>
 
-  <!-- Stats -->
-  <section class="stats-grid">
-    <div *ngFor="let stat of stats" class="stat-card"
-      [style.borderTop]="'3px solid ' + stat.accent">
-      <div class="stat-icon">{{ stat.icon }}</div>
-      <div class="stat-label">{{ stat.label }}</div>
-      <div class="stat-value" [style.color]="stat.accent">{{ stat.value }}</div>
-    </div>
-  </section>
+  <div *ngIf="loading" class="state-box">Chargement de ta progression...</div>
+  <div *ngIf="error && !loading" class="state-box is-error">
+    {{ error }}
+    <button type="button" (click)="load()">Réessayer</button>
+  </div>
 
-  <!-- Charts -->
-  <div class="charts-grid">
+  <!-- Aucun cours ouvert -->
+  <div *ngIf="!loading && !error && !items.length" class="empty-state">
+    <h2>Tu n'as encore commencé aucun cours</h2>
+    <p>Ouvre un cours depuis la bibliothèque : ta progression apparaîtra ici automatiquement.</p>
+    <a routerLink="/frontoffice/courses" class="btn-primary">Parcourir les cours</a>
+  </div>
 
-    <!-- Weekly XP Bar Chart -->
-    <div class="glass-card">
-      <div class="chart-header">
-        <div>
-          <h3 class="chart-title">Weekly XP</h3>
-          <p class="chart-subtitle">Last 12 weeks</p>
-        </div>
-        <div class="chart-total">+2,840</div>
+  <ng-container *ngIf="!loading && !error && items.length">
+
+    <!-- Stats -->
+    <section class="stats-grid">
+      <div class="stat-card" style="border-top: 3px solid #0F1C3F">
+        <div class="stat-label">Cours commencés</div>
+        <div class="stat-value" style="color: #0F1C3F">{{ items.length }}</div>
       </div>
-      <div class="bar-chart">
-        <div *ngFor="let w of weeks; let i = index"
-          class="bar-wrapper">
-          <div class="bar-fill"
-            [style.height]="barHeights[i] || '0%'"
-            [style.transitionDelay]="(i * 0.05) + 's'">
+      <div class="stat-card" style="border-top: 3px solid #16a34a">
+        <div class="stat-label">Cours terminés</div>
+        <div class="stat-value" style="color: #16a34a">{{ completed.length }}</div>
+      </div>
+      <div class="stat-card" style="border-top: 3px solid #CF293E">
+        <div class="stat-label">En cours</div>
+        <div class="stat-value" style="color: #9F2834">{{ inProgress.length }}</div>
+      </div>
+      <div class="stat-card" style="border-top: 3px solid #0b4ea2">
+        <div class="stat-label">Temps d'étude</div>
+        <div class="stat-value" style="color: #0b4ea2">{{ formatDuration(totalStudySeconds) }}</div>
+      </div>
+    </section>
+
+    <!-- Vue d'ensemble + reprise -->
+    <div class="overview-grid">
+      <div class="glass-card overview">
+        <h3 class="chart-title">Progression globale</h3>
+        <p class="chart-subtitle">Moyenne sur les {{ items.length }} cours commencés</p>
+        <div class="overall">
+          <strong>{{ averageProgress }} %</strong>
+          <div class="skill-bar big">
+            <div class="skill-fill" [style.width.%]="animated ? averageProgress : 0"></div>
           </div>
         </div>
+        <p class="overview-note" *ngIf="toReview">
+          {{ toReview }} cours terminé{{ toReview > 1 ? 's' : '' }} en attente de ton avis.
+        </p>
       </div>
+
+      <div class="glass-card resume" *ngIf="resumeCourse as course; else allDone">
+        <div class="section-label">REPRENDRE</div>
+        <h3 class="resume-title">{{ course.courseTitle }}</h3>
+        <p class="chart-subtitle">
+          {{ pageLabel(course) }}<span *ngIf="course.lastAccessedAt"> · consulté {{ relativeDate(course.lastAccessedAt) }}</span>
+        </p>
+        <div class="skill-bar">
+          <div class="skill-fill" [style.width.%]="animated ? progressOf(course) : 0"></div>
+        </div>
+        <a class="btn-primary" [routerLink]="['/frontoffice/courses', course.courseId, 'ai']">Continuer ({{ progressOf(course) }} %)</a>
+      </div>
+      <ng-template #allDone>
+        <div class="glass-card resume">
+          <div class="section-label">BRAVO</div>
+          <h3 class="resume-title">Tous tes cours sont terminés</h3>
+          <p class="chart-subtitle">Découvre un nouveau cours dans la bibliothèque.</p>
+          <a class="btn-primary" routerLink="/frontoffice/courses">Voir les cours</a>
+        </div>
+      </ng-template>
     </div>
 
-    <!-- Skill Mastery -->
-    <div class="glass-card">
-      <h3 class="chart-title mb-5">Skill Mastery</h3>
-      <div class="skills-list">
-        <div *ngFor="let skill of skills; let i = index" class="skill-row">
-          <div class="skill-header">
-            <span class="skill-name">{{ skill.name }}</span>
-            <span class="skill-pct">{{ skill.value }}%</span>
-          </div>
-          <div class="skill-bar">
-            <div class="skill-fill"
-              [style.width]="skillWidths[i] || '0%'"
-              [style.transitionDelay]="(i * 0.1) + 's'">
+    <!-- Liste des cours -->
+    <section class="courses-section">
+      <div class="list-header">
+        <h2 class="certs-title">Mes cours</h2>
+        <div class="filters" role="tablist">
+          <button type="button" [class.active]="filter === 'all'" (click)="filter = 'all'; page = 1">Tous ({{ items.length }})</button>
+          <button type="button" [class.active]="filter === 'in-progress'" (click)="filter = 'in-progress'; page = 1">En cours ({{ inProgress.length }})</button>
+          <button type="button" [class.active]="filter === 'completed'" (click)="filter = 'completed'; page = 1">Terminés ({{ completed.length }})</button>
+        </div>
+      </div>
+
+      <p class="state-box" *ngIf="!visibleItems.length">Aucun cours dans cette catégorie.</p>
+
+      <div class="course-list">
+        <article class="course-row" *ngFor="let item of visibleItems | paginate:page:8; trackBy: trackByCourse" [class.is-completed]="item.completed">
+          <div class="course-main">
+            <div class="course-top">
+              <span class="badge" [class.badge-done]="item.completed">{{ item.completed ? 'Terminé' : 'En cours' }}</span>
+              <span class="course-category" *ngIf="item.courseCategory">{{ item.courseCategory }}</span>
+            </div>
+            <h3 class="course-title">{{ item.courseTitle }}</h3>
+            <div class="course-meta">
+              <span *ngIf="pageLabel(item)">{{ pageLabel(item) }}</span>
+              <span>{{ formatDuration(item.timeSpentSeconds) }} d'étude</span>
+              <span *ngIf="item.quizAnswered && item.quizTotal">Quiz : {{ item.quizCorrect || 0 }}/{{ item.quizTotal }} bonnes réponses</span>
+              <span *ngIf="item.completed && item.completedAt">Terminé {{ relativeDate(item.completedAt) }}</span>
+              <span *ngIf="!item.completed && item.lastAccessedAt">Consulté {{ relativeDate(item.lastAccessedAt) }}</span>
+            </div>
+            <div class="row-progress">
+              <div class="skill-bar">
+                <div class="skill-fill" [class.done]="item.completed" [style.width.%]="animated ? progressOf(item) : 0"></div>
+              </div>
+              <span class="skill-pct">{{ progressOf(item) }} %</span>
             </div>
           </div>
-        </div>
+
+          <div class="course-actions">
+            <ng-container *ngIf="item.completed">
+              <div class="my-rating" *ngIf="item.myRating; else rateIt">
+                <span class="stars"><span *ngFor="let n of starValues" [class.on]="n <= (item.myRating || 0)">★</span></span>
+                <small>Ta note</small>
+              </div>
+              <ng-template #rateIt>
+                <a class="btn-outline" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']" [queryParams]="{ page: 'avis' }">Donner mon avis</a>
+              </ng-template>
+              <a class="btn-link" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">Revoir le cours</a>
+            </ng-container>
+            <a *ngIf="!item.completed" class="btn-primary" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">Continuer</a>
+          </div>
+        </article>
       </div>
-    </div>
-
-  </div>
-
-  <!-- Certificates -->
-  <section class="certs-section">
-    <h2 class="certs-title">Recent Certificates</h2>
-    <div class="certs-grid">
-      <div *ngFor="let cert of certificates" class="cert-card">
-        <div class="cert-glow"></div>
-        <div class="cert-icon">🏆</div>
-        <div class="cert-year">CERTIFIED · {{ cert.year }}</div>
-        <h4 class="cert-name">{{ cert.title }}</h4>
-        <div class="cert-issuer">Issued by Wifak Bank Academy</div>
-      </div>
-    </div>
-  </section>
-
+      <app-pagination [total]="visibleItems.length" [(page)]="page" [pageSize]="8" label="cours"></app-pagination>
+    </section>
+  </ng-container>
 </div>

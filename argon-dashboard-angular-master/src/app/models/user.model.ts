@@ -11,5 +11,7 @@ export interface User {
   createdAt?: string;
   updatedAt?: string;
   lastLoginAt?: string;
+  // Date de la photo de profil (sert à rafraîchir l'image après un changement)
+  avatarVersion?: string;
   courses?: Course[];
 }

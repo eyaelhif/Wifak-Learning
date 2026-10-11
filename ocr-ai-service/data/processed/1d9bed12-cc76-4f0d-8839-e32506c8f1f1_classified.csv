@@ -1,0 +1,231 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0000,1,Chapitre 3 Modèles de Cycle de vie logiciel et méthodes de développement,NON_IMPORTANT,0.059,,,,Modèles,Chapitre 3 Modèles de Cycle de vie logiciel et méthodes de développement
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0001,1,UP GL-BD,NON_IMPORTANT,0.001,,,,UP GL-BD,UP GL-BD
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0002,2,Objectifs du Chapitre 3 Partie 1,NON_IMPORTANT,0.005,,,,Objectifs du Chapitre,Objectifs du Chapitre 3 Partie 1
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0003,2,Objectifs du Chapitre 3 Partie 1,NON_IMPORTANT,0.395,,,,Objectifs du Chapitre,Définir les étapes d’un cycle de vie logiciel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0004,2,Objectifs du Chapitre 3 Partie 1,NON_IMPORTANT,0.445,,,,Objectifs du Chapitre,Expliquer différents modèles de cycles de vie logiciel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0005,2,Objectifs du Chapitre 3 Partie 1,NON_IMPORTANT,0.472,,,,Objectifs du Chapitre,Choisir le cycle de vie adapté pour un type de projet donné.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0006,3,Plan chapitre 3 Partie 1,NON_IMPORTANT,0.003,,,,Partie,Plan chapitre 3 Partie 1
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0007,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.014,,,,II,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0008,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.289,,,,,Modèle de cycle de vie en cascade
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0009,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.197,,,,,Modèle de cycle de vie en V
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0010,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.245,,,,,Modèle de cycle de vie par prototypage
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0011,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.203,,,,,Modèle de cycle de vie incrémental
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0012,3,I. Introduction II. Définition du Cycle de vie logiciel III. Modèles de cycle de vie logiciel :,NON_IMPORTANT,0.172,,,,,Modèle de cycle de vie en spirale
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0013,4,INTRODUCTION,NON_IMPORTANT,0.414,,,,Question,Question : Que va-t-on faire pour construire un logiciel de qualité?
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0014,4,INTRODUCTION,NON_IMPORTANT,0.214,,,,Réponse,Réponse : Adopter des bonnes pratiques
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0015,5,Définition : Cycle de vie logiciel,NON_IMPORTANT,0.015,,,,Cycle de vie,Définition : Cycle de vie logiciel
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0016,5,Définition du cycle de vie Ensemble d’étapes qui composent le processus de développement et d’utilisation du logiciel,NON_IMPORTANT,0.246,,,,Ensemble,Définition du cycle de vie Ensemble d’étapes qui composent le processus de développement et d’utilisation du logiciel
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0017,6,Modèle de Cycle de vie logiciel,NON_IMPORTANT,0.004,,,,Modèle de Cycle,Modèle de Cycle de vie logiciel
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0018,6,Modèle de Cycle de vie logiciel,IMPORTANT,0.921,FACT,FACT,EASY,Modèle de Cycle,Modélisation conventionnelle de la succession d’étapes qui préside à la mise en œuvre d’un produit logiciel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0019,6,Modèle de Cycle de vie logiciel,IMPORTANT,0.785,DEFINITION,DEFINITION,EASY,Plusieurs modèles,"Plusieurs modèles : en cascade, en V, en spirale, par prototypage, incrémental, etc."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0020,6,Modèle de Cycle de vie logiciel,NON_IMPORTANT,0.013,,,,objectifs de ces,Les objectifs de ces modèles :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0021,6,Modèle de Cycle de vie logiciel,NON_IMPORTANT,0.438,,,,Modèle de Cycle,Représenter le processus de développement de manière graphique et physique.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0022,6,Modèle de Cycle de vie logiciel,IMPORTANT,0.615,FACT,FACT,EASY,Modèle de Cycle,Donner une structure autour de laquelle les activités d’assurance qualité peuvent être construites.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0023,7,Modèle de cycle de vie en cascade (1/3),NON_IMPORTANT,0.004,,,,Modèle de cycle,Modèle de cycle de vie en cascade (1/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0024,7,On passe à l’étape suivante si l’examen (la validation) est satisfaisant.,NON_IMPORTANT,0.127,,,,,On passe à l’étape suivante si l’examen (la validation) est satisfaisant.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0025,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.004,,,,Modèle de cycle,Modèle de cycle de vie en Cascade (2/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0026,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.335,,,,Modèle de cycle,Le développement se divise en étapes.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0027,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.405,,,,Modèle de cycle,Chaque étape se termine à une date précise.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0028,8,Modèle de cycle de vie en Cascade (2/3),IMPORTANT,0.807,DEFINITION,DEFINITION,EASY,Modèle de cycle,Des documents/programmes sont produits à la fin de chaque étape.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0029,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.321,,,,Modèle de cycle,Le résultat de chaque étape est soumis à un examen (Validation).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0030,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.475,,,,Modèle de cycle,On passe à l’étape suivante si l’examen est satisfaisant.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0031,8,Modèle de cycle de vie en Cascade (2/3),IMPORTANT,0.551,FACT,FACT,EASY,Modèle de cycle,Chaque phase doit pouvoir nécessairement renvoyer à la phase précédente en cas de
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0032,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.118,,,,Modèle de cycle,"défauts constatés en aval (par exemple, en cas d'erreur découverte lors des tests, il est"
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0033,8,Modèle de cycle de vie en Cascade (2/3),NON_IMPORTANT,0.05,,,,Modèle de cycle,nécessaire de retourner à la phase de programmation)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0034,9,Modèle de cycle de vie en cascade (3/3),NON_IMPORTANT,0.005,,,,Modèle de cycle,Modèle de cycle de vie en cascade (3/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0035,9,Modèle de cycle de vie en cascade (3/3),NON_IMPORTANT,0.263,,,,Modèle de cycle,Simple à mettre en place.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0036,9,Modèle de cycle de vie en cascade (3/3),IMPORTANT,0.713,DEFINITION,DEFINITION,EASY,Modèle de cycle,Permet de garantir l'existence d'une documentation bien structurée
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0037,9,Modèle de cycle de vie en cascade (3/3),NON_IMPORTANT,0.249,,,,Modèle de cycle,"Détection tardive des erreurs => Augmentation du coût de la correction, etc."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0038,9,Modèle de cycle de vie en cascade (3/3),IMPORTANT,0.654,EVALUATION,DISADVANTAGE,EASY,Modèle de cycle,N’est pas efficace pour les projets qui exigent la prise en considération de risques.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0039,10,Modèle de cycle de vie en V (1/3),NON_IMPORTANT,0.003,,,,Modèle de cycle,Modèle de cycle de vie en V (1/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0040,11,Modèle de cycle de vie en V (2/3),NON_IMPORTANT,0.003,,,,Modèle de cycle,Modèle de cycle de vie en V (2/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0041,11,Modèle de cycle de vie en V (2/3),NON_IMPORTANT,0.414,,,,Modèle de cycle,Les premières étapes préparent les dernières.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0042,11,Modèle de cycle de vie en V (2/3),IMPORTANT,0.517,FACT,FACT,MEDIUM,Modèle de cycle,2 sortes de dépendances entre les étapes du modèle de cycle de vie en V .
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0043,11,Modèle de cycle de vie en V (2/3),IMPORTANT,0.92,DEFINITION,DEFINITION,EASY,Modèle de cycle,"Enchaînement séquentiel (modèle en cascade) de gauche à droite, les résultats des étapes de départ sont utilisés par les étapes d’arrivée."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0044,12,Modèle de cycle de vie en V (3/3),NON_IMPORTANT,0.003,,,,Modèle de cycle,Modèle de cycle de vie en V (3/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0045,12,Modèle de cycle de vie en V (3/3),NON_IMPORTANT,0.354,,,,Modèle de cycle,Vérification objective des spécifications.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0046,12,Modèle de cycle de vie en V (3/3),NON_IMPORTANT,0.379,,,,Modèle de cycle,Modèle plus réaliste que le modèle en cascade.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0047,12,Modèle de cycle de vie en V (3/3),NON_IMPORTANT,0.423,,,,Modèle de cycle,Eprouvé pour des grands projets (le modèle le plus utilisé).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0048,12,Modèle de cycle de vie en V (3/3),IMPORTANT,0.816,DEFINITION,DEFINITION,EASY,Modèle de cycle,N’est pas efficace lorsque les besoins du client ne sont pas stables.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0049,13,Modèle de cycle de vie par prototypage (1/3),NON_IMPORTANT,0.012,,,,Modèle de cycle,Modèle de cycle de vie par prototypage (1/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0050,14,Modèle de cycle de vie par prototypage (2/3),NON_IMPORTANT,0.012,,,,Modèle de cycle,Modèle de cycle de vie par prototypage (2/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0051,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.971,DEFINITION,DEFINITION,EASY,Modèle de cycle,Les spécification initialement données par le client sont d’ordre général et ne donnent que des grandes lignes.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0052,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.784,FACT,FACT,EASY,Modèle de cycle,"Raffinement des spécifications, des fonctionnalités et performances par des prototypes successifs."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0053,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.793,FACT,FACT,EASY,Modèle de cycle,Les prototypes servent comme catalyseur pour mieux cerner les estimations et les coûts de développement.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0054,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.872,FACT,FACT,EASY,Modèle de cycle,Invitation et implication du client à intervenir dans l’expression de son besoin en fonction de l’évolution du prototype.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0055,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.772,FACT,FACT,EASY,Modèle de cycle,L’analyse de chaque prototype conduit à un développement souvent rapide en but de converger rapidement.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0056,14,Modèle de cycle de vie par prototypage (2/3),IMPORTANT,0.558,FACT,FACT,EASY,Modèle de cycle,Expérimentation de plusieurs techniques de réalisation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0057,15,Modèle de cycle de vie par prototypage (3/3),NON_IMPORTANT,0.016,,,,Modèle de cycle,Modèle de cycle de vie par prototypage (3/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0058,15,Modèle de cycle de vie par prototypage (3/3),IMPORTANT,0.64,FACT,FACT,EASY,Modèle de cycle,Le client participe activement dans le développement du produit
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0059,15,Modèle de cycle de vie par prototypage (3/3),IMPORTANT,0.819,FACT,FACT,EASY,Modèle de cycle,Le client reçoit des résultats tangibles rapidement (expérimentation rapide des fonctionnalités souhaitées par les utilisateurs).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0060,15,Modèle de cycle de vie par prototypage (3/3),IMPORTANT,0.707,FACT,FACT,EASY,Modèle de cycle,Introduction d’un feedback immédiat de la part des utilisateurs.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0061,15,Modèle de cycle de vie par prototypage (3/3),IMPORTANT,0.76,FACT,FACT,EASY,Modèle de cycle,Amélioration de la communication entre l’équipe de développement et le client.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0062,15,Modèle de cycle de vie par prototypage (3/3),NON_IMPORTANT,0.257,,,,Modèle de cycle,Permet d’éviter l’effet Tunnel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0063,15,Modèle de cycle de vie par prototypage (3/3),NON_IMPORTANT,0.442,,,,Modèle de cycle,Le coût du projet peut rapidement s’éclater.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0064,15,Modèle de cycle de vie par prototypage (3/3),NON_IMPORTANT,0.381,,,,Modèle de cycle,Il est impossible d’estimer les délais au démarrage du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0065,16,Modèle de cycle de vie incrémental (1/3),NON_IMPORTANT,0.017,,,,Modèle de cycle,Modèle de cycle de vie incrémental (1/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0066,17,Modèle de cycle de vie incrémental (2/3),NON_IMPORTANT,0.017,,,,Modèle de cycle,Modèle de cycle de vie incrémental (2/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0067,17,Modèle de cycle de vie incrémental (2/3),NON_IMPORTANT,0.472,,,,Modèle de cycle,Développer des applications en étendant PROGRESSIVEMENT ses fonctionnalités.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0068,17,Modèle de cycle de vie incrémental (2/3),IMPORTANT,0.961,DEFINITION,DEFINITION,EASY,stratégie,La stratégie consiste à développer le logiciel par extension successive à partir d’un produit « Noyau » du logiciel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0069,17,Modèle de cycle de vie incrémental (2/3),IMPORTANT,0.577,FACT,FACT,MEDIUM,Modèle de cycle,"Permet d’éviter de TOUT CONCEVOIR, de TOUT TESTER comme l’approche en cascade."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0070,17,Modèle de cycle de vie incrémental (2/3),IMPORTANT,0.513,FACT,FACT,EASY,Modèle de cycle,Cette technique a des répercussions sur la répartition des efforts en fonction du temps.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0071,18,Modèle de cycle de vie incrémental (3/3),NON_IMPORTANT,0.017,,,,Modèle de cycle,Modèle de cycle de vie incrémental (3/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0072,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.798,FACT,FACT,EASY,Modèle de cycle,Le développement du projet sous forme d’incréments est plus simple.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0073,18,Modèle de cycle de vie incrémental (3/3),NON_IMPORTANT,0.449,,,,Modèle de cycle,Les intégrations sont progressives.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0074,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.615,FACT,FACT,EASY,Modèle de cycle,Il peut y avoir des livraisons et des mises en service après chaque intégration d’incrément.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0075,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.56,FACT,FACT,EASY,Modèle de cycle,Permet d’optimiser le temps et le partage des tâches.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0076,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.675,FACT,FACT,EASY,Modèle de cycle,Diminution d’effort pendant la phase de test d’intégration.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0077,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.835,FACT,FACT,EASY,Modèle de cycle,Les incréments doivent être indépendants aussi bien fonctionnellement qu’au niveau des calendriers de développement.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0078,18,Modèle de cycle de vie incrémental (3/3),IMPORTANT,0.661,FACT,FACT,EASY,Modèle de cycle,La difficulté de fixation des incréments dès le début du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0079,19,Modèle de cycle de vie en Spirale (1/3),NON_IMPORTANT,0.008,,,,Modèle de cycle,Modèle de cycle de vie en Spirale (1/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0080,20,Modèle de cycle de vie en Spirale (2/3),NON_IMPORTANT,0.008,,,,Modèle de cycle,Modèle de cycle de vie en Spirale (2/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0081,20,Modèle de cycle de vie en Spirale (2/3),IMPORTANT,0.893,DEFINITION,DEFINITION,EASY,Interprétation,Interprétation : chaque mini-cycle se déroule en 4 phases
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0082,20,Modèle de cycle de vie en Spirale (2/3),NON_IMPORTANT,0.307,,,,Modèle de cycle,"Analyse des besoins, Spécification."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0083,20,Modèle de cycle de vie en Spirale (2/3),NON_IMPORTANT,0.478,,,,Modèle de cycle,"Analyse des risques, Alternatives, Maquettage."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0084,20,Modèle de cycle de vie en Spirale (2/3),IMPORTANT,0.52,FACT,FACT,EASY,Modèle de cycle,Conception et Implémentation de la solution retenue.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0085,20,Modèle de cycle de vie en Spirale (2/3),IMPORTANT,0.626,FACT,FACT,EASY,Modèle de cycle,"Vérification, Validation, Planification du cycle suivant."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0086,21,Modèle de cycle de vie en Spirale (3/3),NON_IMPORTANT,0.008,,,,Modèle de cycle,Modèle de cycle de vie en Spirale (3/3)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0087,21,Modèle de cycle de vie en Spirale (3/3),IMPORTANT,0.868,DEFINITION,DEFINITION,EASY,Nouveau,"Nouveau : analyse des risques, maquettes, prototypages"
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0088,21,Modèle de cycle de vie en Spirale (3/3),NON_IMPORTANT,0.366,,,,Modèle de cycle,"Modèle complet, complexe et général."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0089,21,Modèle de cycle de vie en Spirale (3/3),NON_IMPORTANT,0.368,,,,Modèle de cycle,Effort important pour la mise en œuvre.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0090,21,Modèle de cycle de vie en Spirale (3/3),NON_IMPORTANT,0.318,,,,Modèle de cycle,Utilisé pour des projets innovants ou à risques.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0091,22,Objectifs du Chapitre 3 Partie 2,NON_IMPORTANT,0.01,,,,Objectifs du Chapitre,Objectifs du Chapitre 3 Partie 2
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0092,22,Objectifs du Chapitre 3 Partie 2,IMPORTANT,0.75,FACT,FACT,EASY,Objectifs du Chapitre,Distinguer entre une méthode lourde et une méthode agile.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0093,22,Objectifs du Chapitre 3 Partie 2,IMPORTANT,0.86,FACT,FACT,EASY,Objectifs du Chapitre,Illustrer les principales caractéristiques d’une méthode de développement – lourde ou agile.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0094,22,Objectifs du Chapitre 3 Partie 2,NON_IMPORTANT,0.484,,,,Objectifs du Chapitre,Explorer les instances du processus unifié 2TUP et RUP.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0095,22,Objectifs du Chapitre 3 Partie 2,IMPORTANT,0.831,FACT,FACT,EASY,Objectifs du Chapitre,Organiser et planifier un projet informatique conformément à une méthode de développement donnée.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0096,23,Plan chapitre 3 Partie 2,NON_IMPORTANT,0.004,,,,Partie,Plan chapitre 3 Partie 2
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0097,23,Plan chapitre 3 Partie 2,NON_IMPORTANT,0.141,,,,RUP,RUP (Rational Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0098,23,Plan chapitre 3 Partie 2,NON_IMPORTANT,0.058,,,,Track Unified Process,2TUP (Two Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0099,24,Méthodes lourdes,NON_IMPORTANT,0.004,,,,Méthodes lourdes,Méthodes lourdes
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0100,24,Méthodes lourdes,IMPORTANT,0.949,DEFINITION,DEFINITION,EASY,processus unifié UP,Le processus unifié (UP) est une méthode générique de développement de logiciels.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0101,24,Méthodes lourdes,IMPORTANT,0.615,FACT,FACT,EASY,Méthodes lourdes,Cette méthode nécessite donc d'être adaptée à chacun des projets pour lesquels elle sera employée.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0102,24,Méthodes lourdes,NON_IMPORTANT,0.243,,,,Méthodes lourdes,Piloté par les cas d’utilisation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0103,25,Méthodes lourdes,NON_IMPORTANT,0.004,,,,Méthodes lourdes,Méthodes lourdes
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0104,25,Méthodes lourdes,NON_IMPORTANT,0.125,,,,Méthodes lourdes,UP est piloté par les cas d'utilisation :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0105,25,Méthodes lourdes,IMPORTANT,0.787,FACT,FACT,EASY,Méthodes lourdes,"Système analysé, conçu et développé pour des utilisateurs."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0106,25,Méthodes lourdes,IMPORTANT,0.824,FACT,FACT,EASY,Méthodes lourdes,Tout doit donc être fait en adoptant le point de vue utilisateur.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0107,25,Méthodes lourdes,NON_IMPORTANT,0.057,,,,UP est centré,UP est centré sur l'architecture :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0108,25,Méthodes lourdes,IMPORTANT,0.788,FACT,FACT,EASY,Méthodes lourdes,L'architecture du système est décrite à l'aide de différentes vues.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0109,25,Méthodes lourdes,NON_IMPORTANT,0.052,,,,Méthodes lourdes,L'architecte procède de manière incrémentale :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0110,25,Méthodes lourdes,NON_IMPORTANT,0.483,,,,Méthodes lourdes,Il commence par définir une architecture simplifiée qui répond aux besoins classés comme prioritaires
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0111,25,Méthodes lourdes,IMPORTANT,0.782,PROCESS,PROCESS,MEDIUM,Méthodes lourdes,Puis définit à partir de l’architecture simplifiée les sous- systèmes de manière beaucoup plus précise.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0112,26,Méthodes lourdes,NON_IMPORTANT,0.004,,,,Méthodes lourdes,Méthodes lourdes
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0113,26,Méthodes lourdes,NON_IMPORTANT,0.052,,,,UP est itératif,UP est itératif et incrémental :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0114,26,Méthodes lourdes,IMPORTANT,0.913,FACT,FACT,EASY,Méthodes lourdes,Le travail itératif permet à l'équipe de capitaliser à chaque cycle les enseignements du cycle précédent.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0115,26,Méthodes lourdes,IMPORTANT,0.875,FACT,FACT,EASY,Méthodes lourdes,"En procédant de manière itérative, il est possible de découvrir les erreurs et les incompréhensions plus tôt."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0116,26,Méthodes lourdes,IMPORTANT,0.929,FACT,FACT,MEDIUM,Méthodes lourdes,Le feedback de l'utilisateur est aussi encouragé et les tests effectués à chaque utilisation permettent d'avoir une vision plus objective de l'avancement du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0117,26,Méthodes lourdes,IMPORTANT,0.558,EVALUATION,DISADVANTAGE,EASY,Méthodes lourdes,Maintenir une liste de risques tout au long du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0118,27,Méthodes lourdes,NON_IMPORTANT,0.004,,,,Méthodes lourdes,Méthodes lourdes
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0119,27,Méthodes lourdes,NON_IMPORTANT,0.302,,,,Méthodes lourdes,Etude d’opportunité/ Inception/ Pré-etude..
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0120,28,Le Processus Unifié (UP),NON_IMPORTANT,0.002,,,,UP,Le Processus Unifié (UP)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0121,28,Le Processus Unifié (UP),NON_IMPORTANT,0.063,,,,pricncipales activités,Les pricncipales activités dans UP :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0122,28,Le Processus Unifié (UP),NON_IMPORTANT,0.39,,,,UP,Identification des besoins fonctionnels.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0123,28,Le Processus Unifié (UP),IMPORTANT,0.541,FACT,FACT,EASY,UP,Identification des besoins non fonctionnels.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0124,28,Le Processus Unifié (UP),IMPORTANT,0.514,FACT,FACT,EASY,UP,Formalisation du système à partir des besoins.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0125,28,Le Processus Unifié (UP),IMPORTANT,0.57,FACT,FACT,EASY,UP,Modélisations de diagrammes statiques et dynamiques.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0126,28,Le Processus Unifié (UP),NON_IMPORTANT,0.351,,,,UP,Définition de l’architecture du système.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0127,28,Le Processus Unifié (UP),NON_IMPORTANT,0.248,,,,UP,Etendre les diagrammes d’analyse.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0128,28,Le Processus Unifié (UP),IMPORTANT,0.617,FACT,FACT,EASY,UP,Prise en compte des contraintes de l’architecture technique.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0129,29,Le Processus Unifié (UP),NON_IMPORTANT,0.002,,,,UP,Le Processus Unifié (UP)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0130,29,Le Processus Unifié (UP),IMPORTANT,0.782,FACT,FACT,EASY,UP,Vérifier l’implémentation de tous les besoins (fonctionnels et non fonctionnels).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0131,29,Le Processus Unifié (UP),NON_IMPORTANT,0.391,,,,UP,Vérifier l’interaction entre les objets.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0132,29,Le Processus Unifié (UP),NON_IMPORTANT,0.482,,,,UP,Vérifier l’intégration de tous les composants.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0133,29,Le Processus Unifié (UP),IMPORTANT,0.618,FACT,FACT,EASY,UP,"Différents niveaux de tests (unitaires, d’intégration, de performance, etc.)."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0134,30,Le Processus Unifié (UP),NON_IMPORTANT,0.002,,,,UP,Le Processus Unifié (UP)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0135,30,1. Etude d’opportunité/ Inception/ Pré-Etude :,NON_IMPORTANT,0.001,,,,1. Etude d’opportunité/,1. Etude d’opportunité/ Inception/ Pré-Etude :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0136,30,1. Etude d’opportunité/ Inception/ Pré-Etude :,IMPORTANT,0.849,EVALUATION,DISADVANTAGE,EASY,1. Etude d’opportunité/,"Cette phase pose la question de la faisabilité du projet, des frontières du système, des risques majeurs qui pourraient mettre en péril le projet."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0137,30,1. Etude d’opportunité/ Inception/ Pré-Etude :,IMPORTANT,0.946,FACT,FACT,EASY,1. Etude d’opportunité/,"A la fin de cette phase, est établi un document donnant une vision globale des principales exigences, des fonctionnalités clés et des contraintes majeures."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0138,30,1. Etude d’opportunité/ Inception/ Pré-Etude :,IMPORTANT,0.877,DEFINITION,DEFINITION,EASY,1. Etude d’opportunité/,Environ 10 % des cas d'utilisation sont connus à l'issue de cette phase.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0139,30,1. Etude d’opportunité/ Inception/ Pré-Etude :,IMPORTANT,0.564,EVALUATION,DISADVANTAGE,EASY,1. Etude d’opportunité/,"Il convient aussi d'établir une estimation initiale des risques, un ""Project Plan"", un ""Business Model""."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0140,31,Le Processus Unifié (UP),NON_IMPORTANT,0.002,,,,UP,Le Processus Unifié (UP)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0141,31,Le Processus Unifié (UP),IMPORTANT,0.631,FACT,FACT,EASY,UP,Reprise des résultats de la phase d’incubation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0142,31,Le Processus Unifié (UP),IMPORTANT,0.531,FACT,FACT,EASY,UP,Spécification détaillée des cas d’utilisation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0143,31,Le Processus Unifié (UP),IMPORTANT,0.506,FACT,FACT,EASY,UP,Détermination de l’architecture de référence.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0144,31,Le Processus Unifié (UP),IMPORTANT,0.844,FACT,FACT,EASY,UP,Construction d’une première version du produit (version bêta ainsi qu’une version du manuel utilisateur).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0145,31,Le Processus Unifié (UP),NON_IMPORTANT,0.384,,,,UP,Construction de tous les cas d’utilisation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0146,31,Le Processus Unifié (UP),NON_IMPORTANT,0.274,,,,UP,Test et correction des anomalies.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0147,31,Le Processus Unifié (UP),NON_IMPORTANT,0.354,,,,UP,Préparer la version finale du produit.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0148,32,RUP (Rational Unified Process),NON_IMPORTANT,0.003,,,,RUP Rational Unified,RUP (Rational Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0149,32,RUP (Rational Unified Process),IMPORTANT,0.775,DEFINITION,DEFINITION,EASY,RUP,RUP est une instance / implémentation de UP.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0150,32,RUP (Rational Unified Process),IMPORTANT,0.91,DEFINITION,DEFINITION,EASY,RUP,RUP est une démarche de développement qui est souvent utilisé conjointement au langage UML.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0151,33,RUP (Rational Unified Process),NON_IMPORTANT,0.003,,,,RUP Rational Unified,RUP (Rational Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0152,33,RUP (Rational Unified Process),NON_IMPORTANT,0.403,,,,RUP,RUP: Définition et notation
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0153,33,RUP (Rational Unified Process),IMPORTANT,0.739,FACT,FACT,EASY,RUP Rational Unified,"Élément d’information, produit ou utilisé lors d’une activité de développement logiciel (modèle, source, etc.)"
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0154,33,RUP (Rational Unified Process),NON_IMPORTANT,0.268,,,,RUP Rational Unified,Opération exécutée au sein d’un état.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0155,33,RUP (Rational Unified Process),NON_IMPORTANT,0.157,,,,RUP Rational Unified,Une activité peut être interrompue.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0156,33,RUP (Rational Unified Process),NON_IMPORTANT,0.495,,,,RUP Rational Unified,Comportement et responsabilités d’un ensemble de personnes.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0157,34,RUP (Rational Unified Process),NON_IMPORTANT,0.003,,,,RUP Rational Unified,RUP (Rational Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0158,35,RUP (Rational Unified Process),NON_IMPORTANT,0.003,,,,RUP Rational Unified,RUP (Rational Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0159,35,RUP (Rational Unified Process),IMPORTANT,0.727,DEFINITION,DEFINITION,EASY,RUP,RUP: Exemple illustratif des activités Analyse et
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0160,36,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0161,36,2TUP (2 Track Unified Process),NON_IMPORTANT,0.34,,,,2TUP 2 Track,Le développement d’un système peut se
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0162,36,décomposer suivant :,NON_IMPORTANT,0.003,,,,décomposer suivant,décomposer suivant :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0163,36,décomposer suivant :,NON_IMPORTANT,0.069,,,,branche fonctionnelle,Une branche fonctionnelle :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0164,36,décomposer suivant :,NON_IMPORTANT,0.055,,,,phase de réalisation,La phase de réalisation :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0165,36,décomposer suivant :,IMPORTANT,0.663,FACT,FACT,EASY,décomposer suivant,Capitalise la connaissance du métier de l’entreprise.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0166,36,décomposer suivant :,NON_IMPORTANT,0.337,,,,décomposer suivant,Capture les besoins fonctionnels.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0167,36,décomposer suivant :,IMPORTANT,0.697,FACT,FACT,EASY,décomposer suivant,Capitalise un savoir-faire technique et/ou des contraintes techniques.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0168,36,décomposer suivant :,IMPORTANT,0.931,DEFINITION,DEFINITION,EASY,décomposer suivant,Les techniques développées pour le système sont indépendantes des fonctions à réaliser.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0169,36,décomposer suivant :,IMPORTANT,0.694,FACT,FACT,EASY,décomposer suivant,"Réunir les deux branches, permettant de mener une conception applicative ."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0170,36,décomposer suivant :,NON_IMPORTANT,0.364,,,,décomposer suivant,Livrer une solution adaptée aux besoins.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0171,37,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0172,38,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0173,38,2TUP (2 Track Unified Process),NON_IMPORTANT,0.419,,,,2TUP 2 Track,S’intéresser au métier de l’utilisateur.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0174,38,2TUP (2 Track Unified Process),IMPORTANT,0.93,FACT,FACT,EASY,2TUP 2 Track,Etudier précisément la spécification fonctionnelle de manière à obtenir une idée de ce que réalise le système sans se soucier des technologies à utiliser.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0175,39,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0176,40,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0177,40,2TUP (2 Track Unified Process),IMPORTANT,0.907,FACT,FACT,EASY,2TUP 2 Track,Voit toutes les contraintes et les choix dimensionnant la conception du système (outils+matériel+contrainte d’intégration).
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0178,40,2TUP (2 Track Unified Process),IMPORTANT,0.548,FACT,FACT,EASY,2TUP 2 Track,Capture des besoins techniques avec l’existant.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0179,40,2TUP (2 Track Unified Process),IMPORTANT,0.728,FACT,FACT,EASY,2TUP 2 Track,Définit les composants nécessaires à la construction de l’architecture technique.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0180,41,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0181,42,2TUP (2 Track Unified Process),NON_IMPORTANT,0.002,,,,2TUP 2 Track,2TUP (2 Track Unified Process)
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0182,42,2TUP (2 Track Unified Process),NON_IMPORTANT,0.369,,,,2TUP 2 Track,Codage des composants + test.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0183,42,2TUP (2 Track Unified Process),NON_IMPORTANT,0.293,,,,2TUP 2 Track,Intégration des 2 branches.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0184,42,2TUP (2 Track Unified Process),IMPORTANT,0.52,FACT,FACT,EASY,2TUP 2 Track,Étude de la réalisation de chaque composant.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0185,42,2TUP (2 Track Unified Process),NON_IMPORTANT,0.266,,,,2TUP 2 Track,Validation et vente du produit.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0186,43,Synthèse : Méthodologie lourde ou méthodologie agile,NON_IMPORTANT,0.137,,,,Synthèse,Synthèse : Méthodologie lourde ou méthodologie agile
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0187,43,Synthèse : Méthodologie lourde ou méthodologie agile,IMPORTANT,0.774,EVALUATION,DISADVANTAGE,EASY,Méthodologie lourde ou,Parfois difficile à mettre en œuvre de façon spécifique.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0188,43,Synthèse : Méthodologie lourde ou méthodologie agile,IMPORTANT,0.768,FACT,FACT,EASY,Méthodologie lourde ou,UP pour les gros projets qui génèrent beaucoup de documentation.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0189,43,Synthèse : Méthodologie lourde ou méthodologie agile,IMPORTANT,0.507,FACT,FACT,EASY,Méthodologie lourde ou,Quelles activités pouvons-nous abandonner tout en produisant des logiciels de qualité?
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0190,43,Synthèse : Méthodologie lourde ou méthodologie agile,IMPORTANT,0.671,FACT,FACT,EASY,Méthodologie lourde ou,Comment mieux travailler avec le client pour nous focaliser sur ses besoins les plus prioritaires et être aussi réactifs que possible ?
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0191,43,Synthèse : Méthodologie lourde ou méthodologie agile,NON_IMPORTANT,0.052,,,,Méthodologie lourde ou,Processus unifié vs SCRUM
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0192,43,Synthèse : Méthodologie lourde ou méthodologie agile,IMPORTANT,0.766,DEFINITION,DEFINITION,EASY,Méthodologie lourde ou,RUP 4 fois plus lent que Scrum : jusqu’à 27 rôles !
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0193,43,Synthèse : Méthodologie lourde ou méthodologie agile,NON_IMPORTANT,0.253,,,,Méthodologie lourde ou,beaucoup plus de réunions beaucoup plus de reportings beaucoup plus d’efforts de communication
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0194,44,Méthodes agiles,NON_IMPORTANT,0.004,,,,Méthodes agiles,Méthodes agiles
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0195,44,Méthodes agiles,NON_IMPORTANT,0.09,,,,Méthodes agiles,Manifeste pour le développement agile de logiciels en 2001 :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0196,44,Les 4 valeurs des méthodes agiles :,NON_IMPORTANT,0.005,,,,4 valeurs,Les 4 valeurs des méthodes agiles :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0197,44,Les 4 valeurs des méthodes agiles :,IMPORTANT,0.602,FACT,FACT,EASY,4 valeurs,Priorité aux personnes et aux interactions sur les procédures et les outils ;
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0198,44,Les 4 valeurs des méthodes agiles :,NON_IMPORTANT,0.334,,,,4 valeurs,Priorité aux applications fonctionnelles sur une documentation pléthorique ;
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0199,44,Les 4 valeurs des méthodes agiles :,NON_IMPORTANT,0.48,,,,4 valeurs,Priorité à la collaboration avec le client sur la négociation de contrat ;
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0200,44,Les 4 valeurs des méthodes agiles :,IMPORTANT,0.694,FACT,FACT,EASY,4 valeurs,Priorité à l'acceptation du changement sur la planification.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0201,45,Méthodes agiles,NON_IMPORTANT,0.004,,,,Méthodes agiles,Méthodes agiles
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0202,45,Méthodes agiles,NON_IMPORTANT,0.222,,,,Méthodes agiles,Les 12 principes des méthodes agiles :
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0203,45,Méthodes agiles,IMPORTANT,0.909,FACT,FACT,EASY,Méthodes agiles,Priorité à la satisfaction du client à travers la livraison rapide et continue du logiciel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0204,45,Méthodes agiles,IMPORTANT,0.772,FACT,FACT,EASY,Méthodes agiles,Acceptation des changements même tardifs dans le développement.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0205,45,Méthodes agiles,IMPORTANT,0.857,FACT,FACT,MEDIUM,Méthodes agiles,"Livraison fréquente du logiciel, de 2 semaines à 2 mois, avec une préférence pour les périodes courtes."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0206,45,Méthodes agiles,IMPORTANT,0.861,FACT,FACT,EASY,Méthodes agiles,Acteurs métier et développeurs doivent travailler ensemble quotidiennement tout au long du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0207,45,Méthodes agiles,IMPORTANT,0.534,FACT,FACT,EASY,Méthodes agiles,Construire des projets autour de personnes motivés.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0208,45,Méthodes agiles,IMPORTANT,0.907,EVALUATION,ADVANTAGE,EASY,Méthodes agiles,Le moyen le plus efficace de véhiculer l’information vers et à l’intérieur d’une équipe de développement est la conversation face à face.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0209,46,Méthodes agiles,NON_IMPORTANT,0.004,,,,Méthodes agiles,Méthodes agiles
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0210,46,Méthodes agiles,IMPORTANT,0.919,FACT,FACT,EASY,Méthodes agiles,La métrique principale pour juger de la progression d’un projet est le logiciel fonctionnel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0211,46,Méthodes agiles,IMPORTANT,0.806,FACT,FACT,EASY,Méthodes agiles,Les processus agiles encouragent le développement durable.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0212,46,Méthodes agiles,IMPORTANT,0.905,FACT,FACT,EASY,Méthodes agiles,"Les financeurs, les développeurs et les utilisateurs doivent maintenir un rythme constant indéfiniment."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0213,46,Méthodes agiles,IMPORTANT,0.811,EVALUATION,ADVANTAGE,EASY,Méthodes agiles,Une attention continue à l’excellence technique et au bon design améliore l’agilité.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0214,46,Méthodes agiles,IMPORTANT,0.829,FACT,FACT,EASY,Méthodes agiles,La simplicité – l’art de maximiser le montant de travail non fait – est essentiel.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0215,46,Méthodes agiles,IMPORTANT,0.769,FACT,FACT,EASY,Méthodes agiles,"Les meilleures architectures, besoins et conceptions proviennent des équipes auto-organisées."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0216,46,Méthodes agiles,IMPORTANT,0.869,PROCESS,PROCESS,MEDIUM,Méthodes agiles,"A intervalles réguliers, l’équipe réfléchit aux manières de devenir plus efficace, puis ajuste ses comportements de façon à s’y conformer."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0217,47,Exemple de méthode agile : Scrum,NON_IMPORTANT,0.022,,,,Exemple de méthode,Exemple de méthode agile : Scrum
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0218,47,Exemple de méthode agile : Scrum,IMPORTANT,0.889,DEFINITION,DEFINITION,EASY,Scrum,Scrum est une méthode agile utilisée dans le développement de logiciels.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0219,47,Exemple de méthode agile : Scrum,IMPORTANT,0.794,FACT,FACT,EASY,,Elle vise à satisfaire au mieux les besoins du client tout en maximisant les probabilités de réussite du projet.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0220,47,Exemple de méthode agile : Scrum,IMPORTANT,0.924,FACT,FACT,MEDIUM,Scrum,Un projet utilisant Scrum est composé d'une suite d'itérations courtes de l'ordre de 3 à 6 semaines appelées sprints.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0221,47,Exemple de méthode agile : Scrum,IMPORTANT,0.936,FACT,FACT,EASY,,"A la fin d'un sprint, l'équipe livre au client un incrément de logiciel fini potentiellement livrable."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0222,47,Exemple de méthode agile : Scrum,IMPORTANT,0.805,FACT,FACT,EASY,,Le projet peut être réorienté par le client à la fin de chaque sprint.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0223,47,Exemple de méthode agile : Scrum,IMPORTANT,0.887,FACT,FACT,EASY,,Le backlog du produit constitue l'ensemble du travail connu sur le projet à un instant t.
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0224,47,Exemple de méthode agile : Scrum,IMPORTANT,0.693,FACT,FACT,EASY,,Le travail à faire durant un sprint est listé dans le backlog du
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0225,48,Exemple de méthode agile : Scrum,NON_IMPORTANT,0.02,,,,Exemple de méthode,Exemple de méthode agile : Scrum
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0226,49,Exemple de méthode agile : Scrum,NON_IMPORTANT,0.02,,,,Exemple de méthode,Exemple de méthode agile : Scrum
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0227,49,Scrum : Les outils,NON_IMPORTANT,0.009,,,,Scrum,Scrum : Les outils
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0228,49,Scrum : Les outils,IMPORTANT,0.771,FACT,FACT,EASY,outils,"Les outils dédiés au management de projets agiles exemple IceScrum, Xplanner, etc."
+1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0229,49,Scrum : Les outils,NON_IMPORTANT,0.054,,,,outils,Le tableau blanc et les post-its :

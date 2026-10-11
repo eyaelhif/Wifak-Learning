@@ -4,6 +4,7 @@ import { ActivatedRoute, Router } from '@angular/router';
 import { finalize } from 'rxjs';
 
 import { UserService } from '../../../services/user.service';
+import { PASSWORD_RULES, PasswordRule, passwordAlertMessage, strongPasswordValidator } from '../../../validators/password.validator';
 
 @Component({
   selector: 'app-user-form',
@@ -16,6 +17,8 @@ export class UserFormComponent implements OnInit {
   loading = false;
   saving = false;
   error = '';
+  readonly passwordRules = PASSWORD_RULES;
+  showPassword = false;
 
   constructor(
     private fb: FormBuilder,
@@ -38,13 +41,34 @@ export class UserFormComponent implements OnInit {
     if (this.userId) {
       this.loadUser(this.userId);
     } else {
-      this.form.get('password')?.setValidators([Validators.required, Validators.minLength(6)]);
+      // Nouveau compte : mot de passe obligatoire et robuste
+      // (6 caractères min., une minuscule, une majuscule et un chiffre).
+      this.form.get('password')?.setValidators([Validators.required, strongPasswordValidator()]);
       this.form.get('password')?.updateValueAndValidity();
     }
   }
 
+  get passwordValue(): string {
+    return this.form.get('password')?.value || '';
+  }
+
+  ruleOk(rule: PasswordRule): boolean {
+    return rule.test(this.passwordValue);
+  }
+
   save(): void {
+    if (!this.userId) {
+      const passwordError = this.passwordValue
+        ? passwordAlertMessage(this.passwordValue)
+        : 'Le mot de passe est obligatoire.';
+      if (passwordError) {
+        this.error = passwordError;
+        this.form.markAllAsTouched();
+        return;
+      }
+    }
     if (this.form.invalid) {
+      this.error = 'Veuillez corriger les champs signalés en rouge.';
       this.form.markAllAsTouched();
       return;
     }
@@ -61,8 +85,8 @@ export class UserFormComponent implements OnInit {
       : this.userService.createUser(payload);
 
     request.pipe(finalize(() => (this.saving = false))).subscribe({
-      next: () => this.router.navigate(['/users']),
-      error: () => (this.error = 'Unable to save user.')
+      next: () => this.router.navigate(['/admin/users']),
+      error: (err) => (this.error = err?.error?.message || 'Impossible d\'enregistrer l\'utilisateur.')
     });
   }
 
@@ -70,7 +94,7 @@ export class UserFormComponent implements OnInit {
     this.loading = true;
     this.userService.getUser(id).pipe(finalize(() => (this.loading = false))).subscribe({
       next: (user) => this.form.patchValue({ ...user, password: '' }),
-      error: () => (this.error = 'Unable to load user.')
+      error: () => (this.error = 'Impossible de charger l\'utilisateur.')
     });
   }
 }

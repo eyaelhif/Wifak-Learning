@@ -1,0 +1,448 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0000,1,Machine Learning for Natural Language Processing : Sequence modeling,NON_IMPORTANT,0.0,,,,Natural Language Processing,Machine Learning for Natural Language Processing : Sequence modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0001,1,Matthieu Labeau matthieu.labeau@telecom-paris.fr,NON_IMPORTANT,0.0,,,,Matthieu Labeau matthieu.labeau@telecom-paris.fr,Matthieu Labeau matthieu.labeau@telecom-paris.fr
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0002,2,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0003,2,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.026,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0004,3,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0005,3,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.026,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0006,4,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0007,4,What is language modeling ?,NON_IMPORTANT,0.001,,,,,What is language modeling ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0008,4,What is language modeling ?,IMPORTANT,0.553,DEFINITION,DEFINITION,EASY,LM,A Language Model (LM) estimates the probabilities of text sequences.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0009,5,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0010,5,What is language modeling ?,NON_IMPORTANT,0.001,,,,,What is language modeling ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0011,6,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0012,6,What is language modeling ?,NON_IMPORTANT,0.001,,,,,What is language modeling ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0013,6,What is language modeling ?,NON_IMPORTANT,0.006,,,,Ranking,Goal: assign the larger probability to the best option (Ranking):
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0014,6,What is language modeling ?,IMPORTANT,0.929,DEFINITION,DEFINITION,EASY,What,→ P(What is language planning) > P(What is language acquisition)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0015,7,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0016,7,How likely is a sentence ?,NON_IMPORTANT,0.0,,,,How likely,How likely is a sentence ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0017,7,How likely is a sentence ?,NON_IMPORTANT,0.001,,,,,But what if nobody has ever asked the question before ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0018,8,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0019,8,A central task: Language Modeling,NON_IMPORTANT,0.01,,,,How likely,How likely is a sentence ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0020,8,A central task: Language Modeling,NON_IMPORTANT,0.131,,,,Chain rule,Chain rule: decompose in smaller parts
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0021,9,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0022,9,A central task: Language Modeling,IMPORTANT,0.604,FACT,FACT,MEDIUM,Language Modeling,"P(What is language) = P(What is)P(language |What, is)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0023,10,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0024,10,A central task: Language Modeling,IMPORTANT,0.817,FACT,FACT,MEDIUM,Language Modeling,"P(What is language) = P(What)P(is | What)P(language |What, is)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0025,11,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0026,11,A central task: Language Modeling,IMPORTANT,0.807,FACT,FACT,MEDIUM,Language Modeling,"P(What is language) = P(What)P(is | What)P(language |What, is)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0027,11,A central task: Language Modeling,IMPORTANT,0.561,FACT,FACT,EASY,Language Modeling,"P(What is language)P(modeling|What, is, language )"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0028,12,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0029,12,A central task: Language Modeling,IMPORTANT,0.808,FACT,FACT,MEDIUM,Language Modeling,"P(What is language) = P(What)P(is | What)P(language |What, is)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0030,12,A central task: Language Modeling,IMPORTANT,0.843,FACT,FACT,EASY,Language Modeling,"P(What)P(is | What)P(language | What, is)P(modeling|What, is, language )"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0031,13,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0032,13,A central task: Language Modeling,IMPORTANT,0.819,FACT,FACT,MEDIUM,Language Modeling,"P(What is language) = P(What)P(is | What)P(language |What, is)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0033,14,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0034,14,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0035,15,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0036,15,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0037,15,Applications ?,NON_IMPORTANT,0.156,,,,,P(’recognize speech’) > P(’wreck a nice beach’)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0038,16,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0039,16,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0040,16,Applications ?,NON_IMPORTANT,0.024,,,,,P(’I like avocados’) > P(’I like lawyers’)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0041,16,Applications ?,NON_IMPORTANT,0.012,,,,Speech Recognition Machine,Speech Recognition Machine Translation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0042,17,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0043,17,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0044,17,Applications ?,NON_IMPORTANT,0.018,,,,Speech Recognition Machine,Speech Recognition Machine Translation Grammar/Spelling Correction
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0045,17,Applications ?,NON_IMPORTANT,0.028,,,,,P(’He likes avocados’) > P(’He like avocados’)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0046,18,A central task: Language Modeling,NON_IMPORTANT,0.004,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0047,18,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0048,18,Applications ?,NON_IMPORTANT,0.029,,,,Spelling Correction Optical,Speech Recognition Machine Translation Grammar/Spelling Correction Optical Character Recognition
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0049,19,A central task: Language Modeling,NON_IMPORTANT,0.005,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0050,19,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0051,19,Applications ?,NON_IMPORTANT,0.021,,,,Spelling Correction Optical,Speech Recognition Machine Translation Grammar/Spelling Correction Optical Character Recognition Information Retrieval
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0052,20,A central task: Language Modeling,NON_IMPORTANT,0.005,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0053,20,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0054,20,Applications ?,NON_IMPORTANT,0.025,,,,Spelling Correction Optical,Speech Recognition Machine Translation Grammar/Spelling Correction Optical Character Recognition Information Retrieval Summarization
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0055,21,A central task: Language Modeling,NON_IMPORTANT,0.005,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0056,21,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0057,21,Applications ?,NON_IMPORTANT,0.005,,,,Spelling Correction Optical,Speech Recognition Machine Translation Grammar/Spelling Correction Optical Character Recognition Information Retrieval Summarization Question Answering
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0058,22,A central task: Language Modeling,NON_IMPORTANT,0.005,,,,central task,A central task: Language Modeling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0059,22,Applications ?,NON_IMPORTANT,0.0,,,,,Applications ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0060,22,Applications ?,NON_IMPORTANT,0.018,,,,Text Generation,and many other tasks (including anything that necessitate Text Generation)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0061,23,Counting words,NON_IMPORTANT,0.0,,,,Counting words,Counting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0062,23,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.0,,,,,How to compute the probability of a word given a context of previous words ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0063,24,Counting words,NON_IMPORTANT,0.0,,,,Counting words,Counting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0064,24,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.0,,,,,How to compute the probability of a word given a context of previous words ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0065,25,Counting words,NON_IMPORTANT,0.0,,,,Counting words,Counting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0066,25,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.0,,,,,How to compute the probability of a word given a context of previous words ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0067,25,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.135,,,,Directly from word,Directly from word counts:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0068,25,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.004,,,,,of them will receive zero probability !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0069,25,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.001,,,,,This get worse as sequences get longer.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0070,25,How to compute the probability of a word given a context of previous words ?,NON_IMPORTANT,0.149,,,,,We should limit their length !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0071,26,Markov Assumption,NON_IMPORTANT,0.0,,,,Markov Assumption,Markov Assumption
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0072,27,Markov Assumption,NON_IMPORTANT,0.0,,,,Markov Assumption,Markov Assumption
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0073,27,Markov Assumption,IMPORTANT,0.968,DEFINITION,DEFINITION,EASY,Markov Assumption,We use the simplifying Markov assumption: the probability
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0074,27,Markov Assumption,NON_IMPORTANT,0.017,,,,Markov Assumption,→ depends upon a ﬁxed number of words (the order).
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0075,27,Markov Assumption,NON_IMPORTANT,0.227,,,,Markov Assumption,(Order 1) P(modeling∣What is language) ≈ P(modeling∣language)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0076,27,Markov Assumption,NON_IMPORTANT,0.268,,,,Markov Assumption,"(Order 2) P(modeling∣What is language) ≈ P(modeling∣is, language)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0077,28,Markov Assumption,NON_IMPORTANT,0.0,,,,Markov Assumption,Markov Assumption
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0078,28,Markov Assumption,NON_IMPORTANT,0.011,,,,Markov Assumption,"With the chain rule, we obtain simple language models:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0079,29,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0080,29,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.03,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0081,30,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,IMPORTANT,0.783,FACT,FACT,EASY,What,P(What is language modeling) ≈P(What) × P(is | What)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0082,30,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,IMPORTANT,0.843,FACT,FACT,EASY,What,"P(language | What, is) × P(modeling | is, language)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0083,30,N-gram models,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0084,30,"Then, we obtain the following:",NON_IMPORTANT,0.0,,,,"Then, we obtain","Then, we obtain the following:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0085,30,The most used is arguably the trigram:,NON_IMPORTANT,0.0,,,,most used is,The most used is arguably the trigram:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0086,31,The most used is arguably the trigram:,NON_IMPORTANT,0.072,,,,most used is,"Often extended to 4-gram, 5-gram LMs."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0087,31,The most used is arguably the trigram:,NON_IMPORTANT,0.067,,,,most used is,More is not really sustainable
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0088,31,N-gram models,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0089,31,N-gram models,NON_IMPORTANT,0.003,,,,"Then, we obtain","Then, we obtain the following:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0090,31,N-gram models,NON_IMPORTANT,0.003,,,,N-gram models,The most used is arguably the trigram:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0091,32,N-gram models,NON_IMPORTANT,0.062,,,,N-gram models,"Because of long-term dependancies, this is in general insuﬃcient to"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0092,32,N-gram models,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0093,33,N-gram models,NON_IMPORTANT,0.426,,,,"However, n-gram models","However, n-gram models are still used in numerous applications"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0094,33,N-gram models,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0095,33,"Then, we obtain the following:",NON_IMPORTANT,0.0,,,,"Then, we obtain","Then, we obtain the following:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0096,33,The most used is arguably the trigram:,NON_IMPORTANT,0.0,,,,most used is,The most used is arguably the trigram:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0097,34,N-gram models: estimating parameters,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: estimating parameters
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0098,34,N-gram models: estimating parameters,NON_IMPORTANT,0.308,,,,estimating parameters,"A n-gram model is parametric, with the number of parameters as a"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0099,35,N-gram models: estimating parameters,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: estimating parameters
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0100,35,N-gram models: estimating parameters,IMPORTANT,0.628,FACT,FACT,MEDIUM,estimating parameters,"For example, if we obtain an estimation of the probabilities of all possible n-grams from available data, we can compute the bigram probability of a new sentence using the model."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0101,36,N-gram models: estimating parameters,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: estimating parameters
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0102,36,N-gram models: estimating parameters,NON_IMPORTANT,0.005,,,,estimating parameters,"Considering the set of words know to the model, the vocabulary, :"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0103,37,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0104,38,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0105,38,N-gram models: practical difficulties,IMPORTANT,0.599,DEFINITION,DEFINITION,EASY,Quantities,Quantities are small and summing is easier than multiplying: we do everything in logarithms !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0106,39,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0107,39,N-gram models: practical difficulties,NON_IMPORTANT,0.004,,,,Be careful,Be careful to tokenization:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0108,40,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0109,40,N-gram models: practical difficulties,NON_IMPORTANT,0.247,,,,Reminder,"Reminder: it's probably better to reduce the size of the vocabulary, by merging tokens with the same lemma, for example."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0110,41,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0111,41,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,practical difficulties,Represent the beginning and end of sentences with special tokens:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0112,41,N-gram models: practical difficulties,NON_IMPORTANT,0.005,,,,practical difficulties,s> What is language modeling ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0113,42,N-gram models: practical difficulties,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: practical difficulties
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0114,42,Some practical advice:,NON_IMPORTANT,0.0,,,,Some practical advice,Some practical advice:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0115,42,Some practical advice:,NON_IMPORTANT,0.006,,,,Some practical advice,Represent unknown words with another special token:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0116,42,Some practical advice:,NON_IMPORTANT,0.003,,,,Some practical advice,This can be adopted for rare words of the corpus used to estimate the model !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0117,43,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0118,44,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0119,44,N-gram models: Evaluation,IMPORTANT,0.673,FACT,FACT,EASY,Evaluation,"Apply the models that we want to compare on a a task, and use the related metric !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0120,44,N-gram models: Evaluation,IMPORTANT,0.937,FACT,FACT,EASY,Evaluation,"(e.g, use it for speech recognition and count the rate of word recognized by the model)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0121,44,N-gram models: Evaluation,NON_IMPORTANT,0.002,,,,Evaluation,"It's time consuming, and can vary a lot depending on tasks !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0122,45,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0123,45,N-gram models: Evaluation,NON_IMPORTANT,0.003,,,,Intrinsic evaluation -,Intrinsic evaluation - Perplexity:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0124,45,N-gram models: Evaluation,NON_IMPORTANT,0.037,,,,measure of uncertainty,A measure of uncertainty: how surprised is the model by the data ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0125,45,"P erplexity(w , ..., w ) =",NON_IMPORTANT,0.0,,,,P erplexity w,"P erplexity(w , ..., w ) ="
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0126,46,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0127,46,N-gram models: Evaluation,NON_IMPORTANT,0.001,,,,Evaluation,"its parameter (training data), hence it minimizes its perplexity !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0128,47,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0129,47,N-gram models: Evaluation,NON_IMPORTANT,0.171,,,,Evaluation,We want it to give low perplexity to new (testing) data !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0130,48,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0131,48,N-gram models: Evaluation,NON_IMPORTANT,0.093,,,,Evaluation,Can be interpreted as a branching factor
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0132,49,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0133,49,N-gram models: Evaluation,NON_IMPORTANT,0.133,,,,Evaluation,Can be interpreted as a branching factor But is tied to a particular vocabulary V
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0134,50,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0135,50,N-gram models: Evaluation,NON_IMPORTANT,0.077,,,,Evaluation,Can be interpreted as a branching factor But is tied to a particular vocabulary V Is not great at tracking progress and measuring performance
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0136,51,N-gram models: Evaluation,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Evaluation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0137,51,N-gram models: Evaluation,NON_IMPORTANT,0.122,,,,Evaluation,Can be interpreted as a branching factor But is tied to a particular vocabulary V Is not great at tracking progress and measuring performance Perplexity is a simple function of the cross-entropy:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0138,52,N-gram models: Generalization,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Generalization
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0139,52,N-gram models: Generalization,NON_IMPORTANT,0.22,,,,Generalization,"In a corpus, occuring n-grams represent a very small part of the possible n-grams."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0140,52,N-gram models: Generalization,NON_IMPORTANT,0.0,,,,Generalization,In Shakespeare's work (Example from Dan Jurafsky):
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0141,52,N-gram models: Generalization,NON_IMPORTANT,0.063,,,,Generalization,"→ 884,647 tokens and a vocabulary of 29,066 words 300K out of the 844M bigrams appear (0,04%) !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0142,52,N-gram models: Generalization,NON_IMPORTANT,0.079,,,,Generalization,Zero counts imply zero probabilities and no perplexity !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0143,53,N-gram models: Generalization,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Generalization
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0144,54,N-gram models: the idea of Smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: the idea of Smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0145,54,N-gram models: the idea of Smoothing,IMPORTANT,0.935,FACT,FACT,EASY,idea of Smoothing,"To avoid unseen -grams having a zero probability, we use"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0146,54,N-gram models: the idea of Smoothing,NON_IMPORTANT,0.099,,,,n smoothing,→ n smoothing: the idea is to 'steal' a little of probability mass from observed events and distribute it among the unseen ones.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0147,55,N-gram models: the idea of Smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: the idea of Smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0148,56,N-gram models: the idea of Smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: the idea of Smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0149,56,N-gram models: the idea of Smoothing,IMPORTANT,0.911,DEFINITION,DEFINITION,EASY,Intuition,"Intuition: after the word 'the', our bigram model gave..."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0150,56,N-gram models: the idea of Smoothing,IMPORTANT,0.985,FACT,FACT,EASY,idea of Smoothing,"We can use very simple and straightforward smoothing, called 'add- one', but there exist smart and eﬃcient ways of doing it."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0151,57,N-gram models: Add-1 smoothing,NON_IMPORTANT,0.003,,,,N-gram models,N-gram models: Add-1 smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0152,58,N-gram models: Add-1 smoothing,NON_IMPORTANT,0.003,,,,N-gram models,N-gram models: Add-1 smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0153,58,N-gram models: Add-1 smoothing,NON_IMPORTANT,0.0,,,,Add-1 smoothing,This is also called Laplace Smoothing:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0154,59,N-gram models: Add-1 smoothing,NON_IMPORTANT,0.003,,,,N-gram models,N-gram models: Add-1 smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0155,60,N-gram models: Add-1 smoothing,NON_IMPORTANT,0.003,,,,N-gram models,N-gram models: Add-1 smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0156,61,N-gram models: Advanced smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Advanced smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0157,61,N-gram models: Advanced smoothing,NON_IMPORTANT,0.003,,,,Advanced smoothing,What if the denominator count is zero ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0158,62,N-gram models: Advanced smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Advanced smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0159,63,N-gram models: Advanced smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Advanced smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0160,64,N-gram models: Advanced smoothing,NON_IMPORTANT,0.0,,,,N-gram models,N-gram models: Advanced smoothing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0161,65,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0162,65,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.035,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0163,66,N-gram neural models,NON_IMPORTANT,0.0,,,,N-gram neural models,N-gram neural models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0164,66,N-gram neural models,NON_IMPORTANT,0.015,,,,N-gram neural models,"A Neural Probabilistic Language Model (Bengio et al, 2003)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0165,66,N-gram neural models,NON_IMPORTANT,0.182,,,,N-gram neural models,"Applied to speech recognition (Schwenk and Gauvain, 2002) and machine translation."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0166,66,Main ideas:,NON_IMPORTANT,0.0,,,,Main ideas,Main ideas:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0167,67,N-gram neural models,NON_IMPORTANT,0.0,,,,N-gram neural models,N-gram neural models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0168,67,Main ideas:,NON_IMPORTANT,0.0,,,,Main ideas,Main ideas:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0169,67,Main ideas:,IMPORTANT,0.526,DEFINITION,DEFINITION,EASY,Continuous feature vectors,Continuous feature vectors: Each word is represented by a continuous feature vector of dimension d ≪∣V∣
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0170,68,N-gram neural models,NON_IMPORTANT,0.0,,,,N-gram neural models,N-gram neural models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0171,68,Main ideas:,NON_IMPORTANT,0.0,,,,Main ideas,Main ideas:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0172,68,Main ideas:,IMPORTANT,0.995,DEFINITION,DEFINITION,EASY,Continuous feature vectors,Continuous feature vectors: Each word is represented by a continuous feature vector of dimension d ≪∣V∣ Continuous probability function: The probability of the next word is expressed as a continuous function of the features of the word in the current context - using a feedforward neural network
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0173,69,N-gram neural models,NON_IMPORTANT,0.0,,,,N-gram neural models,N-gram neural models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0174,69,Main ideas:,NON_IMPORTANT,0.0,,,,Main ideas,Main ideas:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0175,69,Main ideas:,IMPORTANT,1.0,DEFINITION,DEFINITION,EASY,Continuous feature vectors,Continuous feature vectors: Each word is represented by a continuous feature vector of dimension d ≪∣V∣ Continuous probability function: The probability of the next word is expressed as a continuous function of the features of the word in the current context - using a feedforward neural network Joint learning: Both the parameters of the word representation and of the probability function are learnt jointly.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0176,70,NPLM: Joint learning,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Joint learning
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0177,70,Why should it work ?,NON_IMPORTANT,0.0,,,,,Why should it work ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0178,70,Why should it work ?,NON_IMPORTANT,0.032,,,,,Continuity + distributionnal hypothesis !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0179,70,Why should it work ?,IMPORTANT,0.599,FACT,FACT,EASY,,"→ The probability function is smooth, implying that a small change in the feature vector will induce a small change in the probability."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0180,70,Why should it work ?,NON_IMPORTANT,0.0,,,,,"Hence, the updates caused by having the following sentence:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0181,70,Why should it work ?,NON_IMPORTANT,0.001,,,,,A dog was running in a room in the training data will increase the probability of all 'neighbor' sentences.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0182,70,Why should it work ?,NON_IMPORTANT,0.0,,,,Having also,Having also the following sentence:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0183,70,Why should it work ?,IMPORTANT,0.693,FACT,FACT,EASY,,The cat was running in a room will make the features of the words get close to each other.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0184,71,NPLM: Projecting words,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Projecting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0185,72,NPLM: Projecting words,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Projecting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0186,73,NPLM: Projecting words,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Projecting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0187,74,NPLM: Projecting words,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Projecting words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0188,75,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0189,76,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0190,77,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0191,78,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0192,79,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0193,80,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0194,81,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0195,81,NPLM: Obtaining scores,IMPORTANT,0.632,FACT,FACT,EASY,NPLM,The last layer can be seen as a dot product between and output word embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0196,82,NPLM: Obtaining scores,NON_IMPORTANT,0.42,,,,NPLM,The last layer can be seen as a dot product between and output word
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0197,82,NPLM: Obtaining scores,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Obtaining scores
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0198,83,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0199,84,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0200,85,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0201,86,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0202,87,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0203,88,NPLM: Estimating probabilities,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Estimating probabilities
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0204,89,NPLM: Assessment,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0205,89,NPLM: Assessment,NON_IMPORTANT,0.613,,,,NPLM,Probability estimation is based on the similarity among the feature vectors
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0206,90,NPLM: Assessment,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0207,90,NPLM: Assessment,NON_IMPORTANT,0.712,,,,NPLM,Probability estimation is based on the similarity among the feature vectors Projecting in continuous spaces reduces the sparsity issue.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0208,91,NPLM: Assessment,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0209,91,NPLM: Assessment,NON_IMPORTANT,0.28,,,,NPLM,Increasing the number of input words does not aﬀect the complexity of the model
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0210,92,NPLM: Assessment,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0211,92,NPLM: Assessment,NON_IMPORTANT,0.376,,,,NPLM,Increasing the number of input words does not aﬀect the complexity of the model The bottleneck is the output
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0212,92,vocabulary size !,NON_IMPORTANT,0.0,,,,vocabulary size,vocabulary size !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0213,93,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0214,94,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0215,94,NPLM: Training,NON_IMPORTANT,0.343,,,,NPLM,since we know that the next word is
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0216,95,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0217,96,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0218,97,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0219,98,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0220,99,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0221,100,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0222,100,NPLM: Training,NON_IMPORTANT,0.049,,,,NPLM,"By minimizing this cross-entropy, at each step, we minimize the negative log-likelihood of the data sample"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0223,100,NPLM: Training,NON_IMPORTANT,0.001,,,,NPLM,this is the Maximum-Likelihood Estimation (MLE)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0224,101,NPLM: Training,NON_IMPORTANT,0.108,,,,NPLM,"By minimizing this cross-entropy, at each step, we minimize the"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0225,101,NPLM: Training,IMPORTANT,0.943,DEFINITION,DEFINITION,EASY,usual evaluation measure,The usual evaluation measure perplexity is a simple function of the
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0226,101,NPLM: Training,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0227,102,NPLM: Learning bottleneck,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Learning bottleneck
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0228,103,NPLM: Learning bottleneck,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Learning bottleneck
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0229,104,NPLM: Learning bottleneck,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Learning bottleneck
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0230,105,NPLM: Learning bottleneck,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Learning bottleneck
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0231,106,NPLM: Learning bottleneck,NON_IMPORTANT,0.138,,,,NPLM,The softmax causes this computational bottleneck !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0232,106,NPLM: Learning bottleneck,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Learning bottleneck
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0233,107,NPLM: Dealing with that bottleneck ?,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Dealing with that bottleneck ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0234,107,NPLM: Dealing with that bottleneck ?,NON_IMPORTANT,0.038,,,,,"Use a class-based language model, making hierarchical predictions:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0235,108,NPLM: Dealing with that bottleneck ?,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Dealing with that bottleneck ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0236,108,"Use a class-based language model, making hierarchical predictions: Replace complexity in by",NON_IMPORTANT,0.014,,,,Replace,"Use a class-based language model, making hierarchical predictions: Replace complexity in by"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0237,108,O(∣V∣) O(log ∣V∣),NON_IMPORTANT,0.0,,,,O ∣V∣ O,O(∣V∣) O(log ∣V∣)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0238,108,O(∣V∣) O(log ∣V∣),NON_IMPORTANT,0.114,,,,O ∣V∣ O,"From Structured Output Layer neural network Language Model (Hai-Son Le, Alexandre Allauzen, François Yvon, 2012)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0239,109,NPLM: Dealing with that bottleneck ?,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Dealing with that bottleneck ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0240,110,NPLM: Dealing with that bottleneck ?,NON_IMPORTANT,0.0,,,,NPLM,NPLM: Dealing with that bottleneck ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0241,111,Back to (other) classification tasks,NON_IMPORTANT,0.0,,,,Back to other,Back to (other) classification tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0242,111,Back to (other) classification tasks,IMPORTANT,0.729,DEFINITION,DEFINITION,EASY,Back to other,Important: Language modeling with a neural model is a classiﬁcation task We classify an input context into categories !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0243,111,Back to (other) classification tasks,NON_IMPORTANT,0.07,,,,Reminder,Reminder: NLP Classiﬁcation tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0244,112,Back to (other) classification tasks,NON_IMPORTANT,0.0,,,,Back to other,Back to (other) classification tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0245,112,Back to (other) classification tasks,NON_IMPORTANT,0.038,,,,Assigning labels,"Assigning labels to sequences: Topic classiﬁcation, Sentiment classiﬁcation, ..."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0246,113,Back to (other) classification tasks,NON_IMPORTANT,0.0,,,,Back to other,Back to (other) classification tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0247,113,Back to (other) classification tasks,NON_IMPORTANT,0.398,,,,Assigning labels,"Assigning labels to words: POS Tagging, Chunk, NER, ...., Language modeling !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0248,114,Back to (other) classification tasks,NON_IMPORTANT,0.0,,,,Back to other,Back to (other) classification tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0249,114,Back to (other) classification tasks,IMPORTANT,0.93,FACT,FACT,EASY,Back to other,"Can we, in the same way, use continuous and distributional"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0250,114,Back to (other) classification tasks,NON_IMPORTANT,0.004,,,,Back to other,→ representations learnt jointly to train end-to-end classiﬁcation models for other tasks ?
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0251,115,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0252,115,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.042,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0253,116,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0254,116,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.053,,,,Applying -gram based,"Natural language processing (almost) from scratch (Collobert et al, 2011)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0255,116,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.021,,,,Applying -gram based,"Four standard NLP tasks, for which the state-of-the-art depends on task-speciﬁc features:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0256,117,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0257,118,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0258,119,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0259,119,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.14,,,,Applying -gram based,Chunking Named-entity Recognition (NER)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0260,120,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0261,121,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0262,121,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.062,,,,Applying -gram based,"Build a model that excels on multiple benchmarks, without needing task-speciﬁc representations or engineering ?"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0263,122,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0264,122,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.07,,,,Applying -gram based,A task-independent approach is better because no single task can
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0265,122,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.008,,,,Applying -gram based,→ provide a complete representation of a text
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0266,123,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0267,124,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0268,124,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.427,,,,First approach,First approach: window-based (as our language model: ﬁxed sized -gram input !)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0269,125,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0270,125,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.105,,,,Applying -gram based,"Language-modeling like training, to rank unlabelled sentences, brings results above the state-of-the-art for the three ﬁrst tasks"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0271,126,Applying -gram based Neural models to sequential tasks,NON_IMPORTANT,0.0,,,,Applying -gram based,Applying -gram based Neural models to sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0272,126,Applying -gram based Neural models to sequential tasks,IMPORTANT,0.965,FACT,FACT,EASY,Applying -gram based,"However, for SRL, the correct tag for a word may easily depend on a word outside of the current window"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0273,127,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.001,,,,Before RNNs,Before RNNs: Sentence-based approach
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0274,128,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.001,,,,Before RNNs,Before RNNs: Sentence-based approach
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0275,128,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.432,,,,Sentence-based approach,Second approach - Take the whole sentence as input: use a convolutional approach !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0276,129,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.001,,,,Before RNNs,Before RNNs: Sentence-based approach
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0277,129,Before RNNs: Sentence-based approach,IMPORTANT,0.775,FACT,FACT,EASY,Sentence-based approach,Combines local features into a global feature vector
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0278,130,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.001,,,,Before RNNs,Before RNNs: Sentence-based approach
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0279,130,Before RNNs: Sentence-based approach,NON_IMPORTANT,0.16,,,,Sentence-based approach,A structured training objective (taking in accounts dependancies between predicted tags) helps improving results
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0280,131,Convolutional approach in general,NON_IMPORTANT,0.0,,,,Convolutional approach,Convolutional approach in general
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0281,131,Convolutional approach in general,NON_IMPORTANT,0.198,,,,Convolutional approach,Classiﬁcation tasks on sequences necessitate a global representation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0282,132,Convolutional approach in general,NON_IMPORTANT,0.0,,,,Convolutional approach,Convolutional approach in general
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0283,133,Convolutional approach in general,NON_IMPORTANT,0.0,,,,Convolutional approach,Convolutional approach in general
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0284,134,Convolutional approach in general,NON_IMPORTANT,0.0,,,,Convolutional approach,Convolutional approach in general
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0285,134,Convolutional approach in general,IMPORTANT,0.534,FACT,FACT,EASY,Convolutional approach,The idea is to consecutively agglomerate features obtained on windows of -grams.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0286,134,Convolutional approach in general,IMPORTANT,0.972,FACT,FACT,MEDIUM,Convolutional approach,Compute representations for each window ( = possible subsequence of a certain length) convolution Group them together into a global representation pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0287,134,Convolutional approach in general,NON_IMPORTANT,0.078,,,,Convolutional approach,"With text, the convolution is one-dimensional"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0288,134,Convolutional approach in general,NON_IMPORTANT,0.443,,,,Convolutional approach,Group them together into a global representation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0289,134,Convolutional approach in general,IMPORTANT,0.524,FACT,FACT,EASY,Convolutional approach,Group them together them together into a global representation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0290,135,Convolutional networks for NLP,NON_IMPORTANT,0.0,,,,Convolutional networks,Convolutional networks for NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0291,136,Convolutional networks for NLP,NON_IMPORTANT,0.0,,,,Convolutional networks,Convolutional networks for NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0292,137,Convolutional networks for NLP,NON_IMPORTANT,0.0,,,,Convolutional networks,Convolutional networks for NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0293,138,Convolutional networks for NLP,NON_IMPORTANT,0.0,,,,Convolutional networks,Convolutional networks for NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0294,138,Convolutional networks for NLP,NON_IMPORTANT,0.005,,,,Convolutional networks,r1 r3 r4 r5 w1 w2 w3 w4 w5 c1 c2 c3 r2
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0295,139,Convolutional networks: pooling,NON_IMPORTANT,0.001,,,,Convolutional networks,Convolutional networks: pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0296,140,Convolutional networks: pooling,NON_IMPORTANT,0.001,,,,Convolutional networks,Convolutional networks: pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0297,141,Convolutional networks: pooling,NON_IMPORTANT,0.001,,,,Convolutional networks,Convolutional networks: pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0298,142,Convolutional networks: pooling,NON_IMPORTANT,0.001,,,,Convolutional networks,Convolutional networks: pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0299,143,Convolutional networks: pooling,NON_IMPORTANT,0.001,,,,Convolutional networks,Convolutional networks: pooling
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0300,143,Convolutional networks: pooling,IMPORTANT,0.671,FACT,FACT,EASY,pooling,"Pooling can be used with other functions (usually, mean) and on overlapping (like here) or non-overlapping windows (stride parameter)."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0301,144,CNN for NLP: Applications,NON_IMPORTANT,0.0,,,,CNN for NLP,CNN for NLP: Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0302,144,CNN for NLP: Applications,IMPORTANT,0.679,DEFINITION,DEFINITION,EASY,Convolutional networks,"Convolutional networks are lighter, faster - and we can apply ﬁlters on windows of various sizes !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0303,145,CNN for NLP: Applications,NON_IMPORTANT,0.0,,,,CNN for NLP,CNN for NLP: Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0304,145,CNN for NLP: Applications,NON_IMPORTANT,0.056,,,,CNN for NLP,"The architecture became popular for text sequence representations with Convolutional Neural Networks for Sentence Classiﬁcation (Kim, 2014)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0305,146,CNN for NLP: Applications,NON_IMPORTANT,0.0,,,,CNN for NLP,CNN for NLP: Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0306,146,CNN for NLP: Applications,IMPORTANT,0.805,FACT,APPLICATION,EASY,CNN for NLP,"Combine ﬁlters of diﬀerent sizes to obtain a ﬁxed-sized representation for the sentence, which we can classify with a simple logistic function"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0307,146,CNN for NLP: Applications,NON_IMPORTANT,0.443,,,,CNN for NLP,"From ""A Sensitivity Analysis of (and Practitioners’ Guide to)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0308,146,CNN for NLP: Applications,NON_IMPORTANT,0.012,,,,CNN for NLP,"Convolutional Neural Networks for Sentence Classiﬁcation"" (Ye Zhang, Byron Wallace, 2015)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0309,147,Towards RNN sequence models,NON_IMPORTANT,0.0,,,,Towards RNN sequence,Towards RNN sequence models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0310,147,Towards RNN sequence models,NON_IMPORTANT,0.018,,,,Towards RNN sequence,"With -gram neural language model, sparsity is not an issue anymore, but we still can not deal with long distance dependancies between words:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0311,147,Towards RNN sequence models,NON_IMPORTANT,0.35,,,,Towards RNN sequence,"While we can increase the size of the input window, it is not practical (and actually stops improving results quite fast)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0312,147,Towards RNN sequence models,NON_IMPORTANT,0.181,,,,Input words,Input words are processed diﬀerently depending on their position
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0313,147,Towards RNN sequence models,IMPORTANT,0.996,DEFINITION,DEFINITION,EASY,Towards RNN sequence,"To some extent, CNN can be used to solve these issues, but are not designed for it: they are great at extracting features into a ﬁxed sized representation."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0314,148,Towards RNN sequence models,NON_IMPORTANT,0.0,,,,Towards RNN sequence,Towards RNN sequence models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0315,148,Towards RNN sequence models,NON_IMPORTANT,0.383,,,,Towards RNN sequence,"We need an architecture that can process inputs of any lengths,"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0316,148,Towards RNN sequence models,NON_IMPORTANT,0.001,,,,Towards RNN sequence,→ using the same weights for every input word.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0317,148,Towards RNN sequence models,NON_IMPORTANT,0.233,,,,Towards RNN sequence,But we need this architecture to be practical for processing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0318,148,Towards RNN sequence models,NON_IMPORTANT,0.001,,,,Towards RNN sequence,"→ sequences, especially to output a prediction by time step !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0319,149,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0320,149,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.047,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0321,150,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0322,150,RNN Language Models,NON_IMPORTANT,0.013,,,,RNN Language Models,"Extensions of recurrent neural network language model, (Mikolov et al, 2011)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0323,151,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0324,152,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0325,153,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0326,154,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0327,155,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0328,156,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0329,157,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0330,158,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0331,159,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0332,160,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0333,161,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0334,162,RNN Language Models,NON_IMPORTANT,0.001,,,,RNN Language Models,RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0335,163,Training RNN Language Models,NON_IMPORTANT,0.0,,,,Training RNN Language,Training RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0336,163,Training RNN Language Models,IMPORTANT,0.625,DEFINITION,DEFINITION,EASY,reccurent links,reccurent links: we use Backpropagation Through Time
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0337,164,Training RNN Language Models,NON_IMPORTANT,0.0,,,,Training RNN Language,Training RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0338,164,Training RNN Language Models,NON_IMPORTANT,0.264,,,,Architectures dedicated,"Architectures dedicated to this issue: LSTM, GRU"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0339,165,Training RNN Language Models,NON_IMPORTANT,0.0,,,,Training RNN Language,Training RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0340,165,Main issues:,NON_IMPORTANT,0.0,,,,Main issues,Main issues:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0341,165,Main issues:,NON_IMPORTANT,0.095,,,,Main issues,"From Deep Learning (Ian Goodfellow, Yoshua Bengio and Aaron Courville, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0342,166,Training RNN Language Models,NON_IMPORTANT,0.0,,,,Training RNN Language,Training RNN Language Models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0343,166,Main issues:,NON_IMPORTANT,0.0,,,,Main issues,Main issues:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0344,167,RNN: Other sequential tasks,NON_IMPORTANT,0.001,,,,RNN,RNN: Other sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0345,168,RNN: Other sequential tasks,NON_IMPORTANT,0.001,,,,RNN,RNN: Other sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0346,168,POS Tagging,NON_IMPORTANT,0.0,,,,POS Tagging,POS Tagging
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0347,169,RNN: Other sequential tasks,NON_IMPORTANT,0.001,,,,RNN,RNN: Other sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0348,170,RNN: Other sequential tasks,NON_IMPORTANT,0.001,,,,RNN,RNN: Other sequential tasks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0349,171,RNN: Other sequential tasks,NON_IMPORTANT,0.023,,,,RNN,"Bidirectional LSTM networks for improved phoneme classiﬁcation and recognition (Graves et al, 2005)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0350,171,Bidirectional Architectures,NON_IMPORTANT,0.0,,,,Bidirectional Architectures,Bidirectional Architectures
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0351,172,Bidirectional Architectures,NON_IMPORTANT,0.0,,,,Bidirectional Architectures,Bidirectional Architectures
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0352,173,Bidirectional Architectures,NON_IMPORTANT,0.023,,,,Bidirectional Architectures,Bidirectional LSTM networks for improved phoneme classiﬁcation and
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0353,173,Bidirectional Architectures,NON_IMPORTANT,0.0,,,,Bidirectional Architectures,Bidirectional Architectures
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0354,173,Bidirectional Architectures,NON_IMPORTANT,0.001,,,,Bidirectional Architectures,"recognition (Graves et al, 2005)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0355,174,Supplementary innovations used in NLP,NON_IMPORTANT,0.0,,,,Supplementary innovations used,Supplementary innovations used in NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0356,174,Supplementary innovations used in NLP,NON_IMPORTANT,0.0,,,,Supplementary innovations used,"Gating/Skipping, similar to LSTM/GRU, but vertically:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0357,174,Supplementary innovations used in NLP,NON_IMPORTANT,0.017,,,,Supplementary innovations used,Very useful for deep networks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0358,175,Supplementary innovations used in NLP,NON_IMPORTANT,0.0,,,,Supplementary innovations used,Supplementary innovations used in NLP
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0359,175,Supplementary innovations used in NLP,NON_IMPORTANT,0.008,,,,Supplementary innovations used,"Highway Networks, (Srivastava et al, 2015)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0360,175,Supplementary innovations used in NLP,IMPORTANT,0.534,FACT,FACT,MEDIUM,Supplementary innovations used,T (x)F(x) + (1 −T (x))x T (x) = ϕ(W x)
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0361,175,Supplementary innovations used in NLP,IMPORTANT,0.877,DEFINITION,DEFINITION,MEDIUM,Batch Normalization,"→ Batch Normalization: Scaling the output of the activation function to have zero mean and unit variance - Batch normalization: Accelerating deep network training by reducing internal covariate shift (Ioﬀe et al, 2015)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0362,175,Supplementary innovations used in NLP,NON_IMPORTANT,0.17,,,,Supplementary innovations used,Make models less sensible to parameter initialization Reduce the diﬃculty with learning rate tuning
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0363,176,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0364,176,RNN-LMs: Assessment,NON_IMPORTANT,0.979,,,,RNN-LMs,"Advantages: Can process sequences of any length, (theoretically) getting information from many step backs, with a constant number of parameters (since weights are shared across time steps)."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0365,177,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0366,177,RNN-LMs: Assessment,NON_IMPORTANT,0.711,,,,Disadvantages,"Disadvantages: Recurrent computation is quite slow, (in practice) it's hard to access information from previous steps."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0367,178,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0368,178,RNN-LMs: Assessment,NON_IMPORTANT,0.114,,,,Compared to CNNs,"Compared to CNNs: CNNs are very fast, but not adapted to LMs:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0369,179,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0370,179,RNN-LMs: Assessment,NON_IMPORTANT,0.974,,,,RNN-LMs,"Contrarily to RNNs, we stack many layers: hard to train We need residual connections"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0371,180,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0372,180,RNN-LMs: Assessment,NON_IMPORTANT,0.523,,,,Prediction is left-to-right,Prediction is left-to-right: we need to not use any future information when training
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0373,181,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0374,181,RNN-LMs: Assessment,NON_IMPORTANT,0.608,,,,Prediction is left-to-right,Prediction is left-to-right: we need to not use any future information when training Less information on the position of words.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0375,182,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0376,182,RNN-LMs: Assessment,NON_IMPORTANT,0.165,,,,RNN-LMs,"Language Modeling with Gated Convolutional Networks (Dauphin et al, 2017)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0377,182,RNN-LMs: Assessment,NON_IMPORTANT,0.036,,,,RNN-LMs,"While very fast, not often used ⟶"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0378,183,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0379,183,RNN-LMs: Assessment,NON_IMPORTANT,0.845,,,,Results,Results: RNNs greatly improved results upon previous baselines !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0380,183,RNN-LMs: Assessment,NON_IMPORTANT,0.666,,,,Most architectures,Most architectures are based on LSTMs.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0381,184,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0382,184,RNN-LMs: Assessment,NON_IMPORTANT,0.058,,,,RNN-LMs,"Many diﬀerent architecures exist, and with many diﬀerent improvements, tweaks, and optimization procedures:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0383,184,RNN-LMs: Assessment,NON_IMPORTANT,0.758,,,,RNN-LMs,Diﬃcult to keep track of and compare !
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0384,184,RNN-LMs: Assessment,NON_IMPORTANT,0.032,,,,RNN-LMs,"On the state of the art of Evaluation in Neural Language Models (Melis et al, 2017)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0385,185,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0386,185,RNN-LMs: Assessment,NON_IMPORTANT,0.084,,,,RNN-LMs,"As far as I know, the state-of-the-art for LSTM-based is the ASGD (Average SGD) Weight Dropped (Dropout on Recurrent weights)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0387,186,RNN-LMs: Assessment,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Assessment
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0388,186,RNN-LMs: Assessment,NON_IMPORTANT,0.082,,,,RNN-LMs,"Regularizing and Optimizing LSTM Language Models (Merity et al, 2017)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0389,187,RNN-LMs: Other improvements,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Other improvements
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0390,187,RNN-LMs: Other improvements,NON_IMPORTANT,0.091,,,,Many other examples,Many other examples of innovations:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0391,187,RNN-LMs: Other improvements,NON_IMPORTANT,0.001,,,,Quasi-Recurrent Neural Networks,Quasi-Recurrent Neural Networks (QRNNs):
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0392,187,RNN-LMs: Other improvements,NON_IMPORTANT,0.14,,,,RNN-LMs,Use convolutions and 'recurrent' pooling to minimize the recurrent
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0393,187,RNN-LMs: Other improvements,NON_IMPORTANT,0.041,,,,RNN-LMs,→ part of the architecture and accelerate computation
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0394,188,RNN-LMs: Other improvements,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Other improvements
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0395,188,RNN-LMs: Other improvements,NON_IMPORTANT,0.01,,,,RNN-LMs,"Quasi-Recurrent Neural Networks (Bradbury et al, 2017)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0396,189,RNN-LMs: Other improvements,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Other improvements
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0397,189,RNN-LMs: Other improvements,NON_IMPORTANT,0.001,,,,RNN-LMs,→ part of the architecture and accelerate computation Cache-based Language Models:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0398,189,RNN-LMs: Other improvements,NON_IMPORTANT,0.018,,,,RNN-LMs,Lets a model be able to re-use recent context to predict words.
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0399,190,RNN-LMs: Other improvements,NON_IMPORTANT,0.0,,,,RNN-LMs,RNN-LMs: Other improvements
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0400,190,RNN-LMs: Other improvements,NON_IMPORTANT,0.022,,,,RNN-LMs,"Pointer Sentinel Mixture Model (Merity et al, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0401,190,RNN-LMs: Other improvements,NON_IMPORTANT,0.064,,,,RNN-LMs,"Improving Neural Language Models with a Continuous Cache (Grave et al, 2017)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0402,191,Outline - 1,NON_IMPORTANT,0.0,,,,1,Outline - 1
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0403,191,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP,NON_IMPORTANT,0.055,,,,Introduction,Introduction: Language modeling N-grams Language Models N-gram Neural Language Models Convolutional architectures in NLP Recurrent Language Model and extensions Subword models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0404,192,Subwords models,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0405,192,Subwords models,NON_IMPORTANT,0.003,,,,Common issues,Common issues with word-based models:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0406,192,Subwords models,IMPORTANT,0.822,DEFINITION,DEFINITION,EASY,Subwords models,The vocabulary is closed - especially an issue when spelling varies We are missing a lot of information linking words
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0407,193,Subwords models,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0408,193,Subwords models,IMPORTANT,0.999,FACT,FACT,EASY,Subwords models,"Phonemes (Distinctive features in audio), morphemes (smallest semantic unit)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0409,193,Subwords models,NON_IMPORTANT,0.025,,,,Subwords models,"Better Word Representations with Recursive Neural Networks forMorphology, (Luong et al, 2013)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0410,193,Subwords models,NON_IMPORTANT,0.035,,,,Subwords models,While there exist tools to accomplish morphological
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0411,193,Subwords models,NON_IMPORTANT,0.007,,,,Subwords models,"→ decomposition, it remains costly to obtain"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0412,194,Subwords models,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0413,195,Subwords models,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0414,196,Subwords models : Applications,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models : Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0415,196,Subwords models : Applications,NON_IMPORTANT,0.0,,,,"With convolutions,","With convolutions, to POS Tagging:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0416,196,Subwords models : Applications,NON_IMPORTANT,0.039,,,,Applications,"Learning Character-level Representations for Part-of- Speech Tagging (Dos Santos et al, 2014)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0417,197,Subwords models : Applications,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models : Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0418,197,Subwords models : Applications,NON_IMPORTANT,0.0,,,,"With Bi-LSTM,","With Bi-LSTM, to LM/POS Tagging:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0419,197,Subwords models : Applications,NON_IMPORTANT,0.184,,,,Finding Function,Finding Function in Form: Compositional Character Models for
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0420,197,Subwords models : Applications,NON_IMPORTANT,0.042,,,,Applications,"Open Vocabulary Word Representation (Ling et al, 2015)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0421,198,Subwords models : Applications,NON_IMPORTANT,0.0,,,,Subwords models,Subwords models : Applications
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0422,198,Subwords models : Applications,NON_IMPORTANT,0.001,,,,"With convolutions,","With convolutions, to LM:"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0423,198,Subwords models : Applications,NON_IMPORTANT,0.055,,,,Applications,Applied to morphologically complex languages - takes advantage of diﬀerent sizes of convolutional ﬁlters and highway networks
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0424,198,Subwords models : Applications,NON_IMPORTANT,0.011,,,,Applications,"Character-Aware Neural Language Models (Kim et al, 2015)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0425,199,Subword models: Word Embeddings,NON_IMPORTANT,0.014,,,,Subword models,Subword models: Word Embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0426,199,Subword models: Word Embeddings,NON_IMPORTANT,0.09,,,,Word Embeddings,"Computing word representations from characters via BiLSTMs, to learn with a Word2Vec objective."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0427,199,Subword models: Word Embeddings,IMPORTANT,0.882,FACT,FACT,MEDIUM,Word Embeddings,"A Joint Model for Word Embedding and Word Morphology(Cao and Rei, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0428,200,Subword models: Word Embeddings,NON_IMPORTANT,0.014,,,,Subword models,Subword models: Word Embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0429,201,Subword models: Word Embeddings,NON_IMPORTANT,0.014,,,,Subword models,Subword models: Word Embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0430,201,Subword models: Word Embeddings,NON_IMPORTANT,0.001,,,,Fastext Word2Vec +,Fastext (Word2Vec + subwords):
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0431,201,Subword models: Word Embeddings,NON_IMPORTANT,0.107,,,,Word Embeddings,"Enriching Word Vectors with Subword Information (Bojanowski et al, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0432,202,Subword models: Word Embeddings,NON_IMPORTANT,0.014,,,,Subword models,Subword models: Word Embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0433,202,Subword models: Word Embeddings,NON_IMPORTANT,0.155,,,,Word Embeddings,"Goal: to be as eﬃcient as the popular W2V implementation, but to improve on one of its main weakness: rare words"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0434,203,Subword models: Word Embeddings,NON_IMPORTANT,0.014,,,,Subword models,Subword models: Word Embeddings
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0435,203,Subword models: Word Embeddings,NON_IMPORTANT,0.008,,,,Word Embeddings,"where → < wh,whe,her,ere,re >"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0436,203,Subword models: Word Embeddings,NON_IMPORTANT,0.471,,,,Word Embeddings,The representations is simply the sum of the -gram representations n
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0437,204,Acknowledgements & References,NON_IMPORTANT,0.0,,,,Acknowledgements & References,Acknowledgements & References
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0438,204,Acknowledgements & References,NON_IMPORTANT,0.393,,,,Acknowledgements & References,From slides by Alexandre Allauzen and the CS224N Stanford class
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0439,204,Supplementary references:,NON_IMPORTANT,0.0,,,,Supplementary references,Supplementary references:
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0440,204,Supplementary references:,NON_IMPORTANT,0.146,,,,Supplementary references,The Deep Learning Book Speech and Language Processing
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0441,204,Supplementary references:,NON_IMPORTANT,0.38,,,,Supplementary references,"Chapters 7,9 and 10 - but look at the rest !"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0442,204,Supplementary references:,IMPORTANT,0.559,FACT,FACT,EASY,Supplementary references,"A Bit of Progress in Language Modeling, (J."
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0443,204,Supplementary references:,NON_IMPORTANT,0.037,,,,Supplementary references,"Strategies for training large vocabulary neural language models (Chen et al, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0444,204,Supplementary references:,NON_IMPORTANT,0.045,,,,Supplementary references,"Eﬃcient softmax approximation for gpus (Grave et al, 2016)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0445,204,Supplementary references:,NON_IMPORTANT,0.028,,,,Supplementary references,"The unreasonable eﬀectiveness of Recurrent Neural Networks On the diﬃculty of training Recurrent Neural Networks, (Pascanu et al, 2013)"
+efe8f691-cfd0-48ea-bf6f-e3900760e169::0446,204,Supplementary references:,NON_IMPORTANT,0.013,,,,Supplementary references,"Understanding LSTM Networks An empirical exploration of recurrent network architectures (Jozefowicz et al, 2015)"

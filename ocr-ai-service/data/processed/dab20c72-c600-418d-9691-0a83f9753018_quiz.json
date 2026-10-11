@@ -1,0 +1,114 @@
+{
+  "course_id": "dab20c72-c600-418d-9691-0a83f9753018",
+  "source_file": "Capture d'écran 2026-10-10 204305.png",
+  "report": {
+    "n_generated": 3,
+    "n_valid": 3,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "cloze_term": 1,
+      "definition_term": 2
+    },
+    "by_difficulty": {
+      "EASY": 2,
+      "MEDIUM": 1
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "a02eeafc2ac9",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez la phrase du cours :\n« Le responsabilité du menegement d'atteindre les objects de l'orgenisetion recouvre les roles des deux premières _____ du modèle’. »",
+      "options": [
+        "RH",
+        "Ignes",
+        "ERM",
+        "BOUCI"
+      ],
+      "answer": "Ignes",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 1, «  ») : « Le responsabilité du menegement d'atteindre les objects de l'orgenisetion recouvre les roles des deux premières Ignes du modèle’. »",
+      "course_id": "dab20c72-c600-418d-9691-0a83f9753018",
+      "sentence_id": "dab20c72-c600-418d-9691-0a83f9753018::0001",
+      "section_id": 0,
+      "section_title": "",
+      "page": 1,
+      "source_text": "Le responsabilité du menegement d'atteindre les objects de l'orgenisetion recouvre les roles des deux premières Ignes du modèle’.",
+      "concept": "Ignes",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "575df97e77e8",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Les rôles de la troisième ligne audi interne fourni une assurance el des conseils Indépendants at objects sur Tadéquation el leflicackt de ta gouvemance et de la gestion des risques. »",
+      "options": [
+        "Principe n 4",
+        "Ignes",
+        "Principe n 5",
+        "BOUCI"
+      ],
+      "answer": "Principe n 4",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 1, «  ») : « Principe n 4 : Les rôles de la troisième ligne audi interne fourni une assurance el des conseils Indépendants at objects sur Tadéquation el leflicackt de ta gouvemance et de la gestion des risques. »",
+      "course_id": "dab20c72-c600-418d-9691-0a83f9753018",
+      "sentence_id": "dab20c72-c600-418d-9691-0a83f9753018::0010",
+      "section_id": 0,
+      "section_title": "",
+      "page": 1,
+      "source_text": "Principe n° 4 : Les rôles de la troisième ligne audi interne fourni une assurance el des conseils Indépendants at objects sur Tadéquation el leflicackt de ta gouvemance et de la gestion des risques.",
+      "concept": "Principe n 4",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "48fd2bba0b2c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« L'indépendance de la troisième ligne audi interna dol impérativement rester indépendant du management pour préserver son objective. »",
+      "options": [
+        "ERM",
+        "Ignes",
+        "Principe n 5",
+        "Principe n 4"
+      ],
+      "answer": "Principe n 5",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 1, «  ») : « Principe n 5 : L'indépendance de la troisième ligne audi interna dol impérativement rester indépendant du management pour préserver son objective. »",
+      "course_id": "dab20c72-c600-418d-9691-0a83f9753018",
+      "sentence_id": "dab20c72-c600-418d-9691-0a83f9753018::0016",
+      "section_id": 0,
+      "section_title": "",
+      "page": 1,
+      "source_text": "Principe n°5 : L'indépendance de la troisième ligne audi interna dol impérativement rester indépendant du management pour préserver son objective.",
+      "concept": "Principe n 5",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

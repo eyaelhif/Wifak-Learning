@@ -1,0 +1,64 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+92aa1617-b986-4065-a578-2bf43a73ddcc::0000,1,Chapitre 1 : Introduction au génie logiciel,NON_IMPORTANT,0.026,,,,Chapitre 1,Chapitre 1 : Introduction au génie logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0001,1,UP GL-BD,NON_IMPORTANT,0.001,,,,UP GL-BD,UP GL-BD
+92aa1617-b986-4065-a578-2bf43a73ddcc::0002,2,Acquis d’apprentissage du module,NON_IMPORTANT,0.003,,,,Acquis d’apprentissage,Acquis d’apprentissage du module
+92aa1617-b986-4065-a578-2bf43a73ddcc::0003,2,A la validation de ce module l’étudiant sera capable de :,NON_IMPORTANT,0.011,,,,,A la validation de ce module l’étudiant sera capable de :
+92aa1617-b986-4065-a578-2bf43a73ddcc::0004,2,"1. Exploiter et expliquer les concepts de base du Génie Logiciel, à savoir : 1. Les Enjeux & l’Importance du Génie Logic",NON_IMPORTANT,0.427,,,,Génie Logiciel,"1. Exploiter et expliquer les concepts de base du Génie Logiciel, à savoir : 1. Les Enjeux & l’Importance du Génie Logiciel 2. Les cycles de vie logiciel 3. Les méthodologies de développement logiciel 4. La Spécification du logiciel & l’Ingénierie des exigences 5. L’ Architecture & la Conception des logiciels 6. La Gestion de Configuration logicielle 7. Le Test & la Vérification logicielle"
+92aa1617-b986-4065-a578-2bf43a73ddcc::0005,2,2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet.,NON_IMPORTANT,0.089,,,,SCRUM,2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0006,2,2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet.,NON_IMPORTANT,0.166,,,,Source,Source : Fiche module GL et AGL 2016/2017
+92aa1617-b986-4065-a578-2bf43a73ddcc::0007,3,Objectifs du Chapitre 1,NON_IMPORTANT,0.003,,,,Objectifs du Chapitre,Objectifs du Chapitre 1
+92aa1617-b986-4065-a578-2bf43a73ddcc::0008,3,Objectifs du Chapitre 1,NON_IMPORTANT,0.272,,,,Objectifs du Chapitre,Comprendre les enjeux du génie logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0009,3,Objectifs du Chapitre 1,NON_IMPORTANT,0.276,,,,Objectifs du Chapitre,Identifier les critères de qualité d’un logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0010,3,Objectifs du Chapitre 1,NON_IMPORTANT,0.257,,,,Objectifs du Chapitre,Définir les concepts de base liés au génie logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0011,4,Plan du Chapitre 1,NON_IMPORTANT,0.003,,,,Chapitre,Plan du Chapitre 1
+92aa1617-b986-4065-a578-2bf43a73ddcc::0012,4,Plan du Chapitre 1,NON_IMPORTANT,0.155,,,,,Intérêt du génie logiciel a.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0013,4,Plan du Chapitre 1,NON_IMPORTANT,0.239,,,,Génie logiciel,Génie logiciel : Définition
+92aa1617-b986-4065-a578-2bf43a73ddcc::0014,4,Plan du Chapitre 1,NON_IMPORTANT,0.079,,,,,Facteurs de qualité du logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0015,5,Intérêt du génie logiciel (1/5),NON_IMPORTANT,0.006,,,,Intérêt du génie,Intérêt du génie logiciel (1/5)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0016,5,But de l’ingénieur : Construire un logiciel de qualité.,NON_IMPORTANT,0.11,,,,But de l’ingénieur,But de l’ingénieur : Construire un logiciel de qualité.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0017,5,But de l’ingénieur : Construire un logiciel de qualité.,NON_IMPORTANT,0.46,,,,,Est-ce que la construction d’un logiciel est une aventure tranquille?
+92aa1617-b986-4065-a578-2bf43a73ddcc::0018,6,Intérêt du génie logiciel (2/5) La crise du logiciel,NON_IMPORTANT,0.018,,,,,Intérêt du génie logiciel (2/5) La crise du logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0019,6,Intérêt du génie logiciel (2/5) La crise du logiciel,NON_IMPORTANT,0.381,,,,Question,"Question : Avant le Génie Logiciel, avait-on des logiciels?"
+92aa1617-b986-4065-a578-2bf43a73ddcc::0020,6,Crise du logiciel : La crise du logiciel est associée à une baisse significative de la qualité des logiciels,NON_IMPORTANT,0.37,,,,Crise du logiciel,Crise du logiciel : La crise du logiciel est associée à une baisse significative de la qualité des logiciels
+92aa1617-b986-4065-a578-2bf43a73ddcc::0021,7,Intérêt du génie logiciel (3/5) Les catastrophes informatiques,NON_IMPORTANT,0.061,,,,Intérêt du génie,Intérêt du génie logiciel (3/5) Les catastrophes informatiques
+92aa1617-b986-4065-a578-2bf43a73ddcc::0022,7,Intérêt du génie logiciel (3/5) Les catastrophes informatiques,NON_IMPORTANT,0.377,,,,Exemple de catastrophe,Exemple de catastrophe informatique : Ariane5
+92aa1617-b986-4065-a578-2bf43a73ddcc::0023,7,Intérêt du génie logiciel (3/5) Les catastrophes informatiques,IMPORTANT,0.903,DEFINITION,DEFINITION,MEDIUM,Coût,Coût : 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0024,8,Intérêt du génie logiciel (4/5) Les catastrophes informatiques,NON_IMPORTANT,0.062,,,,Intérêt du génie,Intérêt du génie logiciel (4/5) Les catastrophes informatiques
+92aa1617-b986-4065-a578-2bf43a73ddcc::0025,8,Intérêt du génie logiciel (4/5) Les catastrophes informatiques,NON_IMPORTANT,0.424,,,,Catastrophe informatique,Catastrophe informatique : Airbus 380
+92aa1617-b986-4065-a578-2bf43a73ddcc::0026,8,Intérêt du génie logiciel (4/5) Les catastrophes informatiques,NON_IMPORTANT,0.337,,,,Coûts,Coûts : N’ont jamais été dévoilés.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0027,8,Intérêt du génie logiciel (4/5) Les catastrophes informatiques,IMPORTANT,0.852,DEFINITION,DEFINITION,EASY,Erreur,"Erreur : Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme"
+92aa1617-b986-4065-a578-2bf43a73ddcc::0028,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.009,,,,Intérêt du génie,Intérêt du génie logiciel (5/5)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0029,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.36,,,,Intérêt du génie,"Par conséquent, Le développement d’un logiciel est une aventure risquée car :"
+92aa1617-b986-4065-a578-2bf43a73ddcc::0030,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.043,,,,Intérêt du génie,Cela coûte cher (et plus que prévu)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0031,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.071,,,,Intérêt du génie,Cela dure longtemps (et plus que prévu)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0032,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.065,,,,Intérêt du génie,Cela n’est même pas sûr d’aboutir !
+92aa1617-b986-4065-a578-2bf43a73ddcc::0033,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.132,,,,Intérêt du génie,(pas sûr d'obtenir ce qui a été demandé)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0034,9,Intérêt du génie logiciel (5/5),NON_IMPORTANT,0.379,,,,Intérêt du génie,Donc il faut apprendre à construire un logiciel de qualité
+92aa1617-b986-4065-a578-2bf43a73ddcc::0035,10,Génie logiciel : Définition (1/2),NON_IMPORTANT,0.013,,,,Génie logiciel,Génie logiciel : Définition (1/2)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0036,11,Génie logiciel : Définition (2/2),NON_IMPORTANT,0.013,,,,Génie logiciel,Génie logiciel : Définition (2/2)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0037,11,Génie logiciel : Définition (2/2),IMPORTANT,0.919,DEFINITION,DEFINITION,EASY,2/2,"Discipline méthodes, techniques et outils Basée sur le savoir théorique Le savoir-faire compétence, ressource humaine Le faire savoir communication Pour produire développement, réalisation Façon industrielle travail d’équipe, méthodologie Des logiciels Les produits De qualité au meilleur prix Qualité/Prix"
+92aa1617-b986-4065-a578-2bf43a73ddcc::0038,12,Facteurs de qualité du logiciel (1/2),NON_IMPORTANT,0.01,,,,Facteurs de qualité,Facteurs de qualité du logiciel (1/2)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0039,12,Facteurs de qualité du logiciel (1/2),IMPORTANT,0.932,FACT,FACT,EASY,Facteurs de qualité,"Le logiciel reste stable, disponible et capable de fournir des résultats toujours fiables dans les conditions de fonctionnement extrême dans le temps."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0040,12,Facteurs de qualité du logiciel (1/2),IMPORTANT,0.849,FACT,FACT,EASY,Facteurs de qualité,"L’ergonomie et la facilité d’installation, de déploiement, d’apprentissage et d’utilisation."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0041,13,Facteurs de qualité du logiciel (2/2),NON_IMPORTANT,0.01,,,,Facteurs de qualité,Facteurs de qualité du logiciel (2/2)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0042,13,Facteurs de qualité du logiciel (2/2),IMPORTANT,0.847,FACT,FACT,EASY,Facteurs de qualité,Le logiciel fonctionne indépendamment de son environnement cible d’exploitation avec le minimum de coût
+92aa1617-b986-4065-a578-2bf43a73ddcc::0043,13,Facteurs de qualité du logiciel (2/2),IMPORTANT,0.927,FACT,FACT,EASY,Facteurs de qualité,La mise en place de la politique d’attribution de droit d’accès pour un ensemble de ressources et de fonctionnalités du logiciel.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0044,14,Eléments clés du génie logiciel (1/4),NON_IMPORTANT,0.018,,,,Eléments clés,Eléments clés du génie logiciel (1/4)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0045,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.018,,,,Eléments clés,Eléments clés du génie logiciel (2/4)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0046,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.082,,,,Méthodologie de développement,Méthodologie de développement :
+92aa1617-b986-4065-a578-2bf43a73ddcc::0047,15,Eléments clés du génie logiciel (2/4),IMPORTANT,0.909,FACT,FACT,EASY,Eléments clés,"Ensemble de principes régissant la conception, le développement et la livraison du logiciel."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0048,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.371,,,,Eléments clés,Méta-méthode (méthode des méthodes).
+92aa1617-b986-4065-a578-2bf43a73ddcc::0049,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.059,,,,Méthode de développement,Méthode de développement :
+92aa1617-b986-4065-a578-2bf43a73ddcc::0050,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.354,,,,Eléments clés,Une modélisation (concepts manipulés).
+92aa1617-b986-4065-a578-2bf43a73ddcc::0051,15,Eléments clés du génie logiciel (2/4),IMPORTANT,0.684,FACT,FACT,EASY,Eléments clés,Une implémentation d’une méthodologie de développement logiciel.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0052,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.283,,,,Eléments clés,Processus de développement logiciel
+92aa1617-b986-4065-a578-2bf43a73ddcc::0053,15,Eléments clés du génie logiciel (2/4),NON_IMPORTANT,0.205,,,,Eléments clés,C’est l’ensemble des activités du
+92aa1617-b986-4065-a578-2bf43a73ddcc::0054,16,Eléments clés du génie logiciel (3/4),NON_IMPORTANT,0.054,,,,Eléments clés,Eléments clés du génie logiciel (3/4)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0055,16,Eléments clés du génie logiciel (3/4),IMPORTANT,0.955,FACT,FACT,EASY,Eléments clés,Modèles de cycle de vie de développement logiciel : chaque modèle de cycle de vie présente un procédé d’agencement des activités.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0056,16,Eléments clés du génie logiciel (3/4),IMPORTANT,0.954,DEFINITION,DEFINITION,EASY,Outils de développement,Outils de développement : N’importe quel outil utilisé lors du développement logiciel.
+92aa1617-b986-4065-a578-2bf43a73ddcc::0057,16,Eléments clés du génie logiciel (3/4),IMPORTANT,0.884,DEFINITION,DEFINITION,EASY,Exemples,"Exemples : Editeurs de texte, Outils de gestion de projet, Compilateurs, IDE, etc."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0058,16,Eléments clés du génie logiciel (3/4),IMPORTANT,0.881,DEFINITION,DEFINITION,EASY,Ateliers de génie,Ateliers de génie logiciel (AGL) : Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .
+92aa1617-b986-4065-a578-2bf43a73ddcc::0059,16,Eléments clés du génie logiciel (3/4),IMPORTANT,0.716,DEFINITION,DEFINITION,EASY,Exemples,"Exemples : Rational Rose, Power AMC, etc."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0060,17,Eléments clés du génie logiciel (4/4),NON_IMPORTANT,0.059,,,,Eléments clés,Eléments clés du génie logiciel (4/4)
+92aa1617-b986-4065-a578-2bf43a73ddcc::0061,17,Eléments clés du génie logiciel (4/4),IMPORTANT,0.973,DEFINITION,DEFINITION,EASY,Norme qualité,"Norme qualité : « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné."
+92aa1617-b986-4065-a578-2bf43a73ddcc::0062,17,Eléments clés du génie logiciel (4/4),NON_IMPORTANT,0.494,,,,Exemples,"Exemples : ISO, ITIL, COBIT, PMBOK, CMMI."

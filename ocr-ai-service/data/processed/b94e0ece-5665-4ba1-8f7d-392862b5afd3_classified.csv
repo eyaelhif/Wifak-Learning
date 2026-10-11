@@ -1,0 +1,77 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0000,1,Deep Learning approaches,NON_IMPORTANT,0.002,,,,Deep Learning approaches,Deep Learning approaches
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0001,2,Objectives of the course,NON_IMPORTANT,0.001,,,,Objectives,Objectives of the course
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0002,2,Objectives of the course,NON_IMPORTANT,0.051,,,,Objectives,"to explain the ""philosophy"" of deep learning vs."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0003,2,Objectives of the course,NON_IMPORTANT,0.036,,,,Objectives,classical machine learning approaches
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0004,2,Objectives of the course,NON_IMPORTANT,0.084,,,,Objectives,to cite other neural network architectures for NLP tasks and explain their underlying principles
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0005,2,Objectives of the course,NON_IMPORTANT,0.027,,,,Objectives,you will master the ML NN architectures for NLP tasks
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0006,3,Problem statement,NON_IMPORTANT,0.002,,,,Problem statement,Problem statement
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0007,3,Problem statement,NON_IMPORTANT,0.088,,,,Problem statement,"I Training dataset consisting of samples {xi, yi}i = 1, N I xi - inputs, e.g."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0008,3,Problem statement,NON_IMPORTANT,0.042,,,,Problem statement,"words (indices or vectors !), context windows,"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0009,3,Problem statement,NON_IMPORTANT,0.114,,,,Problem statement,"I yi - labels we try to predict, e.g."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0010,3,Problem statement,NON_IMPORTANT,0.299,,,,"other words, class","other words, class : sentiment, sentences, documents, etc."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0011,3,Problem statement,NON_IMPORTANT,0.08,,,,Problem statement,"1/Assigning labels to sentence/document (xi - inputs = sequence of words, sentences or documents)"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0012,3,Problem statement,NON_IMPORTANT,0.066,,,,Problem statement,I Topic classiﬁcation I sentiment/emotion classiﬁcation (ex : positive vs.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0013,3,Problem statement,NON_IMPORTANT,0.019,,,,Problem statement,"named entities, buy/sell decision,"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0014,3,Problem statement,NON_IMPORTANT,0.004,,,,Problem statement,2/Assigning labels to words (xi - inputs = words (indices or vectors !)) :
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0015,3,Problem statement,NON_IMPORTANT,0.052,,,,Problem statement,"I Part-Of-Speech tagging (POS), I chunking (CHUNK), with BIO annotations I Named Entity Recognition (NER) with BIO annotations I Semantic Role Labeling (SRL) (Who did what to whom ?"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0016,3,Problem statement,NON_IMPORTANT,0.062,,,,Problem statement,John [AGENT] broke the window [THEME]).
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0017,3,Problem statement,NON_IMPORTANT,0.057,,,,Problem statement,"I OTE (Opinion Target Extraction), with BIO annotations"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0018,4,Classical machine learning vs. deep learning,NON_IMPORTANT,0.015,,,,Classical machine learning,Classical machine learning vs. deep learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0019,4,Classical machine learning vs. deep learning,NON_IMPORTANT,0.136,,,,Classical machine learning,Could language processing be seen as a linear problem ?
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0020,4,Classical machine learning vs. deep learning,IMPORTANT,0.569,FACT,FACT,EASY,Classical machine learning,Input-output functions should solve the selectivity-invariance dilemma
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0021,4,Classical machine learning vs. deep learning,NON_IMPORTANT,0.1,,,,Classical machine learning,insensitive to irrelevant variations of the inputs
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0022,4,Classical machine learning vs. deep learning,NON_IMPORTANT,0.105,,,,Classical machine learning,very sensitive to particular minute variations of the inputs
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0023,4,Classical machine learning vs. deep learning,IMPORTANT,0.51,DEFINITION,DEFINITION,EASY,for example,(for example : the pitch variation due to the speaker when you want to develop an emotion recognition system)
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0024,5,First option :Classical machine learning,NON_IMPORTANT,0.008,,,,First option,First option :Classical machine learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0025,5,First option :Classical machine learning,NON_IMPORTANT,0.092,,,,Classical machine learning,linear classifiers on top of hand-engineered features
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0026,5,First option :Classical machine learning,NON_IMPORTANT,0.493,,,,Classical machine learning,A two-class linear classifier computes a weighted sum of the feature vector component
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0027,5,First option :Classical machine learning,NON_IMPORTANT,0.052,,,,Classical machine learning,if the weighted sum is above a threshold → choose the class
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0028,6,First option :Classical machine learning,NON_IMPORTANT,0.008,,,,First option,First option :Classical machine learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0029,6,First option :Classical machine learning,IMPORTANT,0.52,FACT,FACT,EASY,Classical machine learning,"With this option, the challenge is on the design of hand- engineered features"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0030,6,First option :Classical machine learning,NON_IMPORTANT,0.223,,,,Classical machine learning,"Using semantics, lexicons, etc."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0031,6,First option :Classical machine learning,IMPORTANT,0.646,DEFINITION,DEFINITION,EASY,Classical machine learning,(see Lectures Pre-processing for ML) in order to build feature extractor that solves the selectivity-invariance dilemma : build representations that are
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0032,6,First option :Classical machine learning,NON_IMPORTANT,0.213,,,,Classical machine learning,selective to the aspects of the text that are important for discrimination
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0033,6,First option :Classical machine learning,NON_IMPORTANT,0.219,,,,Classical machine learning,invariant to irrelevant aspects Requires engineering skill and linguistic expertise
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0034,7,Second option : Deep learning,NON_IMPORTANT,0.01,,,,Second option,Second option : Deep learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0035,7,Second option : Deep learning,NON_IMPORTANT,0.241,,,,Deep learning,do not use linguistic expertise and build general purpose learning procedures to automatically learn representations
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0036,7,Second option : Deep learning,NON_IMPORTANT,0.282,,,,Deep learning,input : try to pre-process the features as little as possible
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0037,7,Second option : Deep learning,NON_IMPORTANT,0.262,,,,Deep learning,use a multilayer neural network (NN) architecture trained in an end-to-end fashion.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0038,7,Second option : Deep learning,NON_IMPORTANT,0.186,,,,Deep learning,ex : use characters as input doc=Seq.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0039,8,Second option : Deep learning,NON_IMPORTANT,0.01,,,,Second option,Second option : Deep learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0040,8,Second option : Deep learning,NON_IMPORTANT,0.166,,,,Deep learning,Multilayer stack of simple modules
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0041,8,Second option : Deep learning,NON_IMPORTANT,0.066,,,,Deep learning,that computes non-linear input-output mappings
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0042,8,Second option : Deep learning,NON_IMPORTANT,0.089,,,,Deep learning,that transforms the inputs to increase both the selectivity and the invariance of the representation
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0043,9,Second option : Deep learning,NON_IMPORTANT,0.01,,,,Second option,Second option : Deep learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0044,9,Second option : Deep learning,IMPORTANT,0.771,FACT,FACT,EASY,Deep learning,A multilayer neural network can distort the input space to make the classes of data linearly separable.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0045,9,Second option : Deep learning,IMPORTANT,0.536,DEFINITION,DEFINITION,MEDIUM,Deep learning,"with a depth of 5 to 20 non-linear layers, a system can implement extremely intricate functions of its inputs that are simultaneously sensitive to minutes details and insensitive to large irrelevant variations"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0046,9,Second option : Deep learning,IMPORTANT,0.824,DEFINITION,DEFINITION,EASY,If the weights,"If the weights are set correctly, a neural network with enough neurons and a non- linear activation function can approximate a very wide range of mathematical functions"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0047,10,Second option : Deep learning,NON_IMPORTANT,0.011,,,,Second option,Second option : Deep learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0048,10,Second option : Deep learning,IMPORTANT,0.917,DEFINITION,DEFINITION,EASY,Deep learning,"Advantages : The non-linearity of the network, as well as the ability to easily integrate pre-trained word embeddings, often lead to superior classification accuracy."
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0049,10,Second option : Deep learning,NON_IMPORTANT,0.141,,,,Deep learning,Requires huge labelled dataset
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0050,10,Second option : Deep learning,NON_IMPORTANT,0.277,,,,Deep learning,Knowledge integrated through the label space used for the supervision of the output
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0051,11,Knowledge integrated through the label space used for the,NON_IMPORTANT,0.009,,,,,Knowledge integrated through the label space used for the
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0052,11,Knowledge integrated through the label space used for the,NON_IMPORTANT,0.163,,,,Recursive,"Potts, Recursive deep models for sema"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0053,11,Knowledge integrated through the label space used for the,IMPORTANT,0.815,DEFINITION,DEFINITION,EASY,Use of recursive,Use of recursive tensor networks : another generalization of recurrent networks with deep tree
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0054,11,Knowledge integrated through the label space used for the,NON_IMPORTANT,0.045,,,,EMNLP,"compositionality over a sentiment treebank, EMNLP 2013"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0055,11,Knowledge integrated through the label space used for the,IMPORTANT,0.594,DEFINITION,DEFINITION,EASY,Database,Database: Treebank Sentiment sentences of movie reviews parsed with the Stanford parser
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0056,11,Knowledge integrated through the label space used for the,NON_IMPORTANT,0.046,,,,RNN,structure rather than the chain-like structure of RNN
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0057,11,supervision of the output,NON_IMPORTANT,0.002,,,,supervision,supervision of the output
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0058,11,supervision of the output,NON_IMPORTANT,0.108,,,,supervision,"Annotation of the nodes of the tree in (-,"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0059,11,supervision of the output,NON_IMPORTANT,0.034,,,,supervision,0) to provide the structure necessary for the application of a recursive model
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0060,12,Different ways of using NN for classification,NON_IMPORTANT,0.012,,,,using NN,Different ways of using NN for classification
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0061,12,Different ways of using NN for classification,NON_IMPORTANT,0.47,,,,using NN,Train multilayer neural network (NN) architectures in an end-to-end fashion
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0062,12,Different ways of using NN for classification,NON_IMPORTANT,0.362,,,,using NN,Use pre-trained word vectors and learn a NN classifier
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0063,12,Different ways of using NN for classification,NON_IMPORTANT,0.247,,,,using NN,Train your own word vectors on your data
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0064,12,Different ways of using NN for classification,NON_IMPORTANT,0.094,,,,using NN,Re-train vectors for your task
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0065,13,Train multilayer neural networks in an end-to-end fashion,NON_IMPORTANT,0.028,,,,Train multilayer neural,Train multilayer neural networks in an end-to-end fashion
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0066,13,Train multilayer neural networks in an end-to-end fashion,IMPORTANT,0.537,FACT,FACT,EASY,Train multilayer neural,Use multiple layers in NN to solve complex input-output mapping
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0067,13,Train multilayer neural networks in an end-to-end fashion,NON_IMPORTANT,0.344,,,,Train multilayer neural,The best option if a big labelled dataset is available
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0068,13,Train multilayer neural networks in an end-to-end fashion,IMPORTANT,0.839,DEFINITION,DEFINITION,EASY,Train multilayer neural,STEP 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0069,13,Train multilayer neural networks in an end-to-end fashion,IMPORTANT,0.942,DEFINITION,DEFINITION,EASY,Train multilayer neural,STEP 2 : The features computed by the deep layers of the network are automatically trained by backpropagation to be relevant to the task.
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0070,14,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.015,,,,NN,Use pre-trained word vectors and learn a NN classifier
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0071,14,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.424,,,,,The best option if you have a small training dataset
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0072,14,Use pre-trained word vectors and learn a NN classifier,IMPORTANT,0.624,FACT,FACT,EASY,NN,Use pre-trained word vectors as input to learn a NN classifier on your data/task
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0073,14,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.474,,,,pre-trained word vectors,"pre-trained word vectors : representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)"
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0074,14,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.085,,,,,can be considered a basic transfer learning
+b94e0ece-5665-4ba1-8f7d-392862b5afd3::0075,14,Use pre-trained word vectors and learn a NN classifier,IMPORTANT,0.507,DEFINITION,DEFINITION,EASY,,drawback : pre-trained models have difficulties to deal with data that is different from the one they have been pre-trained on (ex : wikipedia data to twitter data).

@@ -1,67 +1,415 @@
-<div class="wifak-bloom-page">
-  <div class="wifak-bloom-header">
-    <div>
-      <p class="wifak-bloom-eyebrow">Analytics</p>
-      <h1 class="wifak-bloom-title">Learning statistics</h1>
-      <p class="wifak-bloom-subtitle">Monitor course activity, completion, quiz quality and learner momentum across Wifak Learning.</p>
+<div class="wifak-bloom-page dx-page">
+  <div class="dx-shell">
+    <!-- ═══════════════ Colonne principale ═══════════════ -->
+    <div class="dx-main">
+      <header class="dx-header">
+        <div>
+          <h1 class="dx-title">Tableau de bord</h1>
+          <p class="dx-hello">{{ greeting }} — voici l'activité de Wifak Learning.</p>
+        </div>
+        <div class="dx-header-actions">
+          <span class="dx-chip-date"><i class="ni ni-calendar-grid-58"></i> {{ todayLabel }}</span>
+          <button class="dx-btn-dark" type="button" (click)="load()" [disabled]="loading">
+            <i class="ni ni-curved-next"></i> {{ loading ? 'Chargement...' : 'Actualiser' }}
+          </button>
+        </div>
+      </header>
+
+      <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+      <div class="dx-card text-center py-5" *ngIf="loading && !stats">Calcul des statistiques...</div>
+
+      <ng-container *ngIf="stats as s">
+        <!-- ── Rangée 1 : courbe d'activité + statut des cours ── -->
+        <div class="dx-row dx-row-2-1">
+          <section class="dx-card dx-activity">
+            <div class="dx-card-head">
+              <div>
+                <h3>Activité des 30 derniers jours</h3>
+                <p class="dx-big">{{ formatNumber(chartTotal) }} <small>{{ currentUnit }}</small></p>
+              </div>
+              <div class="dx-tabs" role="tablist" aria-label="Série affichée">
+                <button type="button" *ngFor="let t of seriesTabs" [class.active]="series === t.key"
+                        (click)="selectSeries(t.key)" role="tab" [attr.aria-selected]="series === t.key">{{ t.label }}</button>
+              </div>
+            </div>
+
+            <div class="dx-chart" (mouseleave)="hoverIndex = null">
+              <div class="dx-chart-grid">
+                <div class="dx-grid-line" *ngFor="let g of gridValues"><span>{{ formatNumber(g) }}</span></div>
+              </div>
+              <div class="dx-chart-plot">
+                <svg viewBox="0 0 600 200" preserveAspectRatio="none" class="dx-chart-svg" aria-hidden="true">
+                  <defs>
+                    <linearGradient id="dxArea" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#1c4e8b" stop-opacity="0.26" />
+                      <stop offset="55%" stop-color="#98abc7" stop-opacity="0.14" />
+                      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="dxLine" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#1f436a" />
+                      <stop offset="65%" stop-color="#1c4e8b" />
+                      <stop offset="100%" stop-color="#cf293e" />
+                    </linearGradient>
+                  </defs>
+                  <path [attr.d]="areaPath" fill="url(#dxArea)" />
+                  <path [attr.d]="linePath" fill="none" stroke="url(#dxLine)" stroke-width="3"
+                        stroke-linecap="round" vector-effect="non-scaling-stroke" />
+                </svg>
+                <span class="dx-dot" *ngIf="hoverPoint as p" [style.left.%]="pointLeft(p)" [style.top.%]="pointTop(p)"></span>
+                <div class="dx-tooltip" *ngIf="hoverPoint as p" [style.left.%]="pointLeft(p)" [style.top.%]="pointTop(p)"
+                     [class.flip]="pointLeft(p) > 80" [class.flip-left]="pointLeft(p) < 20" [class.below]="pointTop(p) < 35">
+                  <strong>{{ formatNumber(p.value) }}</strong> {{ currentUnit }}
+                  <small>{{ longDate(p.date) }}</small>
+                </div>
+                <div class="dx-hover-zones">
+                  <span *ngFor="let p of chartPoints; let i = index" (mouseenter)="hoverIndex = i"
+                        [attr.aria-label]="p.date + ' : ' + p.value + ' ' + currentUnit"></span>
+                </div>
+              </div>
+              <div class="dx-x-axis">
+                <span *ngFor="let l of xLabels" [style.left.%]="l.left">{{ l.label }}</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="dx-card dx-donut-card">
+            <div class="dx-card-head">
+              <h3>Statut des cours</h3>
+              <a class="dx-icon-btn" routerLink="/admin/courses" title="Voir les cours"><i class="ni ni-bold-right"></i></a>
+            </div>
+            <div class="dx-donut">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#eef1f5" stroke-width="16" />
+                <circle *ngFor="let d of donut" cx="70" cy="70" r="52" fill="none" [attr.stroke]="d.color"
+                        stroke-width="16" stroke-linecap="butt" [attr.stroke-dasharray]="d.dash"
+                        [attr.stroke-dashoffset]="d.offset" transform="rotate(-90 70 70)" />
+              </svg>
+              <div class="dx-donut-center">
+                <span>Total</span>
+                <strong>{{ s.kpis.totalCourses }}</strong>
+                <small>cours</small>
+              </div>
+            </div>
+            <div class="dx-donut-legend">
+              <div *ngFor="let d of donut">
+                <strong>{{ d.percent }}<sup>%</sup></strong>
+                <span><i [style.background]="d.color"></i>{{ d.label }} ({{ d.count }})</span>
+              </div>
+              <p class="text-muted text-sm mb-0" *ngIf="!donut.length">Aucun cours pour le moment.</p>
+            </div>
+          </section>
+        </div>
+
+        <!-- ── Rangée 2 : cartes colorées avec mini-histogrammes ── -->
+        <div class="dx-kpis">
+          <div class="dx-kpi" *ngFor="let k of kpiCards" [ngClass]="'tone-' + k.tone">
+            <div class="dx-kpi-top">
+              <span class="dx-kpi-icon"><i class="ni" [ngClass]="k.icon"></i></span>
+              <span class="dx-kpi-label">{{ k.label }}</span>
+            </div>
+            <strong class="dx-kpi-value">{{ k.value }}</strong>
+            <div class="dx-kpi-bottom">
+              <small>{{ k.sub }}</small>
+              <div class="dx-mini-bars" aria-hidden="true">
+                <span *ngFor="let b of k.bars" [style.height.%]="b"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Inscriptions et sessions par utilisateur + avancement dans les cours ── -->
+        <div class="dx-row dx-row-2-1">
+          <section class="dx-card">
+            <div class="dx-card-head">
+              <div>
+                <h3>Inscriptions et sessions par utilisateur</h3>
+                <small class="dx-muted">Cours suivis (inscriptions) et nombre de connexions, pour les 8 utilisateurs les plus actifs.</small>
+              </div>
+              <div class="dx-tabs">
+                <button type="button" [class.active]="userBarsSort === 'enrollments'" (click)="sortUserBars('enrollments')">Par inscriptions</button>
+                <button type="button" [class.active]="userBarsSort === 'sessions'" (click)="sortUserBars('sessions')">Par sessions</button>
+              </div>
+            </div>
+            <div class="dx-legend">
+              <span><i class="sw enroll"></i> Inscriptions aux cours</span>
+              <span><i class="sw session"></i> Sessions (connexions)</span>
+            </div>
+            <div class="dx-ubars" *ngIf="userBars.length; else noUserBars">
+              <a class="dx-ubar" *ngFor="let u of userBars" [routerLink]="['/admin/users', u.id, 'statistics']" [title]="u.fullName">
+                <span class="dx-ubar-name">{{ u.name }}</span>
+                <span class="dx-ubar-bars">
+                  <span class="row"><span class="fill enroll" [style.width.%]="u.enrollPct"></span><b>{{ u.enrollments }}</b></span>
+                  <span class="row"><span class="fill session" [style.width.%]="u.sessionPct"></span><b>{{ u.sessions }}</b></span>
+                </span>
+              </a>
+            </div>
+            <ng-template #noUserBars><p class="dx-muted">Aucune activité pour le moment.</p></ng-template>
+          </section>
+
+          <section class="dx-card dx-donut-card">
+            <div class="dx-card-head">
+              <div>
+                <h3>Avancement dans les cours</h3>
+                <small class="dx-muted" *ngIf="s.courseProgress">{{ s.courseProgress.learners }} apprenants × {{ s.courseProgress.publishedCourses }} cours publiés</small>
+              </div>
+            </div>
+            <div class="dx-donut">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle cx="70" cy="70" r="52" fill="none" stroke="#eef1f5" stroke-width="16" />
+                <ng-container *ngFor="let d of progressSlices">
+                  <circle *ngIf="d.value" cx="70" cy="70" r="52" fill="none" [attr.stroke]="d.color"
+                          stroke-width="16" [attr.stroke-dasharray]="d.dash" [attr.stroke-dashoffset]="d.offset" transform="rotate(-90 70 70)" />
+                </ng-container>
+              </svg>
+              <div class="dx-donut-center">
+                <span>Terminés</span>
+                <strong>{{ progressSlices[0]?.percent || 0 }}%</strong>
+                <small>{{ progressSlices[0]?.value || 0 }} / {{ progressTotal }}</small>
+              </div>
+            </div>
+            <div class="dx-donut-legend three">
+              <div *ngFor="let d of progressSlices">
+                <strong>{{ d.percent }}<sup>%</sup></strong>
+                <span><i [style.background]="d.color"></i>{{ d.label }} ({{ d.value }})</span>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- ── Rangée 3 : objectifs + catégories ── -->
+        <div class="dx-row dx-row-1-1">
+          <section class="dx-card">
+            <div class="dx-card-head">
+              <h3>Objectifs de formation</h3>
+              <span class="dx-muted">{{ s.kpis.enrollments }} inscriptions</span>
+            </div>
+            <div class="dx-goals">
+              <div class="dx-goal" *ngFor="let g of goals">
+                <div class="dx-goal-top">
+                  <span>{{ g.label }}</span>
+                  <strong>{{ g.value }}</strong>
+                </div>
+                <div class="dx-goal-track"><div [ngClass]="'tone-' + g.tone" [style.width.%]="g.percent"></div></div>
+                <small>{{ g.detail }}</small>
+              </div>
+            </div>
+          </section>
+
+          <section class="dx-card">
+            <div class="dx-card-head">
+              <h3>Apprenants par catégorie</h3>
+              <span class="dx-muted">{{ s.kpis.publishedCourses }} cours publiés</span>
+            </div>
+            <div class="hbar-list" *ngIf="s.categories.length; else noCategory">
+              <div class="hbar" *ngFor="let c of s.categories">
+                <div class="hbar-top">
+                  <span>{{ c.name }}</span>
+                  <strong>{{ c.learners }} <small>· {{ c.courses }} cours · {{ c.completed }} terminés</small></strong>
+                </div>
+                <div class="hbar-track dx-track"><div [style.width.%]="(c.learners / maxCategoryLearners) * 100"></div></div>
+              </div>
+            </div>
+            <ng-template #noCategory><p class="text-muted">Aucun cours pour le moment.</p></ng-template>
+          </section>
+        </div>
+
+        <!-- ── Rangée 4 : activités récentes + utilisateurs ── -->
+        <div class="dx-row dx-row-1-2">
+          <section class="dx-card">
+            <div class="dx-card-head">
+              <h3>Activités récentes</h3>
+            </div>
+            <ul class="dx-timeline" *ngIf="recentEvents.length; else noEvent">
+              <li *ngFor="let e of recentEvents">
+                <span class="dx-when">{{ relative(e.date) }}</span>
+                <span class="dx-tl-icon" [style.background]="eventColor(e.type)"><i class="ni" [ngClass]="eventIcon(e.type)"></i></span>
+                <div class="dx-tl-body">
+                  <strong>{{ e.title }}</strong>
+                  <small [title]="e.detail">{{ e.detail }}</small>
+                </div>
+              </li>
+            </ul>
+            <ng-template #noEvent><p class="text-muted">Aucune activité récente.</p></ng-template>
+          </section>
+
+          <section class="dx-card dx-table-card">
+            <div class="dx-card-head">
+              <div>
+                <h3>Connexions et temps de formation</h3>
+                <small class="dx-muted">« Statistiques » ouvre le détail complet d'un utilisateur.</small>
+              </div>
+              <div class="dx-tools">
+                <input class="dx-input" placeholder="Rechercher..." [(ngModel)]="userSearch" (ngModelChange)="userPage = 1" aria-label="Rechercher un utilisateur">
+                <select class="dx-input" [(ngModel)]="userSort" (ngModelChange)="userPage = 1" aria-label="Trier par">
+                  <option value="time">Temps de formation</option>
+                  <option value="logins">Connexions</option>
+                  <option value="recent">Dernière connexion</option>
+                  <option value="completed">Cours terminés</option>
+                  <option value="points">Points</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-responsive dx-scroll">
+              <table class="dx-table">
+                <thead>
+                  <tr>
+                    <th>Utilisateur</th>
+                    <th>Dernière connexion</th>
+                    <th class="text-right">Connexions</th>
+                    <th>Temps</th>
+                    <th class="text-right">Cours</th>
+                    <th class="text-right">Quiz</th>
+                    <th class="text-right"></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr *ngIf="!filteredUsers.length"><td colspan="7" class="text-center py-4 text-muted">Aucun utilisateur trouvé.</td></tr>
+                  <tr *ngFor="let u of filteredUsers | paginate:userPage:8">
+                    <td>
+                      <div class="user-cell">
+                        <span class="avatar-sm">{{ initials(u.fullName) }}</span>
+                        <div>
+                          <strong>{{ u.fullName }}</strong>
+                          <small>{{ u.email }}<span *ngIf="!u.active" class="badge badge-default ml-1">Inactif</span></small>
+                        </div>
+                      </div>
+                    </td>
+                    <td><span [title]="u.lastLoginAt ? (u.lastLoginAt | date:'dd/MM/yyyy HH:mm') : ''">{{ relative(u.lastLoginAt) }}</span></td>
+                    <td class="text-right"><strong>{{ u.loginCount }}</strong> <small class="text-muted">· {{ u.logins30d }}/30 j</small></td>
+                    <td class="time-cell"><div class="time-wrap">
+                      <div class="mini-track dx-track"><div [style.width.%]="(u.timeSpentSeconds / maxUserTime) * 100"></div></div>
+                      <span>{{ duration(u.timeSpentSeconds) }}</span>
+                    </div></td>
+                    <td class="text-right">{{ u.coursesCompleted }}/{{ u.coursesStarted }}</td>
+                    <td class="text-right">{{ u.quizSuccessRate !== null ? u.quizSuccessRate + ' %' : '—' }}</td>
+                    <td class="text-right">
+                      <a class="dx-btn-soft" [routerLink]="['/admin/users', u.id, 'statistics']">Statistiques</a>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <app-pagination [total]="filteredUsers.length" [(page)]="userPage" [pageSize]="8" label="utilisateurs"></app-pagination>
+          </section>
+        </div>
+
+        <!-- ── Rangée 5 : performance des cours ── -->
+        <section class="dx-card dx-table-card">
+          <div class="dx-card-head">
+            <div>
+              <h3>Performance des cours</h3>
+              <small class="dx-muted">Apprenants, réussite, temps passé, notes et résultats aux quiz.</small>
+            </div>
+            <div class="dx-tools">
+              <input class="dx-input" placeholder="Rechercher un cours..." [(ngModel)]="courseSearch" (ngModelChange)="coursePage = 1" aria-label="Rechercher un cours">
+            </div>
+          </div>
+          <div class="table-responsive dx-scroll">
+            <table class="dx-table">
+              <thead>
+                <tr>
+                  <th>Cours</th>
+                  <th>Statut</th>
+                  <th class="text-right">Apprenants</th>
+                  <th>Taux de réussite</th>
+                  <th class="text-right">Temps total</th>
+                  <th class="text-right">Note</th>
+                  <th class="text-right">Quiz</th>
+                  <th class="text-right"></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngIf="!filteredCourses.length"><td colspan="8" class="text-center py-4 text-muted">Aucun cours trouvé.</td></tr>
+                <tr *ngFor="let c of filteredCourses | paginate:coursePage">
+                  <td class="course-cell">
+                    <strong [title]="c.title">{{ c.title }}</strong>
+                    <small>{{ c.category || 'Cours' }}<span *ngIf="c.creatorFullName"> · {{ c.creatorFullName }}</span></small>
+                  </td>
+                  <td><span class="badge pub-status" [ngClass]="'pub-' + c.status">{{ publicationLabels[c.status] || c.status }}</span></td>
+                  <td class="text-right"><strong>{{ c.learners }}</strong></td>
+                  <td class="time-cell"><div class="time-wrap">
+                    <div class="mini-track ok"><div [style.width.%]="c.completionRate"></div></div>
+                    <span>{{ c.completionRate }} % <small class="text-muted">({{ c.completed }})</small></span>
+                  </div></td>
+                  <td class="text-right">{{ duration(c.timeSpentSeconds) }}</td>
+                  <td class="text-right">
+                    <ng-container *ngIf="c.averageRating !== null; else noRate">{{ c.averageRating | number:'1.1-1' }} ★ <small class="text-muted">({{ c.ratingCount }})</small></ng-container>
+                    <ng-template #noRate>—</ng-template>
+                  </td>
+                  <td class="text-right">{{ c.quizSuccessRate !== null ? c.quizSuccessRate + ' %' : '—' }}</td>
+                  <td class="text-right"><a class="dx-btn-soft" [routerLink]="['/admin/courses', c.id, 'details']">Détails</a></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <app-pagination [total]="filteredCourses.length" [(page)]="coursePage" label="cours"></app-pagination>
+        </section>
+      </ng-container>
     </div>
-  </div>
 
-  <div class="wifak-stat-grid">
-    <div class="wifak-stat-card"><span>Active learners</span><strong style="color:#1b2b5e">2,356</strong></div>
-    <div class="wifak-stat-card"><span>Course completions</span><strong style="color:#c0392b">924</strong></div>
-    <div class="wifak-stat-card"><span>Average score</span><strong style="color:#c9a84c">82%</strong></div>
-    <div class="wifak-stat-card"><span>Content health</span><strong style="color:#2f7d78">96%</strong></div>
-  </div>
+    <!-- ═══════════════ Panneau latéral : calendrier et rappels ═══════════════ -->
+    <aside class="dx-side" *ngIf="stats">
+      <section class="dx-card dx-calendar">
+        <div class="dx-cal-head">
+          <button type="button" class="dx-cal-nav" (click)="changeMonth(-1)" [disabled]="!canGoBack" aria-label="Mois précédent">
+            <i class="ni ni-bold-left"></i>
+          </button>
+          <button type="button" class="dx-cal-title" (click)="goToday()" title="Revenir à aujourd'hui">{{ monthLabel }}</button>
+          <button type="button" class="dx-cal-nav" (click)="changeMonth(1)" [disabled]="!canGoForward" aria-label="Mois suivant">
+            <i class="ni ni-bold-right"></i>
+          </button>
+        </div>
+        <div class="dx-cal-grid dx-cal-week">
+          <span *ngFor="let w of weekDays">{{ w }}</span>
+        </div>
+        <div class="dx-cal-grid" *ngFor="let week of calendarWeeks">
+          <button type="button" *ngFor="let d of week" class="dx-day"
+                  [class.out]="!d.inMonth" [class.today]="d.isToday" [class.future]="d.isFuture"
+                  [class.selected]="d.key === selectedKey" [ngClass]="'lvl-' + d.level"
+                  [attr.title]="d.isFuture ? null : dayTitle(d)" [disabled]="d.isFuture" (click)="selectDay(d)">
+            <span class="num">{{ d.day }}</span>
+            <span class="dots" *ngIf="d.dots.length"><i *ngFor="let c of d.dots" [style.background]="c"></i></span>
+          </button>
+        </div>
+        <div class="dx-cal-legend">
+          <span><i class="lg lg-2"></i> Connexions</span>
+          <span><i class="lg today"></i> Aujourd'hui</span>
+          <span><i class="lg dot"></i> Événement</span>
+        </div>
 
-  <div class="wifak-bloom-grid">
-    <section class="wifak-bloom-card">
-      <div class="card-header border-0 px-0 pt-0">
-        <h3 class="mb-0">Trending modules</h3>
-        <small class="text-muted">What teams are learning this week</small>
-      </div>
-      <div class="table-responsive">
-        <table class="table align-items-center">
-          <thead>
-            <tr>
-              <th>Course</th>
-              <th>Department</th>
-              <th>Learners</th>
-              <th>Completion</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th>AML Essentials</th>
-              <td>Compliance</td>
-              <td>542</td>
-              <td><span class="badge badge-success">88%</span></td>
-            </tr>
-            <tr>
-              <th>Advanced KYC</th>
-              <td>Risk</td>
-              <td>419</td>
-              <td><span class="badge badge-primary">74%</span></td>
-            </tr>
-            <tr>
-              <th>Regulatory Updates</th>
-              <td>Legal</td>
-              <td>308</td>
-              <td><span class="badge badge-default">61%</span></td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+        <div class="dx-day-detail">
+          <div class="dx-day-head">
+            <strong>{{ selectedLabel }}</strong>
+            <span class="dx-badge">{{ selectedLogins }} connexion{{ selectedLogins > 1 ? 's' : '' }}</span>
+          </div>
+          <ul class="dx-day-events" *ngIf="selectedEvents.length; else quietDay">
+            <li *ngFor="let e of selectedEvents.slice(0, 6)">
+              <i class="dx-ev-dot" [style.background]="eventColor(e.type)"></i>
+              <div>
+                <div class="dx-ev-title"><strong>{{ e.title }}</strong><time>{{ timeOf(e.date) }}</time></div>
+                <small [title]="e.detail">{{ e.detail }}</small>
+              </div>
+            </li>
+            <li class="dx-more" *ngIf="selectedEvents.length > 6">+ {{ selectedEvents.length - 6 }} autre(s) événement(s)</li>
+          </ul>
+          <ng-template #quietDay><p class="dx-muted mb-0">Aucun événement ce jour-là.</p></ng-template>
+        </div>
+      </section>
 
-    <aside class="wifak-bloom-card">
-      <h3>Quality pulse</h3>
-      <p class="text-muted">Completion is strongest in compliance paths. Quiz scores are stable, with one risk module needing review.</p>
-      <div class="wifak-pill-list">
-        <span class="wifak-pill">12-day streak</span>
-        <span class="wifak-pill">6 certificates</span>
-        <span class="wifak-pill">4 courses pending</span>
-      </div>
+      <section class="dx-card dx-reminders">
+        <h3>Rappels</h3>
+        <ul *ngIf="reminders.length; else noReminder">
+          <li *ngFor="let r of reminders">
+            <span class="dx-bell" [ngClass]="'tone-' + r.tone"><i class="ni" [ngClass]="r.icon"></i></span>
+            <div>
+              <a *ngIf="r.link; else plainTitle" [routerLink]="r.link"><strong>{{ r.title }}</strong></a>
+              <ng-template #plainTitle><strong>{{ r.title }}</strong></ng-template>
+              <small>{{ r.detail }}</small>
+            </div>
+          </li>
+        </ul>
+        <ng-template #noReminder><p class="dx-muted mb-0">Rien à signaler : tout est à jour.</p></ng-template>
+      </section>
     </aside>
   </div>
 </div>

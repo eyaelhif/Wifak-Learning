@@ -1,0 +1,72 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0000,1,Unsupervised learning when data without labels,NON_IMPORTANT,0.005,,,,Unsupervised learning when,Unsupervised learning when data without labels
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0001,2,Text clustering,NON_IMPORTANT,0.0,,,,Text clustering,Text clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0002,2,Text clustering,IMPORTANT,0.916,DEFINITION,DEFINITION,EASY,Unsupervised learning,Unsupervised learning : no labelling based on human expertise
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0003,2,Text clustering,NON_IMPORTANT,0.002,,,,Text clustering,Methods for grouping similar textual documents
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0004,2,Text clustering,NON_IMPORTANT,0.072,,,,Text clustering,Problem of partitioning documents
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0005,2,Text clustering,NON_IMPORTANT,0.132,,,,Text clustering,Require the definition of criteria to evaluate the quality of the partitionning
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0006,3,Clustering vs. classification,NON_IMPORTANT,0.0,,,,Clustering vs. classification,Clustering vs. classification
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0007,3,Clustering vs. classification,IMPORTANT,0.959,DEFINITION,DEFINITION,EASY,Classification,Classification is a form of supervised learning
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0008,3,Clustering vs. classification,NON_IMPORTANT,0.057,,,,Clustering vs. classification,The goal is to replicate a categorical distinction that a human supervisor imposes on the data
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0009,3,Clustering vs. classification,IMPORTANT,0.999,DEFINITION,DEFINITION,EASY,Clustering,Clustering is a form of unsupervised learning
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0010,3,Clustering vs. classification,IMPORTANT,0.953,FACT,FACT,EASY,Clustering vs. classification,"We have no teacher (human labeller) to guide the clustering and we hope that the formed clusters will reflect relevant characteristics (e.g., the sentiments)"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0011,4,Text clustering,NON_IMPORTANT,0.001,,,,Text clustering,Text clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0012,4,Text clustering,NON_IMPORTANT,0.007,,,,Text clustering,The cluster membership is determined by :
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0013,4,Text clustering,NON_IMPORTANT,0.007,,,,Text clustering,the distribution of the data
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0014,4,Text clustering,NON_IMPORTANT,0.183,,,,Text clustering,"In this figure, it is visually clear that there are three distinct clusters of points"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0015,4,Text clustering,IMPORTANT,0.956,DEFINITION,DEFINITION,EASY,> Clustering methods,> Clustering methods are algorithms that find such clusters in an unsupervised fashion
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0016,5,Text clustering,NON_IMPORTANT,0.001,,,,Text clustering,Text clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0017,5,Text clustering,NON_IMPORTANT,0.151,,,,Text clustering,The different types of clustering methods
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0018,5,Text clustering,IMPORTANT,0.604,DEFINITION,DEFINITION,EASY,Hierarchical Clustering,Hierarchical Clustering : creates a hierarchy of clusters
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0019,5,Text clustering,IMPORTANT,0.817,FACT,FACT,EASY,Text clustering,Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0020,6,Key inputs to clustering algorithms,NON_IMPORTANT,0.001,,,,Key inputs,Key inputs to clustering algorithms
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0021,6,Key inputs to clustering algorithms,IMPORTANT,0.944,FACT,FACT,EASY,Key inputs,Different vector space models and distance measures give rise to different clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0022,6,Key inputs to clustering algorithms,NON_IMPORTANT,0.007,,,,Key inputs,=> make up your text representation and your distance according to your clustering task:
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0023,6,Key inputs to clustering algorithms,IMPORTANT,0.972,FACT,FACT,EASY,Key inputs,Topic similarity for topic clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0024,6,Key inputs to clustering algorithms,IMPORTANT,0.977,FACT,FACT,EASY,Key inputs,Language similarity for language clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0025,6,Key inputs to clustering algorithms,IMPORTANT,0.807,FACT,FACT,EASY,Key inputs,Sentiment similarity for sentiment analysis
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0026,7,Key inputs to clustering algorithms,NON_IMPORTANT,0.001,,,,Key inputs,Key inputs to clustering algorithms
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0027,7,Key inputs to clustering algorithms,NON_IMPORTANT,0.035,,,,Key inputs,Make up your textual representation
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0028,7,Key inputs to clustering algorithms,NON_IMPORTANT,0.167,,,,What,What are the different options in order to represent documents for the clustering?
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0029,7,Key inputs to clustering algorithms,NON_IMPORTANT,0.065,,,,Key inputs,How can we influence the clustering at this step?
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0030,8,Key inputs to clustering algorithms,NON_IMPORTANT,0.001,,,,Key inputs,Key inputs to clustering algorithms
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0031,8,Key inputs to clustering algorithms,NON_IMPORTANT,0.125,,,,Key inputs,Make up your vector space/textual representation
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0032,8,Key inputs to clustering algorithms,NON_IMPORTANT,0.205,,,,Key inputs,Choice of the representation granularity
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0033,8,Key inputs to clustering algorithms,IMPORTANT,0.838,FACT,FACT,MEDIUM,Key inputs,Document/sentence/word representation -> document/sentence/word clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0034,8,Key inputs to clustering algorithms,IMPORTANT,0.537,FACT,FACT,EASY,Key inputs,Choice of tfi-idif representation OR Document/sentence/word embedding
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0035,8,Key inputs to clustering algorithms,IMPORTANT,0.941,FACT,FACT,EASY,Key inputs,"Choice of pre-processing (lemmatisation, use of punctuation, etc.) will be determinent."
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0036,8,Key inputs to clustering algorithms,IMPORTANT,0.963,FACT,FACT,EASY,Key inputs,"Can add hand-crafted features integrating knowledge from lexicons, Part Of Speech (POS), lexical/syntactic rules"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0037,9,Key input to clustering algorithms,NON_IMPORTANT,0.001,,,,Key input,Key input to clustering algorithms
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0038,9,Key input to clustering algorithms,NON_IMPORTANT,0.001,,,,Some distances used,Some distances used in NLP:
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0039,9,Key input to clustering algorithms,NON_IMPORTANT,0.189,,,,Key input,Distance / similarity cosine (seen previously in this lecture)
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0040,9,Key input to clustering algorithms,IMPORTANT,0.967,FACT,FACT,EASY,Key input,Word Mover Distance using word embeddings representation
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0041,10,Word Mover Distance using word embeddings representation,NON_IMPORTANT,0.033,,,,Word Mover Distance,Word Mover Distance using word embeddings representation
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0042,10,Word Mover Distance using word embeddings representation,IMPORTANT,0.965,EVALUATION,DISADVANTAGE,HARD,Word Mover Distance,"distance (doc 1, doc2) = the minimum (weighted) cumulative cost required to move all words from doc1 to doc2 Optimal Transport problem: to find the optimal move cost associated with “traveling” from one word to another =euclidean distance between each word pair"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0043,11,Focus on flat clustering,NON_IMPORTANT,0.001,,,,flat clustering,Focus on flat clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0044,11,Focus on flat clustering,NON_IMPORTANT,0.011,,,,flat clustering,"a set of N documents D = {D1,…, DN}"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0045,11,Focus on flat clustering,NON_IMPORTANT,0.15,,,,flat clustering,A desired number of clusters K
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0046,11,Focus on flat clustering,IMPORTANT,0.971,FACT,FACT,EASY,flat clustering,An objective function that evaluates the quality of the clustering
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0047,11,Focus on flat clustering,IMPORTANT,0.983,DEFINITION,DEFINITION,EASY,assignment function f,"An assignment function f: D -> {1,…,K} that minimizes/maximizes the objective function"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0048,11,Focus on flat clustering,NON_IMPORTANT,0.055,,,,NB,NB : the algo has also to identify the best K
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0049,12,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0050,12,Focus on k-means,NON_IMPORTANT,0.113,,,,k-means,Objective function to minimize
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0051,12,Focus on k-means,NON_IMPORTANT,0.071,,,,k-means,ex: average squared Euclidean distance of documents from their cluster centers μk
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0052,13,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0053,13,Focus on k-means,NON_IMPORTANT,0.172,,,,k-means,"INPUT: D set of N documents = points of a multi- dimensional space, provided with a distance d."
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0054,13,Focus on k-means,NON_IMPORTANT,0.036,,,,k-means,Select randomly K documents in D
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0055,13,Focus on k-means,NON_IMPORTANT,0.06,,,,k-means,to define the K initial cluster centers = the seeds
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0056,14,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0057,14,Focus on k-means,IMPORTANT,0.893,FACT,FACT,MEDIUM,k-means,"Assign the N documents to the cluster with the closest cluster center (assignment function fi: D -> {1,…,K} )"
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0058,15,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0059,15,Focus on k-means,NON_IMPORTANT,0.015,,,,k-means,Calculation of the centroid of each cluster as the barycenter of the current members of the cluster:
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0060,16,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0061,16,Focus on k-means,NON_IMPORTANT,0.021,,,,k-means,calculation of intra-cluster inertia
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0062,17,Focus on k-means,NON_IMPORTANT,0.001,,,,k-means,Focus on k-means
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0063,17,Focus on k-means,IMPORTANT,0.596,FACT,FACT,EASY,k-means,Stop after a fixed number of iterations
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0064,17,Focus on k-means,IMPORTANT,0.974,PROCESS,PROCESS,MEDIUM,k-means,Stop when the assignment function or centroids do not change between iterations
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0065,17,Focus on k-means,IMPORTANT,0.975,PROCESS,PROCESS,MEDIUM,k-means,Stop when inertia falls below a threshold
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0066,17,Focus on k-means,IMPORTANT,0.991,PROCESS,PROCESS,MEDIUM,k-means,Stop when inertia converges (the decrease of inertia falls below a small threshold)
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0067,18,Latent Semantic Analysis,NON_IMPORTANT,0.001,,,,Latent Semantic Analysis,Latent Semantic Analysis
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0068,18,Latent Semantic Analysis,NON_IMPORTANT,0.174,,,,Latent Semantic Analysis,decomposition of matrices (here term/document matrix) according to their eigen (or singular) directions to retain a maximum of information on a minimum number of dimensions.
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0069,18,Latent Semantic Analysis,NON_IMPORTANT,0.176,,,,Latent Semantic Analysis,"makes it possible to obtain dominant themes in the corpus, each associated with a singular subspace."
+b1be21e0-1e0d-468d-9a6e-99bc75767a02::0070,18,Latent Semantic Analysis,NON_IMPORTANT,0.031,,,,Latent Semantic Analysis,consider the underlying links between terms in the corpus (discover a latent structure in the corpus).

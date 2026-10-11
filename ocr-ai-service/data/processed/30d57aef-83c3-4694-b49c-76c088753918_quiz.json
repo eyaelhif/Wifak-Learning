@@ -1,0 +1,485 @@
+{
+  "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+  "source_file": "Chapitre 2 - CI-Jenkins.pdf",
+  "report": {
+    "n_generated": 18,
+    "n_valid": 13,
+    "rejections": {
+      "E6": 5
+    },
+    "warnings": {
+      "W3": 6
+    },
+    "by_template": {
+      "definition_term": 7,
+      "definition_meaning": 3,
+      "statement_true": 2,
+      "cloze_number": 1
+    },
+    "by_difficulty": {
+      "EASY": 12,
+      "MEDIUM": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0043",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Jenkins - Plugins » du cours) :\n« _____ d’analyse de code (Sonargraph Integration, SonarQube Scanner), »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0051",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Création d’un projet - Job Jenkins » du cours) :\n« Un projet dans _____ est symbolisé par un \"job\" qui englobe plusieurs étapes du processus de build. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0057",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Création d’un projet - Job Jenkins » du cours) :\n« _____ et multibranche pipeline (les plus utilisés pour des projets Git) »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0079",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Configuration d’un projet - Freestyle » du cours) :\n« _____ : permet de configurer l’environnement du build. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0039",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Jenkins - Installation et configuration » du cours) :\n« Installation de Plugins + Configuration d’outils dans _____ »",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "0aaa3784a749",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Jenkins, Travis-CI, Gitlab-CI, ... »",
+      "options": [
+        "Actions post-build",
+        "outils leaders",
+        "Actions pré-build",
+        "pipeline Jenkins"
+      ],
+      "answer": "outils leaders",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 4, « Besoin de l'intégration continue ? ») : « Les outils leaders : Jenkins, Travis-CI, Gitlab-CI, ... »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0020",
+      "section_id": 6,
+      "section_title": "Besoin de l'intégration continue ?",
+      "page": 4,
+      "source_text": "Les outils leaders : Jenkins, Travis-CI, Gitlab-CI, ...",
+      "concept": "outils leaders",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9aafbdb7cf94",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Jenkins » ?",
+      "options": [
+        "Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+        "Une combinaison de plugins qui permettent de soutenir l'intégration",
+        "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+        "Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir"
+      ],
+      "answer": "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « Jenkins - Définition ») : « Jenkins : Un serveur open source écrit en Java qui automatise l'intégration continue. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0022",
+      "section_id": 7,
+      "section_title": "Jenkins - Définition",
+      "page": 5,
+      "source_text": "Jenkins : Un serveur open source écrit en Java qui automatise l'intégration continue.",
+      "concept": "Jenkins",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b0d9498ad425",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir »",
+      "options": [
+        "pipeline Jenkins",
+        "Méthode pipeline",
+        "Interface Web",
+        "outils leaders"
+      ],
+      "answer": "Interface Web",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « Jenkins - Définition ») : « Interface Web : Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0023",
+      "section_id": 7,
+      "section_title": "Jenkins - Définition",
+      "page": 5,
+      "source_text": "Interface Web : Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir",
+      "concept": "Interface Web",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "06c29441675f",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Pipeline » ?",
+      "options": [
+        "Permet de gérer nombreux outils de build pour plusieurs langages",
+        "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+        "Une combinaison de plugins qui permettent de soutenir l'intégration",
+        "Permet de configurer les étapes de construction Maven."
+      ],
+      "answer": "Une combinaison de plugins qui permettent de soutenir l'intégration",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 7, « Jenkins - Pipeline ») : « Un Pipeline est une combinaison de plugins qui permettent de soutenir l'intégration »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0033",
+      "section_id": 9,
+      "section_title": "Jenkins - Pipeline",
+      "page": 7,
+      "source_text": "Un Pipeline est une combinaison de plugins qui permettent de soutenir l'intégration",
+      "concept": "Pipeline",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9d9b3af2bc08",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Création d’un projet - Job Jenkins »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "La construction (build) d’un projet est assurée par un Job dans Plugins.",
+        "La construction (build) d’un projet est assurée par un Job dans Pipeline.",
+        "La construction (build) d’un projet est assurée par un Job dans Freestyle.",
+        "La construction (build) d’un projet est assurée par un Job dans Jenkins."
+      ],
+      "answer": "La construction (build) d’un projet est assurée par un Job dans Jenkins.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 11, « Création d’un projet - Job Jenkins ») : « La construction (build) d’un projet est assurée par un Job dans Jenkins. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0050",
+      "section_id": 14,
+      "section_title": "Création d’un projet - Job Jenkins",
+      "page": 11,
+      "source_text": "La construction (build) d’un projet est assurée par un Job dans Jenkins.",
+      "concept": "Job Jenkins",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "Jenkins",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "35bd9ebc7f6f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Vous pouvez configurer le projet en utilisant un formulaire à remplir. »",
+      "options": [
+        "Méthode formulaire (freestyle)",
+        "Étapes du build",
+        "Méthode pipeline",
+        "Environnement du build"
+      ],
+      "answer": "Méthode formulaire (freestyle)",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 14, « Configuration d’un projet - Job Jenkins ») : « Méthode formulaire (freestyle): Vous pouvez configurer le projet en utilisant un formulaire à remplir. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0067",
+      "section_id": 17,
+      "section_title": "Configuration d’un projet - Job Jenkins",
+      "page": 14,
+      "source_text": "Méthode formulaire (freestyle): Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+      "concept": "Méthode formulaire freestyle",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "67df910f8a4e",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy). »",
+      "options": [
+        "Interface Web",
+        "Méthode pipeline",
+        "Méthode formulaire (freestyle)",
+        "pipeline Jenkins"
+      ],
+      "answer": "Méthode pipeline",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 14, « Configuration d’un projet - Job Jenkins ») : « Méthode pipeline : L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy). »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0068",
+      "section_id": 17,
+      "section_title": "Configuration d’un projet - Job Jenkins",
+      "page": 14,
+      "source_text": "Méthode pipeline : L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy).",
+      "concept": "Méthode pipeline",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "68c707fea3b4",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« permet de configurer les étapes de construction Maven. »",
+      "options": [
+        "Étapes du build",
+        "Actions pré-build",
+        "Actions post-build",
+        "Environnement du build"
+      ],
+      "answer": "Actions pré-build",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 18, « Configuration d’un projet - Freestyle ») : « Actions pré-build : permet de configurer les étapes de construction Maven. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0080",
+      "section_id": 22,
+      "section_title": "Configuration d’un projet - Freestyle",
+      "page": 18,
+      "source_text": "Actions pré-build : permet de configurer les étapes de construction Maven.",
+      "concept": "Actions pré-build",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c54dd595688b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« permet de gérer nombreux outils de build pour plusieurs langages »",
+      "options": [
+        "Actions pré-build",
+        "Étapes du build",
+        "Environnement du build",
+        "pipeline Jenkins"
+      ],
+      "answer": "Étapes du build",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 19, « Configuration d’un projet - Freestyle ») : « Étapes du build : permet de gérer nombreux outils de build pour plusieurs langages, »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0082",
+      "section_id": 23,
+      "section_title": "Configuration d’un projet - Freestyle",
+      "page": 19,
+      "source_text": "Étapes du build : permet de gérer nombreux outils de build pour plusieurs langages,",
+      "concept": "Étapes du build",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "59e235c6f603",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« configurer les actions à la suite du build. »",
+      "options": [
+        "Actions post-build",
+        "Actions pré-build",
+        "Étapes du build",
+        "Environnement du build"
+      ],
+      "answer": "Actions post-build",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 20, « Configuration d’un projet - Freestyle ») : « Actions post-build : configurer les actions à la suite du build. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0086",
+      "section_id": 24,
+      "section_title": "Configuration d’un projet - Freestyle",
+      "page": 20,
+      "source_text": "Actions post-build : configurer les actions à la suite du build.",
+      "concept": "Actions post-build",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "9c0f0d2dbba6",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « pipeline Jenkins » ?",
+      "options": [
+        "Un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+        "Permet de gérer nombreux outils de build pour plusieurs langages",
+        "Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir",
+        "Permet de configurer les étapes de construction Maven."
+      ],
+      "answer": "Un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 21, « Configuration d’un projet - Pipeline ») : « Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative. »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0090",
+      "section_id": 25,
+      "section_title": "Configuration d’un projet - Pipeline",
+      "page": 21,
+      "source_text": "Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+      "concept": "pipeline Jenkins",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c779d947008f",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Configuration d’un projet - Freestyle » du cours) :\n« Un build est programmé toutes les _____ »",
+      "options": [
+        "2 minutes",
+        "10 minutes",
+        "20 minutes",
+        "5 minutes"
+      ],
+      "answer": "5 minutes",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 17, « Configuration d’un projet - Freestyle ») : « Un build est programmé toutes les 5 minutes »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0077",
+      "section_id": 21,
+      "section_title": "Configuration d’un projet - Freestyle",
+      "page": 17,
+      "source_text": "Un build est programmé toutes les 5 minutes",
+      "concept": "Freestyle",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "031b1d3603f4",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Configuration d’un projet - Pipeline »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "La configuration d’un projet Pipeline comporte les éléments suivants",
+        "La configuration d’un projet Jenkins comporte les éléments suivants",
+        "La configuration d’un projet Plugins comporte les éléments suivants",
+        "La configuration d’un projet Freestyle comporte les éléments suivants"
+      ],
+      "answer": "La configuration d’un projet Pipeline comporte les éléments suivants",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 22, « Configuration d’un projet - Pipeline ») : « La configuration d’un projet Pipeline comporte les éléments suivants : »",
+      "course_id": "30d57aef-83c3-4694-b49c-76c088753918",
+      "sentence_id": "30d57aef-83c3-4694-b49c-76c088753918::0094",
+      "section_id": 26,
+      "section_title": "Configuration d’un projet - Pipeline",
+      "page": 22,
+      "source_text": "La configuration d’un projet Pipeline comporte les éléments suivants :",
+      "concept": "Pipeline",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "Pipeline",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    }
+  ]
+}

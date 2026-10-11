@@ -1,1 +1,35 @@
+/* Liste des règles du mot de passe (cochées au fur et à mesure de la saisie) */
+.password-rules {
+  display: grid;
+  gap: .25rem .75rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  list-style: none;
+  margin: .65rem 0 0;
+  padding: 0;
+}
 
+.password-rules li {
+  align-items: center;
+  color: #c0392b;
+  display: flex;
+  font-size: .8rem;
+  font-weight: 600;
+  gap: .4rem;
+}
+
+.password-rules li.ok {
+  color: #2f7d78;
+}
+
+.rule-icon {
+  display: inline-block;
+  font-weight: 800;
+  text-align: center;
+  width: 1rem;
+}
+
+@media (max-width: 575px) {
+  .password-rules {
+    grid-template-columns: 1fr;
+  }
+}

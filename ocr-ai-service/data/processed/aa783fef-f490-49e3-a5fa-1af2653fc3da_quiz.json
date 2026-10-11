@@ -1,0 +1,50 @@
+{
+  "course_id": "aa783fef-f490-49e3-a5fa-1af2653fc3da",
+  "source_file": "Capture d'écran 2026-10-10 204102.png",
+  "report": {
+    "n_generated": 1,
+    "n_valid": 1,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "cloze_term": 1
+    },
+    "by_difficulty": {
+      "HARD": 1
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "86caed5eb1cb",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez la phrase du cours :\n« = à l'organe de governance d'assumer son risques - _____ réfiéchl on devoir de rendre compte vis-à-vis des parties décomposant en plusieurs phases prenantes quant à le surveillance de tennis l'organisation. »",
+      "options": [
+        "Processus",
+        "TROIS",
+        "MODELE",
+        "Cont"
+      ],
+      "answer": "Processus",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 1, «  ») : « = à l'organe de governance d'assumer son risques - Processus réfiéchl on devoir de rendre compte vis-à-vis des parties décomposant en plusieurs phases prenantes quant à le surveillance de tennis l'organisation. »",
+      "course_id": "aa783fef-f490-49e3-a5fa-1af2653fc3da",
+      "sentence_id": "aa783fef-f490-49e3-a5fa-1af2653fc3da::0005",
+      "section_id": 0,
+      "section_title": "",
+      "page": 1,
+      "source_text": "= à l'organe de governance d'assumer son risques - Processus réfiéchl on devoir de rendre compte vis-à-vis des parties décomposant en plusieurs phases prenantes quant à le surveillance de tennis l'organisation.",
+      "concept": "Processus",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "HARD",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

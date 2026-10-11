@@ -10,6 +10,8 @@ import { CommunityComponent } from './pages/community/community.component';
 import { ProfileComponent } from './pages/profile/profile.component';
 import { AccessDeniedComponent } from './pages/access-denied/access-denied.component';
 import { AiAnalysisComponent } from './pages/ai-analysis/ai-analysis.component';
+import { CourseVideoComponent } from './pages/course-video/course-video.component';
+import { CourseReadComponent } from './pages/course-read/course-read.component';
 
 const routes: Routes = [
   { path: 'access-denied', component: AccessDeniedComponent },
@@ -20,6 +22,8 @@ const routes: Routes = [
       { path: 'home', component: HomeComponent },
       { path: 'courses', component: CoursesComponent },
       { path: 'courses/:id/ai', component: AiAnalysisComponent },
+      { path: 'courses/:id/video', component: CourseVideoComponent },
+      { path: 'courses/:id/read', component: CourseReadComponent },
       { path: 'progress', component: ProgressComponent },
       { path: 'community', component: CommunityComponent },
       { path: 'profile', component: ProfileComponent },

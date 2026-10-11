@@ -9,46 +9,62 @@
     <div class="col-xl-8">
       <div class="card shadow">
         <div class="card-header border-0">
-          <h3 class="mb-0">{{ userId ? 'Edit user' : 'Create user' }}</h3>
+          <h3 class="mb-0">{{ userId ? 'Modifier l\'utilisateur' : 'Nouvel utilisateur' }}</h3>
         </div>
         <div class="card-body">
-          <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-          <div class="text-center py-4" *ngIf="loading">Loading user...</div>
+          <div class="alert alert-danger d-flex align-items-start" role="alert" *ngIf="error">
+            <i class="ni ni-fat-remove mr-2 mt-1"></i>
+            <span>{{ error }}</span>
+          </div>
+          <div class="text-center py-4" *ngIf="loading">Chargement de l'utilisateur...</div>
 
-          <form [formGroup]="form" (ngSubmit)="save()" *ngIf="!loading">
+          <form [formGroup]="form" (ngSubmit)="save()" *ngIf="!loading" novalidate>
             <div class="form-group">
-              <label class="form-control-label">Full name</label>
-              <input class="form-control" formControlName="fullName" type="text">
+              <label class="form-control-label">Nom complet</label>
+              <input class="form-control" formControlName="fullName" type="text" placeholder="Ex. : Aycha Ghariani">
               <small class="text-danger" *ngIf="form.get('fullName')?.touched && form.get('fullName')?.invalid">
-                Full name is required.
+                Le nom complet est obligatoire.
               </small>
             </div>
 
             <div class="form-group">
-              <label class="form-control-label">Email</label>
-              <input class="form-control" formControlName="email" type="email">
+              <label class="form-control-label">E-mail</label>
+              <input class="form-control" formControlName="email" type="email" placeholder="prenom.nom@exemple.com">
               <small class="text-danger" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">
-                A valid email is required.
+                Une adresse e-mail valide est obligatoire.
               </small>
             </div>
 
             <div class="form-group" *ngIf="!userId">
-              <label class="form-control-label">Password</label>
-              <input class="form-control" formControlName="password" type="password">
-              <small class="text-danger" *ngIf="form.get('password')?.touched && form.get('password')?.invalid">
-                Password must contain at least 6 characters.
-              </small>
+              <label class="form-control-label">Mot de passe</label>
+              <div class="input-group">
+                <input class="form-control" formControlName="password" [type]="showPassword ? 'text' : 'password'"
+                       autocomplete="new-password"
+                       [class.is-invalid]="form.get('password')?.touched && form.get('password')?.invalid"
+                       [class.is-valid]="form.get('password')?.valid && passwordValue">
+                <div class="input-group-append">
+                  <button class="btn btn-outline-secondary" type="button" (click)="showPassword = !showPassword"
+                          [title]="showPassword ? 'Masquer le mot de passe' : 'Afficher le mot de passe'">
+                    {{ showPassword ? 'Masquer' : 'Afficher' }}
+                  </button>
+                </div>
+              </div>
+              <ul class="password-rules">
+                <li *ngFor="let rule of passwordRules" [class.ok]="ruleOk(rule)">
+                  <span class="rule-icon">{{ ruleOk(rule) ? '✓' : '✗' }}</span>{{ rule.label }}
+                </li>
+              </ul>
             </div>
 
             <div class="custom-control custom-checkbox mb-4">
               <input class="custom-control-input" id="active" type="checkbox" formControlName="active">
-              <label class="custom-control-label" for="active">Active account</label>
+              <label class="custom-control-label" for="active">Compte actif</label>
             </div>
 
             <div class="d-flex justify-content-between">
-              <a class="btn btn-neutral" routerLink="/users">Cancel</a>
+              <a class="btn btn-neutral" routerLink="/admin/users">Annuler</a>
               <button class="btn btn-primary" type="submit" [disabled]="saving">
-                {{ saving ? 'Saving...' : 'Save user' }}
+                {{ saving ? 'Enregistrement...' : 'Enregistrer' }}
               </button>
             </div>
           </form>

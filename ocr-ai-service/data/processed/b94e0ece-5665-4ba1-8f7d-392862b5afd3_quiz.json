@@ -1,0 +1,148 @@
+{
+  "course_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3",
+  "source_file": "DeepLearningIntro.pdf",
+  "report": {
+    "n_generated": 4,
+    "n_valid": 4,
+    "rejections": {},
+    "warnings": {
+      "W3": 1
+    },
+    "by_template": {
+      "definition_term": 2,
+      "cloze_term": 2
+    },
+    "by_difficulty": {
+      "EASY": 4
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "586c246b9013",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“another generalization of recurrent networks with deep tree”",
+      "options": [
+        "Use of recursive tensor networks",
+        "Database",
+        "NER",
+        "Train multilayer neural"
+      ],
+      "answer": "Use of recursive tensor networks",
+      "answer_index": 0,
+      "explanation": "From the course (p. 11, “Knowledge integrated through the label space used for the”): “Use of recursive tensor networks : another generalization of recurrent networks with deep tree”",
+      "course_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3",
+      "sentence_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3::0053",
+      "section_id": 11,
+      "section_title": "Knowledge integrated through the label space used for the",
+      "page": 11,
+      "source_text": "Use of recursive tensor networks : another generalization of recurrent networks with deep tree",
+      "concept": "Use of recursive",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "a0a54babf0af",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“Treebank Sentiment sentences of movie reviews parsed with the Stanford parser”",
+      "options": [
+        "EMNLP",
+        "Database",
+        "POS",
+        "STEP"
+      ],
+      "answer": "Database",
+      "answer_index": 1,
+      "explanation": "From the course (p. 11, “Knowledge integrated through the label space used for the”): “Database: Treebank Sentiment sentences of movie reviews parsed with the Stanford parser”",
+      "course_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3",
+      "sentence_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3::0055",
+      "section_id": 11,
+      "section_title": "Knowledge integrated through the label space used for the",
+      "page": 11,
+      "source_text": "Database: Treebank Sentiment sentences of movie reviews parsed with the Stanford parser",
+      "concept": "Database",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "287a2a2b003c",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Train multilayer neural networks in an end-to-end fashion”):\n“_____ 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.”",
+      "options": [
+        "NLP",
+        "ML",
+        "STEP",
+        "NN"
+      ],
+      "answer": "STEP",
+      "answer_index": 2,
+      "explanation": "From the course (p. 13, “Train multilayer neural networks in an end-to-end fashion”): “STEP 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.”",
+      "course_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3",
+      "sentence_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3::0068",
+      "section_id": 14,
+      "section_title": "Train multilayer neural networks in an end-to-end fashion",
+      "page": 13,
+      "source_text": "STEP 1 : The architecture takes the input sentences/ words/characters and learns several layers of feature extraction that process the inputs.",
+      "concept": "Train multilayer neural",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "207249886844",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Train multilayer neural networks in an end-to-end fashion”):\n“_____ 2 : The features computed by the deep layers of the network are automatically trained by backpropagation to be relevant to the task.”",
+      "options": [
+        "NN",
+        "STEP",
+        "POS",
+        "NER"
+      ],
+      "answer": "STEP",
+      "answer_index": 1,
+      "explanation": "From the course (p. 13, “Train multilayer neural networks in an end-to-end fashion”): “STEP 2 : The features computed by the deep layers of the network are automatically trained by backpropagation to be relevant to the task.”",
+      "course_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3",
+      "sentence_id": "b94e0ece-5665-4ba1-8f7d-392862b5afd3::0069",
+      "section_id": 14,
+      "section_title": "Train multilayer neural networks in an end-to-end fashion",
+      "page": 13,
+      "source_text": "STEP 2 : The features computed by the deep layers of the network are automatically trained by backpropagation to be relevant to the task.",
+      "concept": "Train multilayer neural",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

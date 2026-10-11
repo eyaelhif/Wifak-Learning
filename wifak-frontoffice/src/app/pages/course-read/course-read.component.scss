@@ -1,0 +1,497 @@
+// Lecteur d'un cours rédigé dans le studio — charte Wifak Bank (bleu nuit, bleu, rouge, gris).
+$navy: #0F1C3F;
+$navy-2: #1F436A;
+$blue: #1C4E8B;
+$blue-soft: #D1DAE8;
+$red: #CF293E;
+$red-dark: #9F2834;
+$muted: #667085;
+
+.page-container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+
+  @media (max-width: 640px) { padding: 1.25rem 0.25rem; }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: $blue;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  margin-bottom: 1rem;
+
+  &:hover { text-decoration: underline; }
+}
+
+.loading-box,
+.error-box {
+  padding: 1rem 1.25rem;
+  border-radius: 1rem;
+  margin-bottom: 1.5rem;
+  background: white;
+  color: $muted;
+}
+
+.error-box {
+  background: #fff4f2;
+  color: $red-dark;
+  border: 1px solid rgba(207, 41, 62, 0.25);
+}
+
+// ── En-tête ──
+.read-hero {
+  border-radius: 1.5rem;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 2rem 2.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 16px 40px rgba(15, 28, 63, 0.25);
+
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.2em;
+    color: rgba(255, 255, 255, 0.75);
+
+    i { margin-right: 0.3rem; }
+  }
+
+  h1 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0.5rem 0 0.5rem;
+    line-height: 1.2;
+  }
+
+  .hero-desc {
+    color: rgba(255, 255, 255, 0.82);
+    max-width: 720px;
+    margin: 0 0 0.9rem;
+    line-height: 1.55;
+  }
+
+  @media (max-width: 640px) {
+    padding: 1.5rem 1.25rem;
+    h1 { font-size: 1.5rem; }
+  }
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+
+  span {
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    i { margin-right: 0.3rem; opacity: 0.85; }
+  }
+}
+
+// ── Mise en page ──
+.read-grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+
+  @media (min-width: 1024px) { grid-template-columns: 300px minmax(0, 1fr); }
+}
+
+.main {
+  display: grid;
+  gap: 1.5rem;
+  min-width: 0;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 30px rgba(15, 28, 63, 0.08);
+  padding: 1.5rem;
+
+  h3 { color: $navy; font-size: 1.05rem; font-weight: 800; margin: 0 0 0.75rem; }
+
+  @media (max-width: 640px) { padding: 1.15rem; border-radius: 1.15rem; }
+}
+
+.label {
+  color: $muted;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+}
+
+// ── Sommaire ──
+.toc {
+  @media (min-width: 1024px) { position: sticky; top: 1.5rem; }
+}
+
+.toc-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+
+  strong { color: $navy; font-size: 1.4rem; font-weight: 800; }
+}
+
+.bar {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(15, 28, 63, 0.08);
+  overflow: hidden;
+  margin-bottom: 0.75rem;
+
+  div {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, $navy-2, $blue);
+    transition: width 0.4s ease;
+
+    &.done { background: linear-gradient(90deg, $blue, $red); }
+  }
+}
+
+.done-text {
+  color: $blue;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+
+  i { margin-right: 0.3rem; }
+}
+
+.toc-label {
+  display: block;
+  margin: 1.1rem 0 0.6rem;
+}
+
+.toc-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.35rem;
+
+  button {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.55rem 0.6rem;
+    border: 0;
+    border-radius: 0.85rem;
+    background: transparent;
+    color: $navy-2;
+    font-size: 0.86rem;
+    font-weight: 600;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.15s ease;
+
+    &:hover { background: rgba(28, 78, 139, 0.07); }
+    &:focus-visible { outline: 2px solid $blue; outline-offset: 2px; }
+
+    &.active {
+      background: $navy;
+      color: white;
+
+      .toc-num { background: $red; color: white; }
+    }
+
+    &.read:not(.active) .toc-num { background: $blue-soft; color: $blue; }
+  }
+}
+
+.toc-num {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 28, 63, 0.07);
+  color: $navy-2;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.toc-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+// ── Chapitre ──
+.chapter-step {
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(207, 41, 62, 0.1);
+  color: $red;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.chapter-card h2 {
+  color: $navy;
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 0.7rem 0 0.5rem;
+}
+
+.chapter-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  color: $muted;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+
+  i { margin-right: 0.3rem; color: $blue; }
+}
+
+.chapter-text {
+  color: #344054;
+  font-size: 1rem;
+  line-height: 1.75;
+  white-space: pre-line;
+  margin: 0 0 1.25rem;
+}
+
+// ── Images ──
+.gallery {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  margin-bottom: 1.5rem;
+
+  &.single { grid-template-columns: 1fr; }
+
+  figure { margin: 0; }
+
+  button {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border: 0;
+    border-radius: 1rem;
+    overflow: hidden;
+    background: #eef3fa;
+    cursor: zoom-in;
+    box-shadow: 0 6px 18px rgba(15, 28, 63, 0.1);
+
+    &:focus-visible { outline: 3px solid $blue; outline-offset: 2px; }
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+  }
+
+  &.single img { aspect-ratio: auto; max-height: 460px; object-fit: contain; background: #eef3fa; }
+
+  button:hover img { transform: scale(1.03); }
+
+  figcaption {
+    color: $muted;
+    font-size: 0.8rem;
+    margin-top: 0.45rem;
+    text-align: center;
+  }
+}
+
+// ── Leçons ──
+.lessons {
+  border-top: 1px solid rgba(15, 28, 63, 0.08);
+  padding-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.lesson {
+  display: flex;
+  gap: 0.9rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  background: rgba(28, 78, 139, 0.04);
+  border: 1px solid rgba(28, 78, 139, 0.08);
+  margin-bottom: 0.75rem;
+
+  h4 { color: $navy; font-size: 0.98rem; font-weight: 800; margin: 0; }
+
+  p {
+    color: #475467;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    margin: 0.4rem 0 0;
+    white-space: pre-line;
+  }
+}
+
+.lesson > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.lesson-num {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: $navy;
+  color: white;
+  font-weight: 800;
+  font-size: 0.85rem;
+}
+
+.lesson-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 0.75rem;
+
+  small { color: $muted; font-size: 0.75rem; font-weight: 600; i { margin-right: 0.25rem; } }
+}
+
+// ── Navigation ──
+.chapter-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(15, 28, 63, 0.08);
+}
+
+.btn-primary,
+.btn-red,
+.btn-ghost {
+  border: 0;
+  border-radius: 0.9rem;
+  padding: 0.7rem 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+
+  &:disabled { opacity: 0.45; cursor: default; }
+  &:focus-visible { outline: 2px solid $blue; outline-offset: 2px; }
+}
+
+.btn-primary { background: linear-gradient(135deg, $navy, $blue); color: white; }
+.btn-red { background: linear-gradient(135deg, $red-dark, $red); color: white; box-shadow: 0 8px 20px rgba(207, 41, 62, 0.25); }
+.btn-ghost { background: rgba(15, 28, 63, 0.06); color: $navy-2; }
+
+.finished-chip {
+  color: $blue;
+  font-weight: 800;
+
+  i { margin-right: 0.3rem; }
+}
+
+// ── Avis ──
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  textarea {
+    width: 100%;
+    border: 1px solid rgba(15, 28, 63, 0.12);
+    border-radius: 0.9rem;
+    padding: 0.7rem 0.85rem;
+    font-family: inherit;
+    font-size: 0.88rem;
+    resize: vertical;
+    outline: none;
+
+    &:focus { border-color: $blue; box-shadow: 0 0 0 3px rgba(28, 78, 139, 0.12); }
+  }
+
+  .btn-primary { align-self: flex-start; }
+}
+
+.star-input button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  font-size: 1.6rem;
+  color: #D0D5DD;
+  padding: 0 0.1rem;
+  transition: transform 0.15s;
+
+  &.on { color: $red; }
+  &:hover { transform: scale(1.15); }
+}
+
+.review-message { color: $muted; font-size: 0.8rem; }
+
+// ── Image agrandie ──
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 28, 63, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+
+  figure { margin: 0; max-width: min(1100px, 100%); text-align: center; }
+
+  img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 1rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  }
+
+  figcaption { color: white; margin-top: 0.75rem; font-size: 0.9rem; }
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.15);
+  color: white;
+  font-size: 1.2rem;
+  cursor: pointer;
+
+  &:hover { background: $red; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar div, .gallery img { transition: none; }
+}

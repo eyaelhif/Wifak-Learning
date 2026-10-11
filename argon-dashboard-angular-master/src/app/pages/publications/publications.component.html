@@ -1,0 +1,77 @@
+<div class="wifak-bloom-page">
+  <div class="wifak-bloom-header">
+    <div>
+      <p class="wifak-bloom-eyebrow">Contenu</p>
+      <h1 class="wifak-bloom-title">Validations des publications</h1>
+      <p class="wifak-bloom-subtitle">
+        Les formateurs demandent la publication de leurs cours après l'analyse IA.
+        Validez-les pour les rendre visibles dans le frontoffice, ou renvoyez-les avec une remarque.
+      </p>
+    </div>
+    <button class="btn btn-neutral btn-sm" type="button" (click)="load()" [disabled]="loading">Actualiser</button>
+  </div>
+
+  <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+  <div class="alert alert-success" *ngIf="success">{{ success }}</div>
+
+  <div class="pub-tabs">
+    <button type="button" *ngFor="let t of tabs" [class.active]="tab === t.key" (click)="tab = t.key; page = 1">
+      {{ t.label }} <span>{{ count(t.key) }}</span>
+    </button>
+  </div>
+
+  <div class="wifak-bloom-card text-center text-muted" *ngIf="loading">Chargement...</div>
+  <div class="wifak-bloom-card empty" *ngIf="!loading && !visible.length">
+    <i class="ni ni-check-bold"></i>
+    <p>{{ tab === 'PENDING_REVIEW' ? 'Aucun cours en attente de validation.' : 'Aucun cours dans cette catégorie.' }}</p>
+  </div>
+
+  <article class="pub-card" *ngFor="let s of visible | paginate:page:5" [ngClass]="'status-' + s.status">
+    <header class="pub-head">
+      <div>
+        <span class="pub-status">{{ statusLabel(s.status) }}</span>
+        <h3>{{ s.title }}</h3>
+        <p class="pub-meta">
+          {{ s.category || 'Cours' }} · par <strong>{{ s.creatorFullName || 'inconnu' }}</strong>
+          <span *ngIf="s.creatorEmail">({{ s.creatorEmail }})</span> · demandé le {{ formatDate(s.submittedAt) }}
+        </p>
+      </div>
+      <div class="pub-links">
+        <a class="btn btn-sm btn-neutral" [href]="previewUrl(s)" target="_blank" rel="noopener">Aperçu frontoffice</a>
+        <a class="btn btn-sm btn-info" [routerLink]="['/admin/courses', s.courseId, 'studio']">Studio</a>
+      </div>
+    </header>
+
+    <p class="pub-summary" *ngIf="s.aiSummary">{{ s.aiSummary }}</p>
+    <div class="pub-metrics">
+      <span *ngIf="s.pages">{{ s.pages }} pages</span>
+      <span *ngIf="s.chapters !== null && s.chapters !== undefined">{{ s.chapters }} chapitres</span>
+      <span *ngIf="s.quizQuestions !== null && s.quizQuestions !== undefined">{{ s.quizQuestions }} questions de quiz</span>
+      <span *ngIf="s.flashcards !== null && s.flashcards !== undefined">{{ s.flashcards }} flashcards</span>
+      <span *ngIf="s.language">{{ s.language | uppercase }}</span>
+      <span *ngIf="s.confidence">{{ s.confidence | number:'1.0-0' }} % OCR</span>
+    </div>
+
+    <!-- Décision déjà prise -->
+    <div class="pub-decision" *ngIf="s.status !== 'PENDING_REVIEW' && s.reviewedAt">
+      <strong>{{ statusLabel(s.status) }}</strong> par {{ s.reviewedByName || 'un administrateur' }} le {{ formatDate(s.reviewedAt) }}
+      <p *ngIf="s.comment">« {{ s.comment }} »</p>
+    </div>
+
+    <!-- Décision à prendre -->
+    <div class="pub-actions" *ngIf="s.status === 'PENDING_REVIEW'">
+      <label [for]="'comment-' + s.courseId">Remarque pour le formateur <small>(obligatoire pour une demande de modification ou un refus)</small></label>
+      <textarea class="form-control" rows="3" [id]="'comment-' + s.courseId" [(ngModel)]="comments[s.courseId]"
+                placeholder="Ex. : le chapitre 2 est incomplet, merci d'ajouter les schémas…"></textarea>
+      <div class="pub-buttons">
+        <button class="btn btn-approve" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'APPROVE')">Valider et publier</button>
+        <button class="btn btn-changes" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'CHANGES')">Demander des modifications</button>
+        <button class="btn btn-reject" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'REJECT')">Refuser</button>
+      </div>
+    </div>
+  </article>
+
+  <div class="pub-pager" *ngIf="visible.length > 5">
+    <app-pagination [total]="visible.length" [(page)]="page" [pageSize]="5" label="demandes"></app-pagination>
+  </div>
+</div>

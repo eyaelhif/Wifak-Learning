@@ -9,6 +9,8 @@ import { ProfilService } from '../../../services/profil.service';
   styleUrls: ['./profil-list.component.scss']
 })
 export class ProfilListComponent implements OnInit {
+  /** Page affichée dans la liste paginée. */
+  page = 1;
   profils: Profil[] = [];
   loading = false;
   message = '';
@@ -30,25 +32,25 @@ export class ProfilListComponent implements OnInit {
         this.loading = false;
       },
       error: () => {
-        this.error = 'Unable to load profiles.';
+        this.error = 'Impossible de charger les profils.';
         this.loading = false;
       }
     });
   }
 
   deleteProfil(profil: Profil): void {
-    if (!confirm(`Delete ${profil.name}?`)) {
+    if (!confirm(`Supprimer le profil « ${profil.name} » ?`)) {
       return;
     }
 
     this.loading = true;
     this.profilService.deleteProfil(profil.id).subscribe({
       next: () => {
-        this.message = 'Profile deleted successfully.';
+        this.message = 'Profil supprimé.';
         this.loadProfils();
       },
-      error: () => {
-        this.error = 'Unable to delete profile.';
+      error: (err) => {
+        this.error = err?.error?.message || 'Impossible de supprimer le profil.';
         this.loading = false;
       }
     });

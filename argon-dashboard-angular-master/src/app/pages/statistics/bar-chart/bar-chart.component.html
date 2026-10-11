@@ -1,0 +1,42 @@
+<div class="bar-chart" [attr.aria-label]="ariaLabel" role="img">
+  <div class="plot" [style.height.px]="height">
+    <!-- Grille discrète et graduations de l'axe vertical -->
+    <div class="grid-line" *ngFor="let g of gridValues; let i = index"
+         [style.bottom.%]="max ? (g / max) * 100 : 0">
+      <span>{{ formatValue(g) }}</span>
+    </div>
+
+    <div class="bars">
+      <div class="bar-slot" *ngFor="let bar of bars"
+           (mouseenter)="hovered = bar" (mouseleave)="hovered = null"
+           (focus)="hovered = bar" (blur)="hovered = null" tabindex="0"
+           [attr.aria-label]="bar.tooltipDate + ' : ' + bar.value + ' ' + unit">
+        <div class="bar" [style.height.%]="bar.height" [class.active]="hovered === bar"></div>
+        <div class="tooltip-box" *ngIf="hovered === bar">
+          <small>{{ bar.tooltipDate }}</small>
+          <strong>{{ formatValue(bar.value) }}</strong> {{ unit }}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="x-axis">
+    <span *ngFor="let bar of bars">{{ bar.label }}</span>
+  </div>
+
+  <div class="chart-footer">
+    <span>Total sur 30 jours : <strong>{{ formatValue(total) }}</strong> {{ unit }}</span>
+    <button type="button" class="table-toggle" (click)="showTable = !showTable">
+      {{ showTable ? 'Masquer le tableau' : 'Voir le tableau' }}
+    </button>
+  </div>
+
+  <div class="data-table" *ngIf="showTable">
+    <table>
+      <thead><tr><th>Jour</th><th>{{ unit || 'Valeur' }}</th></tr></thead>
+      <tbody>
+        <tr *ngFor="let bar of bars"><td>{{ bar.tooltipDate }}</td><td>{{ formatValue(bar.value) }}</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>

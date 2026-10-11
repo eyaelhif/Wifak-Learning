@@ -14,11 +14,15 @@ import { ProgressComponent } from './pages/progress/progress.component';
 import { CommunityComponent } from './pages/community/community.component';
 import { ProfileComponent } from './pages/profile/profile.component';
 import { AiAnalysisComponent } from './pages/ai-analysis/ai-analysis.component';
+import { AssistantOrbComponent } from './components/assistant-orb/assistant-orb.component';
 
 import { ButtonModule } from 'primeng/button';
 import { CardModule } from 'primeng/card';
 import { InputTextModule } from 'primeng/inputtext';
 import { AccessDeniedComponent } from './pages/access-denied/access-denied.component';
+import { CourseVideoComponent } from './pages/course-video/course-video.component';
+import { CourseReadComponent } from './pages/course-read/course-read.component';
+import { PaginatePipe, PaginationComponent } from './components/pagination/pagination.component';
 
 @NgModule({
   declarations: [
@@ -30,7 +34,12 @@ import { AccessDeniedComponent } from './pages/access-denied/access-denied.compo
     CommunityComponent,
     ProfileComponent,
     AiAnalysisComponent,
+    AssistantOrbComponent,
     AccessDeniedComponent,
+    CourseVideoComponent,
+    CourseReadComponent,
+    PaginationComponent,
+    PaginatePipe,
   ],
   imports: [
     BrowserModule,

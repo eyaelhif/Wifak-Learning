@@ -170,3 +170,151 @@
     font-size: .88rem;
   }
 }
+
+/* ── Notifications ───────────────────────────────────────────────── */
+a.wifak-streak {
+  color: inherit;
+  text-decoration: none;
+}
+
+.wifak-notif {
+  position: relative;
+}
+
+.wifak-notif .wifak-icon-btn {
+  position: relative;
+}
+
+.wifak-notif .wifak-icon-btn::after {
+  display: none;
+}
+
+.notif-badge {
+  align-items: center;
+  background: var(--wifak-crimson);
+  border: 2px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  display: flex;
+  font-size: .62rem;
+  font-weight: 800;
+  height: 18px;
+  justify-content: center;
+  min-width: 18px;
+  padding: 0 4px;
+  position: absolute;
+  right: -5px;
+  top: -5px;
+}
+
+.notif-menu {
+  border: 1px solid var(--wifak-border);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(27, 43, 94, .14);
+  max-height: 480px;
+  overflow-y: auto;
+  padding: 0;
+  width: 380px;
+}
+
+.notif-head {
+  align-items: center;
+  background: #fff;
+  border-bottom: 1px solid var(--wifak-border);
+  display: flex;
+  justify-content: space-between;
+  padding: .85rem 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.notif-readall {
+  background: none;
+  border: 0;
+  color: var(--wifak-navy);
+  font-size: .75rem;
+  font-weight: 700;
+}
+
+.notif-empty {
+  color: var(--wifak-muted);
+  font-size: .85rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.notif-item {
+  background: #fff;
+  border: 0;
+  border-bottom: 1px solid var(--wifak-border);
+  display: flex;
+  gap: .75rem;
+  padding: .8rem 1rem;
+  text-align: left;
+  width: 100%;
+}
+
+.notif-item:hover {
+  background: rgba(238, 236, 232, .5);
+}
+
+.notif-item.unread {
+  background: rgba(27, 43, 94, .045);
+}
+
+.notif-item.unread strong::before {
+  background: var(--wifak-crimson);
+  border-radius: 50%;
+  content: '';
+  display: inline-block;
+  height: 7px;
+  margin-right: .4rem;
+  vertical-align: middle;
+  width: 7px;
+}
+
+.notif-icon {
+  align-items: center;
+  background: rgba(27, 43, 94, .08);
+  border-radius: 50%;
+  color: var(--wifak-navy);
+  display: flex;
+  flex: 0 0 auto;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.type-COURSE_APPROVED .notif-icon { background: rgba(47, 125, 120, .12); color: #2f7d78; }
+.type-COURSE_CHANGES_REQUESTED .notif-icon { background: rgba(201, 168, 76, .18); color: #8a6d1f; }
+.type-COURSE_REJECTED .notif-icon { background: rgba(192, 57, 43, .12); color: var(--wifak-crimson); }
+
+.notif-body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.notif-body strong {
+  color: #171b2a;
+  font-size: .83rem;
+}
+
+.notif-body small {
+  color: #525f7f;
+  display: -webkit-box;
+  font-size: .76rem;
+  margin-top: .15rem;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  white-space: normal;
+}
+
+.notif-body em {
+  color: var(--wifak-muted);
+  font-size: .7rem;
+  font-style: normal;
+  margin-top: .25rem;
+}

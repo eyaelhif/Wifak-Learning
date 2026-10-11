@@ -22,8 +22,15 @@ public class CourseAiAnalysisController {
     @PostMapping(value = "/course/{courseId}/analyze", consumes = MediaType.MULTIPART_FORM_DATA_VALUE)
     public CourseAiAnalysisResponseDTO analyzeCourse(@PathVariable Long courseId,
                                                      @RequestPart("file") MultipartFile file,
+                                                     @RequestParam(value = "jobId", required = false) String jobId,
                                                      Principal principal) {
-        return service.analyzeCourse(courseId, file, principal == null ? null : principal.getName());
+        return service.analyzeCourse(courseId, file, principal == null ? null : principal.getName(), jobId);
+    }
+
+    /** Progression d'une analyse en cours (étape, %, page, temps restant estimé). */
+    @GetMapping("/progress/{jobId}")
+    public JsonNode getProgress(@PathVariable String jobId) {
+        return service.getProgress(jobId);
     }
 
     @GetMapping("/course/{courseId}")

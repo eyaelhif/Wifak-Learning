@@ -1,39 +1,60 @@
 <header class="wifak-topbar">
   <div class="wifak-topbar-inner">
-    <a class="wifak-page-title" routerLink="/dashboard">{{ getTitle() }}</a>
+    <a class="wifak-page-title" routerLink="/admin/dashboard">{{ getTitle() }}</a>
 
     <form class="wifak-search d-none d-md-flex">
       <i class="fas fa-search"></i>
-      <input placeholder="Search courses, skills, users..." type="text" (focus)="focus = true" (blur)="focus = false">
+      <input placeholder="Rechercher un cours, une compétence, un utilisateur..." type="text" (focus)="focus = true" (blur)="focus = false">
     </form>
 
     <div class="wifak-actions">
-      <div class="wifak-streak d-none d-lg-flex">
+      <a class="wifak-streak d-none d-lg-flex" *ngIf="points" routerLink="/admin/user-profile" [title]="'Niveau ' + points.level.name">
         <span></span>
-        <strong>12-day streak</strong>
+        <strong>{{ points.total }} pts · {{ points.level.name }}</strong>
+      </a>
+
+      <!-- Notifications -->
+      <div class="wifak-notif" ngbDropdown placement="bottom-right" [autoClose]="'outside'" (openChange)="$event && loadNotifications()">
+        <button class="wifak-icon-btn" type="button" aria-label="Notifications" ngbDropdownToggle>
+          <i class="ni ni-bell-55"></i>
+          <span class="notif-badge" *ngIf="notifications.unreadCount">{{ notifications.unreadCount > 9 ? '9+' : notifications.unreadCount }}</span>
+        </button>
+        <div class="dropdown-menu dropdown-menu-right notif-menu" ngbDropdownMenu>
+          <div class="notif-head">
+            <strong>Notifications</strong>
+            <button type="button" class="notif-readall" *ngIf="notifications.unreadCount" (click)="markAllRead()">Tout marquer comme lu</button>
+          </div>
+          <div class="notif-empty" *ngIf="!notifications.items.length">Aucune notification.</div>
+          <button type="button" class="notif-item" *ngFor="let n of notifications.items"
+                  [class.unread]="!n.read" [ngClass]="'type-' + n.type" (click)="openNotification(n)">
+            <span class="notif-icon"><i class="ni {{ notificationIcon(n.type) }}"></i></span>
+            <span class="notif-body">
+              <strong>{{ n.title }}</strong>
+              <small *ngIf="n.message">{{ n.message }}</small>
+              <em>{{ timeAgo(n.createdAt) }}</em>
+            </span>
+          </button>
+        </div>
       </div>
-      <button class="wifak-icon-btn" type="button" aria-label="Notifications">
-        <i class="ni ni-bell-55"></i>
-      </button>
       <div class="wifak-user-menu" ngbDropdown placement="bottom-right">
         <button class="wifak-user-btn" type="button" ngbDropdownToggle>
           <span class="wifak-avatar">{{ (currentUser?.fullName || 'WL').slice(0, 2).toUpperCase() }}</span>
-          <span class="wifak-user-name d-none d-lg-inline">{{ currentUser?.fullName || 'Connected user' }}</span>
+          <span class="wifak-user-name d-none d-lg-inline">{{ currentUser?.fullName || 'Utilisateur connecté' }}</span>
         </button>
         <div class="dropdown-menu dropdown-menu-right" ngbDropdownMenu>
           <h6 class="dropdown-header">Wifak Learning</h6>
-          <a routerLink="/user-profile" class="dropdown-item">
+          <a routerLink="/admin/user-profile" class="dropdown-item">
             <i class="ni ni-single-02"></i>
-            <span>My profile</span>
+            <span>Mon profil</span>
           </a>
-          <a routerLink="/user-profile" class="dropdown-item">
+          <a routerLink="/admin/user-profile" class="dropdown-item">
             <i class="ni ni-settings-gear-65"></i>
-            <span>Settings</span>
+            <span>Paramètres</span>
           </a>
           <div class="dropdown-divider"></div>
           <button type="button" class="dropdown-item" (click)="logout()">
             <i class="ni ni-user-run"></i>
-            <span>Logout</span>
+            <span>Se déconnecter</span>
           </button>
         </div>
       </div>

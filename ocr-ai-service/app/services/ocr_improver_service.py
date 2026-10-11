@@ -58,9 +58,9 @@ class OcrTextImproverService:
         """
         Améliore le texte OCR via Ollama.
 
-        Découpe le texte en chunks si nécessaire, envoie chaque chunk
-        au modèle, puis reassemble le résultat.
-        Retourne le texte original en cas d'erreur (fallback gracieux).
+        Découpe le texte en chunks, envoie chaque chunk avec le contexte
+        du chunk précédent au modèle, puis réassemble le résultat.
+        Retourne le texte original en cas d'erreur.
         """
         if not ocr_text or not ocr_text.strip():
             return ocr_text
@@ -68,18 +68,30 @@ class OcrTextImproverService:
         start = time.time()
 
         try:
-            # Vérifier que Ollama est accessible
             available = await self.is_available()
             if not available:
-                logger.warning(
-                    "ollama_not_available",
-                    base_url=self.base_url,
-                    model=self.model,
-                )
+                logger.warning("ollama_not_available", base_url=self.base_url, model=self.model)
                 return ocr_text
 
-            chunks = self._split_into_chunks(ocr_text)
+            # Découpage du texte en paragraphes
+            paragraphs = [p.strip() for p in ocr_text.split("\n\n") if p.strip()]
+            chunks: list[str] = []
+            current_chunk = []
+            current_len = 0
+
+            for p in paragraphs:
+                if current_len + len(p) > self.max_chunk_chars and current_chunk:
+                    chunks.append("\n\n".join(current_chunk))
+                    current_chunk = [p]
+                    current_len = len(p)
+                else:
+                    current_chunk.append(p)
+                    current_len += len(p) + 2
+            if current_chunk:
+                chunks.append("\n\n".join(current_chunk))
+
             improved_chunks: list[str] = []
+            previous_context = ""
 
             for i, chunk in enumerate(chunks):
                 logger.info(
@@ -88,10 +100,14 @@ class OcrTextImproverService:
                     total_chunks=len(chunks),
                     chunk_length=len(chunk),
                 )
-                improved = await self._improve_chunk(chunk)
+                improved = await self._improve_chunk(chunk, previous_context)
                 improved_chunks.append(improved)
+                
+                # Le contexte pour le prochain chunk est le dernier paragraphe de la version améliorée actuelle
+                improved_paragraphs = [p.strip() for p in improved.split("\n\n") if p.strip()]
+                previous_context = improved_paragraphs[-1] if improved_paragraphs else ""
 
-            result = "\n\n".join(improved_chunks)
+            result = self._dedupe_paragraphs("\n\n".join(improved_chunks))
             elapsed = round(time.time() - start, 2)
             logger.info(
                 "ocr_improvement_done",
@@ -104,15 +120,28 @@ class OcrTextImproverService:
 
         except Exception as exc:
             elapsed = round(time.time() - start, 2)
-            logger.warning(
-                "ocr_improvement_failed",
-                error=str(exc),
-                elapsed_seconds=elapsed,
-            )
-            return ocr_text  # Fallback : retourner le texte original
+            logger.warning("ocr_improvement_failed", error=str(exc), elapsed_seconds=elapsed)
+            return ocr_text
+
+    @staticmethod
+    def _dedupe_paragraphs(text: str) -> str:
+        """Supprime les paragraphes dupliqués (répétitions entre chunks voisins)."""
+        seen: set[str] = set()
+        kept: list[str] = []
+        for para in text.split("\n\n"):
+            stripped = para.strip()
+            if not stripped:
+                continue
+            # Clé normalisée pour repérer les quasi-doublons
+            key = " ".join(stripped.lower().split())
+            if key in seen:
+                continue
+            seen.add(key)
+            kept.append(stripped)
+        return "\n\n".join(kept)
 
     async def is_available(self) -> bool:
-        """Vérifie si Ollama est accessible et si le modèle est disponible."""
+        """Vérifie si Ollama est accessible."""
         try:
             async with httpx.AsyncClient(timeout=5.0) as client:
                 response = await client.get(f"{self.base_url}/api/tags")
@@ -120,34 +149,44 @@ class OcrTextImproverService:
                     return False
                 models = response.json().get("models", [])
                 model_base = self.model.split(":")[0]
-                return any(
-                    m.get("name", "").startswith(model_base)
-                    for m in models
-                )
+                return any(m.get("name", "").startswith(model_base) for m in models)
         except Exception:
             return False
 
     # ── Private ───────────────────────────────────────────────────────
 
-    async def _improve_chunk(self, chunk: str) -> str:
-        """Envoie un chunk de texte à Ollama pour amélioration."""
+    async def _improve_chunk(self, chunk: str, previous_context: str) -> str:
+        """Envoie un chunk de texte à Ollama avec son contexte précédent."""
         url = f"{self.base_url}/api/generate"
+
+        prompt = ""
+        if previous_context:
+            prompt += (
+                f"[CONTEXTE DU PARAGRAPHE PRÉCÉDENT - NE PAS RÉPÉTER CETTE SECTION DANS TA RÉPONSE] :\n"
+                f"{previous_context}\n"
+                f"──────────────────────────────────────────────────\n\n"
+            )
+        
+        prompt += (
+            f"Voici le texte OCR actuel à corriger, structurer et réécrire fidèlement :\n"
+            f'"""\n'
+            f"{chunk}\n"
+            f'"""\n\n'
+            f"Retourne uniquement la version corrigée et structurée de ce texte OCR actuel."
+        )
 
         payload = {
             "model": self.model,
             "system": SYSTEM_PROMPT,
-            "prompt": (
-                "Voici le texte OCR à corriger :\n"
-                '"""\n'
-                f"{chunk}\n"
-                '"""\n\n'
-                "Retourne uniquement la version corrigée."
-            ),
+            "prompt": prompt,
             "stream": False,
             "options": {
-                "temperature": 0.1,   # Basse température pour des corrections fidèles
+                "temperature": 0.1,
                 "top_p": 0.9,
-                "num_predict": max(len(chunk) * 2, 2048),  # Assez de tokens pour la réponse
+                # num_ctx évite la troncature SILENCIEUSE de l'entrée par Ollama
+                # (défaut 2048) qui ferait perdre la fin de chaque chunk.
+                "num_ctx": settings.ollama_num_ctx,
+                "num_predict": max(len(chunk) * 3, 2048),
             },
         }
 
@@ -157,7 +196,6 @@ class OcrTextImproverService:
             data = response.json()
             improved = data.get("response", "").strip()
 
-            # Si la réponse est vide ou beaucoup trop courte, garder l'original
             if not improved or len(improved) < len(chunk) * 0.3:
                 logger.warning(
                     "ocr_improve_suspicious_response",
@@ -166,68 +204,12 @@ class OcrTextImproverService:
                 )
                 return chunk
 
+            # Supprimer toute répétition accidentelle du paragraphe de contexte en début de réponse
+            if previous_context:
+                first_lines = improved.split("\n", 3)
+                # Si le modèle a répété le contexte au début malgré les consignes
+                for line in first_lines[:2]:
+                    if len(line) > 10 and (line in previous_context or previous_context in line):
+                        improved = improved.replace(line, "").strip()
+
             return improved
-
-    def _split_into_chunks(self, text: str, max_chars: int | None = None) -> list[str]:
-        """
-        Découpe le texte en chunks en respectant les limites du modèle.
-
-        Tente de couper sur les doubles sauts de ligne (paragraphes),
-        puis sur les phrases si un paragraphe est trop long.
-        """
-        max_chars = max_chars or self.max_chunk_chars
-
-        if len(text) <= max_chars:
-            return [text]
-
-        chunks: list[str] = []
-        paragraphs = text.split("\n\n")
-        current_chunk = ""
-
-        for paragraph in paragraphs:
-            # Est-ce que le paragraphe tient dans le chunk courant ?
-            if len(current_chunk) + len(paragraph) + 2 <= max_chars:
-                current_chunk = f"{current_chunk}\n\n{paragraph}".strip()
-            else:
-                # Sauvegarder le chunk courant s'il n'est pas vide
-                if current_chunk:
-                    chunks.append(current_chunk.strip())
-
-                # Le paragraphe seul est-il trop long ?
-                if len(paragraph) > max_chars:
-                    sub_chunks = self._split_long_paragraph(paragraph, max_chars)
-                    chunks.extend(sub_chunks[:-1])
-                    current_chunk = sub_chunks[-1] if sub_chunks else ""
-                else:
-                    current_chunk = paragraph
-
-        if current_chunk:
-            chunks.append(current_chunk.strip())
-
-        return chunks or [text]
-
-    def _split_long_paragraph(self, paragraph: str, max_chars: int) -> list[str]:
-        """Découpe un paragraphe trop long en sous-chunks sur les phrases."""
-        # Essayer de couper sur les fins de phrase
-        sentences = paragraph.replace(". ", ".\n").split("\n")
-        chunks: list[str] = []
-        current = ""
-
-        for sentence in sentences:
-            if len(current) + len(sentence) + 1 <= max_chars:
-                current = f"{current} {sentence}".strip()
-            else:
-                if current:
-                    chunks.append(current.strip())
-                # Si la phrase seule est trop longue, la couper brutalement
-                if len(sentence) > max_chars:
-                    for i in range(0, len(sentence), max_chars):
-                        chunks.append(sentence[i:i + max_chars])
-                    current = ""
-                else:
-                    current = sentence
-
-        if current:
-            chunks.append(current.strip())
-
-        return chunks or [paragraph]

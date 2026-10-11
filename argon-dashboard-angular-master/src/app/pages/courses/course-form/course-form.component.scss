@@ -1,3 +1,106 @@
 textarea {
   resize: vertical;
 }
+.custom-category {
+  animation: custom-category-in .2s ease-out;
+}
+
+@keyframes custom-category-in {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: none; }
+}
+
+// ── Type de cours ──
+.type-strip {
+  border-bottom: 1px solid #e6eaef;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  padding: 1rem 1.5rem;
+}
+
+.type-chip {
+  align-items: center;
+  background: #f1f4f8;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  color: #3b4a5c;
+  cursor: pointer;
+  display: inline-flex;
+  font-size: .8rem;
+  font-weight: 750;
+  gap: .4rem;
+  padding: .45rem .95rem;
+
+  &.active { background: #fff; border-color: #1c4e8b; color: #1c4e8b; }
+  &.active.chip-VIDEO { border-color: #cf293e; color: #cf293e; }
+  &.active.chip-EMPTY { border-color: #697071; color: #697071; }
+}
+
+// ── Envoi de la vidéo ──
+.video-drop {
+  align-items: center;
+  background: #f8fafc;
+  border: 2px dashed #c5d0de;
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: .3rem;
+  margin: 0;
+  padding: 1.75rem 1rem;
+  text-align: center;
+  transition: border-color .15s ease, background .15s ease;
+  width: 100%;
+
+  input { display: none; }
+  strong { color: #14263d; font-size: .92rem; }
+  small { color: #808b8c; font-size: .78rem; }
+
+  &:hover,
+  &.drag { background: #eef3fa; border-color: #1c4e8b; }
+  &.has-file { border-style: solid; border-color: #1c4e8b; background: #f4f8fd; }
+}
+
+.video-icon {
+  align-items: center;
+  background: linear-gradient(135deg, #9f2834, #cf293e);
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  height: 48px;
+  justify-content: center;
+  margin-bottom: .35rem;
+  width: 48px;
+
+  .has-file & { background: linear-gradient(135deg, #1f436a, #1c4e8b); }
+}
+
+.upload-progress {
+  background: #edf0f4;
+  border-radius: 999px;
+  height: 8px;
+  margin-top: .75rem;
+  overflow: hidden;
+
+  div {
+    background: linear-gradient(90deg, #1f436a, #1c4e8b);
+    border-radius: 999px;
+    height: 100%;
+    transition: width .2s ease;
+  }
+}
+
+.type-hint {
+  align-items: flex-start;
+  background: #f4f8fd;
+  border-radius: 12px;
+  color: #1f436a;
+  display: flex;
+  font-size: .82rem;
+  gap: .5rem;
+  margin-bottom: 1.25rem;
+  padding: .75rem .9rem;
+
+  i { margin-top: .15rem; }
+}

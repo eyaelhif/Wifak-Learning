@@ -81,6 +81,41 @@ public class User {
     @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
     private List<QuizAttempt> quizAttempts = new ArrayList<>();
 
+    // Progression et avis de l'apprenant : supprimés avec l'utilisateur
+    // (sinon la suppression d'un utilisateur ayant ouvert un cours échouait).
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<Enrollment> enrollments = new ArrayList<>();
+
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<CourseReview> reviews = new ArrayList<>();
+
+    // Points gagnés et notifications : supprimés avec l'utilisateur.
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<PointTransaction> pointTransactions = new ArrayList<>();
+
+    @OneToMany(mappedBy = "recipient", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<Notification> notifications = new ArrayList<>();
+
+    // Historique des connexions (statistiques) : supprimé avec l'utilisateur.
+    @OneToMany(mappedBy = "user", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<LoginEvent> loginEvents = new ArrayList<>();
+
+    // Messages de la communauté : supprimés avec l'utilisateur.
+    @OneToMany(mappedBy = "author", cascade = CascadeType.ALL, orphanRemoval = true)
+    @JsonIgnore
+    @ToString.Exclude
+    private List<CommunityPost> communityPosts = new ArrayList<>();
+
     @ManyToMany(fetch = FetchType.EAGER)
     @JoinTable(
             name = "user_profils",

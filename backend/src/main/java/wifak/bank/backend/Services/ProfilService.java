@@ -34,7 +34,7 @@ public class ProfilService {
     public ProfilResponseDto getProfilById(Long id) {
 
         Profil profil = profilRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Profil not found"));
+                .orElseThrow(() -> new RuntimeException("Profil introuvable."));
 
         return ProfilResponseDto.fromEntity(profil);
     }
@@ -42,7 +42,7 @@ public class ProfilService {
     public ProfilResponseDto createProfil(CreateProfilRequestDto request) {
 
         if (profilRepository.existsByName(request.getName())) {
-            throw new RuntimeException("Profil already exists");
+            throw new RuntimeException("Un profil avec ce nom existe déjà.");
         }
 
         Profil profil = Profil.builder()
@@ -57,7 +57,7 @@ public class ProfilService {
     public ProfilResponseDto updateProfil(Long id, UpdateProfilRequestDto request) {
 
         Profil profil = profilRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Profil not found"));
+                .orElseThrow(() -> new RuntimeException("Profil introuvable."));
 
         profil.setName(request.getName());
 
@@ -69,7 +69,7 @@ public class ProfilService {
     public void deleteProfil(Long id) {
 
         Profil profil = profilRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Profil not found"));
+                .orElseThrow(() -> new RuntimeException("Profil introuvable."));
 
         profilRepository.delete(profil);
     }
@@ -77,7 +77,7 @@ public class ProfilService {
     public void assignPermissionsToProfil(Long profilId, List<Long> permissionIds) {
 
         Profil profil = profilRepository.findById(profilId)
-                .orElseThrow(() -> new RuntimeException("Profil not found"));
+                .orElseThrow(() -> new RuntimeException("Profil introuvable."));
 
         Set<Permission> permissions = new HashSet<>(
                 permissionRepository.findAllById(permissionIds)

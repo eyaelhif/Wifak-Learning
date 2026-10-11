@@ -4,6 +4,21 @@ export interface TextBlock {
   content: string;
   page?: number | null;
   confidence?: number | null;
+  images?: string[];
+  indent_level?: number;
+  is_bold?: boolean;
+  marker?: string | null;
+  bold_ranges?: [number, number][];
+  // Disposition d'origine : les blocs partageant un meme `layout_row` etaient
+  // cote a cote dans le PDF et doivent etre rendus sur une meme rangee, dans
+  // l'ordre de `layout_col`. `layout_width` = part de largeur de page occupee.
+  layout_row?: number | null;
+  layout_col?: number | null;
+  // Taille et alignement d'origine d'un visuel, en fractions de la largeur de
+  // page : permettent de l'afficher a la taille et a l'emplacement qu'il avait
+  // dans le PDF, au lieu d'etirer et de centrer toutes les images pareil.
+  layout_width?: number | null;
+  layout_left?: number | null;
 }
 
 export interface CourseChapter {
@@ -13,6 +28,7 @@ export interface CourseChapter {
   content: string;
   subchapters: CourseChapter[];
   important_points: string[];
+  images?: string[];
 }
 
 export interface Flashcard {

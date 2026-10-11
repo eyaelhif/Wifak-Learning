@@ -1,0 +1,11 @@
+Le modèle OSI décrit les communications réseau en sept couches. Chaque couche a un rôle précis et communique avec les couches adjacentes. La couche physique transporte les bits, tandis que la couche application fournit les services aux programmes de l'utilisateur.
+
+Le protocole TCP garantit la livraison des paquets dans l'ordre et sans perte. Il établit une connexion fiable entre l'émetteur et le récepteur avant d'échanger des données, grâce à un mécanisme d'accusé de réception.
+
+Le protocole UDP est plus rapide que TCP mais ne garantit ni l'ordre ni la livraison des paquets. Il est utilisé pour la voix sur IP et le streaming vidéo, où la vitesse compte plus que la fiabilité.
+
+Une adresse IP identifie de façon unique une machine sur un réseau. La version IPv4 utilise des adresses de 32 bits, alors que la version IPv6 utilise des adresses de 128 bits pour répondre à la pénurie d'adresses.
+
+Le système DNS traduit les noms de domaine lisibles par l'humain, comme exemple.com, en adresses IP numériques que les machines utilisent pour se connecter. Il fonctionne comme un annuaire distribué à l'échelle mondiale.
+
+En apprentissage supervisé, le modèle apprend à partir de données étiquetées : chaque exemple est associé à sa sortie attendue, appelée label. L'objectif est de généraliser à de nouvelles données jamais vues pendant l'entraînement.

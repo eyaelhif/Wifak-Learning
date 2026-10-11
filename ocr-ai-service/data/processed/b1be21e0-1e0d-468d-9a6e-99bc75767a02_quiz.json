@@ -1,0 +1,195 @@
+{
+  "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+  "source_file": "Clustering.pdf",
+  "report": {
+    "n_generated": 6,
+    "n_valid": 5,
+    "rejections": {
+      "E6": 1
+    },
+    "warnings": {
+      "W3": 2,
+      "W1": 1
+    },
+    "by_template": {
+      "definition_term": 3,
+      "definition_meaning": 1,
+      "cloze_term": 1
+    },
+    "by_difficulty": {
+      "EASY": 5
+    },
+    "rejected": [
+      {
+        "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0015",
+        "template": "cloze_term",
+        "question": "Fill in the blank (course part “Text clustering”):\n“> _____ methods are algorithms that find such clusters in an unsupervised fashion”",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "c375ec6f75a0",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“no labelling based on human expertise”",
+      "options": [
+        "assignment function f",
+        "Classification",
+        "Unsupervised learning",
+        "Hierarchical Clustering"
+      ],
+      "answer": "Unsupervised learning",
+      "answer_index": 2,
+      "explanation": "From the course (p. 2, “Text clustering”): “Unsupervised learning : no labelling based on human expertise”",
+      "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+      "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0002",
+      "section_id": 3,
+      "section_title": "Text clustering",
+      "page": 2,
+      "source_text": "Unsupervised learning : no labelling based on human expertise",
+      "concept": "Unsupervised learning",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1192b5e3cf0a",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "According to the course, what does “Classification” refer to?",
+      "options": [
+        "A form of supervised learning",
+        "No labelling based on human expertise",
+        "A form of unsupervised learning",
+        "Creates a hierarchy of clusters"
+      ],
+      "answer": "A form of supervised learning",
+      "answer_index": 0,
+      "explanation": "From the course (p. 3, “Clustering vs. classification”): “Classification is a form of supervised learning”",
+      "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+      "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0007",
+      "section_id": 4,
+      "section_title": "Clustering vs. classification",
+      "page": 3,
+      "source_text": "Classification is a form of supervised learning",
+      "concept": "Classification",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3d5b16596060",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“… is a form of unsupervised learning”",
+      "options": [
+        "assignment function f",
+        "Clustering",
+        "Classification",
+        "k-means"
+      ],
+      "answer": "Clustering",
+      "answer_index": 1,
+      "explanation": "From the course (p. 3, “Clustering vs. classification”): “Clustering is a form of unsupervised learning”",
+      "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+      "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0009",
+      "section_id": 4,
+      "section_title": "Clustering vs. classification",
+      "page": 3,
+      "source_text": "Clustering is a form of unsupervised learning",
+      "concept": "Clustering",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9141f9cc5f9c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches the following description?\n“creates a hierarchy of clusters”",
+      "options": [
+        "Unsupervised learning",
+        "Classification",
+        "assignment function f",
+        "Hierarchical Clustering"
+      ],
+      "answer": "Hierarchical Clustering",
+      "answer_index": 3,
+      "explanation": "From the course (p. 5, “Text clustering”): “Hierarchical Clustering : creates a hierarchy of clusters”",
+      "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+      "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0018",
+      "section_id": 6,
+      "section_title": "Text clustering",
+      "page": 5,
+      "source_text": "Hierarchical Clustering : creates a hierarchy of clusters",
+      "concept": "Hierarchical Clustering",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "377e191cdaa4",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (course part “Text clustering”):\n“_____ : creates a flat set of clusters without any explicit structure that would relate clusters to each other”",
+      "options": [
+        "Text clustering",
+        "Non hierarchical methods/Flat clustering",
+        "Hierarchical Clustering",
+        "assignment function f"
+      ],
+      "answer": "Non hierarchical methods/Flat clustering",
+      "answer_index": 1,
+      "explanation": "From the course (p. 5, “Text clustering”): “Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other”",
+      "course_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02",
+      "sentence_id": "b1be21e0-1e0d-468d-9a6e-99bc75767a02::0019",
+      "section_id": 6,
+      "section_title": "Text clustering",
+      "page": 5,
+      "source_text": "Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other",
+      "concept": "Text clustering",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1",
+          "W3"
+        ]
+      }
+    }
+  ]
+}

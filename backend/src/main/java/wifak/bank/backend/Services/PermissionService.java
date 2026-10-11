@@ -17,16 +17,21 @@ public class PermissionService {
 
     private final PermissionRepository permissionRepository;
 
+    /** Permissions du catalogue officiel, dans l'ordre du catalogue. */
     public List<PermissionResponseDto> getAllPermissions() {
+        List<String> catalog = new java.util.ArrayList<>(
+                wifak.bank.backend.Config.AuthorizationDataInitializer.DEFAULT_PERMISSIONS.keySet());
         return permissionRepository.findAll()
                 .stream()
+                .filter(p -> catalog.contains(p.getName()))
+                .sorted(java.util.Comparator.comparingInt((Permission p) -> catalog.indexOf(p.getName())))
                 .map(this::mapToResponse)
                 .toList();
     }
 
     public PermissionResponseDto getPermissionById(Long id) {
         Permission permission = permissionRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Permission not found with id: " + id));
+                .orElseThrow(() -> new RuntimeException("Permission introuvable (id : " + id + ")"));
 
         return mapToResponse(permission);
     }
@@ -34,7 +39,7 @@ public class PermissionService {
 
     public PermissionResponseDto createPermission(CreatePermissionRequest request) {
         if (permissionRepository.existsByName(request.getName())) {
-            throw new RuntimeException("Permission already exists with name: " + request.getName());
+            throw new RuntimeException("Une permission existe déjà avec le nom : " + request.getName());
         }
 
         Permission permission = Permission.builder()
@@ -47,12 +52,12 @@ public class PermissionService {
 
     public PermissionResponseDto updatePermission(Long id, UpdatePermissionRequest request) {
         Permission permission = permissionRepository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Permission not found with id: " + id));
+                .orElseThrow(() -> new RuntimeException("Permission introuvable (id : " + id + ")"));
 
         permissionRepository.findByName(request.getName())
                 .filter(existingPermission -> !existingPermission.getId().equals(id))
                 .ifPresent(existingPermission -> {
-                    throw new RuntimeException("Permission already exists with name: " + request.getName());
+                    throw new RuntimeException("Une permission existe déjà avec le nom : " + request.getName());
                 });
 
         permission.setName(request.getName());
@@ -64,7 +69,7 @@ public class PermissionService {
 
     public void deletePermission(Long id) {
         if (!permissionRepository.existsById(id)) {
-            throw new RuntimeException("Permission not found with id: " + id);
+            throw new RuntimeException("Permission introuvable (id : " + id + ")");
         }
 
         permissionRepository.deleteById(id);

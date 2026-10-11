@@ -1,0 +1,182 @@
+[
+ {
+  "course": "BackToDeepLearning.pdf",
+  "set": "dev",
+  "n_sentences": 194,
+  "generated": 25,
+  "valid": 22,
+  "chosen": 8,
+  "pages": 8,
+  "templates": 4,
+  "rejections": {
+   "E6": 1,
+   "E10": 1,
+   "E11": 1
+  }
+ },
+ {
+  "course": "Chap1_Introduction_Big_Data.pdf",
+  "set": "dev",
+  "n_sentences": 115,
+  "generated": 12,
+  "valid": 11,
+  "chosen": 8,
+  "pages": 6,
+  "templates": 3,
+  "rejections": {
+   "E6": 1
+  }
+ },
+ {
+  "course": "Chap2_Hadoop.pdf",
+  "set": "dev",
+  "n_sentences": 56,
+  "generated": 19,
+  "valid": 14,
+  "chosen": 8,
+  "pages": 5,
+  "templates": 3,
+  "rejections": {
+   "E6": 5
+  }
+ },
+ {
+  "course": "Chapitre 2 - CI-Jenkins.pdf",
+  "set": "dev",
+  "n_sentences": 120,
+  "generated": 18,
+  "valid": 13,
+  "chosen": 8,
+  "pages": 8,
+  "templates": 4,
+  "rejections": {
+   "E6": 5
+  }
+ },
+ {
+  "course": "Clustering.pdf",
+  "set": "dev",
+  "n_sentences": 71,
+  "generated": 6,
+  "valid": 5,
+  "chosen": 5,
+  "pages": 3,
+  "templates": 3,
+  "rejections": {
+   "E6": 1
+  }
+ },
+ {
+  "course": "DeepLearningIntro.pdf",
+  "set": "dev",
+  "n_sentences": 76,
+  "generated": 2,
+  "valid": 2,
+  "chosen": 2,
+  "pages": 1,
+  "templates": 1,
+  "rejections": {}
+ },
+ {
+  "course": "DeepLearning_WordEmbeddings.pdf",
+  "set": "dev",
+  "n_sentences": 122,
+  "generated": 5,
+  "valid": 5,
+  "chosen": 5,
+  "pages": 3,
+  "templates": 3,
+  "rejections": {}
+ },
+ {
+  "course": "DevOps 3 - Livraison continue_Docker.pdf",
+  "set": "dev",
+  "n_sentences": 110,
+  "generated": 23,
+  "valid": 18,
+  "chosen": 8,
+  "pages": 7,
+  "templates": 3,
+  "rejections": {
+   "E6": 2,
+   "E10": 3
+  }
+ },
+ {
+  "course": "Evaluation.pdf",
+  "set": "dev",
+  "n_sentences": 41,
+  "generated": 5,
+  "valid": 5,
+  "chosen": 5,
+  "pages": 4,
+  "templates": 3,
+  "rejections": {}
+ },
+ {
+  "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+  "set": "dev",
+  "n_sentences": 218,
+  "generated": 6,
+  "valid": 5,
+  "chosen": 5,
+  "pages": 4,
+  "templates": 2,
+  "rejections": {
+   "E6": 1
+  }
+ },
+ {
+  "course": "LectureSentimentAnalysis_Intro.pdf",
+  "set": "dev",
+  "n_sentences": 123,
+  "generated": 13,
+  "valid": 10,
+  "chosen": 7,
+  "pages": 4,
+  "templates": 5,
+  "rejections": {
+   "E12": 1,
+   "E10": 2
+  }
+ },
+ {
+  "course": "SentimentAnalysis_Data.pdf",
+  "set": "dev",
+  "n_sentences": 100,
+  "generated": 0,
+  "valid": 0,
+  "chosen": 0,
+  "pages": 0,
+  "templates": 0,
+  "rejections": {}
+ },
+ {
+  "course": "Sequence_Modeling_Part1.pdf",
+  "set": "dev",
+  "n_sentences": 447,
+  "generated": 16,
+  "valid": 10,
+  "chosen": 8,
+  "pages": 8,
+  "templates": 4,
+  "rejections": {
+   "E10": 1,
+   "E6": 2,
+   "E5": 3
+  }
+ },
+ {
+  "course": "SonarQube.pdf",
+  "set": "dev",
+  "n_sentences": 124,
+  "generated": 9,
+  "valid": 7,
+  "chosen": 5,
+  "pages": 3,
+  "templates": 4,
+  "rejections": {
+   "E12": 2
+  }
+ }
+]

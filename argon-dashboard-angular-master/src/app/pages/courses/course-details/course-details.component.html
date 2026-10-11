@@ -1,0 +1,381 @@
+<div class="wifak-bloom-page cd-page">
+  <!-- ═════ Bandeau du cours ═════ -->
+  <section class="cd-hero">
+    <div class="cd-hero-glow" aria-hidden="true"></div>
+    <nav class="cd-crumbs">
+      <a routerLink="/admin/courses"><i class="ni ni-bold-left"></i> Cours</a>
+      <span>/</span>
+      <span>Détails</span>
+    </nav>
+    <div class="cd-hero-main">
+      <div class="cd-hero-text">
+        <h1>{{ insights?.course?.title || 'Cours' }}</h1>
+        <div class="cd-chips" *ngIf="insights">
+          <span class="cd-chip" *ngIf="insights.course.category"><i class="ni ni-tag"></i> {{ insights.course.category }}</span>
+          <span class="cd-chip" *ngIf="insights.course.creatorFullName"><i class="ni ni-single-02"></i> {{ insights.course.creatorFullName }}</span>
+          <span class="cd-chip"><i class="ni ni-calendar-grid-58"></i> Créé le {{ formatDate(insights.course.createdAt) }}</span>
+          <span class="cd-chip" *ngIf="publication"><i class="ni ni-send"></i> {{ publicationLabel }}</span>
+          <span class="cd-chip ok" *ngIf="course?.contentType === 'VIDEO' && course?.hasVideo"><i class="ni ni-button-play"></i> Cours vidéo</span>
+          <span class="cd-chip ok" *ngIf="course?.contentType !== 'VIDEO' && insights.course.hasAiAnalysis"><i class="ni ni-check-bold"></i> Analyse IA publiée</span>
+          <span class="cd-chip warn" *ngIf="course?.contentType !== 'VIDEO' && !insights.course.hasAiAnalysis"><i class="ni ni-atom"></i> Pas encore d'analyse IA</span>
+        </div>
+      </div>
+      <div class="cd-actions">
+        <button class="cd-btn red" type="button" *ngIf="publication?.canSubmit" (click)="submitPublication()" [disabled]="submitting">
+          <i class="ni ni-send"></i> {{ submitting ? 'Envoi…' : 'Demander la publication' }}
+        </button>
+        <button class="cd-btn light" type="button" (click)="downloadReport()" [disabled]="exporting">
+          <i class="ni ni-single-copy-04"></i> {{ exporting ? 'Export…' : 'Rapport PDF' }}
+        </button>
+        <a class="cd-btn ghost" [routerLink]="['/admin/courses', courseId, 'studio']"><i class="ni ni-palette"></i> Studio</a>
+        <a class="cd-btn ghost" [routerLink]="['/admin/courses', courseId, 'edit']"><i class="ni ni-ruler-pencil"></i> Modifier</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+  <div class="cd-notice" *ngIf="publishMessage">{{ publishMessage }}</div>
+
+  <!-- Cours vidéo : lecteur -->
+  <section class="cd-card cd-video" *ngIf="course?.contentType === 'VIDEO'">
+    <div class="cd-video-head">
+      <div>
+        <h3>Vidéo du cours</h3>
+        <p class="cd-muted mb-0" *ngIf="course?.hasVideo">{{ course?.videoOriginalName }}</p>
+        <p class="cd-muted mb-0" *ngIf="!course?.hasVideo">Aucune vidéo importée pour le moment.</p>
+      </div>
+      <a class="cd-btn soft" [routerLink]="['/admin/courses', courseId, 'edit']">
+        <i class="ni ni-cloud-upload-96"></i> {{ course?.hasVideo ? 'Remplacer la vidéo' : 'Importer la vidéo' }}
+      </a>
+    </div>
+    <video *ngIf="course?.hasVideo" [src]="videoSrc" controls preload="metadata"></video>
+  </section>
+  <div class="cd-card cd-loading" *ngIf="loading">Chargement des détails…</div>
+
+  <ng-container *ngIf="insights && !loading">
+    <!-- ═════ Indicateurs ═════ -->
+    <div class="cd-kpis">
+      <div class="cd-kpi">
+        <span class="cd-kpi-icon blue"><i class="ni ni-single-02"></i></span>
+        <div class="cd-kpi-body">
+          <span class="cd-kpi-label">Apprenants</span>
+          <strong>{{ insights.summary.visitors }}</strong>
+          <div class="cd-split" *ngIf="insights.summary.visitors">
+            <div class="done" [style.flex]="insights.summary.completed || 0.0001"></div>
+            <div class="todo" [style.flex]="insights.summary.inProgress || 0.0001"></div>
+          </div>
+          <small>{{ insights.summary.completed }} terminé(s) · {{ insights.summary.inProgress }} en cours</small>
+        </div>
+      </div>
+
+      <div class="cd-kpi">
+        <svg class="cd-ring" viewBox="0 0 60 60" aria-hidden="true">
+          <circle cx="30" cy="30" r="26" class="track" />
+          <circle cx="30" cy="30" r="26" class="bar navy" [attr.stroke-dasharray]="ringDash(insights.summary.completionRate)" transform="rotate(-90 30 30)" />
+          <text x="30" y="34" text-anchor="middle">{{ insights.summary.completionRate }}%</text>
+        </svg>
+        <div class="cd-kpi-body">
+          <span class="cd-kpi-label">Taux de complétion</span>
+          <strong>{{ insights.summary.completionRate }} %</strong>
+          <small>progression moyenne : {{ insights.summary.averageProgress }} %</small>
+        </div>
+      </div>
+
+      <div class="cd-kpi">
+        <span class="cd-kpi-icon red"><i class="ni ni-favourite-28"></i></span>
+        <div class="cd-kpi-body">
+          <span class="cd-kpi-label">Note moyenne</span>
+          <strong>
+            <ng-container *ngIf="insights.summary.ratingCount; else noRating">{{ insights.summary.ratingAverage | number:'1.1-1' }}<small class="of">/5</small></ng-container>
+            <ng-template #noRating>—</ng-template>
+          </strong>
+          <span class="cd-stars"><i *ngFor="let n of starValues" [class.on]="n <= insights.summary.ratingAverage + 0.25">★</i></span>
+          <small>{{ insights.summary.ratingCount }} avis</small>
+        </div>
+      </div>
+
+      <div class="cd-kpi">
+        <svg class="cd-ring" viewBox="0 0 60 60" aria-hidden="true">
+          <circle cx="30" cy="30" r="26" class="track" />
+          <circle cx="30" cy="30" r="26" class="bar red" [attr.stroke-dasharray]="ringDash(insights.summary.quizAverageScore)" transform="rotate(-90 30 30)" />
+          <text x="30" y="34" text-anchor="middle">{{ insights.summary.quizAverageScore ?? '—' }}{{ insights.summary.quizAverageScore !== null && insights.summary.quizAverageScore !== undefined ? '%' : '' }}</text>
+        </svg>
+        <div class="cd-kpi-body">
+          <span class="cd-kpi-label">Score moyen au quiz</span>
+          <strong>{{ insights.summary.quizAverageScore !== null && insights.summary.quizAverageScore !== undefined ? insights.summary.quizAverageScore + ' %' : '—' }}</strong>
+          <small>{{ insights.summary.quizParticipants }} participant(s)</small>
+        </div>
+      </div>
+
+      <div class="cd-kpi">
+        <span class="cd-kpi-icon grey"><i class="ni ni-time-alarm"></i></span>
+        <div class="cd-kpi-body">
+          <span class="cd-kpi-label">Temps d'étude</span>
+          <strong>{{ formatDuration(insights.summary.totalStudySeconds) }}</strong>
+          <small>{{ insights.summary.visitors ? formatDuration(insights.summary.totalStudySeconds / insights.summary.visitors) + ' par apprenant' : 'aucun apprenant' }}</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═════ Onglets ═════ -->
+    <div class="cd-tabs" role="tablist">
+      <button type="button" role="tab" [class.active]="tab === 'learners'" (click)="tab = 'learners'">
+        <i class="ni ni-hat-3"></i> Apprenants <span>{{ insights.learners.length }}</span>
+      </button>
+      <button type="button" role="tab" [class.active]="tab === 'reviews'" (click)="tab = 'reviews'">
+        <i class="ni ni-favourite-28"></i> Avis <span>{{ insights.summary.ratingCount }}</span>
+      </button>
+      <button type="button" role="tab" [class.active]="tab === 'quiz'" (click)="tab = 'quiz'">
+        <i class="ni ni-bullet-list-67"></i> Quiz IA <span>{{ insights.aiQuiz?.questionCount || 0 }}</span>
+      </button>
+      <button type="button" role="tab" *ngIf="insights.quizzes.length" [class.active]="tab === 'manual'" (click)="tab = 'manual'">
+        <i class="ni ni-archive-2"></i> Quiz du backoffice <span>{{ insights.quizzes.length }}</span>
+      </button>
+    </div>
+
+    <!-- ── Apprenants ── -->
+    <ng-container *ngIf="tab === 'learners'">
+      <div class="cd-grid">
+        <section class="cd-card cd-table-card">
+          <div class="cd-toolbar">
+            <div class="cd-pills">
+              <button type="button" [class.active]="filter === 'all'" (click)="filter = 'all'; learnerPage = 1">Tous <b>{{ countFor('all') }}</b></button>
+              <button type="button" [class.active]="filter === 'in-progress'" (click)="filter = 'in-progress'; learnerPage = 1">En cours <b>{{ countFor('in-progress') }}</b></button>
+              <button type="button" [class.active]="filter === 'completed'" (click)="filter = 'completed'; learnerPage = 1">Terminé <b>{{ countFor('completed') }}</b></button>
+              <button type="button" [class.active]="filter === 'rated'" (click)="filter = 'rated'; learnerPage = 1">Ont noté <b>{{ countFor('rated') }}</b></button>
+            </div>
+            <div class="cd-tools">
+              <input class="cd-input" placeholder="Rechercher un apprenant…" [(ngModel)]="search" (ngModelChange)="learnerPage = 1" aria-label="Rechercher un apprenant">
+              <select class="cd-input" [(ngModel)]="sort" aria-label="Trier">
+                <option value="recent">Dernière visite</option>
+                <option value="progress">Avancement</option>
+                <option value="time">Temps passé</option>
+                <option value="name">Nom</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-responsive cd-scroll">
+            <table class="cd-table">
+              <thead>
+                <tr>
+                  <th>Apprenant</th>
+                  <th>Avancement</th>
+                  <th>Temps</th>
+                  <th>Dernière visite</th>
+                  <th>Note</th>
+                  <th>Quiz IA</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngIf="!learners.length">
+                  <td colspan="6" class="cd-empty-row">
+                    <i class="ni ni-zoom-split-in"></i>
+                    {{ insights.learners.length ? 'Aucun apprenant ne correspond à ce filtre.' : 'Personne n\'a encore consulté ce cours.' }}
+                  </td>
+                </tr>
+                <tr *ngFor="let l of learners | paginate:learnerPage">
+                  <td>
+                    <div class="cd-learner">
+                      <span class="cd-avatar">{{ initials(l.fullName) }}</span>
+                      <span>
+                        <strong>{{ l.fullName }}</strong>
+                        <small>{{ l.email }}</small>
+                      </span>
+                    </div>
+                  </td>
+                  <td class="cd-progress-cell">
+                    <div class="cd-progress">
+                      <div class="cd-bar"><div [class.done]="l.completed" [style.width.%]="l.progress"></div></div>
+                      <b>{{ l.progress }} %</b>
+                    </div>
+                    <small>
+                      <ng-container *ngIf="l.completed"><i class="ni ni-check-bold"></i> Terminé le {{ formatDate(l.completedAt) }}</ng-container>
+                      <ng-container *ngIf="!l.completed && l.totalPages">Page {{ l.pagesReached || 1 }} / {{ l.totalPages }}</ng-container>
+                    </small>
+                  </td>
+                  <td>{{ formatDuration(l.timeSpentSeconds) }}</td>
+                  <td><span [title]="formatDate(l.lastAccessedAt || l.reviewedAt)">{{ relative(l.lastAccessedAt || l.reviewedAt) }}</span></td>
+                  <td>
+                    <span class="cd-stars small" *ngIf="l.rating; else notRated"><i *ngFor="let n of starValues" [class.on]="n <= (l.rating || 0)">★</i></span>
+                    <ng-template #notRated><span class="cd-muted">—</span></ng-template>
+                  </td>
+                  <td>
+                    <ng-container *ngIf="l.quizScore !== null && l.quizScore !== undefined; else noQuiz">
+                      <span class="cd-score" [ngClass]="successClass(l.quizScore)">{{ l.quizScore }} %</span>
+                      <small class="cd-sub">{{ l.quizCorrect }}/{{ l.quizTotal }}</small>
+                    </ng-container>
+                    <ng-template #noQuiz><span class="cd-muted">—</span></ng-template>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <app-pagination [total]="learners.length" [(page)]="learnerPage" label="apprenants"></app-pagination>
+        </section>
+
+        <aside class="cd-card cd-funnel">
+          <h3>Parcours des apprenants</h3>
+          <p class="cd-muted">Combien d'apprenants atteignent chaque étape du cours.</p>
+          <div class="cd-step" *ngFor="let s of funnel; let i = index">
+            <div class="cd-step-top">
+              <span>{{ s.label }}</span>
+              <strong>{{ s.value }} <small>· {{ s.percent }} %</small></strong>
+            </div>
+            <div class="cd-step-bar"><div [ngClass]="'s' + i" [style.width.%]="s.percent"></div></div>
+          </div>
+          <div class="cd-tip" *ngIf="insights.summary.visitors && insights.summary.completionRate < 50">
+            <i class="ni ni-bulb-61"></i>
+            Moins d'un apprenant sur deux termine ce cours : un rappel ou un découpage en parties plus courtes peut aider.
+          </div>
+        </aside>
+      </div>
+    </ng-container>
+
+    <!-- ── Avis ── -->
+    <ng-container *ngIf="tab === 'reviews'">
+      <div class="cd-grid reverse">
+        <section class="cd-card cd-rating-summary">
+          <h3>Note des apprenants</h3>
+          <div class="cd-rating-big" *ngIf="insights.summary.ratingCount; else noReviews">
+            <strong>{{ insights.summary.ratingAverage | number:'1.1-1' }}</strong>
+            <div>
+              <span class="cd-stars"><i *ngFor="let n of starValues" [class.on]="n <= insights.summary.ratingAverage + 0.25">★</i></span>
+              <small>{{ insights.summary.ratingCount }} avis</small>
+            </div>
+          </div>
+          <ng-template #noReviews><p class="cd-muted">Aucun avis pour le moment.</p></ng-template>
+          <div class="cd-rating-row" *ngFor="let n of [5, 4, 3, 2, 1]">
+            <span>{{ n }} ★</span>
+            <div class="cd-bar"><div class="rating" [style.width.%]="ratingShare(n)"></div></div>
+            <b>{{ insights.summary.ratingDistribution[n - 1] }}</b>
+          </div>
+        </section>
+
+        <section class="cd-card">
+          <h3>Commentaires</h3>
+          <p class="cd-muted" *ngIf="!reviews.length">Aucun commentaire pour le moment.</p>
+          <div class="cd-reviews">
+            <article class="cd-review" *ngFor="let r of reviews | paginate:reviewPage:5">
+              <span class="cd-avatar">{{ initials(r.fullName) }}</span>
+              <div>
+                <div class="cd-review-head">
+                  <strong>{{ r.fullName }}</strong>
+                  <span class="cd-stars small"><i *ngFor="let n of starValues" [class.on]="n <= (r.rating || 0)">★</i></span>
+                  <small>{{ relative(r.reviewedAt) }}</small>
+                </div>
+                <p *ngIf="r.comment; else noComment">« {{ r.comment }} »</p>
+                <ng-template #noComment><p class="cd-muted">Note sans commentaire.</p></ng-template>
+              </div>
+            </article>
+          </div>
+          <app-pagination [total]="reviews.length" [(page)]="reviewPage" [pageSize]="5" label="avis"></app-pagination>
+        </section>
+      </div>
+    </ng-container>
+
+    <!-- ── Quiz IA ── -->
+    <ng-container *ngIf="tab === 'quiz'">
+      <section class="cd-card" *ngIf="!insights.aiQuiz">
+        <div class="cd-empty">
+          <i class="ni ni-atom"></i>
+          <p>Ce cours n'a pas encore de quiz IA : importez le PDF et lancez l'analyse depuis le Studio.</p>
+          <a class="cd-btn dark" [routerLink]="['/admin/courses', courseId, 'studio']">Ouvrir le Studio</a>
+        </div>
+      </section>
+
+      <ng-container *ngIf="insights.aiQuiz as quiz">
+        <div class="cd-quiz-summary">
+          <div class="cd-card mini"><span>Questions</span><strong>{{ quiz.questionCount }}</strong></div>
+          <div class="cd-card mini"><span>Participants</span><strong>{{ quiz.participants }}</strong></div>
+          <div class="cd-card mini"><span>Score moyen</span><strong>{{ quiz.averageScore !== null && quiz.averageScore !== undefined ? quiz.averageScore + ' %' : '—' }}</strong></div>
+          <div class="cd-card mini">
+            <span>Difficulté</span>
+            <div class="cd-diff">
+              <em *ngFor="let d of difficultyEntries()">{{ d.key }} · {{ d.value }}</em>
+            </div>
+          </div>
+        </div>
+
+        <div class="cd-alert" *ngIf="weakestQuestion as w">
+          <i class="ni ni-notification-70"></i>
+          <div>
+            <strong>Question la moins réussie : {{ w.successRate }} % de bonnes réponses</strong>
+            <span>« {{ w.question }} » — cette notion mérite d'être renforcée dans le cours.</span>
+          </div>
+        </div>
+
+        <section class="cd-card">
+          <div class="cd-questions">
+            <article class="cd-question" *ngFor="let q of quiz.questions">
+              <span class="cd-qnum">{{ q.index + 1 }}</span>
+              <div class="cd-qbody">
+                <p class="cd-qtext">{{ q.question }}</p>
+                <div class="cd-qmeta">
+                  <span class="cd-diff-badge">{{ q.difficulty }}</span>
+                  <span class="cd-answer"><i class="ni ni-check-bold"></i> {{ q.correctAnswer }}</span>
+                </div>
+              </div>
+              <div class="cd-qrate">
+                <ng-container *ngIf="q.answeredCount; else noAnswer">
+                  <strong [ngClass]="successClass(q.successRate)">{{ q.successRate }} %</strong>
+                  <div class="cd-bar"><div [ngClass]="successClass(q.successRate)" [style.width.%]="q.successRate"></div></div>
+                  <small>{{ q.correctCount }}/{{ q.answeredCount }} réponses justes</small>
+                </ng-container>
+                <ng-template #noAnswer><small class="cd-muted">Pas encore de réponse</small></ng-template>
+              </div>
+            </article>
+          </div>
+        </section>
+      </ng-container>
+    </ng-container>
+
+    <!-- ── Quiz créés dans le backoffice (s'il en existe) ── -->
+    <ng-container *ngIf="tab === 'manual' && insights.quizzes.length">
+      <section class="cd-card cd-table-card">
+        <div class="table-responsive cd-scroll">
+          <table class="cd-table">
+            <thead>
+              <tr>
+                <th>Quiz</th>
+                <th>Questions</th>
+                <th>Seuil</th>
+                <th>Tentatives</th>
+                <th>Score moyen</th>
+                <th>Taux de réussite</th>
+                <th class="text-right"></th>
+              </tr>
+            </thead>
+            <tbody>
+              <ng-container *ngFor="let q of insights.quizzes">
+                <tr>
+                  <td><strong>{{ q.title }}</strong> <span class="cd-diff-badge" *ngIf="!q.active">Inactif</span></td>
+                  <td>{{ q.questionCount }}</td>
+                  <td>{{ q.passingScore }} %</td>
+                  <td>{{ q.attempts }} <small class="cd-muted">({{ q.participants }} pers.)</small></td>
+                  <td>{{ q.averageScore !== null && q.averageScore !== undefined ? q.averageScore + ' %' : '—' }}</td>
+                  <td>{{ q.passRate !== null && q.passRate !== undefined ? q.passRate + ' %' : '—' }}</td>
+                  <td class="text-right">
+                    <button class="cd-btn soft" type="button" (click)="toggleQuiz(q.id)" [disabled]="!q.recentAttempts.length">
+                      {{ expandedQuizId === q.id ? 'Masquer' : 'Tentatives' }}
+                    </button>
+                  </td>
+                </tr>
+                <tr *ngIf="expandedQuizId === q.id" class="cd-attempts">
+                  <td colspan="7">
+                    <div class="cd-attempt" *ngFor="let a of q.recentAttempts">
+                      <strong>{{ a.userFullName }}</strong>
+                      <span>{{ a.score !== null && a.score !== undefined ? (a.score | number:'1.0-0') + ' %' : '—' }}</span>
+                      <span class="cd-score" [ngClass]="a.passed ? 'is-good' : 'is-low'">{{ a.passed ? 'Réussi' : 'Échoué' }}</span>
+                      <small class="cd-muted">{{ a.submittedAt ? formatDate(a.submittedAt) : 'En cours' }}</small>
+                    </div>
+                  </td>
+                </tr>
+              </ng-container>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </ng-container>
+  </ng-container>
+</div>

@@ -1,0 +1,124 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0000,1,Sentiment Analysis,NON_IMPORTANT,0.0,,,,Sentiment Analysis,Sentiment Analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0001,1,Sentiment Analysis,NON_IMPORTANT,0.015,,,,Sentiment Analysis,"Chloé Clavel, enseignante et chercheuse à Telecom-Paris"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0002,2,Applications,NON_IMPORTANT,0.003,,,,Applications,Social Data analysis Human-agent interaction : ex: chatbot
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0003,3,Social data analysis,NON_IMPORTANT,0.0,,,,Social data analysis,Social data analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0004,3,Social data analysis,NON_IMPORTANT,0.093,,,,Social data analysis,Expressions of the citizens on the web
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0005,3,Social data analysis,NON_IMPORTANT,0.083,,,,Social data analysis,Renewal of opportunities for criticism and action via the Internet
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0006,4,Social data analysis,NON_IMPORTANT,0.0,,,,Social data analysis,Social data analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0007,4,Social data analysis,NON_IMPORTANT,0.083,,,,Social data analysis,qualitative / manual / sociological analysis of small corpora selected to form a panel of studies
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0008,4,Social data analysis,NON_IMPORTANT,0.001,,,,Social data analysis,development of automatic large corpus analysis methods
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0009,5,Social data analysis,NON_IMPORTANT,0.0,,,,Social data analysis,Social data analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0010,5,Social data analysis,NON_IMPORTANT,0.067,,,,Social data analysis,Analysis of societal trends
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0011,5,Social data analysis,NON_IMPORTANT,0.07,,,,Social data analysis,Analysis of citizens' opinions on candidates in elections
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0012,5,Social data analysis,NON_IMPORTANT,0.314,,,,Social data analysis,Evaluation of the success of communication campaign
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0013,5,Social data analysis,NON_IMPORTANT,0.14,,,,Social data analysis,Analysis of movie/product/restaurant reviews
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0014,5,Social data analysis,NON_IMPORTANT,0.089,,,,Social data analysis,Analysis of the opinions of Internet users on a product
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0015,5,Social data analysis,NON_IMPORTANT,0.16,,,,Social data analysis,"Analysis of the e-reputation of a brand, a product"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0016,5,Social data analysis,NON_IMPORTANT,0.082,,,,Social data analysis,Identify target clients / recommendation systems
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0017,6,Human-agent interaction,NON_IMPORTANT,0.0,,,,Human-agent interaction,Human-agent interaction
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0018,6,Human-agent interaction,NON_IMPORTANT,0.122,,,,Human-agent interaction,Analyze and reproduce human behaviors to interact socially with humans
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0019,6,Human-agent interaction,NON_IMPORTANT,0.189,,,,Agents,"Agents: o Robots & ""emotional avatars"" (Embodied Conversational Agents) o Vocal assistants (google home, siri) o Chatbots"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0020,7,Human-agent interaction,NON_IMPORTANT,0.0,,,,Human-agent interaction,Human-agent interaction
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0021,7,Human-agent interaction,NON_IMPORTANT,0.079,,,,Human-agent interaction,Example of social irrelevance
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0022,7,Human-agent interaction,NON_IMPORTANT,0.002,,,,Human-agent interaction,What’s wrong with Alexa’s answer?
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0023,7,Human-agent interaction,NON_IMPORTANT,0.022,,,,Human-agent interaction,Text mining et Opinion mining
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0024,8,Human-agent interaction:,NON_IMPORTANT,0.0,,,,Human-agent interaction,Human-agent interaction:
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0025,8,Human-agent interaction:,NON_IMPORTANT,0.256,,,,Kirobo,Kirobo: the Japanese robot who left 18
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0026,8,Human-agent interaction:,NON_IMPORTANT,0.075,,,,Berenson,Berenson: Art lover robot at Quai Branly discuss the criteria for aesthetic months in space to keep an astronaut company appreciation with visitors
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0027,9,Presentation of the course. Master X,NON_IMPORTANT,0.0,,,,Presentation,Presentation of the course. Master X
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0028,9,Presentation of the course. Master X,NON_IMPORTANT,0.123,,,,Presentation,Lectures and pedagogical team
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0029,9,Presentation of the course. Master X,NON_IMPORTANT,0.26,,,,Presentation,Natural Language Processing methods for sentiment analysis – Part 1&2&3 - Chloe Clavel
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0030,9,Presentation of the course. Master X,NON_IMPORTANT,0.506,,,,Presentation,Lab Sentiment analysis & embeddings – Matthieu Labeau
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0031,9,Presentation of the course. Master X,NON_IMPORTANT,0.06,,,,Presentation,Sequential Models for NLP - Matthieu Labeau
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0032,9,Presentation of the course. Master X,NON_IMPORTANT,0.177,,,,Presentation,Lab Sequential Model for NLP - Matthieu Labeau
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0033,10,Evaluation,NON_IMPORTANT,0.277,,,,Evaluation,Practical session reports (50%)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0034,10,Evaluation,NON_IMPORTANT,0.39,,,,Evaluation,Reading note of a research paper (50%)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0035,11,At the end of the course...,NON_IMPORTANT,0.001,,,,At the end,At the end of the course...
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0036,11,At the end of the course...,NON_IMPORTANT,0.614,,,,At the end,You will master the main linguistic issues for NLP and sentiment analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0037,11,At the end of the course...,NON_IMPORTANT,0.533,,,,At the end,You will be able to describe and implement the different methods for text representation into vectors
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0038,11,At the end of the course...,NON_IMPORTANT,0.173,,,,At the end,You will be able to build a text classification framework
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0039,11,At the end of the course...,NON_IMPORTANT,0.111,,,,At the end,You will master sequential models for NLP
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0040,12,Today program,NON_IMPORTANT,0.0,,,,Today program,Today program
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0041,12,Today program,NON_IMPORTANT,0.227,,,,Today program,Sentiment analysis – task description
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0042,12,Today program,NON_IMPORTANT,0.032,,,,Today program,Overview of sentiment analysis methods
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0043,12,Today program,NON_IMPORTANT,0.17,,,,Today program,Simple ML methods based on lexical affinity – Naive Bayes and basic ML classifiers
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0044,12,Today program,NON_IMPORTANT,0.318,,,,Today program,Limitations of basic methods & how to adapt them for sentiment analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0045,12,Today program,NON_IMPORTANT,0.045,,,,Today program,Modèle de présentation Télécom ParisTech
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0046,13,Next lectures’ program,NON_IMPORTANT,0.0,,,,Next lectures’ program,Next lectures’ program
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0047,13,Next lectures’ program,IMPORTANT,0.844,FACT,FACT,EASY,Next lectures’ program,Word embeddings for sentiment analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0048,13,Next lectures’ program,NON_IMPORTANT,0.155,,,,Next lectures’ program,Deep learning for sentiment analysis
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0049,13,Next lectures’ program,NON_IMPORTANT,0.001,,,,Next lectures’ program,How to obtain labelled data?
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0050,13,Next lectures’ program,NON_IMPORTANT,0.135,,,,Next lectures’ program,Evaluation of detection systems
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0051,14,Sentiment analysis– Tasks description,NON_IMPORTANT,0.001,,,,Sentiment analysis– Tasks,Sentiment analysis– Tasks description
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0052,15,Task#1 : Classification of documents in sentiment categories,NON_IMPORTANT,0.0,,,,Task#1,Task#1 : Classification of documents in sentiment categories
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0053,15,Task#1 : Classification of documents in sentiment categories,NON_IMPORTANT,0.106,,,,Classification of documents,Short (tweet) to long (newspaper article)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0054,15,Task#1 : Classification of documents in sentiment categories,NON_IMPORTANT,0.015,,,,Classification of documents,"Monologue or dialogue (call-centre, chat)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0055,15,Task#1 : Classification of documents in sentiment categories,NON_IMPORTANT,0.129,,,,Classification of documents,Label set depending on the application
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0056,15,Task#1 : Classification of documents in sentiment categories,NON_IMPORTANT,0.127,,,,Classification of documents,"Frustration, satisfaction, fear, etc."
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0057,16,How to choose sentiment categories?,NON_IMPORTANT,0.0,,,,,How to choose sentiment categories?
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0058,16,How to choose sentiment categories?,NON_IMPORTANT,0.012,,,,Positive/negative classes are,Positive/negative classes are too vague:
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0059,16,How to choose sentiment categories?,NON_IMPORTANT,0.039,,,,,"« I am in a bad mood, today»"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0060,16,How to choose sentiment categories?,IMPORTANT,0.66,DEFINITION,DEFINITION,EASY,"Emotion, mood, attitude","Emotion, mood, attitude, are different phenomena…"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0061,16,How to choose sentiment categories?,NON_IMPORTANT,0.026,,,,Social,Linguistics and Social sciences can help !
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0062,17,"Emotion, mood, attitude, are different phenomena…",NON_IMPORTANT,0.029,,,,"Emotion, mood, attitude","Emotion, mood, attitude, are different phenomena…"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0063,17,"Emotion, mood, attitude, are different phenomena…",NON_IMPORTANT,0.016,,,,"Emotion, mood, attitude,",Social sciences can help !
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0064,17,"Emotion, mood, attitude, are different phenomena…",NON_IMPORTANT,0.168,,,,"Emotion, mood, attitude,","Example: Scherer's definitions from psychology [Scherer, 2005]"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0065,17,"Emotion, mood, attitude, are different phenomena…",IMPORTANT,0.995,DEFINITION,DEFINITION,EASY,Emotion,"Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0066,17,"Emotion, mood, attitude, are different phenomena…",IMPORTANT,0.995,DEFINITION,DEFINITION,EASY,Mood,Mood: diffuse non-caused low-intensity long-duration change in subjective feeling
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0067,17,"Emotion, mood, attitude, are different phenomena…",IMPORTANT,0.967,DEFINITION,DEFINITION,EASY,Interpersonal stances,Interpersonal stances: affective stance toward another person in a specific interaction
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0068,17,"Emotion, mood, attitude, are different phenomena…",IMPORTANT,0.934,DEFINITION,DEFINITION,EASY,Attitudes,"Attitudes: enduring, affectively colored beliefs, dispositions towards objects or persons"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0069,17,"Emotion, mood, attitude, are different phenomena…",IMPORTANT,0.952,DEFINITION,DEFINITION,EASY,Personality traits,Personality traits: stable personality dispositions and typical behavior tendencies
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0070,17,"Emotion, mood, attitude, are different phenomena…",NON_IMPORTANT,0.092,,,,PRACTICE,PRACTICE: link the following terms to the most relevant phenomenon
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0071,17,"Emotion, mood, attitude, are different phenomena…",NON_IMPORTANT,0.01,,,,"Emotion, mood, attitude,","liking, gloomy, contemptuous, jealous, sad"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0072,18,Various types of sentiment categories,NON_IMPORTANT,0.0,,,,Various types,Various types of sentiment categories
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0073,18,Various types of sentiment categories,NON_IMPORTANT,0.057,,,,Various types,Terminology found in the literature
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0074,18,Various types of sentiment categories,NON_IMPORTANT,0.028,,,,Various types,"opinion mining, sentiment analysis, subjectivity analysis, stance detection, affect sensing, emotion detection, argument mining"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0075,18,Various types of sentiment categories,NON_IMPORTANT,0.159,,,,Various types,Sarcasm detection (interpersonal stance)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0076,18,Various types of sentiment categories,NON_IMPORTANT,0.107,,,,Various types,Likes and dislikes (attitude)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0077,19,Task#1: Classification of documents in sentiment categories,NON_IMPORTANT,0.0,,,,Task#1,Task#1: Classification of documents in sentiment categories
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0078,19,Task#1: Classification of documents in sentiment categories,NON_IMPORTANT,0.033,,,,Classification of documents,"Binary classification (positive, negative)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0079,19,Task#1: Classification of documents in sentiment categories,NON_IMPORTANT,0.035,,,,Classification of documents,"Multi-class classification (fear, anger, joy)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0080,19,Task#1: Classification of documents in sentiment categories,NON_IMPORTANT,0.05,,,,Classification of documents,"Multi-label classification (emotion, topic)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0081,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.001,,,,Task#2,Task#2: Extract sentiment spans
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0082,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.156,,,,Extract sentiment spans,Example: « Je suis satisfait des contacts que j’ai eus avec le service client mais pas des tarifs pratiqués »
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0083,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.001,,,,Task#1,Task#1: Overall multi-label classification:
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0084,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.071,,,,Extract sentiment spans,And link sentiment to their targets and sources
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0085,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.065,,,,Extract sentiment spans,Satisfaction of the speaker towards contact
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0086,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.088,,,,Extract sentiment spans,Dissatisfaction of the speaker towards price
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0087,20,Task#2: Extract sentiment spans,NON_IMPORTANT,0.115,,,,Extract sentiment spans,Also known as Aspect-based sentiment analysis (ABSA)
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0088,21,Source-target sentiment model,NON_IMPORTANT,0.0,,,,Source-target sentiment model,Source-target sentiment model
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0089,21,Source-target sentiment model,IMPORTANT,0.725,FACT,FACT,EASY,Source-target sentiment model,Comes from systemic functional linguistics
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0090,21,Source-target sentiment model,NON_IMPORTANT,0.091,,,,Appraisal theory,"Appraisal theory [Martin and White, 2005]:"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0091,21,Source-target sentiment model,IMPORTANT,0.974,DEFINITION,DEFINITION,EASY,appraisal expression,an appraisal expression is a source who evaluates a target -> 3 components.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0092,21,Source-target sentiment model,NON_IMPORTANT,0.022,,,,Source-target sentiment model,Je suis satisfait des contacts
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0093,22,Source-target sentiment model,NON_IMPORTANT,0.0,,,,Source-target sentiment model,Source-target sentiment model
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0094,22,Source-target sentiment model,NON_IMPORTANT,0.067,,,,Source-target sentiment model,I liked the plot of this movie.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0095,22,Source-target sentiment model,NON_IMPORTANT,0.008,,,,Source-target sentiment model,This travel was a mistake.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0096,22,Source-target sentiment model,NON_IMPORTANT,0.002,,,,Source-target sentiment model,It sounds like a great plot.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0097,22,Source-target sentiment model,NON_IMPORTANT,0.266,,,,Source-target sentiment model,He is frightened of spiders.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0098,22,Source-target sentiment model,IMPORTANT,0.982,DEFINITION,DEFINITION,EASY,Source-target sentiment model,Note: identifying the source and the target can be tricky
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0099,23,Overview of sentiment analysis methods,NON_IMPORTANT,0.0,,,,of sentiment analysis,Overview of sentiment analysis methods
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0100,24,By hand,NON_IMPORTANT,0.0,,,,By hand,By hand
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0101,24,By hand,NON_IMPORTANT,0.219,,,,By hand,The sentiment class is attributed by a human
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0102,25,Rule-based,NON_IMPORTANT,0.195,,,,Rule-based,Sentiment knowledge explicitly modelled in linguistic/syntactic patterns
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0103,25,Rule-based,NON_IMPORTANT,0.12,,,,Rule-based,Ex: advanced search criteria using advanced regular expressions to retrieve sentiment expressions
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0104,26,Rule-based,NON_IMPORTANT,0.002,,,,Rule-based,syntactic structures of sentiment expressions
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0105,26,Rule-based,NON_IMPORTANT,0.006,,,,Rule-based,"such as source-target relation, lexicons of"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0106,27,Machine/deep learning,NON_IMPORTANT,0.0,,,,Machine/deep learning,Machine/deep learning
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0107,27,Machine/deep learning,NON_IMPORTANT,0.016,,,,Machine/deep learning,"Recurrent neural networks, etc."
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0108,28,Machine/deep learning,NON_IMPORTANT,0.0,,,,Machine/deep learning,Machine/deep learning
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0109,28,Machine/deep learning,NON_IMPORTANT,0.056,,,,Machine/deep learning,"Conditional Random Fields, Hidden-Markov Models"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0110,28,Machine/deep learning,NON_IMPORTANT,0.015,,,,Machine/deep learning,"Recurrent Neural Networks, Seq2seq, etc."
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0111,28,Machine/deep learning,NON_IMPORTANT,0.001,,,,Machine/deep learning,« Je suis satisfait des contacts »
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0112,28,Machine/deep learning,IMPORTANT,0.905,FACT,FACT,EASY,Machine/deep learning,Source/Evaluation/Target with BIO (Beginning Inside Outside) coding
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0113,29,Machine/deep learning,IMPORTANT,0.984,FACT,FACT,MEDIUM,Machine/deep learning,"OTE (Opinion Target Extraction), with BIO annotations"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0114,29,Machine/deep learning,NON_IMPORTANT,0.492,,,,Machine/deep learning,Language independent sequence labelling for opinion target extraction.
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0115,29,Machine/deep learning,NON_IMPORTANT,0.04,,,,Machine/deep learning,"Artiﬁcial Intelligence, 268, pp.85-95.)"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0116,30,ML vs. Rule-based,NON_IMPORTANT,0.0,,,,ML vs. Rule-based,ML vs. Rule-based
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0117,30,ML vs. Rule-based,NON_IMPORTANT,0.018,,,,ML vs. Rule-based,"few linguistic expertise is required to build the model from the annotated data,"
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0118,30,ML vs. Rule-based,NON_IMPORTANT,0.028,,,,ML vs. Rule-based,a higher interoperability of the models
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0119,30,ML vs. Rule-based,NON_IMPORTANT,0.0,,,,ML vs. Rule-based,require a labelled dataset (big dataset for deep learning approaches) while:
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0120,30,ML vs. Rule-based,IMPORTANT,0.895,DEFINITION,DEFINITION,EASY,annotating data,annotating data in opinions is a difficult task
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0121,30,ML vs. Rule-based,NON_IMPORTANT,0.336,,,,ML vs. Rule-based,difficult interpretation of trained models
+68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0122,30,ML vs. Rule-based,NON_IMPORTANT,0.239,,,,ML vs. Rule-based,difficult to transfer models on different data (the model is corpus-dependent)

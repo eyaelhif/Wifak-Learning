@@ -4,6 +4,7 @@ from fastapi import APIRouter, File, Form, Query, UploadFile
 
 from app.schemas.course import AskRequest, AskResponse, CourseAnalysisResponse, SearchResponse
 from app.services.course_analysis_service import CourseAnalysisService
+from app.services import progress_tracker
 
 router = APIRouter()
 
@@ -18,9 +19,18 @@ async def analyze_course(
     file: UploadFile = File(...),
     source_course_id: str | None = Form(default=None),
     created_by: str | None = Form(default=None),
+    job_id: str | None = Form(default=None),
 ) -> CourseAnalysisResponse:
     service = get_course_analysis_service()
-    return await service.analyze_upload(file=file, source_course_id=source_course_id, created_by=created_by)
+    return await service.analyze_upload(
+        file=file, source_course_id=source_course_id, created_by=created_by, job_id=job_id
+    )
+
+
+@router.get("/progress/{job_id}")
+def get_analysis_progress(job_id: str) -> dict:
+    """Progression d'une analyse en cours (étape, pourcentage, page, temps restant)."""
+    return progress_tracker.get(job_id)
 
 
 @router.get("/{course_id}/analysis", response_model=CourseAnalysisResponse)

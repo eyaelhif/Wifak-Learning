@@ -5,6 +5,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import wifak.bank.backend.Repositories.ProfilRepository;
+import wifak.bank.backend.Repositories.UserAvatarRepository;
 import wifak.bank.backend.Repositories.UserRepository;
 import wifak.bank.backend.entities.Profil;
 import wifak.bank.backend.entities.User;
@@ -22,6 +23,7 @@ public class UserService {
     private final UserRepository userRepository;
     private final ProfilRepository profilRepository;
     private final PasswordEncoder passwordEncoder;
+    private final UserAvatarRepository userAvatarRepository;
 
     // =========================
     // GET ALL USERS
@@ -36,7 +38,7 @@ public class UserService {
     public User getUserById(Long id) {
         return userRepository.findById(id)
                 .orElseThrow(() ->
-                        new UserNotFoundException("User not found with id: " + id));
+                        new UserNotFoundException("Utilisateur introuvable (id : " + id + ")"));
     }
 
     // =========================
@@ -45,8 +47,11 @@ public class UserService {
     public User createUser(User user) {
 
         if (userRepository.existsByEmail(user.getEmail())) {
-            throw new RuntimeException("Email already exists");
+            throw new IllegalArgumentException("Cet email est déjà utilisé par un autre compte.");
         }
+
+        // Mot de passe : 6 caractères min., une minuscule, une majuscule et un chiffre.
+        PasswordPolicy.check(user.getPasswordHash());
 
         user.setPasswordHash(
                 passwordEncoder.encode(user.getPasswordHash())
@@ -62,15 +67,20 @@ public class UserService {
 
         User existingUser = getUserById(id);
 
+        if (updatedUser.getEmail() == null || updatedUser.getEmail().isBlank()) {
+            throw new IllegalArgumentException("L'email est obligatoire.");
+        }
+
         if (!existingUser.getEmail().equals(updatedUser.getEmail())
                 && userRepository.existsByEmail(updatedUser.getEmail())) {
-            throw new IllegalArgumentException("Email already in use");
+            throw new IllegalArgumentException("Cet email est déjà utilisé par un autre compte.");
         }
 
         existingUser.setEmail(updatedUser.getEmail());
         existingUser.setFullName(updatedUser.getFullName());
         existingUser.setActive(updatedUser.getActive());
-        existingUser.setLastLoginAt(updatedUser.getLastLoginAt());
+        // lastLoginAt n'est PAS modifié ici : il est mis à jour à la connexion
+        // (auparavant, chaque modification d'un utilisateur l'effaçait).
 
         return userRepository.save(existingUser);
     }
@@ -96,6 +106,8 @@ public class UserService {
     // =========================
     public void deleteUser(Long id) {
         User user = getUserById(id);
+        // Photo de profil stockée à part (table user_avatars).
+        userAvatarRepository.deleteById(id);
         userRepository.delete(user);
     }
 
@@ -114,6 +126,6 @@ public class UserService {
     public User getUserByEmail(String email) {
         return userRepository.findByEmail(email)
                 .orElseThrow(() ->
-                        new UserNotFoundException("User not found"));
+                        new UserNotFoundException("Utilisateur introuvable."));
     }
 }

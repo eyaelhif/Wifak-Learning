@@ -1,0 +1,2288 @@
+{
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0088": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.339
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0058": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.515
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0092": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.621
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0163": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.512
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0010": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.512
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0159": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.449
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0013": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.69
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0046": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.599
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0061": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.661
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0120": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.697
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0026": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.76
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0067": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.409
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0051": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.818
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0170": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.638
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0039": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "COMPARISON",
+  "model_proba": 0.447
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0026": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.507
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0086": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.245
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0053": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.736
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0079": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.815
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0106": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.481
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0030": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.633
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0078": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.74
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0015": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.464
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.546
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0066": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.001
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0057": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.189
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0044": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.468
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0113": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.132
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0054": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.868
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0031": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.583
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0061": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.282
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0049": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.567
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0059": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.86
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0047": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.887
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0078": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.509
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0020": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.719
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0038": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.792
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0019": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.602
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0061": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.81
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0118": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.41
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0020": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.639
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0084": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.342
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0099": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.567
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0047": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.243
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0039": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.228
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.203
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0053": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.625
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0019": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.551
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0112": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.745
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0089": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.499
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0022": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.175
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0032": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.58
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0083": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.457
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0042": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.388
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0097": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.677
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0024": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.331
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0089": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.597
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0115": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.53
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0075": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.553
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0063": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.671
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0035": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.748
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0037": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.565
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0004": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.127
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0099": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.001
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0006": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.694
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0191": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.27
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0141": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.692
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0015": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.268
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0082": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.741
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0007": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.749
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0006": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.274
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0095": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.662
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0114": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.394
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0067": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.708
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0016": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.762
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0093": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.756
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0089": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.687
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0035": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.071
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0045": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.696
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0078": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.503
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0069": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.514
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0021": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.568
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0036": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.822
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0017": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.37
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0093": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.801
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0091": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.663
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0046": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.342
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0108": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.438
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0064": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.665
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0126": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.058
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0118": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.761
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0035": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.278
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0077": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.697
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0058": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.545
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0014": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.62
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0069": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.355
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0029": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.741
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0025": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.529
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0045": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.692
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0097": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.517
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0075": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.583
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0023": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.147
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0019": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.829
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0072": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.567
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0129": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.607
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0064": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.614
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0058": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.14
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0091": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.638
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0206": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.769
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0052": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.002
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0053": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.364
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0081": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.894
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0100": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.72
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0102": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.647
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0024": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.51
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0025": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.28
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0029": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.523
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0042": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.658
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0169": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.48
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0156": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.314
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0076": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.339
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0096": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.595
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0049": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.393
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0016": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.699
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0022": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.743
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0034": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.618
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0085": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.753
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0076": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.466
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0055": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.221
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0062": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.672
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0009": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.001
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0069": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.727
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0012": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.713
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0196": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.2
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0046": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.136
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0110": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.564
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0080": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.604
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0030": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.368
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0213": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.427
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0020": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.315
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0197": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.209
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0004": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.524
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0040": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.613
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0219": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.734
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0204": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.555
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0013": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.581
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0092": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.873
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0023": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.622
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0037": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.797
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0042": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.59
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0200": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.788
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0068": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.286
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0050": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.595
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0117": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.257
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0210": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.775
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0107": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.651
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0188": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.708
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0036": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.771
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0068": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.624
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0184": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.265
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0008": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.583
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0064": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.001
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0008": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.305
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0151": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.134
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0106": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.802
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0011": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.545
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0019": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.63
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0106": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.348
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0057": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.736
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0040": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.546
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0103": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.607
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0090": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.532
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0118": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.282
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0010": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.296
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0065": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.388
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0081": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.461
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0045": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.657
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0057": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.44
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0206": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.165
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0099": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.259
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0086": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.634
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0053": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.661
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0031": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.317
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0005": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.074
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0203": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.463
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0190": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.134
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0158": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.436
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0087": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.529
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0068": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.148
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0066": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.23
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0003": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.183
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0102": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.592
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0021": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.894
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0032": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.269
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0074": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.53
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0056": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.262
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0087": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.294
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0123": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "APPLICATION",
+  "model_proba": 0.546
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0016": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.205
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0092": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.764
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0043": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.146
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0029": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.698
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0080": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.542
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0099": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.278
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0101": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.708
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0114": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.717
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0216": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.278
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0067": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.75
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0116": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.207
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0076": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.874
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0121": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "APPLICATION",
+  "model_proba": 0.735
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0037": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.434
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0009": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.234
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0096": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.718
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0116": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.633
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0012": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.614
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0097": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.301
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0076": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.84
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0090": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.62
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0015": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.0
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0033": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.736
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0062": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.677
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0033": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.45
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0036": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.545
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0036": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.549
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0106": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.149
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0043": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.377
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0166": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.445
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0027": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.27
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0027": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.24
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0110": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.183
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0023": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.475
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0047": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.794
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0047": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.278
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0144": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.804
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0034": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.773
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0030": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.563
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0073": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.707
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0041": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.237
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0027": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.871
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0155": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.935
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0050": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "COMPARISON",
+  "model_proba": 0.266
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0005": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.275
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0143": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.689
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0014": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.542
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0080": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.543
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0008": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.446
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0054": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.369
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0066": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.627
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0098": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.611
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0077": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.575
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0065": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.089
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.284
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0033": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.779
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0066": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.764
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0010": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.433
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0027": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.743
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0092": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.727
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0207": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.348
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0075": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.673
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0187": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.132
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0077": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.107
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0079": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.543
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0034": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.393
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0100": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.348
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0131": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.001
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0058": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.156
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0117": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.442
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0052": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.776
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0029": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.618
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0080": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.516
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0014": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.284
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0051": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.313
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0056": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.248
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0050": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.267
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0025": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.65
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0026": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.231
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0078": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.328
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0010": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.482
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0080": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.303
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0042": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.751
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0081": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.81
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0146": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.248
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0214": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.625
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0009": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.136
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0066": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.053
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0042": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.27
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0070": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.738
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.734
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0212": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "COMPARISON",
+  "model_proba": 0.107
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0088": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.51
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0093": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.209
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0015": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.261
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0024": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.047
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0059": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.358
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0161": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.757
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0036": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.782
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0072": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.531
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0083": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.577
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0022": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.789
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0094": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.376
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0064": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.51
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0072": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.19
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0044": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.569
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0024": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.413
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0055": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.003
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0079": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.71
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0045": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.318
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0023": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.605
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0048": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.791
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0101": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.582
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0156": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.768
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0060": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.811
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0101": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.159
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0012": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.111
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0025": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.141
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0032": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.797
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0028": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.586
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0065": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.277
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0004": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.303
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0000": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.01
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0220": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.503
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0171": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.195
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0007": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.205
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0060": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.79
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0080": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.318
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0053": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.795
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0028": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.747
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0085": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.566
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0077": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.292
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0013": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.331
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0096": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.329
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0066": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.282
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0062": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.591
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0023": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.293
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0081": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.312
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0084": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.375
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0003": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.298
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0039": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.199
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0068": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.792
+ },
+ "25331e96-74d3-46d2-a615-c3c86f710ebe::0074": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.295
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0122": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.251
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0096": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.625
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0113": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.287
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.705
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0079": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.577
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0073": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.53
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0061": {
+  "group": "C",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.426
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0121": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.537
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0100": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.554
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0010": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.743
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0189": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.708
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0051": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.24
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0110": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.753
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0067": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.604
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0001": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.794
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0107": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.575
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0067": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.683
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0054": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.279
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0002": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.178
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0076": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.71
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0005": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.052
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0028": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.751
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0131": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.754
+ },
+ "1f513327-38d4-462e-96a7-c3d4fa81131a::0038": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.774
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0018": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.893
+ },
+ "07ac935e-3abb-4120-920f-2bf7e71d298c::0028": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.638
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0040": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.441
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0067": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.715
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0041": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.741
+ },
+ "84ed9c0d-778b-4de1-a9d1-43570a0d9afb::0208": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.546
+ },
+ "c250cc47-c65f-4992-8e22-a65e4d19bdf8::0059": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "ADVANTAGE",
+  "model_proba": 0.214
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0109": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.219
+ },
+ "555f0be8-7455-414a-8dac-1a921093f6e0::0095": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.667
+ },
+ "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0025": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.242
+ },
+ "27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0031": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DISADVANTAGE",
+  "model_proba": 0.12
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0180": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "DEFINITION",
+  "model_proba": 0.726
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0051": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.57
+ },
+ "16b86834-0f64-40dd-a24c-682dbaa73d28::0059": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "FACT",
+  "model_proba": 0.334
+ },
+ "55e85d0f-641a-4bbc-8076-0771abe75769::0094": {
+  "group": "B",
+  "ai_importance": "NON_IMPORTANT",
+  "ai_type": "",
+  "model_proba": 0.589
+ },
+ "9dc81f75-c04c-4e90-88e8-09aa4b80d576::0023": {
+  "group": "A",
+  "ai_importance": "IMPORTANT",
+  "ai_type": "PROCESS",
+  "model_proba": 0.346
+ }
+}

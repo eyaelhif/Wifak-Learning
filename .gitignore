@@ -1,75 +1,89 @@
 #################################################
-# Angular
+# Angular (backoffice + front office)
 #################################################
-
-# Dependencies
 **/node_modules/
-
-# Build
 **/dist/
 **/.angular/
 **/.cache/
-
-# Angular logs
+**/out-tsc/
+**/coverage/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+.pnpm-debug.log*
 
 #################################################
 # Spring Boot / Java
 #################################################
-
 **/target/
 **/build/
 *.class
-*.jar
 *.war
+*.jar
+# ...sauf le wrapper Maven (nécessaire à mvnw)
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# Fichiers envoyés par les utilisateurs (vidéos, images des chapitres)
+backend/uploads/
 
 #################################################
-# Python
+# Python (ocr-ai-service)
 #################################################
-
 **/__pycache__/
 *.py[cod]
-*.pyo
-*.pyd
 *.egg-info/
+.pytest_cache/
 .venv/
+.venv-*/
 venv/
 env/
+
+# Données générées à l'exécution : fichiers importés, analyses, images, index
+ocr-ai-service/storage/
+
+# Modèles lourds de génération de questions (mt5 / Barthez) et checkpoints
+ocr-ai-service/models/qg-*/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+**/data_qg/
+
+# Journaux d'entraînement
+ocr-ai-service/ml/quiz_qg/*_out.txt
+ocr-ai-service/*_out.txt
+
+# Dossiers de travail
+ocr-ai-service/Claude outputs/
+ocr-ai-service/_nettoyage/
+
+#################################################
+# Secrets
+#################################################
+.env
+.env.*
+!.env.example
 
 #################################################
 # IDE
 #################################################
-
 .vscode/
 .idea/
 *.iml
 
 #################################################
-# Operating System
+# Système
 #################################################
-
 .DS_Store
 Thumbs.db
+desktop.ini
 
 #################################################
-# Environment files
+# Logs et fichiers temporaires
 #################################################
-
-.env
-.env.*
-
-#################################################
-# Logs
-#################################################
-
 *.log
 logs/
-
-#################################################
-# Temporary files
-#################################################
-
 *.tmp
 *.temp

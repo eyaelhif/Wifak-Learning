@@ -1,8 +1,8 @@
 <div class="header bg-gradient-primary pb-8 pt-5 pt-md-8">
   <div class="container-fluid">
     <div class="header-body">
-      <h1 class="text-white">{{ courseId ? 'Edit course' : 'Create course' }}</h1>
-      <p class="text-white-50 mb-0">Structure the learning experience before building chapters, lessons and quizzes.</p>
+      <h1 class="text-white">{{ courseId ? 'Modifier le cours' : 'Nouveau cours' }}</h1>
+      <p class="text-white-50 mb-0">{{ typeInfo.description }}</p>
     </div>
   </div>
 </div>
@@ -12,45 +12,92 @@
     <div class="col-xl-8">
       <div class="card shadow">
         <div class="card-header">
-          <h3 class="mb-0">Course details</h3>
+          <h3 class="mb-0">Informations du cours</h3>
+        </div>
+        <!-- Type de cours (choisi dans la fenêtre « Nouveau cours », modifiable avant la création) -->
+        <div class="type-strip">
+          <ng-container *ngIf="!courseId; else typeReadonly">
+            <button type="button" *ngFor="let t of courseTypes" class="type-chip" [class.active]="contentType === t.type"
+                    [ngClass]="'chip-' + t.type" (click)="setType(t.type)">
+              <i class="ni" [ngClass]="t.icon"></i> {{ t.title }}
+            </button>
+          </ng-container>
+          <ng-template #typeReadonly>
+            <span class="type-chip active" [ngClass]="'chip-' + contentType"><i class="ni" [ngClass]="typeInfo.icon"></i> {{ typeInfo.title }}</span>
+          </ng-template>
         </div>
         <div class="card-body">
           <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-          <div class="text-center py-4" *ngIf="loading">Loading course...</div>
+          <div class="text-center py-4" *ngIf="loading">Chargement du cours...</div>
 
-          <form *ngIf="!loading" (ngSubmit)="save()">
+          <form *ngIf="!loading" (ngSubmit)="save()" novalidate>
             <div class="form-group">
-              <label class="form-control-label">Title</label>
-              <input class="form-control" name="title" [(ngModel)]="form.title" required minlength="3">
+              <label class="form-control-label">Titre</label>
+              <input class="form-control" name="title" [(ngModel)]="form.title" required minlength="3" maxlength="150"
+                     placeholder="Ex. : Les fondamentaux de la conformité bancaire">
             </div>
             <div class="form-group">
               <label class="form-control-label">Description</label>
-              <textarea class="form-control" rows="5" name="description" [(ngModel)]="form.description" required minlength="10"></textarea>
+              <textarea class="form-control" rows="5" name="description" [(ngModel)]="form.description" required minlength="10" maxlength="3000"
+                        placeholder="Objectifs, public visé, contenu du cours..."></textarea>
             </div>
-            <div class="row">
-              <div class="col-md-6">
-                <div class="form-group">
-                  <label class="form-control-label">Category</label>
-                  <select class="form-control" name="category" [(ngModel)]="form.category">
-                    <option *ngFor="let category of categories" [value]="category">{{ category }}</option>
-                  </select>
-                </div>
+            <!-- La note du cours n'est plus saisie ici : elle est calculée à
+                 partir des avis laissés par les apprenants dans le frontoffice. -->
+            <div class="form-row">
+              <div class="form-group" [ngClass]="isOther ? 'col-md-6' : 'col-md-12'">
+                <label class="form-control-label">Catégorie</label>
+                <select class="form-control" name="category" [(ngModel)]="form.category">
+                  <option *ngFor="let category of categories" [value]="category">{{ categoryLabels[category] }}</option>
+                </select>
               </div>
-              <div class="col-md-6">
-                <div class="form-group">
-                  <label class="form-control-label">Stars</label>
-                  <input class="form-control" name="stars" type="number" min="0" max="5" step="0.5" [(ngModel)]="form.stars">
-                </div>
+              <!-- Catégorie « Autre » : le formateur précise la catégorie du cours. -->
+              <div class="form-group col-md-6 custom-category" *ngIf="isOther">
+                <label class="form-control-label" for="customCategory">Précisez la catégorie</label>
+                <input class="form-control" id="customCategory" name="customCategory" [(ngModel)]="form.customCategory"
+                       maxlength="80" placeholder="Ex. : Finance islamique, Leadership..."
+                       [class.is-invalid]="submitted && customCategoryMissing" autofocus>
+                <small class="text-danger" *ngIf="submitted && customCategoryMissing">Indiquez la catégorie de ce cours.</small>
+                <small class="text-muted" *ngIf="!(submitted && customCategoryMissing)">Elle sera affichée aux apprenants.</small>
               </div>
             </div>
             <div class="form-group">
-              <label class="form-control-label">Image URL</label>
+              <label class="form-control-label">URL de l'image</label>
               <input class="form-control" name="image" [(ngModel)]="form.image" placeholder="https://...">
             </div>
+
+            <!-- Cours « Vidéo » : envoi du fichier -->
+            <div class="form-group" *ngIf="contentType === 'VIDEO'">
+              <label class="form-control-label">Vidéo du cours</label>
+              <label class="video-drop" [class.drag]="dragOver" [class.has-file]="videoFile"
+                     (dragover)="$event.preventDefault(); dragOver = true" (dragleave)="dragOver = false" (drop)="onDrop($event)">
+                <input type="file" accept="video/mp4,video/webm,video/ogg,video/quicktime" (change)="onVideoSelected($event)" [disabled]="saving">
+                <span class="video-icon"><i class="ni" [ngClass]="videoFile ? 'ni-check-bold' : 'ni-button-play'"></i></span>
+                <ng-container *ngIf="videoFile; else pickText">
+                  <strong>{{ videoFile.name }}</strong>
+                  <small>{{ formatSize(videoFile.size) }} · cliquez pour choisir une autre vidéo</small>
+                </ng-container>
+                <ng-template #pickText>
+                  <strong>{{ existingVideo ? 'Remplacer la vidéo' : 'Glissez votre vidéo ici ou cliquez pour la choisir' }}</strong>
+                  <small>MP4, WebM, OGG ou MOV · 600 Mo maximum</small>
+                </ng-template>
+              </label>
+              <small class="d-block mt-2 text-muted" *ngIf="existingVideo && !videoFile">
+                Vidéo actuelle : {{ existingVideo.name || 'vidéo' }} ({{ formatSize(existingVideo.size) }})
+              </small>
+              <small class="d-block mt-2 text-danger" *ngIf="videoError">{{ videoError }}</small>
+              <div class="upload-progress" *ngIf="uploadProgress !== null">
+                <div [style.width.%]="uploadProgress"></div>
+              </div>
+            </div>
+
+            <div class="type-hint" *ngIf="contentType === 'DOCUMENT' && !courseId">
+              <i class="ni ni-bulb-61"></i>
+              Après l'enregistrement, le studio s'ouvre : importez-y le PDF du cours pour lancer l'analyse IA.
+            </div>
             <div class="d-flex justify-content-between">
-              <a class="btn btn-neutral" routerLink="/admin/courses">Cancel</a>
+              <a class="btn btn-neutral" routerLink="/admin/courses">Annuler</a>
               <button class="btn btn-primary" type="submit" [disabled]="saving">
-                {{ saving ? 'Saving...' : 'Save and open studio' }}
+                {{ submitLabel }}
               </button>
             </div>
           </form>

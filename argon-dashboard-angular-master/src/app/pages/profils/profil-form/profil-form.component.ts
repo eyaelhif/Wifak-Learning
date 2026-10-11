@@ -50,8 +50,8 @@ export class ProfilFormComponent implements OnInit {
       : this.profilService.createProfil(this.form.value);
 
     request.pipe(finalize(() => (this.saving = false))).subscribe({
-      next: () => this.router.navigate(['/profils']),
-      error: () => (this.error = 'Unable to save profile.')
+      next: () => this.router.navigate(['/admin/profils']),
+      error: (err) => (this.error = err?.error?.message || 'Impossible d\'enregistrer le profil.')
     });
   }
 
@@ -59,7 +59,7 @@ export class ProfilFormComponent implements OnInit {
     this.loading = true;
     this.profilService.getProfil(id).pipe(finalize(() => (this.loading = false))).subscribe({
       next: (profil) => this.form.patchValue({ name: profil.name }),
-      error: () => (this.error = 'Unable to load profile.')
+      error: () => (this.error = 'Impossible de charger le profil.')
     });
   }
 }

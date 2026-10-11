@@ -7,6 +7,13 @@ class OcrPage:
     page_number: int
     text: str
     confidence: float
+    images: list[str] = field(default_factory=list)
+    # Éléments de la page dans l'ordre visuel (haut -> bas) : titres, sous-titres,
+    # paragraphes, images et formules, avec leur position. Permet de replacer les
+    # images/formules exactement là où elles apparaissent dans le slide.
+    # Chaque élément : {"kind": "heading|text|image|formula", "text": str,
+    #                   "level": int, "image": str, "y": float}
+    elements: list[dict] = field(default_factory=list)
 
 
 @dataclass

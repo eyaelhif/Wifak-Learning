@@ -1,0 +1,219 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+7612d493-458d-442c-892e-4f704a423a5f::0000,1,Introducing knowledge into machine learning methods for sentiment analysis,NON_IMPORTANT,0.0,,,,,Introducing knowledge into machine learning methods for sentiment analysis
+7612d493-458d-442c-892e-4f704a423a5f::0001,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.0,,,,of lexical affinity,Limitations of lexical affinity approaches
+7612d493-458d-442c-892e-4f704a423a5f::0002,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.0,,,,PRACTICE,PRACTICE: Is the review positive or negative?
+7612d493-458d-442c-892e-4f704a423a5f::0003,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.065,,,,of lexical affinity,Highlight the expressions corresponding to the expression of an opinion.
+7612d493-458d-442c-892e-4f704a423a5f::0004,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.0,,,,of lexical affinity,Do they seem positive or negative in general?
+7612d493-458d-442c-892e-4f704a423a5f::0005,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.012,,,,of lexical affinity,“This film should be brilliant.
+7612d493-458d-442c-892e-4f704a423a5f::0006,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.1,,,,of lexical affinity,"It sounds like a great plot, the actors are first grade, and the supporting cast is good as well, and Stallone is attempting to deliver a good performance."
+7612d493-458d-442c-892e-4f704a423a5f::0007,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.04,,,,of lexical affinity,"However, it can’t hold up.”"
+7612d493-458d-442c-892e-4f704a423a5f::0008,2,Limitations of lexical affinity approaches,NON_IMPORTANT,0.054,,,,of lexical affinity,"« Well as usual Keanu Reeves is nothing special, but surprisingly, the very talented Laurence Fishbourne is not so good either, I was surprised."
+7612d493-458d-442c-892e-4f704a423a5f::0009,3,Limitations of lexical affinity approaches,NON_IMPORTANT,0.0,,,,of lexical affinity,Limitations of lexical affinity approaches
+7612d493-458d-442c-892e-4f704a423a5f::0010,3,Limitations of lexical affinity approaches,NON_IMPORTANT,0.201,,,,of lexical affinity,"Well as usual Keanu Reeves is nothing special, but surprisingly, the very talented Laurence Fishbourne is not so good either, I was surprised."
+7612d493-458d-442c-892e-4f704a423a5f::0011,4,Limitations,NON_IMPORTANT,0.008,,,,,More complex than a simple positive vs.
+7612d493-458d-442c-892e-4f704a423a5f::0012,4,Limitations,NON_IMPORTANT,0.042,,,,,Requires modelling complex linguistic phenomena
+7612d493-458d-442c-892e-4f704a423a5f::0013,4,Limitations,NON_IMPORTANT,0.004,,,,,This film should be brilliant
+7612d493-458d-442c-892e-4f704a423a5f::0014,4,Limitations,NON_IMPORTANT,0.059,,,,,"However, it can’t hold up"
+7612d493-458d-442c-892e-4f704a423a5f::0015,4,Limitations,NON_IMPORTANT,0.026,,,,Laurence Fishbourne,Laurence Fishbourne is not so good either
+7612d493-458d-442c-892e-4f704a423a5f::0016,4,Limitations,NON_IMPORTANT,0.011,,,,,"climate change [Ahmad et al., 2011])"
+7612d493-458d-442c-892e-4f704a423a5f::0017,4,Limitations,NON_IMPORTANT,0.017,,,,Télécom,Modèle de présentation Télécom ParisTech
+7612d493-458d-442c-892e-4f704a423a5f::0018,5,Limitations,NON_IMPORTANT,0.126,,,,,The learned lexical affinity
+7612d493-458d-442c-892e-4f704a423a5f::0019,5,Limitations,NON_IMPORTANT,0.057,,,,,is unique for each grapheme and did not take into account the semantic context
+7612d493-458d-442c-892e-4f704a423a5f::0020,5,Limitations,NON_IMPORTANT,0.176,,,,,Ex: ‘accident’ 75% probability to be negative
+7612d493-458d-442c-892e-4f704a423a5f::0021,5,Limitations,NON_IMPORTANT,0.013,,,,,as in ‘car accident’ or ‘hurt by accident’
+7612d493-458d-442c-892e-4f704a423a5f::0022,5,Limitations,NON_IMPORTANT,0.018,,,,Cambria,but not in “I met him by accident” (example from [Cambria & White (2014)])
+7612d493-458d-442c-892e-4f704a423a5f::0023,5,Limitations,NON_IMPORTANT,0.008,,,,,strongly depends on the used corpus (and thus on its domain)
+7612d493-458d-442c-892e-4f704a423a5f::0024,5,Limitations,NON_IMPORTANT,0.348,,,,,Ex : “the power of the graphism” (for video games)
+7612d493-458d-442c-892e-4f704a423a5f::0025,5,Limitations,NON_IMPORTANT,0.01,,,,,“the contract power” (for electricity)
+7612d493-458d-442c-892e-4f704a423a5f::0026,6,What are the solutions ?,NON_IMPORTANT,0.0,,,,What,What are the solutions ?
+7612d493-458d-442c-892e-4f704a423a5f::0027,6,What are the solutions ?,NON_IMPORTANT,0.02,,,,,How to make models able to integrate:
+7612d493-458d-442c-892e-4f704a423a5f::0028,6,What are the solutions ?,NON_IMPORTANT,0.088,,,,,"Semantic knowledge (distinguishing polysemous words : apple, power, etc.)"
+7612d493-458d-442c-892e-4f704a423a5f::0029,6,What are the solutions ?,NON_IMPORTANT,0.355,,,,,"Syntactic knowledge (negation, modifier, discourse marker, etc.)"
+7612d493-458d-442c-892e-4f704a423a5f::0030,7,Two paradigms,NON_IMPORTANT,0.0,,,,Two paradigms,Two paradigms
+7612d493-458d-442c-892e-4f704a423a5f::0031,7,Two paradigms,NON_IMPORTANT,0.001,,,,Two paradigms,Depending on the available labelled data
+7612d493-458d-442c-892e-4f704a423a5f::0032,7,Two paradigms,NON_IMPORTANT,0.049,,,,Two paradigms,1/ Hybrid machine/deep learning
+7612d493-458d-442c-892e-4f704a423a5f::0033,7,Two paradigms,NON_IMPORTANT,0.039,,,,Two paradigms,3/ End-to-end deep learning approaches
+7612d493-458d-442c-892e-4f704a423a5f::0034,8,Hybrid ML/DL vs. end-to-end DL,NON_IMPORTANT,0.0,,,,Hybrid ML/DL vs.,Hybrid ML/DL vs. end-to-end DL
+7612d493-458d-442c-892e-4f704a423a5f::0035,8,Hybrid ML/DL vs. end-to-end DL,NON_IMPORTANT,0.033,,,,Hybrid ML/DL vs.,"From Sentiment analysis using deep learning: a review, Yadav et al., 2019"
+7612d493-458d-442c-892e-4f704a423a5f::0036,9,Hybrid Machine/deep Learning,NON_IMPORTANT,0.0,,,,Hybrid Machine/deep Learning,Hybrid Machine/deep Learning
+7612d493-458d-442c-892e-4f704a423a5f::0037,9,Hybrid Machine/deep Learning,NON_IMPORTANT,0.002,,,,Hybrid Machine/deep Learning,"Integrating lexical, semantic and syntactic knowledge:"
+7612d493-458d-442c-892e-4f704a423a5f::0038,9,Hybrid Machine/deep Learning,IMPORTANT,0.93,FACT,FACT,EASY,Hybrid Machine/deep Learning,Using knowledge-driven features as inputs of supervised machine/deep learning
+7612d493-458d-442c-892e-4f704a423a5f::0039,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.001,,,,Pre-processing for sentiment,Pre-processing for sentiment analysis
+7612d493-458d-442c-892e-4f704a423a5f::0040,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.0,,,,Example of specific,Example of specific preprocessing:
+7612d493-458d-442c-892e-4f704a423a5f::0041,10,Pre-processing for sentiment analysis,IMPORTANT,0.976,FACT,FACT,MEDIUM,Pre-processing for sentiment,Negation + negated word -> antonym of the negated word
+7612d493-458d-442c-892e-4f704a423a5f::0042,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.064,,,,Pre-processing for sentiment,I am not happy -> I am sad
+7612d493-458d-442c-892e-4f704a423a5f::0043,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.09,,,,Pre-processing for sentiment,"Retain only nouns, adjectives, verbs, and adverbs"
+7612d493-458d-442c-892e-4f704a423a5f::0044,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.144,,,,Pre-processing for sentiment,"Study of the impact of general (spellcheck, stop word removal, stemming) and specific preprocessing on performance"
+7612d493-458d-442c-892e-4f704a423a5f::0045,10,Pre-processing for sentiment analysis,NON_IMPORTANT,0.001,,,,Pre-processing for sentiment,best performance is achieved by applying all the
+7612d493-458d-442c-892e-4f704a423a5f::0046,10,"preprocessing techniques, except stopwords removal",NON_IMPORTANT,0.0,,,,"preprocessing techniques, except","preprocessing techniques, except stopwords removal"
+7612d493-458d-442c-892e-4f704a423a5f::0047,11,Knowledge-driven features- Example,NON_IMPORTANT,0.005,,,,Example,Knowledge-driven features- Example
+7612d493-458d-442c-892e-4f704a423a5f::0048,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.055,,,,ML,Integration of lexical resources in knowledge-driven features for ML/DL models
+7612d493-458d-442c-892e-4f704a423a5f::0049,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.342,,,,,Feature vector for the representation of the sentence is enriched by
+7612d493-458d-442c-892e-4f704a423a5f::0050,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.041,,,,,The number of positive sentiment tokens in a sentence.
+7612d493-458d-442c-892e-4f704a423a5f::0051,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.02,,,,,The number of negative sentiment tokens in a sentence.
+7612d493-458d-442c-892e-4f704a423a5f::0052,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.066,,,,,The sum of the scores of the sentiment tokens.
+7612d493-458d-442c-892e-4f704a423a5f::0053,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.099,,,,,The frequency of individual negation words within a sentence.
+7612d493-458d-442c-892e-4f704a423a5f::0054,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.043,,,,,The frequency of exclamation (‘!’) mark.
+7612d493-458d-442c-892e-4f704a423a5f::0055,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.016,,,,,The frequency of question (‘?’) mark.
+7612d493-458d-442c-892e-4f704a423a5f::0056,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.046,,,,,"The frequency of nouns, adjectives, verbs, adverb."
+7612d493-458d-442c-892e-4f704a423a5f::0057,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.008,,,,And sentiment-shifter rules,And sentiment-shifter rules such as:
+7612d493-458d-442c-892e-4f704a423a5f::0058,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.021,,,,,"“If a sentence includes “however”, ignore the sentence before “however” and consider the sentiment of the sentence after “however”.”"
+7612d493-458d-442c-892e-4f704a423a5f::0059,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.003,,,,Stallone,“Stallone is attempting to deliver a good performance.
+7612d493-458d-442c-892e-4f704a423a5f::0060,11,Integration of lexical resources in knowledge-driven features for ML/DL models,NON_IMPORTANT,0.077,,,,,"However, it can’t hold up.”"
+7612d493-458d-442c-892e-4f704a423a5f::0061,12,Principle,NON_IMPORTANT,0.005,,,,,Model sentiment-related information into features:
+7612d493-458d-442c-892e-4f704a423a5f::0062,12,Principle,IMPORTANT,0.998,DEFINITION,DEFINITION,EASY,using resources ex,"1/ using resources (ex: SentiWordNet), building your own lexicons, ontologies 2/ defining linguistic/syntactic patterns inspired from rule-based methods"
+7612d493-458d-442c-892e-4f704a423a5f::0063,12,Principle,NON_IMPORTANT,0.014,,,,,« manque de qualité de service »
+7612d493-458d-442c-892e-4f704a423a5f::0064,12,Principle,NON_IMPORTANT,0.021,,,,,"« il n’y a vraiment pas eu de contact », …"
+7612d493-458d-442c-892e-4f704a423a5f::0065,13,Sentiment resources: SentiWordNet,NON_IMPORTANT,0.005,,,,Sentiment resources,Sentiment resources: SentiWordNet
+7612d493-458d-442c-892e-4f704a423a5f::0066,13,Sentiment resources: SentiWordNet,NON_IMPORTANT,0.111,,,,Relies on Wordnet,Relies on Wordnet: lexical database
+7612d493-458d-442c-892e-4f704a423a5f::0067,13,Sentiment resources: SentiWordNet,NON_IMPORTANT,0.028,,,,French Version,French Version: Wordnet Libre du Français (WOLF) : http://alpage.inria.fr/~sagot/wolf.html
+7612d493-458d-442c-892e-4f704a423a5f::0068,14,WordNet,NON_IMPORTANT,0.178,,,,WordNet,Retrieve information on word meaning/sense
+7612d493-458d-442c-892e-4f704a423a5f::0069,14,WordNet,IMPORTANT,0.989,DEFINITION,DEFINITION,EASY,WordNet,A word can have several meanings (ex: « bat »)
+7612d493-458d-442c-892e-4f704a423a5f::0070,14,WordNet,NON_IMPORTANT,0.019,,,,WordNet,groups English words into synsets
+7612d493-458d-442c-892e-4f704a423a5f::0071,14,WordNet,IMPORTANT,0.919,DEFINITION,DEFINITION,EASY,Synsets,Synsets : set of synonyms
+7612d493-458d-442c-892e-4f704a423a5f::0072,15,WordNet,IMPORTANT,0.997,DEFINITION,DEFINITION,EASY,Synonyms,Synonyms : words that are interchangeable in some context without changing the truth value of the proposition
+7612d493-458d-442c-892e-4f704a423a5f::0073,15,WordNet,IMPORTANT,0.928,FACT,FACT,EASY,WordNet,"Synsets include simplex words as well as collocations like ""eat out"" and ""car pool.“"
+7612d493-458d-442c-892e-4f704a423a5f::0074,15,WordNet,IMPORTANT,0.941,FACT,FACT,EASY,WordNet,The meaning of a synset is further clarified with a short definition and one or more usage examples
+7612d493-458d-442c-892e-4f704a423a5f::0075,16,WordNet,NON_IMPORTANT,0.255,,,,All synsets,All synsets are connected to other synsets by means of semantic relations:
+7612d493-458d-442c-892e-4f704a423a5f::0076,16,WordNet,IMPORTANT,0.984,DEFINITION,DEFINITION,EASY,Ex: canine,Ex: canine is a hypernym of dog
+7612d493-458d-442c-892e-4f704a423a5f::0077,16,WordNet,IMPORTANT,0.947,DEFINITION,DEFINITION,EASY,window,window is a meronym of building
+7612d493-458d-442c-892e-4f704a423a5f::0078,16,WordNet,NON_IMPORTANT,0.001,,,,Version française,Version française : Wordnet Libre du Français (WOLF) :
+7612d493-458d-442c-892e-4f704a423a5f::0079,17,SentiWordNet,IMPORTANT,0.977,DEFINITION,DEFINITION,EASY,SentiWordNet,"Principle : add to each synset a positive score, a negative score AND an objective score between 0 and 1"
+7612d493-458d-442c-892e-4f704a423a5f::0080,17,SentiWordNet,NON_IMPORTANT,0.012,,,,SentiWordNet,"[estimable(J,3)] “may be computed or estimated” Pos 0 Neg 0 Obj 1"
+7612d493-458d-442c-892e-4f704a423a5f::0081,17,SentiWordNet,NON_IMPORTANT,0.029,,,,SentiWordNet,"[estimable(J,1)] “deserving of respect or high regard” Pos .75 Neg 0 Obj .25"
+7612d493-458d-442c-892e-4f704a423a5f::0082,19,WordNet Affect,NON_IMPORTANT,0.0,,,,WordNet Affect,WordNet Affect
+7612d493-458d-442c-892e-4f704a423a5f::0083,19,WordNet Affect,IMPORTANT,0.941,FACT,FACT,EASY,WordNet Affect,Selecting a subset of wordnet Affective label + valence
+7612d493-458d-442c-892e-4f704a423a5f::0084,20,LIWC,IMPORTANT,0.827,FACT,FACT,EASY,LIWC,"LIWC (Linguistic Inquiry and Word Count) - Pennebaker, J.W., Booth, R.J., & Francis, M.E."
+7612d493-458d-442c-892e-4f704a423a5f::0085,20,LIWC,NON_IMPORTANT,0.086,,,,Version française,Version française : http://sites.univ- provence.fr/wpsycle/outils_recherche/liwc/FrenchLIWC Dictionary_V1_1.dic
+7612d493-458d-442c-892e-4f704a423a5f::0086,21,English LIWC,NON_IMPORTANT,0.0,,,,English LIWC,English LIWC
+7612d493-458d-442c-892e-4f704a423a5f::0087,22,French LIWC,NON_IMPORTANT,0.0,,,,French LIWC,French LIWC
+7612d493-458d-442c-892e-4f704a423a5f::0088,23,Other lexicons,NON_IMPORTANT,0.0,,,,Other lexicons,Other lexicons
+7612d493-458d-442c-892e-4f704a423a5f::0089,23,Other lexicons,NON_IMPORTANT,0.056,,,,Other lexicons,MPQA lexicon (Kiritchenko et al.
+7612d493-458d-442c-892e-4f704a423a5f::0090,23,Other lexicons,NON_IMPORTANT,0.087,,,,Other lexicons,Sentiment140 lexicon (Kiritchenko et al.
+7612d493-458d-442c-892e-4f704a423a5f::0091,23,Other lexicons,NON_IMPORTANT,0.072,,,,Other lexicons,NRC Hashtag Sentiment Lexicon (Mohammad et al.
+7612d493-458d-442c-892e-4f704a423a5f::0092,24,Rules for knowledge-driven features,NON_IMPORTANT,0.018,,,,Rules for knowledge-driven,Rules for knowledge-driven features
+7612d493-458d-442c-892e-4f704a423a5f::0093,24,Rules for knowledge-driven features,NON_IMPORTANT,0.047,,,,Rules for knowledge-driven,Regular expressions that can call
+7612d493-458d-442c-892e-4f704a423a5f::0094,24,Rules for knowledge-driven features,NON_IMPORTANT,0.181,,,,Syntactic categories parts,Syntactic categories (parts of speech) : « #PREP_DE » « #NEG »
+7612d493-458d-442c-892e-4f704a423a5f::0095,24,Rules for knowledge-driven features,NON_IMPORTANT,0.384,,,,Predefined lexicons,Predefined lexicons: « ~services-lex »
+7612d493-458d-442c-892e-4f704a423a5f::0096,25,Rules for knowledge-driven features,NON_IMPORTANT,0.021,,,,Rules for knowledge-driven,Rules for knowledge-driven features
+7612d493-458d-442c-892e-4f704a423a5f::0097,25,Rules for knowledge-driven features,NON_IMPORTANT,0.052,,,,Rules for knowledge-driven,negation processing (I don't like this movie)
+7612d493-458d-442c-892e-4f704a423a5f::0098,25,Rules for knowledge-driven features,NON_IMPORTANT,0.06,,,,Rules for knowledge-driven,modifiers and intensifiers (the plot is not very good)
+7612d493-458d-442c-892e-4f704a423a5f::0099,25,Rules for knowledge-driven features,NON_IMPORTANT,0.013,,,,Rules for knowledge-driven,", Lexicon-Based methods for sentiment analysis"
+7612d493-458d-442c-892e-4f704a423a5f::0100,25,Rules for knowledge-driven features,IMPORTANT,0.968,DEFINITION,DEFINITION,EASY,"adjectives, nouns, verbs","adjectives, nouns, verbs and adverbs are attributed an SO (Semantic Orientation) between -5 and 5"
+7612d493-458d-442c-892e-4f704a423a5f::0101,27,Lexical rules,NON_IMPORTANT,0.0,,,,Lexical rules,Lexical rules
+7612d493-458d-442c-892e-4f704a423a5f::0102,27,Lexical rules,IMPORTANT,0.884,FACT,FACT,EASY,Lexical rules,modification of SO according to the type of the preceding intensifier
+7612d493-458d-442c-892e-4f704a423a5f::0103,28,Lexical rules,NON_IMPORTANT,0.0,,,,Lexical rules,Lexical rules
+7612d493-458d-442c-892e-4f704a423a5f::0104,28,Lexical rules,IMPORTANT,0.872,FACT,FACT,MEDIUM,Lexical rules,"switch negation for the simplest cases (good(+3), not good(-3))"
+7612d493-458d-442c-892e-4f704a423a5f::0105,28,Lexical rules,IMPORTANT,0.978,FACT,FACT,EASY,Lexical rules,Search for negation in more complicated cases
+7612d493-458d-442c-892e-4f704a423a5f::0106,28,Lexical rules,NON_IMPORTANT,0.201,,,,Lexical rules,Ex: « Nobody gives a good performance in this movie »
+7612d493-458d-442c-892e-4f704a423a5f::0107,28,Lexical rules,IMPORTANT,0.782,DEFINITION,DEFINITION,EASY,Lexical rules,Manage the « Irrealis blocking »: ex: « would »
+7612d493-458d-442c-892e-4f704a423a5f::0108,28,Lexical rules,NON_IMPORTANT,0.058,,,,Lexical rules,« This should have been a great movie »(SO = 3 -> SO =0)
+7612d493-458d-442c-892e-4f704a423a5f::0109,29,Ex: hedging detection,NON_IMPORTANT,0.002,,,,hedging detection,Ex: hedging detection
+7612d493-458d-442c-892e-4f704a423a5f::0110,29,Ex: hedging detection,NON_IMPORTANT,0.393,,,,hedging detection,Lexical rules -> Knowledge driven features
+7612d493-458d-442c-892e-4f704a423a5f::0111,29,Ex: hedging detection,IMPORTANT,0.975,DEFINITION,DEFINITION,EASY,Hedging a rhetorical,"Hedging a rhetorical strategy that are mostly used to mitigate the social imposition of a proposition (Fraser, 2010)."
+7612d493-458d-442c-892e-4f704a423a5f::0112,29,Ex: hedging detection,IMPORTANT,0.911,DEFINITION,DEFINITION,EASY,Hedging appropriately,Hedging appropriately is a pragmatic competence.
+7612d493-458d-442c-892e-4f704a423a5f::0113,29,Ex: hedging detection,IMPORTANT,0.953,DEFINITION,DEFINITION,EASY,Application context,"Application context: education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)"
+7612d493-458d-442c-892e-4f704a423a5f::0114,29,Ex: hedging detection,NON_IMPORTANT,0.026,,,,hedging detection,data: peer-tutoring interactions (23000 utterances)
+7612d493-458d-442c-892e-4f704a423a5f::0115,30,Ex: hedging detection,NON_IMPORTANT,0.003,,,,hedging detection,Ex: hedging detection
+7612d493-458d-442c-892e-4f704a423a5f::0116,31,Syntactic-based rules for knowledge-based features,NON_IMPORTANT,0.002,,,,Syntactic-based rules,Syntactic-based rules for knowledge-based features
+7612d493-458d-442c-892e-4f704a423a5f::0117,32,Example,NON_IMPORTANT,0.039,,,,Twitter,"Zhang, “Target-dependent Twitter sentiment classification with rich automatic features,” in Proc."
+7612d493-458d-442c-892e-4f704a423a5f::0118,32,Example,NON_IMPORTANT,0.064,,,,ABSA,Identify the target terms and use target-relation features for ABSA using syntactic rules:
+7612d493-458d-442c-892e-4f704a423a5f::0119,32,Example,NON_IMPORTANT,0.029,,,,,"For example, for the target iPhone in “I love iPhone”"
+7612d493-458d-442c-892e-4f704a423a5f::0120,32,Example,NON_IMPORTANT,0.103,,,,love,“love” is a transitive verb and the target (Iphone) is its object
+7612d493-458d-442c-892e-4f704a423a5f::0121,33,Syntactic-based rules for sentiment analysis,NON_IMPORTANT,0.0,,,,Syntactic-based rules,Syntactic-based rules for sentiment analysis
+7612d493-458d-442c-892e-4f704a423a5f::0122,33,Syntactic-based rules for sentiment analysis,IMPORTANT,0.983,DEFINITION,DEFINITION,EASY,Rules that,Rules that are built on the syntactic structure of the sentence and on lexical resources
+7612d493-458d-442c-892e-4f704a423a5f::0123,34,Part of Speech tagging,NON_IMPORTANT,0.001,,,,Part of Speech,Part of Speech tagging
+7612d493-458d-442c-892e-4f704a423a5f::0124,34,Part of Speech tagging,NON_IMPORTANT,0.307,,,,Part of Speech,Task for the attribution of grammatical categories
+7612d493-458d-442c-892e-4f704a423a5f::0125,34,of a token,NON_IMPORTANT,0.0,,,,of a token,of a token
+7612d493-458d-442c-892e-4f704a423a5f::0126,34,of a token,NON_IMPORTANT,0.077,,,,of a token,Pre-processing and resources - Chloé Clavel
+7612d493-458d-442c-892e-4f704a423a5f::0127,35,Chunking task,NON_IMPORTANT,0.0,,,,Chunking task,Chunking task
+7612d493-458d-442c-892e-4f704a423a5f::0128,35,Chunking task,NON_IMPORTANT,0.025,,,,Chunking task,[John] [talked] [to the children][about drugs]
+7612d493-458d-442c-892e-4f704a423a5f::0129,35,Chunking task,NON_IMPORTANT,0.001,,,,Detection of syntactic,Detection of syntactic components :
+7612d493-458d-442c-892e-4f704a423a5f::0130,35,Chunking task,NON_IMPORTANT,0.071,,,,Chunking task,"Noun phrase (groupe nominal), verbal phrase (noyau verbal), etc."
+7612d493-458d-442c-892e-4f704a423a5f::0131,36,Dependency parsing task,NON_IMPORTANT,0.0,,,,Dependency parsing task,Dependency parsing task
+7612d493-458d-442c-892e-4f704a423a5f::0132,37,Methods and challenges for syntactic analysis,NON_IMPORTANT,0.0,,,,Methods and challenges,Methods and challenges for syntactic analysis
+7612d493-458d-442c-892e-4f704a423a5f::0133,37,Methods and challenges for syntactic analysis,NON_IMPORTANT,0.171,,,,Methods and challenges,Based on linguistic expertise
+7612d493-458d-442c-892e-4f704a423a5f::0134,37,Methods and challenges for syntactic analysis,NON_IMPORTANT,0.04,,,,Methods and challenges,From a BIG labelled corpus/database
+7612d493-458d-442c-892e-4f704a423a5f::0135,37,Methods and challenges for syntactic analysis,NON_IMPORTANT,0.04,,,,Methods and challenges,Learn the probabilities for the different transitions between syntactic categories
+7612d493-458d-442c-892e-4f704a423a5f::0136,38,Modelling linguistic expertise for POS tagging/chunking/dependency parsing,NON_IMPORTANT,0.0,,,,Modelling linguistic expertise,Modelling linguistic expertise for POS tagging/chunking/dependency parsing
+7612d493-458d-442c-892e-4f704a423a5f::0137,38,Modelling linguistic expertise for POS tagging/chunking/dependency parsing,NON_IMPORTANT,0.092,,,,POS tagging,POS tagging: DET/PRO V -> PRO V
+7612d493-458d-442c-892e-4f704a423a5f::0138,38,Modelling linguistic expertise for POS tagging/chunking/dependency parsing,IMPORTANT,0.963,DEFINITION,DEFINITION,MEDIUM,Chunking,Chunking: NP (Noun Phrase) = DET ADJ* NN ADJ*
+7612d493-458d-442c-892e-4f704a423a5f::0139,38,Modelling linguistic expertise for POS tagging/chunking/dependency parsing,NON_IMPORTANT,0.278,,,,Errors,Errors are easier to understand
+7612d493-458d-442c-892e-4f704a423a5f::0140,38,Modelling linguistic expertise for POS tagging/chunking/dependency parsing,NON_IMPORTANT,0.137,,,,Modelling linguistic expertise,Not robust to noisy inputs and out of vocabulary words
+7612d493-458d-442c-892e-4f704a423a5f::0141,39,Machine learning for POS tagging,NON_IMPORTANT,0.0,,,,Machine learning,Machine learning for POS tagging
+7612d493-458d-442c-892e-4f704a423a5f::0142,39,Machine learning for POS tagging,NON_IMPORTANT,0.477,,,,Machine learning,Problem formulation for Hidden Markov Models
+7612d493-458d-442c-892e-4f704a423a5f::0143,39,Machine learning for POS tagging,NON_IMPORTANT,0.067,,,,Machine learning,"sequences of pairs (word, syntactic category)"
+7612d493-458d-442c-892e-4f704a423a5f::0144,39,Machine learning for POS tagging,NON_IMPORTANT,0.095,,,,Machine learning,"Graphical model, markov chain"
+7612d493-458d-442c-892e-4f704a423a5f::0145,39,Machine learning for POS tagging,NON_IMPORTANT,0.03,,,,Machine learning,learn the probabilities for the different transitions between the nodes of the graph (e.g.
+7612d493-458d-442c-892e-4f704a423a5f::0146,40,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.0,,,,POS tagging,POS tagging with Hidden Markov Models
+7612d493-458d-442c-892e-4f704a423a5f::0147,40,POS tagging with Hidden Markov Models,IMPORTANT,0.989,DEFINITION,DEFINITION,EASY,Markov assumption,Markov assumption : first-order markov chain (the probability of a particular state depends only on the previous state)
+7612d493-458d-442c-892e-4f704a423a5f::0148,40,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.025,,,,Conditionally,"Conditionally to the labels, words are independent :"
+7612d493-458d-442c-892e-4f704a423a5f::0149,41,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.0,,,,POS tagging,POS tagging with Hidden Markov Models
+7612d493-458d-442c-892e-4f704a423a5f::0150,41,POS tagging with Hidden Markov Models,IMPORTANT,0.978,DEFINITION,DEFINITION,EASY,Training,"Training : learning the model λ = (A, B, П) from a labeled corpus"
+7612d493-458d-442c-892e-4f704a423a5f::0151,41,POS tagging with Hidden Markov Models,IMPORTANT,0.976,DEFINITION,DEFINITION,EASY,POS tagging,A : CxC transition state matrix o e.g.
+7612d493-458d-442c-892e-4f704a423a5f::0152,41,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.01,,,,POS tagging,probability to have a VERB after a DET
+7612d493-458d-442c-892e-4f704a423a5f::0153,41,POS tagging with Hidden Markov Models,IMPORTANT,0.988,DEFINITION,DEFINITION,EASY,B,B : NxC matrix of the probabilities of the observation i in state j o e.g.
+7612d493-458d-442c-892e-4f704a423a5f::0154,41,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.167,,,,POS tagging,probability to generate « want » if the state is a
+7612d493-458d-442c-892e-4f704a423a5f::0155,41,POS tagging with Hidden Markov Models,IMPORTANT,0.904,DEFINITION,DEFINITION,EASY,POS tagging,Distribution П of the initial state : vector of length C o E.g.
+7612d493-458d-442c-892e-4f704a423a5f::0156,41,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.012,,,,POS tagging,probability to begin with a PRON
+7612d493-458d-442c-892e-4f704a423a5f::0157,42,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.0,,,,POS tagging,POS tagging with Hidden Markov Models
+7612d493-458d-442c-892e-4f704a423a5f::0158,42,POS tagging with Hidden Markov Models,IMPORTANT,0.978,FACT,FACT,MEDIUM,POS tagging,"Learning the model λ = (A, B, П) from a labeled corpus"
+7612d493-458d-442c-892e-4f704a423a5f::0159,42,POS tagging with Hidden Markov Models,NON_IMPORTANT,0.015,,,,POS tagging,find the best sequence E that maximizes the model for the sequence of words M
+7612d493-458d-442c-892e-4f704a423a5f::0160,43,Machine learning for chunking,NON_IMPORTANT,0.0,,,,Machine learning,Machine learning for chunking
+7612d493-458d-442c-892e-4f704a423a5f::0161,43,Machine learning for chunking,IMPORTANT,0.958,FACT,FACT,MEDIUM,Machine learning,Use HMM or CRF (conditional Random Fields) using BIO model for the supervision
+7612d493-458d-442c-892e-4f704a423a5f::0162,43,Machine learning for chunking,IMPORTANT,0.947,FACT,FACT,EASY,Machine learning,B- beginning of a chunk I- inside a chunk O- tag indicates the token doesn’t belong to any chunk
+7612d493-458d-442c-892e-4f704a423a5f::0163,43,Machine learning for chunking,NON_IMPORTANT,0.309,,,,Machine learning,Beginning (B) Inside (I) Outside (O)
+7612d493-458d-442c-892e-4f704a423a5f::0164,44,Machine learning for dependency parsing,NON_IMPORTANT,0.0,,,,Machine learning,Machine learning for dependency parsing
+7612d493-458d-442c-892e-4f704a423a5f::0165,44,Machine learning for dependency parsing,NON_IMPORTANT,0.142,,,,Machine learning,A complex task not seen during this course but if
+7612d493-458d-442c-892e-4f704a423a5f::0166,44,"interested, see:",NON_IMPORTANT,0.0,,,,"interested, see","interested, see:"
+7612d493-458d-442c-892e-4f704a423a5f::0167,45,Syntactic analysis – Remaining challenges,NON_IMPORTANT,0.0,,,,Remaining challenges,Syntactic analysis – Remaining challenges
+7612d493-458d-442c-892e-4f704a423a5f::0168,45,Syntactic analysis – Remaining challenges,NON_IMPORTANT,0.043,,,,Disambiguation,Disambiguation : « La petite brise la glace » ?
+7612d493-458d-442c-892e-4f704a423a5f::0169,45,Syntactic analysis – Remaining challenges,NON_IMPORTANT,0.149,,,,Remaining challenges,Capable of handling mistakes and typos
+7612d493-458d-442c-892e-4f704a423a5f::0170,46,PRACTICE POS tagging with HMM,NON_IMPORTANT,0.0,,,,PRACTICE POS tagging,PRACTICE POS tagging with HMM
+7612d493-458d-442c-892e-4f704a423a5f::0171,46,PRACTICE POS tagging with HMM,NON_IMPORTANT,0.047,,,,PRACTICE POS tagging,What is the tagging of the following sentence
+7612d493-458d-442c-892e-4f704a423a5f::0172,46,PRACTICE POS tagging with HMM,NON_IMPORTANT,0.113,,,,PRACTICE POS tagging,« computers process programs accurately »
+7612d493-458d-442c-892e-4f704a423a5f::0173,46,PRACTICE POS tagging with HMM,NON_IMPORTANT,0.024,,,,PRACTICE POS tagging,"with the following (partial) HMM (A,B, Pi)"
+7612d493-458d-442c-892e-4f704a423a5f::0174,46,PRACTICE POS tagging with HMM,NON_IMPORTANT,0.064,,,,All the syntactic,All the syntactic categories are equiprobable
+7612d493-458d-442c-892e-4f704a423a5f::0175,48,Syntactic-based rules for sentiment analysis,NON_IMPORTANT,0.001,,,,Syntactic-based rules,Syntactic-based rules for sentiment analysis
+7612d493-458d-442c-892e-4f704a423a5f::0176,49,Rules based on compositional approach,NON_IMPORTANT,0.0,,,,Rules based,Rules based on compositional approach
+7612d493-458d-442c-892e-4f704a423a5f::0177,49,Rules based on compositional approach,IMPORTANT,0.882,FACT,FACT,EASY,Rules based,Representation of the sentence by constituents
+7612d493-458d-442c-892e-4f704a423a5f::0178,49,Rules based on compositional approach,NON_IMPORTANT,0.112,,,,Rules based,Calculates the overall polarity of an output constituent from the input constituents
+7612d493-458d-442c-892e-4f704a423a5f::0179,49,Rules based on compositional approach,NON_IMPORTANT,0.026,,,,Rules based,« The senators supporting the leader failed to praise his hopeless HIV prevention program »
+7612d493-458d-442c-892e-4f704a423a5f::0180,50,Rules based on compositional approach,NON_IMPORTANT,0.038,,,,Rules based,To identify more complex structures and phenomena relying
+7612d493-458d-442c-892e-4f704a423a5f::0181,50,Rules based on compositional approach,IMPORTANT,0.693,FACT,FACT,EASY,Rules based,Appraisal theory to link sentiment to their source and
+7612d493-458d-442c-892e-4f704a423a5f::0182,50,Rules based on compositional approach,IMPORTANT,0.543,FACT,FACT,HARD,Rules based,patterns 2/Identify chunk semantic roles (SOURCE/TARGET/APPR)
+7612d493-458d-442c-892e-4f704a423a5f::0183,50,Syntactic patterns,NON_IMPORTANT,0.0,,,,Syntactic patterns,Syntactic patterns
+7612d493-458d-442c-892e-4f704a423a5f::0184,50,Syntactic patterns,NON_IMPORTANT,0.041,,,,Syntactic patterns,on theoretical models of sentiment their target (such as done in Aspect-based sentiment analysis ABSA)
+7612d493-458d-442c-892e-4f704a423a5f::0185,50,Syntactic patterns,IMPORTANT,0.93,FACT,FACT,EASY,Syntactic patterns,1/Retrieve expressions using syntactic
+7612d493-458d-442c-892e-4f704a423a5f::0186,50,Syntactic patterns,IMPORTANT,0.914,FACT,FACT,EASY,Syntactic patterns,"3/Assign a category to the APPR (affect,"
+7612d493-458d-442c-892e-4f704a423a5f::0187,51,Retrieve expressions using syntactic patterns and Identify chunk semantic roles,NON_IMPORTANT,0.06,,,,Identify,Retrieve expressions using syntactic patterns and Identify chunk semantic roles
+7612d493-458d-442c-892e-4f704a423a5f::0188,51,Retrieve expressions using syntactic patterns and Identify chunk semantic roles,NON_IMPORTANT,0.167,,,,Ex1 of syntactic,Ex1 of syntactic patterns : It-LinkVb-ADJ-CLAUSE
+7612d493-458d-442c-892e-4f704a423a5f::0189,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.001,,,,Assign a category,Assign a category to the EVALUATION
+7612d493-458d-442c-892e-4f704a423a5f::0190,52,Assign a category to the EVALUATION,IMPORTANT,0.959,FACT,FACT,MEDIUM,Assign a category,"From ADJ lexicon-> distinguish Affect, Judgment and Appreciation"
+7612d493-458d-442c-892e-4f704a423a5f::0191,52,Assign a category to the EVALUATION,IMPORTANT,0.933,DEFINITION,DEFINITION,EASY,Affect,Affect : personal emotional state
+7612d493-458d-442c-892e-4f704a423a5f::0192,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.109,,,,Assign a category,‘It was distressing to hear her talking like that’
+7612d493-458d-442c-892e-4f704a423a5f::0193,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.017,,,,Assign a category,adjective referring to the source’s inner feeling
+7612d493-458d-442c-892e-4f704a423a5f::0194,52,Assign a category to the EVALUATION,IMPORTANT,0.979,DEFINITION,DEFINITION,EASY,Judgment,Judgment : social or ethical appraisal of other’s behavior
+7612d493-458d-442c-892e-4f704a423a5f::0195,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.269,,,,Assign a category,‘It was reasonable to incur that expense’
+7612d493-458d-442c-892e-4f704a423a5f::0196,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.016,,,,Assign a category,adjective referring to ethical norm
+7612d493-458d-442c-892e-4f704a423a5f::0197,52,Assign a category to the EVALUATION,IMPORTANT,0.847,DEFINITION,DEFINITION,EASY,Appreciation,Appreciation : evaluation of phenomena
+7612d493-458d-442c-892e-4f704a423a5f::0198,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.125,,,,Assign a category,‘It was wonderful talking to you the other day’
+7612d493-458d-442c-892e-4f704a423a5f::0199,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.014,,,,Assign a category,adjective referring to good/bad scale
+7612d493-458d-442c-892e-4f704a423a5f::0200,52,Assign a category to the EVALUATION,NON_IMPORTANT,0.051,,,,Assign a category,"""Language patterns and ATTITUDE."" Functions of language 16.2 (2009): 165-192."
+7612d493-458d-442c-892e-4f704a423a5f::0201,53,Target/Source/EVALUATION structures,NON_IMPORTANT,0.002,,,,Target/Source/EVALUATION structures,Target/Source/EVALUATION structures
+7612d493-458d-442c-892e-4f704a423a5f::0202,53,Target/Source/EVALUATION structures can take many different forms,NON_IMPORTANT,0.089,,,,Target/Source/EVALUATION structures can,Target/Source/EVALUATION structures can take many different forms
+7612d493-458d-442c-892e-4f704a423a5f::0203,53,Target/Source/EVALUATION structures can take many different forms,NON_IMPORTANT,0.043,,,,Target/Source/EVALUATION structures can,‘This travel was a mistake’
+7612d493-458d-442c-892e-4f704a423a5f::0204,53,Target/Source/EVALUATION structures can take many different forms,NON_IMPORTANT,0.098,,,,Target/Source/EVALUATION structures can,Identify the target/source/EVALUATION tokens in the previous sentences.
+7612d493-458d-442c-892e-4f704a423a5f::0205,53,Target/Source/EVALUATION structures can take many different forms,NON_IMPORTANT,0.009,,,,Target/Source/EVALUATION structures can,Did they follow the same structure?
+7612d493-458d-442c-892e-4f704a423a5f::0206,53,Target/Source/EVALUATION structures can take many different forms,NON_IMPORTANT,0.048,,,,Target/Source/EVALUATION structures can,"token an affect, a judgment or an appreciation?"
+7612d493-458d-442c-892e-4f704a423a5f::0207,54,Target/Source/Appraisal structures,NON_IMPORTANT,0.001,,,,Target/Source/Appraisal structures,Target/Source/Appraisal structures
+7612d493-458d-442c-892e-4f704a423a5f::0208,54,Target/Source/Appraisal structures,IMPORTANT,0.989,FACT,FACT,EASY,Target/Source/Appraisal structures,Target/Source/Evaluation structures can take many different forms
+7612d493-458d-442c-892e-4f704a423a5f::0209,54,Target/Source/Appraisal structures,NON_IMPORTANT,0.318,,,,Target/Source/Appraisal structures,SOURCE-EVALUATION (Affect) ‘I am sad’
+7612d493-458d-442c-892e-4f704a423a5f::0210,54,Target/Source/Appraisal structures,NON_IMPORTANT,0.329,,,,Target/Source/Appraisal structures,TARGET-EVALUATION (Appreciation) ‘This travel was a mistake’
+7612d493-458d-442c-892e-4f704a423a5f::0211,54,Target/Source/Appraisal structures,NON_IMPORTANT,0.297,,,,Target/Source/Appraisal structures,SOURCE-TARGET-EVALUATION (Appreciation) ‘I see it as beautiful’
+7612d493-458d-442c-892e-4f704a423a5f::0212,55,Retrieve expressions using syntactic patterns and identify targets and sources,NON_IMPORTANT,0.002,,,,,Retrieve expressions using syntactic patterns and identify targets and sources
+7612d493-458d-442c-892e-4f704a423a5f::0213,55,Retrieve expressions using syntactic patterns and identify targets and sources,NON_IMPORTANT,0.084,,,,,referring to an evaluation with an attribute position (‘I am sad’)
+7612d493-458d-442c-892e-4f704a423a5f::0214,55,Retrieve expressions using syntactic patterns and identify targets and sources,NON_IMPORTANT,0.209,,,,,using or not a prepositional syntagm (‘I see’)
+7612d493-458d-442c-892e-4f704a423a5f::0215,55,Retrieve expressions using syntactic patterns and identify targets and sources,IMPORTANT,0.992,FACT,FACT,EASY,,Identify chunk semantic roles (source/target)
+7612d493-458d-442c-892e-4f704a423a5f::0216,55,Retrieve expressions using syntactic patterns and identify targets and sources,IMPORTANT,0.958,FACT,FACT,EASY,,"Assign a category to the attribute (affect, appreciation)"
+7612d493-458d-442c-892e-4f704a423a5f::0217,55,Retrieve expressions using syntactic patterns and identify targets and sources,NON_IMPORTANT,0.046,,,,Schemes From Caroline,Schemes From Caroline Langlet’s Ph.D.

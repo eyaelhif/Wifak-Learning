@@ -1,0 +1,116 @@
+course;question;in_scope;pages;origine
+DevOps 3 - Livraison continue_Docker.pdf;Qu'est-ce qu'un conteneur ?;1;10,15;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quelles sont les limites des machines virtuelles ?;1;8;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Qui a créé Docker ?;1;13;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quelles éditions de Docker existent ?;1;14;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quels sont les inconvénients de Docker ?;1;19;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quel est le rôle du Docker Engine ?;1;20;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Qu'est-ce que Kubernetes ?;0;;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Comment configurer un job Jenkins ?;0;;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Qu'est-ce que Jenkins ?;1;5;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Pourquoi a-t-on besoin de l'intégration continue ?;1;4;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Qu'est-ce qu'un pipeline Jenkins ?;1;7,21;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;À quoi sert un job dans Jenkins ?;1;11,13;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Quels sont les déclencheurs du build ?;1;17;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Qu'est-ce qu'un Dockerfile ?;0;;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;Comment fonctionne le protocole TCP ?;0;;mise_au_point
+Clustering.pdf;What is the difference between clustering and classification?;1;3;mise_au_point
+Clustering.pdf;Which distances are used in NLP?;1;9;mise_au_point
+Clustering.pdf;What is the Word Mover Distance?;1;10;mise_au_point
+Clustering.pdf;How does k-means work?;1;12,13,14;mise_au_point
+Clustering.pdf;What is Latent Semantic Analysis?;1;18;mise_au_point
+Clustering.pdf;What is a random forest?;0;;mise_au_point
+Clustering.pdf;What is backpropagation?;0;;mise_au_point
+BackToDeepLearning.pdf;What is multi-task learning?;1;13;mise_au_point
+BackToDeepLearning.pdf;What is the drawback of fine-tuning?;1;12;mise_au_point
+BackToDeepLearning.pdf;When should we use pre-trained word vectors?;1;3;mise_au_point
+BackToDeepLearning.pdf;What are recurrent neural networks?;1;26;mise_au_point
+BackToDeepLearning.pdf;What is k-means clustering?;0;;mise_au_point
+SentimentAnalysis_Data.pdf;How to build a labelled dataset?;1;5;mise_au_point
+SentimentAnalysis_Data.pdf;How can we measure the reliability of annotations?;1;23,24,25,26,27;mise_au_point
+SentimentAnalysis_Data.pdf;What is GATE?;1;21;mise_au_point
+SentimentAnalysis_Data.pdf;Which datasets exist for sentiment analysis?;1;2,3,4;mise_au_point
+SentimentAnalysis_Data.pdf;What is a convolutional neural network?;0;;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is distributional semantics?;1;4;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is the main idea of word2vec?;1;14;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What are the limitations of word2vec?;1;38;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is FastText?;1;39;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is Doc2vec?;1;41;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is the drawback of SVD?;1;13;mise_au_point
+DeepLearning_WordEmbeddings.pdf;What is cosine similarity?;0;;mise_au_point
+DeepLearning_WordEmbeddings.pdf;How does a hidden Markov model work?;0;;mise_au_point
+LectureSentimentAnalysis_Intro.pdf;How is the course evaluated?;1;10;mise_au_point
+LectureSentimentAnalysis_Intro.pdf;What is the difference between machine learning and rule-based approaches?;1;30;mise_au_point
+LectureSentimentAnalysis_Intro.pdf;What is a source-target sentiment model?;1;21;mise_au_point
+LectureSentimentAnalysis_Intro.pdf;How to choose sentiment categories?;1;16;mise_au_point
+LectureSentimentAnalysis_Intro.pdf;What is the perplexity of a language model?;0;;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is SentiWordNet?;1;13,17;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is LIWC?;1;20;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is hedging?;1;29;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is part of speech tagging?;1;34;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is the chunking task?;1;35;mise_au_point
+LectureSentimentAnalysis_HybridMethods.pdf;What is Docker?;0;;mise_au_point
+Evaluation.pdf;What is the Rand index?;1;10;mise_au_point
+Evaluation.pdf;What does performance depend on?;1;2;mise_au_point
+Evaluation.pdf;What is recall?;1;6;mise_au_point
+Evaluation.pdf;What is a word embedding?;0;;mise_au_point
+Chap2_Hadoop.pdf;Quels sont les atouts de Hadoop ?;1;6;mise_au_point
+Chap2_Hadoop.pdf;Quels sont les inconvénients de Hadoop ?;1;7;mise_au_point
+Chap2_Hadoop.pdf;Qu'est-ce qu'une distribution Hadoop ?;1;13;mise_au_point
+Chap2_Hadoop.pdf;Quels sont les principaux composants de Hadoop ?;1;10;mise_au_point
+Chap2_Hadoop.pdf;Quel est le rôle du NameNode ?;0;;mise_au_point
+Chap2_Hadoop.pdf;Qu'est-ce que Docker ?;0;;mise_au_point
+DeepLearningIntro.pdf;What is the difference between classical machine learning and deep learning?;1;4,5,7;mise_au_point
+DeepLearningIntro.pdf;What are the objectives of the course?;1;2;mise_au_point
+DeepLearningIntro.pdf;What is Hadoop?;0;;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Qu'est-ce que le Big Data ?;1;17;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Quelles compétences doit avoir un data scientist ?;1;22;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Qu'est-ce que la science des données ?;1;21;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Quels sont les défis du Big Data pour l'entreprise ?;1;38;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Quels sont les 3V du Big Data ?;0;;mise_au_point
+Chap1_Introduction_Big_Data.pdf;C'est quoi NoSQL ?;0;;mise_au_point
+Sequence_Modeling_Part1.pdf;What is a language model?;1;4;mise_au_point
+Sequence_Modeling_Part1.pdf;What is the Markov assumption?;1;27;mise_au_point
+Sequence_Modeling_Part1.pdf;What is perplexity?;1;44,45,46;mise_au_point
+Sequence_Modeling_Part1.pdf;What is smoothing?;1;54;mise_au_point
+Sequence_Modeling_Part1.pdf;What are subword models?;1;192;mise_au_point
+Sequence_Modeling_Part1.pdf;What is SentiWordNet?;0;;mise_au_point
+SonarQube.pdf;C'est quoi SonarQube ?;1;*;mise_au_point
+SonarQube.pdf;Qu'est-ce que Kubernetes ?;0;;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quel est le prix de la version Entreprise de Docker ?;0;;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;En quelle année Docker a-t-il été créé ?;0;;mise_au_point
+Chap2_Hadoop.pdf;Qui a créé Hadoop ?;0;;mise_au_point
+DeepLearning_WordEmbeddings.pdf;Who invented BERT?;0;;mise_au_point
+Chapitre 2 - CI-Jenkins.pdf;En quel langage Jenkins est-il écrit ?;1;5;mise_au_point
+Chap1_Introduction_Big_Data.pdf;Quel pourcentage des données du monde a été créé au cours des deux dernières années ?;1;7;mise_au_point
+Chap1_Introduction_Big_Data.pdf;De combien le vol de véhicules a-t-il chuté à Memphis ?;1;35;mise_au_point
+DevOps 3 - Livraison continue_Docker.pdf;Quels sont les points faibles de Docker ?;1;19;paraphrase
+DevOps 3 - Livraison continue_Docker.pdf;Pourquoi choisir Docker, quels bénéfices apporte-t-il ?;1;18;paraphrase
+DevOps 3 - Livraison continue_Docker.pdf;Quels problèmes posent les VMs ?;1;8;paraphrase
+DevOps 3 - Livraison continue_Docker.pdf;En quoi un conteneur diffère-t-il d'une machine virtuelle ?;1;9,11,12;paraphrase
+DevOps 3 - Livraison continue_Docker.pdf;Quel élément de Docker fait tourner les conteneurs ?;1;20;paraphrase
+Chapitre 2 - CI-Jenkins.pdf;Pourquoi fusionner souvent le code des développeurs ?;1;3,4;paraphrase
+Chapitre 2 - CI-Jenkins.pdf;Comment lancer une construction automatiquement à intervalles réguliers ?;1;17;paraphrase
+Chapitre 2 - CI-Jenkins.pdf;Quel serveur open source automatise l'intégration du code ?;1;5;paraphrase
+Chap2_Hadoop.pdf;Quels sont les avantages de Hadoop ?;1;6;paraphrase
+Chap2_Hadoop.pdf;Hadoop convient-il aux requêtes en temps réel ?;1;7;paraphrase
+Chap2_Hadoop.pdf;Quels outils complètent HDFS et MapReduce ?;1;10,11,12;paraphrase
+Chap1_Introduction_Big_Data.pdf;Quels sont les défis du Big Data pour les entreprises ?;1;38;paraphrase
+Chap1_Introduction_Big_Data.pdf;Quel nouveau métier est apparu avec le Big Data ?;1;21,22;paraphrase
+Chap1_Introduction_Big_Data.pdf;Quels risques le Big Data pose-t-il pour la vie privée ?;1;39,40,41;paraphrase
+Clustering.pdf;How can we group documents when we have no labels?;1;2,3;paraphrase
+Clustering.pdf;Which measures can compare two documents?;1;6,9,10;paraphrase
+DeepLearning_WordEmbeddings.pdf;How can we obtain short dense vectors instead of huge count matrices?;1;11,14;paraphrase
+DeepLearning_WordEmbeddings.pdf;How to get vectors for words never seen during training?;1;38,39;paraphrase
+DeepLearning_WordEmbeddings.pdf;Which model gives a word a different vector depending on its context?;1;40;paraphrase
+LectureSentimentAnalysis_Intro.pdf;How are students graded in this course?;1;10;paraphrase
+LectureSentimentAnalysis_HybridMethods.pdf;Which dictionaries of opinion words can be used?;1;13,17,19,20,21,23;paraphrase
+LectureSentimentAnalysis_HybridMethods.pdf;How can we detect cautious or softened statements?;1;29;paraphrase
+Evaluation.pdf;How do we measure agreement between two groupings of documents?;1;10;paraphrase
+Evaluation.pdf;Which metric is misleading when classes are unbalanced?;1;5;paraphrase
+Sequence_Modeling_Part1.pdf;How do we avoid giving zero probability to n-grams never seen?;1;54,58,61;paraphrase
+Sequence_Modeling_Part1.pdf;How do we measure how surprised a language model is by the data?;1;44,45,46;paraphrase
+BackToDeepLearning.pdf;How can pre-trained vectors be adapted to sentiment analysis?;1;7,11,12;paraphrase
+BackToDeepLearning.pdf;What is it called when one network learns several tasks at the same time?;1;13;paraphrase
+SentimentAnalysis_Data.pdf;How do we check that annotators agree with each other?;1;23,24,25,26,27;paraphrase
+DeepLearningIntro.pdf;Why learn representations automatically instead of designing features by hand?;1;4,5,7;paraphrase

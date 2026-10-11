@@ -1,0 +1,227 @@
+{
+  "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+  "source_file": "Chap1GL-Introduction.pdf",
+  "report": {
+    "n_generated": 7,
+    "n_valid": 6,
+    "rejections": {
+      "E10": 1
+    },
+    "warnings": {
+      "W1": 1,
+      "W3": 2
+    },
+    "by_template": {
+      "definition_term": 4,
+      "definition_meaning": 2
+    },
+    "by_difficulty": {
+      "MEDIUM": 1,
+      "EASY": 5
+    },
+    "rejected": [
+      {
+        "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0059",
+        "template": "definition_meaning",
+        "question": "D'après le cours, que désigne « Exemples » ?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "5f5f6729fc5e",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits. »",
+      "options": [
+        "Norme qualité",
+        "Coût",
+        "Exemples",
+        "GL"
+      ],
+      "answer": "Coût",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 7, « Intérêt du génie logiciel (3/5) Les catastrophes informatiques ») : « Coût : 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits. »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0023",
+      "section_id": 13,
+      "section_title": "Intérêt du génie logiciel (3/5) Les catastrophes informatiques",
+      "page": 7,
+      "source_text": "Coût : 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits.",
+      "concept": "Coût",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "88ed344eb27a",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Erreur » ?",
+      "options": [
+        "N’importe quel outil utilisé lors du développement logiciel.",
+        "Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .",
+        "Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme",
+        "Rational Rose, Power AMC, etc."
+      ],
+      "answer": "Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 8, « Intérêt du génie logiciel (4/5) Les catastrophes informatiques ») : « Erreur : Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0027",
+      "section_id": 14,
+      "section_title": "Intérêt du génie logiciel (4/5) Les catastrophes informatiques",
+      "page": 8,
+      "source_text": "Erreur : Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme",
+      "concept": "Erreur",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "d3c80e898177",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« N’importe quel outil utilisé lors du développement logiciel. »",
+      "options": [
+        "Norme qualité",
+        "Outils de développement",
+        "Ateliers de génie logiciel (AGL)",
+        "Erreur"
+      ],
+      "answer": "Outils de développement",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 16, « Eléments clés du génie logiciel (3/4) ») : « Outils de développement : N’importe quel outil utilisé lors du développement logiciel. »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0056",
+      "section_id": 22,
+      "section_title": "Eléments clés du génie logiciel (3/4)",
+      "page": 16,
+      "source_text": "Outils de développement : N’importe quel outil utilisé lors du développement logiciel.",
+      "concept": "Outils de développement",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "e13c5703f629",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Exemples » ?",
+      "options": [
+        "Rational Rose, Power AMC, etc.",
+        "Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme",
+        "Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .",
+        "N’importe quel outil utilisé lors du développement logiciel."
+      ],
+      "answer": "Rational Rose, Power AMC, etc.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 16, « Eléments clés du génie logiciel (3/4) ») : « Exemples : Editeurs de texte, Outils de gestion de projet, Compilateurs, IDE, etc. »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0057",
+      "section_id": 22,
+      "section_title": "Eléments clés du génie logiciel (3/4)",
+      "page": 16,
+      "source_text": "Exemples : Editeurs de texte, Outils de gestion de projet, Compilateurs, IDE, etc.",
+      "concept": "Exemples",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "018265d233db",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis . »",
+      "options": [
+        "Ateliers de génie logiciel (AGL)",
+        "Outils de développement",
+        "Erreur",
+        "Norme qualité"
+      ],
+      "answer": "Ateliers de génie logiciel (AGL)",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 16, « Eléments clés du génie logiciel (3/4) ») : « Ateliers de génie logiciel (AGL) : Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis . »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0058",
+      "section_id": 22,
+      "section_title": "Eléments clés du génie logiciel (3/4)",
+      "page": 16,
+      "source_text": "Ateliers de génie logiciel (AGL) : Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .",
+      "concept": "Ateliers de génie",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "b072d26b6297",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné. »",
+      "options": [
+        "Erreur",
+        "Outils de développement",
+        "Coût",
+        "Norme qualité"
+      ],
+      "answer": "Norme qualité",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 17, « Eléments clés du génie logiciel (4/4) ») : « Norme qualité : « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné. »",
+      "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+      "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0061",
+      "section_id": 23,
+      "section_title": "Eléments clés du génie logiciel (4/4)",
+      "page": 17,
+      "source_text": "Norme qualité : « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné.",
+      "concept": "Norme qualité",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

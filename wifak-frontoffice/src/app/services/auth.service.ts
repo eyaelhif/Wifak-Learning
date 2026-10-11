@@ -66,6 +66,37 @@ export class AuthService {
     return permissions.length === 0 || permissions.some(permission => this.hasPermission(permission));
   }
 
+  /** Vrai si l'utilisateur a accès au backoffice (même règle que le backoffice). */
+  hasBackofficeAccess(): boolean {
+    const user = this.getCurrentUser();
+    const role = (user?.role || '').toUpperCase();
+    const profils = (user?.profils || []).map(p => p.toUpperCase());
+    const permissions = user?.permissions || [];
+    const backofficeProfils = ['ADMIN', 'ADMINISTRATEUR', 'PROF', 'PROFESSEUR', 'ENSEIGNANT', 'FORMATEUR', 'TUTEUR'];
+    const backofficePermissions = [
+      'MANAGE_USERS', 'MANAGE_PROFILS', 'VIEW_COURSES', 'CREATE_COURSE', 'EDIT_COURSE', 'DELETE_COURSE',
+      'VALIDATE_CONTENT', 'GENERATE_AI_CONTENT', 'CREATE_QUIZ', 'EDIT_QUIZ', 'DELETE_QUIZ', 'VIEW_STATISTICS'
+    ];
+    return role === 'ADMIN'
+      || profils.some(p => backofficeProfils.includes(p))
+      || permissions.some(p => backofficePermissions.includes(p));
+  }
+
+  /**
+   * Adresse du backoffice avec la session courante : le backoffice (autre
+   * port, donc autre stockage navigateur) reprend le jeton sans redemander
+   * de connexion.
+   */
+  buildBackofficeSessionUrl(baseUrl: string, route = '/admin/dashboard'): string {
+    const token = this.getToken();
+    const user = this.getCurrentUser();
+    if (!token || !user) {
+      return `${baseUrl}#${route}`;
+    }
+    const params = new URLSearchParams({ token, user: JSON.stringify(user) });
+    return `${baseUrl}?${params.toString()}#${route}`;
+  }
+
   acceptTransferredSession(): boolean {
     const params = new URLSearchParams(window.location.search);
     const token = params.get('token');

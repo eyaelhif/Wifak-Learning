@@ -233,3 +233,46 @@
     transform: translateX(0);
   }
 }
+
+/* Carte utilisateur : lien vers « Mon profil » + bouton de déconnexion */
+.wifak-user-card {
+  cursor: default;
+}
+
+.wifak-user-link {
+  align-items: center;
+  color: inherit;
+  display: flex;
+  flex: 1;
+  gap: .75rem;
+  min-width: 0;
+  text-decoration: none;
+}
+
+.wifak-user-link:hover {
+  text-decoration: none;
+}
+
+.wifak-user-avatar {
+  overflow: hidden;
+}
+
+.wifak-user-avatar img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.wifak-logout {
+  background: transparent;
+  border: 0;
+  border-radius: 8px;
+  color: var(--wifak-muted);
+  cursor: pointer;
+  padding: .35rem .45rem;
+}
+
+.wifak-logout:hover {
+  background: rgba(192, 57, 43, .08);
+  color: var(--wifak-crimson);
+}

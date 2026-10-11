@@ -8,7 +8,7 @@
   </div>
   <div class="logo-text">
     <div class="logo-name">Wifak Learning</div>
-    <div class="logo-tagline">KNOWLEDGE. REFINED.</div>
+    <div class="logo-tagline">LE SAVOIR, AFFINÉ.</div>
   </div>
 </a>
 
@@ -25,28 +25,41 @@
     <!-- Right side -->
     <div class="nav-right">
 
-      <!-- Search -->
-      <div class="search-pill">
-        <span>🔍</span>
-        <span class="search-placeholder">Search courses, skills…</span>
-        <kbd class="search-kbd">⌘K</kbd>
-      </div>
+      <!-- Recherche : ouvre le catalogue des cours (barre de recherche) -->
+      <a class="search-btn" routerLink="/frontoffice/courses" title="Rechercher un cours" aria-label="Rechercher un cours">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </a>
 
-      <!-- Streak -->
-      <div class="streak-pill">
+      <!-- Série de jours de visite (réelle) -->
+      <div class="streak-pill" *ngIf="points" [title]="points.streakDays + ' jour(s) de visite d\'affilée'">
         <span class="flame">🔥</span>
-        <span>12 days</span>
+        <span class="streak-text">{{ points.streakDays }} j</span>
       </div>
 
-      <!-- Bell -->
-      <button class="icon-btn">🔔</button>
+      <!-- Total de points -->
+      <a class="points-pill" *ngIf="points" routerLink="/frontoffice/profile"
+         [title]="(points.badge ? 'Badge ' + points.badge.name + ' · ' : '') + 'Niveau ' + points.level.name">
+        <span class="badge-dot" *ngIf="points.badge as b" [style.background]="b.color"><i class="fas" [ngClass]="b.icon"></i></span>
+        <span class="points-star" *ngIf="!points.badge">★</span>
+        <span>{{ points.total }} pts</span>
+      </a>
 
-      <button class="icon-btn" type="button" title="Backoffice" (click)="openBackoffice()">BO</button>
+      <!-- Accès au backoffice (comptes formateur / administrateur) -->
+      <button *ngIf="canOpenBackoffice" class="backoffice-btn" type="button" title="Ouvrir le backoffice" (click)="openBackoffice()">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        <span>Backoffice</span>
+      </button>
 
-      <button class="user-avatar" type="button" title="Logout" (click)="logout()">
+      <button class="user-avatar" type="button" title="Se déconnecter" (click)="logout()">
         {{ (currentUser?.fullName || 'WL').slice(0, 2).toUpperCase() }}
       </button>
 
     </div>
+  </div>
+
+  <!-- Gain de points (« +10 points ») -->
+  <div class="points-toast" *ngIf="gain" role="status">
+    <strong>+{{ gain.points }} points</strong>
+    <span>{{ gain.label }}</span>
   </div>
 </header>

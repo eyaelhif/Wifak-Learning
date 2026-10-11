@@ -4,3 +4,26 @@
   padding-bottom: 1rem;
   padding-top: 1rem;
 }
+
+.permission-group {
+  border: 1px solid var(--wifak-border, #e5e1d8);
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem .5rem;
+}
+
+.permission-group-head {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: .75rem;
+}
+
+.permission-group-head h4 {
+  color: var(--wifak-navy, #1b2b5e);
+  font-size: .8rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  margin: 0;
+  text-transform: uppercase;
+}

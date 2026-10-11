@@ -24,7 +24,7 @@ public class LessonService {
     public LessonResponseDTO createLesson(Long chapterId, LessonRequestDTO dto) {
 
         Chapter chapter = chapterRepository.findById(chapterId)
-                .orElseThrow(() -> new RuntimeException("Chapter not found"));
+                .orElseThrow(() -> new RuntimeException("Chapitre introuvable."));
 
         Lesson lesson = new Lesson();
 
@@ -50,14 +50,14 @@ public class LessonService {
     @Transactional(readOnly = true)
     public LessonResponseDTO getLesson(Long lessonId) {
         Lesson lesson = lessonRepository.findById(lessonId)
-                .orElseThrow(() -> new RuntimeException("Lesson not found"));
+                .orElseThrow(() -> new RuntimeException("Leçon introuvable."));
         return mapToDTO(lesson);
     }
 
     public LessonResponseDTO updateLesson(Long lessonId, LessonRequestDTO dto) {
 
         Lesson lesson = lessonRepository.findById(lessonId)
-                .orElseThrow(() -> new RuntimeException("Lesson not found"));
+                .orElseThrow(() -> new RuntimeException("Leçon introuvable."));
 
         // update fields (only if provided)
         if (dto.title() != null) lesson.setTitle(dto.title());
@@ -72,7 +72,7 @@ public class LessonService {
 
     public void deleteLesson(Long lessonId) {
         if (!lessonRepository.existsById(lessonId)) {
-            throw new RuntimeException("Lesson not found");
+            throw new RuntimeException("Leçon introuvable.");
         }
         lessonRepository.deleteById(lessonId);
     }

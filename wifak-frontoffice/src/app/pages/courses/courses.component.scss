@@ -33,7 +33,7 @@
 }
 
 .text-gold {
-  background: linear-gradient(90deg, #D4A843, #f5d078);
+  background: linear-gradient(90deg, #CF293E, #E0566B);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -84,7 +84,7 @@
   color: #0F1C3F;
   cursor: pointer;
   transition: all 0.2s;
-  &:hover { border-color: #D4A843; color: #D4A843; }
+  &:hover { border-color: #CF293E; color: #CF293E; }
   &.active {
     background: linear-gradient(135deg, #0F1C3F, #1e2f6b);
     color: white;
@@ -107,14 +107,16 @@
 .featured-bg {
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, #0F1C3F 0%, #2d1b4e 60%, #6b1f3a 100%);
+  background: linear-gradient(135deg, #0F1C3F 0%, #1F436A 60%, #9F2834 100%);
+  background-size: cover;
+  background-position: center;
 }
 
 .featured-glow {
   position: absolute;
   right: 0; top: 0;
   width: 50%; height: 100%;
-  background: radial-gradient(ellipse at right, #D4A843, transparent 70%);
+  background: radial-gradient(ellipse at right, #CF293E, transparent 70%);
   opacity: 0.3;
   filter: blur(30px);
 }
@@ -128,9 +130,9 @@
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.2em;
-  color: #D4A843;
+  color: #CF293E;
   background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(212,168,67,0.4);
+  border: 1px solid rgba(207, 41, 62,0.4);
 }
 
 .featured-title {
@@ -167,7 +169,7 @@
   align-items: center;
   gap: 0.5rem;
   transition: transform 0.2s, box-shadow 0.2s;
-  &:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(212,168,67,0.4); }
+  &:hover { transform: scale(1.05); box-shadow: 0 0 30px rgba(207, 41, 62,0.4); }
 }
 
 .featured-meta { color: rgba(255,255,255,0.6); font-size: 0.875rem; }
@@ -193,12 +195,30 @@
 }
 
 .course-thumb {
-  height: 140px;
+  height: 150px;
   position: relative;
+  background-size: cover !important;
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   padding: 1rem;
+}
+
+.course-video {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 9999px;
+  background: rgba(207, 41, 62, 0.92);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
 .course-difficulty {
@@ -207,7 +227,8 @@
   padding: 0.25rem 0.6rem;
   border-radius: 9999px;
   border: 1.5px solid;
-  background: rgba(0,0,0,0.3);
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 2px 8px rgba(15, 28, 63, 0.18);
 }
 
 .course-rating {
@@ -225,7 +246,7 @@
   font-size: 0.7rem;
   font-weight: 700;
   letter-spacing: 0.15em;
-  color: #D4A843;
+  color: #CF293E;
   text-transform: uppercase;
 }
 
@@ -241,6 +262,60 @@
   font-size: 0.8rem;
   color: #888;
   margin-top: 0.25rem;
+}
+
+.course-summary {
+  margin-top: 0.75rem;
+  padding: 0.7rem 0.8rem;
+  border-radius: 0.75rem;
+  background: rgba(15, 28, 63, 0.04);
+  border-left: 3px solid #CF293E;
+
+  .summary-label {
+    display: block;
+    font-size: 0.65rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #9F2834;
+    margin-bottom: 0.25rem;
+  }
+
+  p {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    color: #475467;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+
+    &.expanded {
+      display: block;
+      -webkit-line-clamp: unset;
+    }
+  }
+
+  .summary-toggle {
+    margin-top: 0.3rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #0F1C3F;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+
+    &:hover { text-decoration: underline; }
+  }
+}
+
+.featured-desc {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  max-width: 720px;
 }
 
 .course-meta {
@@ -267,14 +342,14 @@
 .progress-fill {
   height: 100%;
   border-radius: 9999px;
-  background: linear-gradient(90deg, #D4A843, #f5d078);
+  background: linear-gradient(90deg, #CF293E, #E0566B);
   transition: width 1s ease;
 }
 
 .progress-pct {
   font-size: 0.75rem;
   font-weight: 600;
-  color: #D4A843;
+  color: #CF293E;
 }
 
 .course-btn {
@@ -291,8 +366,8 @@
   color: white;
   &:hover { opacity: 0.9; transform: scale(1.02); }
   &.continue {
-    background: linear-gradient(135deg, #D4A843, #f5d078);
-    color: #0F1C3F;
+    background: linear-gradient(135deg, #CF293E, #E0566B);
+    color: #FFFFFF;
   }
   &.done {
     background: #f0fdf4;

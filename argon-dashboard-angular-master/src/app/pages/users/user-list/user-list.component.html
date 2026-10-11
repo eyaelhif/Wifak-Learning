@@ -10,12 +10,12 @@
       <div class="card shadow">
         <div class="card-header border-0 d-flex align-items-center justify-content-between">
           <div>
-            <h3 class="mb-0">Users</h3>
-            <small class="text-muted">Manage learner, instructor, and administrator accounts by profile.</small>
+            <h3 class="mb-0">Utilisateurs</h3>
+            <small class="text-muted">Gérez les comptes des apprenants, formateurs et administrateurs selon leur profil.</small>
           </div>
-          <a class="btn btn-sm btn-primary" routerLink="/users/new">
+          <a class="btn btn-sm btn-primary" routerLink="/admin/users/new">
             <i class="ni ni-fat-add"></i>
-            New user
+            Nouvel utilisateur
           </a>
         </div>
 
@@ -28,32 +28,31 @@
           <table class="table align-items-center table-flush">
             <thead class="thead-light">
               <tr>
-                <th scope="col">Name</th>
-                <th scope="col">Email</th>
-                <th scope="col">Status</th>
-                <th scope="col">Profiles</th>
-                <th scope="col">Permissions</th>
-                <th scope="col">Courses</th>
-                <th scope="col">Created at</th>
-                <th scope="col">Updated at</th>
-                <th scope="col">Last login</th>
+                <th scope="col">Nom</th>
+                <th scope="col">E-mail</th>
+                <th scope="col">Statut</th>
+                <th scope="col">Profils</th>
+                <th scope="col" class="text-center">Cours mis en ligne</th>
+                <th scope="col">Points</th>
+                <th scope="col">Créé le</th>
+                <th scope="col">Dernière connexion</th>
                 <th scope="col" class="text-right">Actions</th>
               </tr>
             </thead>
             <tbody>
               <tr *ngIf="loading">
-                <td colspan="10" class="text-center py-5">Loading users...</td>
+                <td colspan="9" class="text-center py-5">Chargement des utilisateurs...</td>
               </tr>
               <tr *ngIf="!loading && users.length === 0">
-                <td colspan="10" class="text-center py-5">No users found.</td>
+                <td colspan="9" class="text-center py-5">Aucun utilisateur trouvé.</td>
               </tr>
-              <tr *ngFor="let user of users">
+              <tr *ngFor="let user of users | paginate:page">
                 <th scope="row">{{ user.fullName }}</th>
                 <td>{{ user.email }}</td>
                 <td>
                   <span class="badge badge-dot mr-4">
                     <i [class]="user.active ? 'bg-success' : 'bg-warning'"></i>
-                    {{ user.active ? 'Active' : 'Inactive' }}
+                    {{ user.active ? 'Actif' : 'Inactif' }}
                   </span>
                 </td>
                 <td>
@@ -61,26 +60,40 @@
                     {{ profil }}
                   </span>
                 </td>
-                <td>
-                  <span class="badge badge-primary mr-1 mb-1" *ngFor="let permission of user.permissions">
-                    {{ permission }}
-                  </span>
+                <td class="text-center">
+                  <span class="course-count" [class.zero]="!courseCountOf(user).total">{{ courseCountOf(user).total }}</span>
+                  <small class="d-block text-muted" *ngIf="courseCountOf(user).total">
+                    {{ courseCountOf(user).published }} publié{{ courseCountOf(user).published > 1 ? 's' : '' }}<span *ngIf="courseCountOf(user).pending"> · {{ courseCountOf(user).pending }} en attente</span>
+                  </small>
                 </td>
-                <td class="text-wrap">{{ getCourseTitles(user) }}</td>
+                <td>
+                  <span class="points-badge" [title]="'Niveau ' + levelOf(user)">★ {{ pointsOf(user) }}</span>
+                  <small class="d-block text-muted">{{ levelOf(user) }}</small>
+                </td>
                 <td>{{ formatDate(user.createdAt) }}</td>
-                <td>{{ formatDate(user.updatedAt) }}</td>
-                <td>{{ formatDate(user.lastLoginAt) }}</td>
-                <td class="text-right">
-                  <a class="btn btn-sm btn-neutral" [routerLink]="['/users', user.id, 'edit']">Edit</a>
-                  <a class="btn btn-sm btn-info" [routerLink]="['/users', user.id, 'profils']">Profiles</a>
+                <td>
+                  <ng-container *ngIf="user.lastLoginAt; else neverLogged">
+                    <span class="d-block">{{ formatDate(user.lastLoginAt) }}</span>
+                    <small class="text-muted">{{ relativeDate(user.lastLoginAt) }}</small>
+                  </ng-container>
+                  <ng-template #neverLogged><span class="text-muted">Jamais connecté</span></ng-template>
+                </td>
+                <td class="text-right actions-cell">
+                  <a class="btn btn-sm btn-primary" [routerLink]="['/admin/users', user.id, 'statistics']"
+                     title="Connexions, temps de formation, cours, quiz, points">
+                    <i class="ni ni-chart-bar-32"></i> Statistiques
+                  </a>
+                  <a class="btn btn-sm btn-neutral" [routerLink]="['/admin/users', user.id, 'edit']">Modifier</a>
+                  <a class="btn btn-sm btn-info" [routerLink]="['/admin/users', user.id, 'profils']">Profils</a>
                   <button class="btn btn-sm btn-danger" type="button" (click)="deleteUser(user)" [disabled]="loading">
-                    Delete
+                    Supprimer
                   </button>
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
+        <app-pagination [total]="users.length" [(page)]="page" label="utilisateurs"></app-pagination>
       </div>
     </div>
   </div>

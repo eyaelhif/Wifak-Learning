@@ -24,16 +24,34 @@ public class AuthorizationDataInitializer implements ApplicationRunner {
 
     private static final String ADMIN_PROFIL_NAME = "ADMIN";
 
-    private static final Map<String, String> DEFAULT_PERMISSIONS = new LinkedHashMap<>();
+    /**
+     * Catalogue FIXE des permissions de l'application.
+     *
+     * Les permissions ne se créent plus depuis le backoffice : elles
+     * correspondent aux fonctionnalités réellement protégées dans le code.
+     * Un administrateur crée des PROFILS et leur attribue ces permissions.
+     * Ce catalogue est (re)synchronisé à chaque démarrage.
+     */
+    public static final Map<String, String> DEFAULT_PERMISSIONS = new LinkedHashMap<>();
 
     static {
-        DEFAULT_PERMISSIONS.put("MANAGE_USERS", "Manage users and profiles");
-        DEFAULT_PERMISSIONS.put("CREATE_QUIZ", "Create quizzes");
-        DEFAULT_PERMISSIONS.put("EDIT_QUIZ", "Edit quizzes");
-        DEFAULT_PERMISSIONS.put("DELETE_QUIZ", "Delete quizzes");
-        DEFAULT_PERMISSIONS.put("VIEW_STATISTICS", "View statistics and analytics");
-        DEFAULT_PERMISSIONS.put("GENERATE_AI_CONTENT", "Generate AI content");
-        DEFAULT_PERMISSIONS.put("VALIDATE_CONTENT", "Validate generated content");
+        // Utilisateurs & accès
+        DEFAULT_PERMISSIONS.put("MANAGE_USERS", "Utilisateurs : créer, modifier, désactiver et supprimer des comptes");
+        DEFAULT_PERMISSIONS.put("MANAGE_PROFILS", "Profils : créer des profils et leur attribuer des permissions");
+        // Cours
+        DEFAULT_PERMISSIONS.put("VIEW_COURSES", "Cours : consulter la liste des cours et leur contenu dans le backoffice");
+        DEFAULT_PERMISSIONS.put("CREATE_COURSE", "Cours : créer un nouveau cours");
+        DEFAULT_PERMISSIONS.put("EDIT_COURSE", "Cours : modifier un cours, ses chapitres et ses leçons");
+        DEFAULT_PERMISSIONS.put("DELETE_COURSE", "Cours : supprimer un cours");
+        // Contenu IA
+        DEFAULT_PERMISSIONS.put("GENERATE_AI_CONTENT", "IA : importer un PDF et lancer l'analyse IA (slides, flashcards, quiz)");
+        DEFAULT_PERMISSIONS.put("VALIDATE_CONTENT", "IA : valider et publier le contenu généré dans le frontoffice");
+        // Quiz
+        DEFAULT_PERMISSIONS.put("CREATE_QUIZ", "Quiz : créer des quiz");
+        DEFAULT_PERMISSIONS.put("EDIT_QUIZ", "Quiz : modifier des quiz");
+        DEFAULT_PERMISSIONS.put("DELETE_QUIZ", "Quiz : supprimer des quiz");
+        // Suivi
+        DEFAULT_PERMISSIONS.put("VIEW_STATISTICS", "Suivi : voir les statistiques, la progression des apprenants et les avis");
     }
 
     private final PermissionRepository permissionRepository;
@@ -45,13 +63,13 @@ public class AuthorizationDataInitializer implements ApplicationRunner {
     public void run(ApplicationArguments args) {
         Set<Permission> adminPermissions = DEFAULT_PERMISSIONS.entrySet()
                 .stream()
-                .map(entry -> permissionRepository.findByName(entry.getKey())
-                        .orElseGet(() -> permissionRepository.save(
-                                Permission.builder()
-                                        .name(entry.getKey())
-                                        .description(entry.getValue())
-                                        .build()
-                        )))
+                .map(entry -> {
+                    Permission permission = permissionRepository.findByName(entry.getKey())
+                            .orElseGet(() -> Permission.builder().name(entry.getKey()).build());
+                    // Description toujours alignée sur le catalogue.
+                    permission.setDescription(entry.getValue());
+                    return permissionRepository.save(permission);
+                })
                 .collect(Collectors.toSet());
 
         Profil adminProfil = profilRepository.findByName(ADMIN_PROFIL_NAME)

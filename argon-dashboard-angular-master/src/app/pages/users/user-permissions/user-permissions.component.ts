@@ -59,20 +59,20 @@ export class UserPermissionsComponent implements OnInit {
       .pipe(finalize(() => (this.saving = false)))
       .subscribe({
         next: () => {
-          this.router.navigate(['/users']);
+          this.router.navigate(['/admin/users']);
         },
         error: (err) => {
-          let errorMessage = 'Unable to save user profiles.';
+          let errorMessage = 'Impossible d\'enregistrer les profils de l\'utilisateur.';
           if (err?.status === 0) {
-            errorMessage = 'Network error: Backend server is not responding. Check if the API is running at http://localhost:8089';
+            errorMessage = 'Erreur réseau : le serveur ne répond pas. Vérifiez que l\'API est démarrée sur http://localhost:8089.';
           } else if (err?.status === 401) {
-            errorMessage = 'Unauthorized: Your session has expired. Please login again.';
+            errorMessage = 'Votre session a expiré. Veuillez vous reconnecter.';
           } else if (err?.status === 403) {
-            errorMessage = 'Forbidden: You do not have permission to modify user profiles.';
+            errorMessage = 'Vous n\'avez pas la permission de modifier les profils des utilisateurs.';
           } else if (err?.status === 404) {
-            errorMessage = 'Error: The API endpoint for updating profiles was not found on the server.';
+            errorMessage = 'Erreur : le service de mise à jour des profils est introuvable sur le serveur.';
           } else if (err?.status >= 500) {
-            errorMessage = `Server error (${err?.status}): ${err?.error?.message || 'The backend server encountered an error.'}`;
+            errorMessage = `Erreur du serveur (${err?.status}) : ${err?.error?.message || 'le serveur a rencontré une erreur.'}`;
           } else if (err?.error?.message) {
             errorMessage = err.error.message;
           }
@@ -98,11 +98,11 @@ export class UserPermissionsComponent implements OnInit {
                 .map((profil) => profil.id)
             );
           },
-          error: () => (this.error = 'Unable to load profiles.')
+          error: () => (this.error = 'Impossible de charger les profils.')
         });
       },
       error: () => {
-        this.error = 'Unable to load user.';
+        this.error = 'Impossible de charger l\'utilisateur.';
         this.loading = false;
       }
     });

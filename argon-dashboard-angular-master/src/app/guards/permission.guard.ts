@@ -16,6 +16,6 @@ export class PermissionGuard implements CanActivate {
       return true;
     }
 
-    return this.router.createUrlTree(['/dashboard']);
+    return this.router.createUrlTree(['/admin/dashboard']);
   }
 }

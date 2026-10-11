@@ -1,0 +1,195 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+41528d21-45be-42a4-b7f8-f82676ba5477::0000,1,Back to deep learning options,NON_IMPORTANT,0.002,,,,Back to deep,Back to deep learning options
+41528d21-45be-42a4-b7f8-f82676ba5477::0001,2,Different ways of using NN for classification,NON_IMPORTANT,0.006,,,,using NN,Different ways of using NN for classification
+41528d21-45be-42a4-b7f8-f82676ba5477::0002,2,Different ways of using NN for classification,NON_IMPORTANT,0.18,,,,using NN,Train multilayer neural network (NN) architectures in an end-to-end fashion
+41528d21-45be-42a4-b7f8-f82676ba5477::0003,2,Different ways of using NN for classification,NON_IMPORTANT,0.12,,,,using NN,Use pre-trained word vectors and learn a NN
+41528d21-45be-42a4-b7f8-f82676ba5477::0004,2,classifier,NON_IMPORTANT,0.173,,,,classifier,Train your own word vectors on your data
+41528d21-45be-42a4-b7f8-f82676ba5477::0005,2,classifier,NON_IMPORTANT,0.047,,,,classifier,Re-train vectors for your task
+41528d21-45be-42a4-b7f8-f82676ba5477::0006,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.008,,,,NN,Use pre-trained word vectors and learn a NN classifier
+41528d21-45be-42a4-b7f8-f82676ba5477::0007,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.275,,,,,The best option if you have a small training dataset
+41528d21-45be-42a4-b7f8-f82676ba5477::0008,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.364,,,,NN,Use pre-trained word vectors as input to learn a NN classifier on your data/task
+41528d21-45be-42a4-b7f8-f82676ba5477::0009,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.27,,,,pre-trained word vectors,"pre-trained word vectors : representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0010,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.032,,,,,can be considered a basic transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0011,3,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.429,,,,,drawback : pre-trained models have difficulties to deal with data that is different from the one they have been pre-trained on (ex : wikipedia data to twitter data).
+41528d21-45be-42a4-b7f8-f82676ba5477::0012,4,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.008,,,,NN,Use pre-trained word vectors and learn a NN classifier
+41528d21-45be-42a4-b7f8-f82676ba5477::0013,4,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.38,,,,,"Example : data (dialogue), task (sentiment analysis)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0014,4,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.036,,,,Valentin Barriere,"→ In Valentin Barriere, Chloé Clavel, Slim Essid : «"
+41528d21-45be-42a4-b7f8-f82676ba5477::0015,4,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.142,,,,ICASSP,"Attitude Classification in Adjacency Pairs of a Human-Agent Interaction with Hidden Conditional Random Fields », ICASSP 2018"
+41528d21-45be-42a4-b7f8-f82676ba5477::0016,4,Use pre-trained word vectors and learn a NN classifier,NON_IMPORTANT,0.023,,,,Google News,→ we had about 500 utterances and we used word2vec representations learnt from a Google News corpus of 100 billions words https: //code.google.com/archive/p/word2vec/
+41528d21-45be-42a4-b7f8-f82676ba5477::0017,5,Different ways of using NN for classification,NON_IMPORTANT,0.006,,,,using NN,Different ways of using NN for classification
+41528d21-45be-42a4-b7f8-f82676ba5477::0018,5,Different ways of using NN for classification,NON_IMPORTANT,0.132,,,,using NN,Use pre-trained word vectors and learn a NN classifier
+41528d21-45be-42a4-b7f8-f82676ba5477::0019,6,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.03,,,,,Fine-tune vectors on your data - unsupervised transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0020,6,→ Use pre-trained word vectors,NON_IMPORTANT,0.003,,,,→ Use pre-trained,→ Use pre-trained word vectors
+41528d21-45be-42a4-b7f8-f82676ba5477::0021,6,"→ Fine-tune (i.e., change the pre-trained weights) the pretrained model on the target data",NON_IMPORTANT,0.038,,,,,"→ Fine-tune (i.e., change the pre-trained weights) the pretrained model on the target data"
+41528d21-45be-42a4-b7f8-f82676ba5477::0022,6,"The best option when using sufficient training target data with peculiarities (domain, conversations)",NON_IMPORTANT,0.069,,,,,"The best option when using sufficient training target data with peculiarities (domain, conversations)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0023,7,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.03,,,,,Fine-tune vectors on your data - unsupervised transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0024,7,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.041,,,,,Example 1 (basic pre-training objective)
+41528d21-45be-42a4-b7f8-f82676ba5477::0025,7,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.238,,,,EDF,"→ Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective"
+41528d21-45be-42a4-b7f8-f82676ba5477::0026,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.025,,,,,Fine-tune vectors on your data - unsupervised transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0027,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.1,,,,,Example 2 (specific pre-training objectives)
+41528d21-45be-42a4-b7f8-f82676ba5477::0028,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.214,,,,,Data : 55 millions of conversations (OpenSubtitles)
+41528d21-45be-42a4-b7f8-f82676ba5477::0029,8,Fine-tune vectors on your data - unsupervised transfer learning,IMPORTANT,0.662,DEFINITION,DEFINITION,EASY,Method,Method : transformer-based encoders using specific pre- training objectives (ex.
+41528d21-45be-42a4-b7f8-f82676ba5477::0030,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.028,,,,,identify corrupt tokens in an utterance)
+41528d21-45be-42a4-b7f8-f82676ba5477::0031,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.099,,,,Colombo,"Chapuis, E., Colombo, P., Manica, M., Labeau, M."
+41528d21-45be-42a4-b7f8-f82676ba5477::0032,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.02,,,,Hierarchical,"and Clavel, C., Hierarchical pre-training for"
+41528d21-45be-42a4-b7f8-f82676ba5477::0033,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.043,,,,,(a) u4 is chosen to be masked.
+41528d21-45be-42a4-b7f8-f82676ba5477::0034,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.019,,,,MASK,[MASK] [MASK] [MASK] [MASK] [MASK]
+41528d21-45be-42a4-b7f8-f82676ba5477::0035,8,Fine-tune vectors on your data - unsupervised transfer learning,NON_IMPORTANT,0.075,,,,Corrupted,(b) Corrupted tokens sequence labelling in spoken dialog.
+41528d21-45be-42a4-b7f8-f82676ba5477::0036,9,Different ways of using NN for classification,NON_IMPORTANT,0.007,,,,using NN,Different ways of using NN for classification
+41528d21-45be-42a4-b7f8-f82676ba5477::0037,10,Fine-tune vectors for your task - transfer learning,NON_IMPORTANT,0.007,,,,transfer learning,Fine-tune vectors for your task - transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0038,10,Approach :,NON_IMPORTANT,0.001,,,,Approach,Approach :
+41528d21-45be-42a4-b7f8-f82676ba5477::0039,10,→ use a pre-trained word embeddings,NON_IMPORTANT,0.003,,,,→ use,→ use a pre-trained word embeddings
+41528d21-45be-42a4-b7f8-f82676ba5477::0040,10,→ Fine-tune the pretrained model on a specific downstream task using the small labelled dataset,NON_IMPORTANT,0.051,,,,,→ Fine-tune the pretrained model on a specific downstream task using the small labelled dataset
+41528d21-45be-42a4-b7f8-f82676ba5477::0041,10,The best option when sufficient (but not massive) data with a small labelled subset,NON_IMPORTANT,0.019,,,,,The best option when sufficient (but not massive) data with a small labelled subset
+41528d21-45be-42a4-b7f8-f82676ba5477::0042,11,Example for sentiment analysis,NON_IMPORTANT,0.003,,,,,Example for sentiment analysis
+41528d21-45be-42a4-b7f8-f82676ba5477::0043,11,Example for sentiment analysis,NON_IMPORTANT,0.107,,,,,Why fine-tuning representations for sentiment analysis?
+41528d21-45be-42a4-b7f8-f82676ba5477::0044,11,Example for sentiment analysis,NON_IMPORTANT,0.047,,,,,happy » and « sad » will have similar representations as they occur in similar context
+41528d21-45be-42a4-b7f8-f82676ba5477::0045,11,Example for sentiment analysis,NON_IMPORTANT,0.192,,,,,Need to learn representations able to better distinguish the two words
+41528d21-45be-42a4-b7f8-f82676ba5477::0046,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.011,,,,Fine-tune vectors,Fine-tune vectors for your task -- transfer learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0047,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.01,,,,Drawback of fine-tuning,Drawback of fine-tuning :
+41528d21-45be-42a4-b7f8-f82676ba5477::0048,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.074,,,,Fine-tune vectors,Illustration for sentiment analysis
+41528d21-45be-42a4-b7f8-f82676ba5477::0049,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.117,,,,Fine-tune vectors,Pretrained word vectors for words in the test set
+41528d21-45be-42a4-b7f8-f82676ba5477::0050,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.341,,,,Fine-tune vectors,Word vectors fine-tuned for sentiment analysis during the training for words in the test set
+41528d21-45be-42a4-b7f8-f82676ba5477::0051,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.062,,,,Fine-tune vectors,Pre-trained vectors for words (here television)
+41528d21-45be-42a4-b7f8-f82676ba5477::0052,12,Fine-tune vectors for your task -- transfer learning,NON_IMPORTANT,0.022,,,,Fine-tune vectors,that do not appear in the training set used for fine-tuning do not change
+41528d21-45be-42a4-b7f8-f82676ba5477::0053,13,Multi-task learning,NON_IMPORTANT,0.003,,,,Multi-task learning,Multi-task learning
+41528d21-45be-42a4-b7f8-f82676ba5477::0054,13,Multi-task learning,NON_IMPORTANT,0.325,,,,Multi-task learning,"""learning tasks in parallel while using a shared representation ; what is learned for each task can help other tasks be learned better."" from Caruana, R., 1997."
+41528d21-45be-42a4-b7f8-f82676ba5477::0055,14,Example for sentiment analysis,NON_IMPORTANT,0.003,,,,,Example for sentiment analysis
+41528d21-45be-42a4-b7f8-f82676ba5477::0056,14,Example for sentiment analysis,IMPORTANT,0.865,DEFINITION,DEFINITION,EASY,SSWEu,SSWEu : different tasks/training objectives to integrate the sentiment information of tweets.
+41528d21-45be-42a4-b7f8-f82676ba5477::0057,14,Example for sentiment analysis,IMPORTANT,0.546,DEFINITION,DEFINITION,EASY,Syntactic,Syntactic : Optimize the prediction of language model score (probability of the n- gram)
+41528d21-45be-42a4-b7f8-f82676ba5477::0058,14,Example for sentiment analysis,IMPORTANT,0.814,DEFINITION,DEFINITION,EASY,Sentiment,Sentiment : Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence
+41528d21-45be-42a4-b7f8-f82676ba5477::0059,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.008,,,,Other references,Other references for sentiment word embeddings
+41528d21-45be-42a4-b7f8-f82676ba5477::0060,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.403,,,,Other references,"Ameeta Agrawal, Aijun An, and Manos Papagelis."
+41528d21-45be-42a4-b7f8-f82676ba5477::0061,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.419,,,,Other references,Learning emotion-enriched word representations.
+41528d21-45be-42a4-b7f8-f82676ba5477::0062,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.106,,,,Other references,"In COLING 2018, pages 950– 961."
+41528d21-45be-42a4-b7f8-f82676ba5477::0063,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.492,,,,Other references,"Peng Xu, Andrea Madotto, Chien-Sheng Wu, Ji Ho Park, and Pascale Fung."
+41528d21-45be-42a4-b7f8-f82676ba5477::0064,15,Other references for sentiment word embeddings,IMPORTANT,0.732,DEFINITION,DEFINITION,EASY,Emo2Vec,Emo2Vec: Learning generalized emotion representation by multitask training.
+41528d21-45be-42a4-b7f8-f82676ba5477::0065,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.437,,,,Other references,"In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018."
+41528d21-45be-42a4-b7f8-f82676ba5477::0066,15,Other references for sentiment word embeddings,NON_IMPORTANT,0.419,,,,Other references,"Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, and Sune Lehmann."
+41528d21-45be-42a4-b7f8-f82676ba5477::0067,15,Other references for sentiment word embeddings,IMPORTANT,0.693,FACT,FACT,EASY,Other references,"Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm."
+41528d21-45be-42a4-b7f8-f82676ba5477::0068,16,Another example of multi-task learning for NLP,NON_IMPORTANT,0.011,,,,NLP,Another example of multi-task learning for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0069,16,Another example of multi-task learning for NLP,IMPORTANT,0.746,DEFINITION,DEFINITION,EASY,Ten tasks,"Ten tasks : question answering, machine translation,"
+41528d21-45be-42a4-b7f8-f82676ba5477::0070,16,Another example of multi-task learning for NLP,NON_IMPORTANT,0.383,,,,,"summarization, natural language inference, sentiment analysis, semantic role labeling, relation extraction, goal-oriented dialogue, semantic parsing, and commonsense pronoun resolution."
+41528d21-45be-42a4-b7f8-f82676ba5477::0071,16,Another example of multi-task learning for NLP,NON_IMPORTANT,0.25,,,,all tasks,all tasks are cast as question answering over a context.
+41528d21-45be-42a4-b7f8-f82676ba5477::0072,16,Another example of multi-task learning for NLP,NON_IMPORTANT,0.211,,,,Question,Question : Is this sentence positive or negative ?
+41528d21-45be-42a4-b7f8-f82676ba5477::0073,16,Another example of multi-task learning for NLP,IMPORTANT,0.589,DEFINITION,DEFINITION,EASY,Context,"Context : A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film."
+41528d21-45be-42a4-b7f8-f82676ba5477::0074,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.011,,,,NLP,Another example of multi-task learning for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0075,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.411,,,,MQAN,use of a multitask question answering network (MQAN) that jointly learns all tasks without any task-specific modules or parameters.
+41528d21-45be-42a4-b7f8-f82676ba5477::0076,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.386,,,,Inputs,Inputs : question and context ; Output : answer
+41528d21-45be-42a4-b7f8-f82676ba5477::0077,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.123,,,,,learn to generalize beyond the specific domains for each of the ten tasks (ex.
+41528d21-45be-42a4-b7f8-f82676ba5477::0078,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.028,,,,,sentiment analysis on new corpora)
+41528d21-45be-42a4-b7f8-f82676ba5477::0079,17,Another example of multi-task learning for NLP,NON_IMPORTANT,0.069,,,,,make learning completely new tasks easier (ex.
+41528d21-45be-42a4-b7f8-f82676ba5477::0080,18,To go further,NON_IMPORTANT,0.002,,,,To go further,To go further
+41528d21-45be-42a4-b7f8-f82676ba5477::0081,18,To go further,NON_IMPORTANT,0.057,,,,To go further,https://www.youtube.com/watch?v=11bEQ6waefY&t= 171s&ab_channel=WASPResearchProgram (Multi Task Learning in Natural Language Processing - Barbara Plank)
+41528d21-45be-42a4-b7f8-f82676ba5477::0082,19,Example of use of NN for NLP,NON_IMPORTANT,0.003,,,,NN,Example of use of NN for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0083,19,Example of use of NN for NLP,NON_IMPORTANT,0.199,,,,Convolutional Neural Networks,Convolutional Neural Networks and Recurrent neural networks
+41528d21-45be-42a4-b7f8-f82676ba5477::0084,20,Convolutional Neural Networks,NON_IMPORTANT,0.003,,,,Convolutional Neural Networks,Convolutional Neural Networks
+41528d21-45be-42a4-b7f8-f82676ba5477::0085,20,Convolutional Neural Networks,IMPORTANT,0.69,FACT,FACT,EASY,Convolutional Neural Networks,Variation of multilayer perceptrons designed to require minimal preprocessing and using convolutional layers
+41528d21-45be-42a4-b7f8-f82676ba5477::0086,20,Convolutional Neural Networks,NON_IMPORTANT,0.291,,,,Convolutional Neural Networks,"In computer vision, the network is able to learn the filters"
+41528d21-45be-42a4-b7f8-f82676ba5477::0087,21,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.007,,,,Convolutional Neural Networks,Convolutional Neural Networks for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0088,21,Convolutional Neural Networks for NLP,IMPORTANT,0.895,DEFINITION,DEFINITION,EASY,Convolution Layer,Convolution Layer : result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window
+41528d21-45be-42a4-b7f8-f82676ba5477::0089,21,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.093,,,,Convolutional Neural Networks,"From Johnson, R., & Zhang, T."
+41528d21-45be-42a4-b7f8-f82676ba5477::0090,21,Convolutional Neural Networks for NLP,IMPORTANT,0.63,EVALUATION,ADVANTAGE,EASY,Convolutional Neural Networks,Effective use of word order for text categorization with convolutional neural networks.
+41528d21-45be-42a4-b7f8-f82676ba5477::0091,21,Convolutional Neural Networks for NLP,IMPORTANT,0.668,DEFINITION,DEFINITION,EASY,Pooling layer,Pooling layer : to perform dimension reduction
+41528d21-45be-42a4-b7f8-f82676ba5477::0092,22,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.007,,,,Convolutional Neural Networks,Convolutional Neural Networks for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0093,22,Convolutional Neural Networks for NLP,IMPORTANT,0.586,DEFINITION,DEFINITION,EASY,CNN input,CNN input for NLP : matrix representing a sentence
+41528d21-45be-42a4-b7f8-f82676ba5477::0094,22,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.028,,,,Convolutional Neural Networks,"(nlines = nwords,ncolumns = sizeembeddings)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0095,23,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.007,,,,Convolutional Neural Networks,Convolutional Neural Networks for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0096,23,Convolutional Neural Networks for NLP,IMPORTANT,0.743,FACT,FACT,EASY,Convolutional Neural Networks,Convolutional layers extract local features around each window of the given sequence of words
+41528d21-45be-42a4-b7f8-f82676ba5477::0097,23,Convolutional Neural Networks for NLP,IMPORTANT,0.81,DEFINITION,DEFINITION,EASY,Pooling layer,Pooling layer : gather representations into a global representation
+41528d21-45be-42a4-b7f8-f82676ba5477::0098,23,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.268,,,,Convolutional Neural Networks,+ CNN can model semantic clues in contextual windows
+41528d21-45be-42a4-b7f8-f82676ba5477::0099,23,Convolutional Neural Networks for NLP,NON_IMPORTANT,0.422,,,,Convolutional Neural Networks,CNN have difficulty to preserve sequential orders and to model long-term contextual information
+41528d21-45be-42a4-b7f8-f82676ba5477::0100,24,Convolutional networks for NLP,NON_IMPORTANT,0.003,,,,Convolutional networks,Convolutional networks for NLP
+41528d21-45be-42a4-b7f8-f82676ba5477::0101,25,CNN and Aspect-Based Sentiment Analysis,NON_IMPORTANT,0.004,,,,CNN and Aspect-Based,CNN and Aspect-Based Sentiment Analysis
+41528d21-45be-42a4-b7f8-f82676ba5477::0102,25,CNN and Aspect-Based Sentiment Analysis,IMPORTANT,0.582,DEFINITION,DEFINITION,EASY,Task,Task : Aspect-level sentiment classification : given
+41528d21-45be-42a4-b7f8-f82676ba5477::0103,25,CNN and Aspect-Based Sentiment Analysis,NON_IMPORTANT,0.031,,,,CNN and Aspect-Based,"a sentence s = [w1,w2,...,wi,...,wn] and"
+41528d21-45be-42a4-b7f8-f82676ba5477::0104,25,CNN and Aspect-Based Sentiment Analysis,NON_IMPORTANT,0.058,,,,CNN and Aspect-Based,"an aspect target t = [wi , wi + 1, ..., wi + m − 1]."
+41528d21-45be-42a4-b7f8-f82676ba5477::0105,25,CNN and Aspect-Based Sentiment Analysis,IMPORTANT,0.797,FACT,FACT,EASY,CNN and Aspect-Based,"The goal is to classify whether the sentiment towards the aspect in the sentence is positive, negative, or neutral."
+41528d21-45be-42a4-b7f8-f82676ba5477::0106,25,CNN and Aspect-Based Sentiment Analysis,NON_IMPORTANT,0.303,,,,Here aspect terms,Here aspect terms are given.
+41528d21-45be-42a4-b7f8-f82676ba5477::0107,25,CNN and Aspect-Based Sentiment Analysis,IMPORTANT,0.602,DEFINITION,DEFINITION,EASY,Method,Method : Parametrizing filters using aspect terms
+41528d21-45be-42a4-b7f8-f82676ba5477::0108,26,Recurrent Neural Networks,NON_IMPORTANT,0.003,,,,Recurrent Neural Networks,Recurrent Neural Networks
+41528d21-45be-42a4-b7f8-f82676ba5477::0109,26,Recurrent Neural Networks,IMPORTANT,0.57,FACT,FACT,EASY,Recurrent Neural Networks,Read inputs xt to accumulate state ht and predict outputs yt.
+41528d21-45be-42a4-b7f8-f82676ba5477::0110,26,Recurrent Neural Networks,IMPORTANT,0.694,DEFINITION,DEFINITION,HARD,Variants,"Variants : LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0111,27,Recurrent Neural Networks for ABSA,NON_IMPORTANT,0.002,,,,Recurrent Neural Networks,Recurrent Neural Networks for ABSA
+41528d21-45be-42a4-b7f8-f82676ba5477::0112,27,Recurrent Neural Networks for ABSA,NON_IMPORTANT,0.123,,,,Recurrent Neural Networks,use of bi-directional Gated Recurrent Units
+41528d21-45be-42a4-b7f8-f82676ba5477::0113,27,Recurrent Neural Networks for ABSA,NON_IMPORTANT,0.142,,,,Recurrent Neural Networks,predict the sentiment polarity of a sentence or paragraph corresponding to a given aspect
+41528d21-45be-42a4-b7f8-f82676ba5477::0114,27,Recurrent Neural Networks for ABSA,NON_IMPORTANT,0.209,,,,Recurrent Neural Networks,aspect attention extracts the aspect- related information to guide the sentiment attention to better allocate aspect-specific sentiment words (aspect (ex.
+41528d21-45be-42a4-b7f8-f82676ba5477::0115,27,Recurrent Neural Networks for ABSA,NON_IMPORTANT,0.019,,,,Recurrent Neural Networks,screen) ̸= aspect terms (ex.
+41528d21-45be-42a4-b7f8-f82676ba5477::0116,28,Recursive tensor network,NON_IMPORTANT,0.004,,,,Recursive tensor network,Recursive tensor network
+41528d21-45be-42a4-b7f8-f82676ba5477::0117,28,Recursive tensor network,IMPORTANT,0.668,FACT,FACT,EASY,Recursive tensor network,Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN
+41528d21-45be-42a4-b7f8-f82676ba5477::0118,28,Recursive tensor network,NON_IMPORTANT,0.371,,,,Recursive tensor network,"Potts, Recursive deep models for semantic compositionality over a sentiment treebank, EMNLP 2013"
+41528d21-45be-42a4-b7f8-f82676ba5477::0119,29,Recursive deep models,NON_IMPORTANT,0.003,,,,Recursive deep models,Recursive deep models
+41528d21-45be-42a4-b7f8-f82676ba5477::0120,29,Recursive deep models,IMPORTANT,0.786,DEFINITION,DEFINITION,EASY,Database,Database : Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree
+41528d21-45be-42a4-b7f8-f82676ba5477::0121,29,Recursive deep models,IMPORTANT,0.64,FACT,FACT,MEDIUM,Recursive deep models,"Each node of the tree is labelled in (-, +,0) to provide the structure that is required for the training of a recursive model"
+41528d21-45be-42a4-b7f8-f82676ba5477::0122,30,Recursive deep models,IMPORTANT,0.693,DEFINITION,DEFINITION,EASY,Training step,Training step : learning g function that compute the upper outputs in the binary tree
+41528d21-45be-42a4-b7f8-f82676ba5477::0123,30,Recursive deep models,NON_IMPORTANT,0.259,,,,Decision step,Decision step : recursively apply the activation functions :
+41528d21-45be-42a4-b7f8-f82676ba5477::0124,31,Practice,IMPORTANT,0.807,PROCESS,PROCESS,MEDIUM,Practice,A simple way to compute a distributed representation for a sentence is to add up distributed representations of the words in that sentence.
+41528d21-45be-42a4-b7f8-f82676ba5477::0125,31,Practice,NON_IMPORTANT,0.039,,,,Practice,"Consider a sentence s = (w1, ."
+41528d21-45be-42a4-b7f8-f82676ba5477::0126,31,Practice,NON_IMPORTANT,0.344,,,,Practice,", wM) of M words, and a linear sentiment analysis model parametrized by the vector w in which the predicted sentiment is"
+41528d21-45be-42a4-b7f8-f82676ba5477::0127,32,New trends for Data-efficient Neural Models,NON_IMPORTANT,0.011,,,,New trends,New trends for Data-efficient Neural Models
+41528d21-45be-42a4-b7f8-f82676ba5477::0128,32,New trends for Data-efficient Neural Models,NON_IMPORTANT,0.057,,,,New trends,Meta-learning and data augmentation
+41528d21-45be-42a4-b7f8-f82676ba5477::0129,33,Meta-learning for data-efficiency,NON_IMPORTANT,0.003,,,,Meta-learning for data-efficiency,Meta-learning for data-efficiency
+41528d21-45be-42a4-b7f8-f82676ba5477::0130,33,Meta-learning for data-efficiency,IMPORTANT,0.775,FACT,FACT,EASY,Meta-learning for data-efficiency,"Gaël Guibon, Matthieu Labeau, Hélène Flamein, Luce Lefeuvre and Chloé Clavel, Meta-learning for Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories, Workshop"
+41528d21-45be-42a4-b7f8-f82676ba5477::0131,33,Meta-learning for data-efficiency,IMPORTANT,0.812,DEFINITION,DEFINITION,EASY,Motivation,Motivation : our SNCF partner provides a large dataset of chat conversations without emotion labels.
+41528d21-45be-42a4-b7f8-f82676ba5477::0132,33,Meta-learning for data-efficiency,IMPORTANT,0.58,FACT,FACT,EASY,Meta-learning for data-efficiency,We want to build a model with only a few set of annotated samples.
+41528d21-45be-42a4-b7f8-f82676ba5477::0133,33,Meta-learning for data-efficiency,IMPORTANT,0.9,DEFINITION,DEFINITION,EASY,Labelled data,Labelled data are not in a sufficient quantity to be able to fine- tune the model for the classification of emotions.
+41528d21-45be-42a4-b7f8-f82676ba5477::0134,33,Meta-learning for data-efficiency,NON_IMPORTANT,0.404,,,,Meta-learning for data-efficiency,But other data labelled in a similar (but not the same) category set are available
+41528d21-45be-42a4-b7f8-f82676ba5477::0135,34,Meta-learning for data-efficiency,NON_IMPORTANT,0.003,,,,Meta-learning for data-efficiency,Meta-learning for data-efficiency
+41528d21-45be-42a4-b7f8-f82676ba5477::0136,34,Meta-learning for data-efficiency,IMPORTANT,0.908,DEFINITION,DEFINITION,EASY,Meta-learning for data-efficiency,Idea: take advantage of the models associated with a set of emotion categories and learned on previous data to model new emotion categories for our new data.
+41528d21-45be-42a4-b7f8-f82676ba5477::0137,34,Meta-learning for data-efficiency,NON_IMPORTANT,0.078,,,,Meta-learning for data-efficiency,Models meta-learnt on GoEmotions (reddit)
+41528d21-45be-42a4-b7f8-f82676ba5477::0138,34,Meta-learning for data-efficiency,NON_IMPORTANT,0.039,,,,Meta-learning for data-efficiency,And tested on DailyDialog
+41528d21-45be-42a4-b7f8-f82676ba5477::0139,34,Meta-learning for data-efficiency,NON_IMPORTANT,0.145,,,,Meta-learning for data-efficiency,"For annoyance, nervousness, amusement, etc."
+41528d21-45be-42a4-b7f8-f82676ba5477::0140,34,Meta-learning for data-efficiency,NON_IMPORTANT,0.187,,,,Meta-learning for data-efficiency,"For the detection of the big six (fear, anger, disgust, surprise, joy, sadne"
+41528d21-45be-42a4-b7f8-f82676ba5477::0141,35,Meta-learning process,NON_IMPORTANT,0.003,,,,Meta-learning process,Meta-learning process
+41528d21-45be-42a4-b7f8-f82676ba5477::0142,36,Meta-learning for data-efficiency,NON_IMPORTANT,0.003,,,,Meta-learning for data-efficiency,Meta-learning for data-efficiency
+41528d21-45be-42a4-b7f8-f82676ba5477::0143,36,Meta-learning for data-efficiency,NON_IMPORTANT,0.267,,,,Meta-learning for data-efficiency,"For the detection of the big six (fear, anger, disgust, surprise, joy, sadness)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0144,36,Meta-learning for data-efficiency,NON_IMPORTANT,0.119,,,,Meta-learning for data-efficiency,"For annoyance, nervousness, amusement, etc."
+41528d21-45be-42a4-b7f8-f82676ba5477::0145,37,Other option when missing labelled data : Data augmentation,NON_IMPORTANT,0.092,,,,Data,Other option when missing labelled data : Data augmentation
+41528d21-45be-42a4-b7f8-f82676ba5477::0146,37,Other option when missing labelled data : Data augmentation,NON_IMPORTANT,0.477,,,,Emmanuel Vignon,"Jalalzai, Hamid, Pierre Colombo, Chloé Clavel, Eric Gaussier, Giovanna Varni, Emmanuel Vignon, and"
+41528d21-45be-42a4-b7f8-f82676ba5477::0147,37,Other option when missing labelled data : Data augmentation,NON_IMPORTANT,0.276,,,,Text Polarity Classification,"« Heavy-tailed Representations, Text Polarity Classification and Data Augmentation."
+41528d21-45be-42a4-b7f8-f82676ba5477::0148,37,Other option when missing labelled data : Data augmentation,IMPORTANT,0.56,FACT,FACT,EASY,,Artificial increase of the amount of data by generating new data points before training the models
+41528d21-45be-42a4-b7f8-f82676ba5477::0149,37,Other option when missing labelled data : Data augmentation,IMPORTANT,0.534,FACT,FACT,HARD,,"From data annotated in sentiments (positive/negative), generate new data conditionally to each category-> build a more relevant training set with more variabilities and « extreme » sentiments"
+41528d21-45be-42a4-b7f8-f82676ba5477::0150,38,Explainable Neural Models,NON_IMPORTANT,0.003,,,,Explainable Neural Models,Explainable Neural Models
+41528d21-45be-42a4-b7f8-f82676ba5477::0151,39,Explainability of learned representations,NON_IMPORTANT,0.009,,,,Explainability of learned,Explainability of learned representations
+41528d21-45be-42a4-b7f8-f82676ba5477::0152,39,Explainability of learned representations,NON_IMPORTANT,0.31,,,,Explainability of learned,« The importance of fillers for text representations of speech transcripts.
+41528d21-45be-42a4-b7f8-f82676ba5477::0153,39,Explainability of learned representations,IMPORTANT,0.51,FACT,FACT,EASY,Explainability of learned,Investigating the information encoded in textual representations
+41528d21-45be-42a4-b7f8-f82676ba5477::0154,39,Explainability of learned representations,NON_IMPORTANT,0.145,,,,Explainability of learned,Focus on spoken transcripts
+41528d21-45be-42a4-b7f8-f82676ba5477::0155,39,Explainability of learned representations,IMPORTANT,0.708,DEFINITION,DEFINITION,EASY,Bert representation,Bert representation : contextualized word embeddings
+41528d21-45be-42a4-b7f8-f82676ba5477::0156,39,Explainability of learned representations,NON_IMPORTANT,0.249,,,,Explainability of learned,Investigate what information about fillers is encoded in such vectors A : Can I borrow that book?
+41528d21-45be-42a4-b7f8-f82676ba5477::0157,39,Explainability of learned representations,NON_IMPORTANT,0.117,,,,B,B : ...{Fum} ...all right.
+41528d21-45be-42a4-b7f8-f82676ba5477::0158,39,Explainability of learned representations,NON_IMPORTANT,0.454,,,,Explainability of learned,"Investigate how it impacts tasks corresponding to the detection of speaker states (level of confidence, sentiment)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0159,40,Post-modelling explainability,NON_IMPORTANT,0.004,,,,Post-modelling explainability,Post-modelling explainability
+41528d21-45be-42a4-b7f8-f82676ba5477::0160,40,Post-modelling explainability,NON_IMPORTANT,0.119,,,,Post-modelling explainability,"Hemamou, L., Felhi, G., Martin, J."
+41528d21-45be-42a4-b7f8-f82676ba5477::0161,40,Post-modelling explainability,NON_IMPORTANT,0.169,,,,Post-modelling explainability,Slices of Attention in Asynchronous Video Job
+41528d21-45be-42a4-b7f8-f82676ba5477::0162,40,Post-modelling explainability,NON_IMPORTANT,0.275,,,,Post-modelling explainability,a method for analysing the attention mechanisms implemented within the different layers of a neural network...
+41528d21-45be-42a4-b7f8-f82676ba5477::0163,40,Post-modelling explainability,NON_IMPORTANT,0.235,,,,Post-modelling explainability,to identify the moments of the interview that are important for the network (attention slices)
+41528d21-45be-42a4-b7f8-f82676ba5477::0164,40,Post-modelling explainability,IMPORTANT,0.765,FACT,FACT,EASY,Post-modelling explainability,"Data analysis methods for the analysis of these attention slices to characterise their content in terms of social signals (lip-smacking, speech tics, hesitations, etc.)."
+41528d21-45be-42a4-b7f8-f82676ba5477::0165,41,Post-modelling explainability,NON_IMPORTANT,0.199,,,,Post-modelling explainability,Multimodal Hierarchical Attention Neural Network: Looking for
+41528d21-45be-42a4-b7f8-f82676ba5477::0166,41,Attention slices for explainability,NON_IMPORTANT,0.003,,,,Attention slices,Attention slices for explainability
+41528d21-45be-42a4-b7f8-f82676ba5477::0167,41,Attention slices for explainability,IMPORTANT,0.763,DEFINITION,DEFINITION,EASY,Attention slices,"Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours"
+41528d21-45be-42a4-b7f8-f82676ba5477::0168,41,Attention slices for explainability,IMPORTANT,0.544,DEFINITION,DEFINITION,EASY,Labels,Labels : recruiter assessments of hirability on the platform
+41528d21-45be-42a4-b7f8-f82676ba5477::0169,41,Attention slices for explainability,IMPORTANT,0.599,FACT,FACT,EASY,Attention slices,Interpreting deep learning models to provide tracks for explaining recruiters’ decision and feedback on social signals for candidates
+41528d21-45be-42a4-b7f8-f82676ba5477::0170,41,Attention slices for explainability,NON_IMPORTANT,0.238,,,,Attention slices,Candidates Behaviour which Impact Recruiter’s Decision.
+41528d21-45be-42a4-b7f8-f82676ba5477::0171,42,Attention slices for explainability,NON_IMPORTANT,0.003,,,,Attention slices,Attention slices for explainability
+41528d21-45be-42a4-b7f8-f82676ba5477::0172,42,Attention slices for explainability,NON_IMPORTANT,0.306,,,,Attention slices,"Gated Multimodal Units (merge text, audio, visual features)"
+41528d21-45be-42a4-b7f8-f82676ba5477::0173,42,Attention slices for explainability,IMPORTANT,0.782,FACT,FACT,MEDIUM,Attention slices,Sequentiality of job interview modelled via Bidirectional Gated Recurrent Units Two levels of hierarchy: answer and interview Attention mechanisms to add contextual cues (types of jobs and questions)
+41528d21-45be-42a4-b7f8-f82676ba5477::0174,42,Attention slices for explainability,NON_IMPORTANT,0.116,,,,F1-score of HireNet,F1-score of HireNet: 0.69
+41528d21-45be-42a4-b7f8-f82676ba5477::0175,43,Attention slices for explainability,NON_IMPORTANT,0.003,,,,Attention slices,Attention slices for explainability
+41528d21-45be-42a4-b7f8-f82676ba5477::0176,43,Attention slices for explainability,IMPORTANT,0.887,DEFINITION,DEFINITION,EASY,Method for explainability,Method for explainability: analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview
+41528d21-45be-42a4-b7f8-f82676ba5477::0177,43,Attention slices for explainability,NON_IMPORTANT,0.151,,,,Results,Results: What is impacting recruiters decision?
+41528d21-45be-42a4-b7f8-f82676ba5477::0178,43,Attention slices for explainability,NON_IMPORTANT,0.155,,,,Modality,Modality : Audio > Language > Video
+41528d21-45be-42a4-b7f8-f82676ba5477::0179,43,Attention slices for explainability,IMPORTANT,0.718,DEFINITION,DEFINITION,EASY,Temporal explainability,Temporal explainability: Attention slices tend to occur at the beginning and at the end of an answer
+41528d21-45be-42a4-b7f8-f82676ba5477::0180,44,Attention slices for explainability,NON_IMPORTANT,0.003,,,,Attention slices,Attention slices for explainability
+41528d21-45be-42a4-b7f8-f82676ba5477::0181,44,Attention slices for explainability,IMPORTANT,0.813,DEFINITION,DEFINITION,EASY,Social cues,Social cues : features characterizing the attention slices
+41528d21-45be-42a4-b7f8-f82676ba5477::0182,44,Attention slices for explainability,NON_IMPORTANT,0.007,,,,Attention slices,"breathing, fillers, activation of some action units:"
+41528d21-45be-42a4-b7f8-f82676ba5477::0183,45,References,NON_IMPORTANT,0.552,,,,References,"Goodfellow, Ian, Yoshua Bengio, and Aaron Courville."
+41528d21-45be-42a4-b7f8-f82676ba5477::0184,45,References,NON_IMPORTANT,0.632,,,,References,"""Distributed representations of words and phrases and their compositionality."" Advances in neural information processing systems."
+41528d21-45be-42a4-b7f8-f82676ba5477::0185,45,References,NON_IMPORTANT,0.023,,,,References,Lecture from Stanford http://cs224d.stanford.edu/lecture_notes/notes1.pdf
+41528d21-45be-42a4-b7f8-f82676ba5477::0186,45,References,NON_IMPORTANT,0.641,,,,References,"Collobert, R., Weston, J., Bottou, L., Karlen, M., Kavukcuoglu, K., & Kuksa, P."
+41528d21-45be-42a4-b7f8-f82676ba5477::0187,45,References,NON_IMPORTANT,0.376,,,,References,Natural language processing (almost) from scratch.
+41528d21-45be-42a4-b7f8-f82676ba5477::0188,45,References,NON_IMPORTANT,0.341,,,,References,"Journal of Machine Learning Research, 12(Aug), 2493-2537."
+41528d21-45be-42a4-b7f8-f82676ba5477::0189,45,References,NON_IMPORTANT,0.472,,,,References,"""A primer on neural network models for natural language processing."" Journal of Artificial Intelligence Research 57 (2016) : 345-420."
+41528d21-45be-42a4-b7f8-f82676ba5477::0190,45,References,NON_IMPORTANT,0.044,,,,Lectures from Oxford,Lectures from Oxford : https://github.com/oxford-cs-deepnlp-2017/lectures
+41528d21-45be-42a4-b7f8-f82676ba5477::0191,45,References,NON_IMPORTANT,0.005,,,,References,word2vec from Google https://code.google.com/p/word2vec
+41528d21-45be-42a4-b7f8-f82676ba5477::0192,45,References,NON_IMPORTANT,0.004,,,,References,tutorial from tensorflow https://www.tensorflow.org/tutorials/word2vec
+41528d21-45be-42a4-b7f8-f82676ba5477::0193,45,References,NON_IMPORTANT,0.038,,,,Other representation,Other representation : Glove http://nlp.stanford.edu/projects/glove/

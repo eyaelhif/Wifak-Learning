@@ -1,0 +1,13 @@
+{
+ "embed_model": "paraphrase-multilingual",
+ "chunking": "section",
+ "method": "hybride_score",
+ "alpha": 0.5,
+ "top_k": 4,
+ "dense_gate": 0.6,
+ "source": "optimize_rag 2026-10-02 20:33",
+ "scores": {
+  "retenu": 0.8981,
+  "lexical": 0.8635
+ }
+}

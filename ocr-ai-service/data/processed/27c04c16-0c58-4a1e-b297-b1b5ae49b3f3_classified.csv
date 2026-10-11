@@ -1,0 +1,111 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0000,1,Chapitre 3 : La livraison continue - Docker,NON_IMPORTANT,0.0,,,,Chapitre 3,Chapitre 3 : La livraison continue - Docker
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0001,1,Chapitre 3 : La livraison continue - Docker,NON_IMPORTANT,0.008,,,,Docker,ESPRIT – UP ASI (Architecture des Systèmes d’Information)
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0002,2,Plan du cours,NON_IMPORTANT,0.0,,,,,Plan du cours
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0003,2,Plan du cours,NON_IMPORTANT,0.033,,,,,Evolution de la machine de production
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0004,2,Plan du cours,NON_IMPORTANT,0.036,,,,,"La virtualisation, la conteneurisation"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0005,2,Plan du cours,NON_IMPORTANT,0.008,,,,,La virtualisation Vs la conteneurisation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0006,2,Plan du cours,NON_IMPORTANT,0.152,,,,Docker File,"Docker Hub, Docker File, commandes de base"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0007,3,Evolution de la machine de production,NON_IMPORTANT,0.0,,,,machine de production,Evolution de la machine de production
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0008,3,Evolution de la machine de production,NON_IMPORTANT,0.042,,,,machine de production,Une seule application dans un seul serveur physique.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0009,3,Evolution de la machine de production,NON_IMPORTANT,0.036,,,,machine de production,Difficultés de mise à l'échelle
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0010,4,Evolution de la machine de production,NON_IMPORTANT,0.0,,,,machine de production,Evolution de la machine de production
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0011,4,Evolution de la machine de production,NON_IMPORTANT,0.197,,,,machine de production,Virtualisation à base d’hyperviseur.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0012,4,Evolution de la machine de production,NON_IMPORTANT,0.128,,,,machine de production,C’est une technologie qui permet d’exécuter plusieurs
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0013,4,Evolution de la machine de production,NON_IMPORTANT,0.053,,,,machine de production,La popularité de la virtualisation a été grandement amplifiée
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0014,4,Evolution de la machine de production,NON_IMPORTANT,0.001,,,,machine de production,systèmes d'exploitation et applications sur un même serveur physique.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0015,4,Evolution de la machine de production,IMPORTANT,0.918,FACT,FACT,EASY,machine de production,Architecture virtuelle grâce à l'émergence du cloud computing.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0016,5,La virtualisation,NON_IMPORTANT,0.0,,,,virtualisation,La virtualisation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0017,6,La Virtualisation lourde,NON_IMPORTANT,0.0,,,,Virtualisation lourde,La Virtualisation lourde
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0018,6,La Virtualisation lourde,NON_IMPORTANT,0.004,,,,Virtualisation lourde,"La virtualisation lourde, appelée aussi virtualisation à base d'hyperviseur :"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0019,6,La Virtualisation lourde,NON_IMPORTANT,0.116,,,,Simulation de Machines,Simulation de Machines Physiques : Elle permet de
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0020,6,La Virtualisation lourde,NON_IMPORTANT,0.001,,,,Virtualisation lourde,simuler une ou plusieurs machines physiques.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0021,6,La Virtualisation lourde,NON_IMPORTANT,0.053,,,,Exécution sous forme,Exécution sous forme de VM : Ces machines virtuelles
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0022,6,La Virtualisation lourde,NON_IMPORTANT,0.005,,,,Virtualisation lourde,(VM) s'exécutent sur un serveur.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0023,6,La Virtualisation lourde,IMPORTANT,0.96,DEFINITION,DEFINITION,EASY,OS Intégré,OS Intégré : Chaque VM intègre son propre système
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0024,6,La Virtualisation lourde,NON_IMPORTANT,0.001,,,,Virtualisation lourde,exécutées à l'intérieur de ces machines virtuelles.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0025,7,La Virtualisation lourde,NON_IMPORTANT,0.0,,,,Virtualisation lourde,La Virtualisation lourde
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0026,7,La Virtualisation lourde,NON_IMPORTANT,0.013,,,,Virtualisation lourde,Division d'une machine physique
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0027,7,La Virtualisation lourde,NON_IMPORTANT,0.037,,,,Virtualisation lourde,Facilité de mise à l'échelle
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0028,7,La Virtualisation lourde,NON_IMPORTANT,0.138,,,,Virtualisation lourde,"VMs dans le Cloud (Azure, Amazon Web Services (AWS), VMware)"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0029,8,La Virtualisation lourde,NON_IMPORTANT,0.0,,,,Virtualisation lourde,La Virtualisation lourde
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0030,8,Limites des VMs :,NON_IMPORTANT,0.0,,,,Limites des VMs,Limites des VMs :
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0031,8,Limites des VMs :,IMPORTANT,0.958,EVALUATION,DISADVANTAGE,MEDIUM,VMs,"Chaque VM a besoin des ressources (CPU, Stockage"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0032,8,Limites des VMs :,NON_IMPORTANT,0.028,,,,VMs,"En augmentant les VMs, on demande plus de"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0033,8,Limites des VMs :,NON_IMPORTANT,0.065,,,,VMs,"(Disque), RAM ,Un OS invité)"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0034,8,Limites des VMs :,NON_IMPORTANT,0.004,,,,VMs,Portabilité d’application n’est pas garantie
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0035,8,Limites des VMs :,IMPORTANT,0.924,EVALUATION,DISADVANTAGE,EASY,VMs,Chaque OS invité alloue ses propres ressources
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0036,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.0,,,,virtualisation légère,La virtualisation légère : la conteneurisation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0037,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.979,DEFINITION,DEFINITION,EASY,conteneurisation,La conteneurisation est une méthode légère et agile pour gérer la virtualisation.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0038,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.186,,,,Fourniture de services,Fourniture de services complets : Fournit tout ce dont une application a besoin
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0039,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.019,,,,conteneurisation,"(les services, scripts, API, librairies) afin d'économiser les ressources."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0040,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.93,DEFINITION,DEFINITION,EASY,Isolation au niveau,"Isolation au niveau des conteneurs : Isole les applications les unes des autres,"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0041,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.002,,,,conteneurisation,mais partage le même système d'exploitation (OS).
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0042,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.092,,,,Partage d'OS,Partage d'OS et d'espace mémoire : Permet aux applications de coexister sur le
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0043,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.022,,,,conteneurisation,même OS et de partager la mémoire pour économiser les ressources.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0044,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.0,,,,Conteneur,Qu’est ce qu’un Conteneur ?
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0045,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.055,,,,,Enveloppe (emballage) standardisé des applications et leurs dépendances.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0046,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.279,,,,Isolation des applications,Isolation des applications : Chaque application est séparée des autres pour éviter les conflits.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0047,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.178,,,,Partage du noyau,Partage du noyau OS : Il partage le noyau du système d'exploitation avec le système hôte pour économiser des ressources.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0048,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.105,,,,Windows Server,"Compatible avec Linux et Windows Server : Il fonctionne sur tous les systèmes Linux et Windows Server, ce qui le rend largement pris en charge."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0049,11,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.0,,,,Conteneurisation Vs Virtualisation,Conteneurisation Vs Virtualisation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0050,11,Machines Virtuelles (VMs) :,NON_IMPORTANT,0.0,,,,Machines Virtuelles VMs,Machines Virtuelles (VMs) :
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0051,11,Machines Virtuelles (VMs) :,NON_IMPORTANT,0.11,,,,VMs,"Recréent un serveur complet pour chaque application, y compris son propre système d'exploitation."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0052,11,Machines Virtuelles (VMs) :,NON_IMPORTANT,0.104,,,,VMs,"Isolent chaque application, mais partagent le même système d'exploitation de l'ordinateur hôte."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0053,11,Machines Virtuelles (VMs) :,IMPORTANT,0.945,FACT,FACT,EASY,VMs,Plusieurs conteneurs peuvent partager le même système d'exploitation pour différentes tâches.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0054,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.0,,,,Conteneurisation Vs Virtualisation,Conteneurisation Vs Virtualisation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0055,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.018,,,,Conteneurisation Vs Virtualisation,Une virtualisation lourde Une virtualisation légère
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0056,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.085,,,,Conteneurisation Vs Virtualisation,Machine invité (machine virtuelle) Conteneur
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0057,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.015,,,,Conteneurisation Vs Virtualisation,Démarrage plus lent Démarrage en quelques secondes
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0058,12,Virtualisation,IMPORTANT,0.958,FACT,FACT,MEDIUM,Virtualisation,"Virtualisation des ressources hardware (CPU, RAM, disque, …)"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0059,12,Virtualisation,NON_IMPORTANT,0.033,,,,Virtualisation,Entièrement isolé et donc plus sécurisé
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0060,12,Conteneurisation,NON_IMPORTANT,0.039,,,,Conteneurisation,Virtualisation au niveau du système d’exploitation
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0061,12,Conteneurisation,NON_IMPORTANT,0.028,,,,Conteneurisation,Librairies nécessaires Moteur de conteneur
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0062,12,Conteneurisation,NON_IMPORTANT,0.178,,,,Conteneurisation,Isolation au niveau du processus et donc moins sécurisée
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0063,13,Docker - Définition,NON_IMPORTANT,0.001,,,,Docker,Docker - Définition
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0064,13,Docker - Définition,IMPORTANT,0.993,DEFINITION,DEFINITION,EASY,Docker,"Docker est un logiciel créé par Solomon Hykes et développé par Docker, Inc."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0065,13,Docker - Définition,NON_IMPORTANT,0.074,,,,Docker,permet de créer des environnements – appelés « Containers » – permettant d’isoler des applications.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0066,13,Docker - Définition,NON_IMPORTANT,0.11,,,,Docker,"Il permet d’embarquer une application dans un ou plusieurs conteneurs logiciels, ce"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0067,13,Docker - Définition,NON_IMPORTANT,0.06,,,,Docker,"qui lui permet de s'exécuter sur n'importe quel serveur, qu'il soit physique ou virtuel."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0068,14,Docker - Editions,NON_IMPORTANT,0.0,,,,Editions,Docker - Editions
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0069,14,Docker - Editions,IMPORTANT,0.878,FACT,FACT,EASY,Editions,"Docker propose deux éditions distinctes, qui offrent des fonctionnalités adaptées à"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0070,14,Docker - Editions,NON_IMPORTANT,0.002,,,,Version Communauté Community,Version Communauté (Community Edition : CE) :
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0071,14,Docker - Editions,NON_IMPORTANT,0.063,,,,Editions,Pour les utilisateurs individuels et les petites équipes.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0072,14,Docker - Editions,NON_IMPORTANT,0.003,,,,Editions,Elle offre les bases de Docker.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0073,14,Docker - Editions,NON_IMPORTANT,0.156,,,,Version Entreprise Entreprise,Version Entreprise (Entreprise Edition : EE) : Pour
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0074,14,Docker - Editions,NON_IMPORTANT,0.028,,,,Editions,Elle inclut des fonctionnalités avancées et un support technique.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0075,15,Docker - Lexique,NON_IMPORTANT,0.003,,,,Docker,Docker - Lexique
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0076,15,Docker - Lexique,IMPORTANT,0.999,DEFINITION,DEFINITION,EASY,Image,Image : template de conteneur en read-only contenant un système de base et une
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0077,15,Docker - Lexique,NON_IMPORTANT,0.005,,,,Docker,Il contient tous les fichiers et dépendances nécessaires à l'exécution d'une application.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0078,15,Docker - Lexique,IMPORTANT,0.916,DEFINITION,DEFINITION,EASY,Conteneur,"Conteneur : Image exécutable d’un environnement complet incluant code,"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0079,15,Docker - Lexique,NON_IMPORTANT,0.004,,,,Docker,"librairies, outils et configuration."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0080,15,Docker - Lexique,IMPORTANT,0.991,DEFINITION,DEFINITION,EASY,conteneur,→Un conteneur est une instance d’une image exécutée
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0081,15,Docker - Lexique,IMPORTANT,0.967,DEFINITION,DEFINITION,EASY,Docker HUB,Docker HUB : Dépôt public d’images mises à disposition par Docker
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0082,16,Docker - Lexique,NON_IMPORTANT,0.003,,,,Docker,Docker - Lexique
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0083,16,Docker - Lexique,IMPORTANT,0.978,DEFINITION,DEFINITION,EASY,Dockerfile,Dockerfile : fichier texte de description d’une image
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0084,16,Docker - Lexique,IMPORTANT,0.979,DEFINITION,DEFINITION,EASY,Docker Machine,Docker Machine : Outil de déploiement des hôtes Docker sur différentes
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0085,16,Docker - Lexique,NON_IMPORTANT,0.002,,,,"plateformes Mac, Windows","plateformes (Mac, Windows) : https://docs.docker.com/machine/overview/"
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0086,16,Docker - Lexique,IMPORTANT,0.97,DEFINITION,DEFINITION,EASY,Registry,Registry : Dépôt privé d’images Docker
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0087,17,Docker - Statistiques,NON_IMPORTANT,0.0,,,,Statistiques,Docker - Statistiques
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0088,18,Docker - Avantages,NON_IMPORTANT,0.001,,,,Docker,Docker - Avantages
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0089,18,Docker - Avantages,IMPORTANT,0.908,DEFINITION,DEFINITION,EASY,Flexible,Flexible : Même les applications les plus complexes peuvent être conteneurisées.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0090,18,Docker - Avantages,IMPORTANT,0.995,DEFINITION,DEFINITION,EASY,Léger,"Léger : Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0091,18,Docker - Avantages,NON_IMPORTANT,0.123,,,,Portable,Portable : Moins de dépendances avec la machine hôte.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0092,18,Docker - Avantages,IMPORTANT,0.998,DEFINITION,DEFINITION,EASY,Faiblement couplé,"Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l’un sans en perturber les autres."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0093,18,Docker - Avantages,IMPORTANT,0.989,DEFINITION,DEFINITION,EASY,Évolutif,Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0094,19,Docker - Inconvénients,NON_IMPORTANT,0.001,,,,Docker,Docker - Inconvénients
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0095,19,Docker - Inconvénients,NON_IMPORTANT,0.005,,,,Docker,Docker présente quelques inconvénients parmi lesquelles nous pouvons citer :
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0096,19,Docker - Inconvénients,IMPORTANT,0.978,EVALUATION,DISADVANTAGE,EASY,Docker,La difficulté de gérer plusieurs conteneurs simultanément
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0097,19,Docker - Inconvénients,IMPORTANT,0.941,EVALUATION,DISADVANTAGE,EASY,Docker,Possible failles de sécurité (conteneurs partagent le même système
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0098,20,Docker Engine,NON_IMPORTANT,0.002,,,,Docker Engine,Docker Engine
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0099,20,Docker Engine,IMPORTANT,0.923,FACT,FACT,EASY,Docker Engine,"Docker Engine est le cœur de Docker, responsable de l'exécution des conteneurs."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0100,20,Docker Engine,IMPORTANT,0.925,DEFINITION,DEFINITION,EASY,Docker Daemon,Docker Daemon : Le service en arrière-plan qui gère les
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0101,20,Docker Engine,NON_IMPORTANT,0.004,,,,Docker Engine,opérations de conteneurisation sur le système hôte.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0102,20,Docker Engine,NON_IMPORTANT,0.132,,,,Docker CLI Command,Docker CLI (Command Line Interface) : L'interface en ligne
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0103,20,Docker Engine,NON_IMPORTANT,0.059,,,,Docker Engine,"de commande permettant aux utilisateurs d'interagir avec le démon Docker pour créer, gérer et exécuter des conteneurs."
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0104,20,Docker Engine,NON_IMPORTANT,0.174,,,,Docker API,Docker API : Une interface de programmation permettant
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0105,20,Docker Engine,NON_IMPORTANT,0.007,,,,Docker Engine,aux applications de communiquer avec le démon Docker.
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0106,21,Docker - Architecture,NON_IMPORTANT,0.001,,,,Architecture,Docker - Architecture
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0107,22,Docker - Workflow et Commandes,NON_IMPORTANT,0.0,,,,Workflow et Commandes,Docker - Workflow et Commandes
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0108,23,Docker - Workflow et Commandes,NON_IMPORTANT,0.018,,,,Workflow et Commandes,nous supportons les objectifs de développement durable
+27c04c16-0c58-4a1e-b297-b1b5ae49b3f3::0109,23,"""Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.""",NON_IMPORTANT,0.001,,,,Apprendre,"""Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance."""

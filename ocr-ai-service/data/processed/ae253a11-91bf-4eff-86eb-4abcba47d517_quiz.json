@@ -1,0 +1,1317 @@
+{
+  "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+  "source_file": "chapitre4.pdf",
+  "report": {
+    "n_generated": 49,
+    "n_valid": 38,
+    "rejections": {
+      "E6": 2,
+      "E10": 9
+    },
+    "warnings": {
+      "W3": 7,
+      "W1": 1
+    },
+    "by_template": {
+      "definition_term": 19,
+      "definition_meaning": 7,
+      "cloze_term": 7,
+      "statement_true": 5
+    },
+    "by_difficulty": {
+      "EASY": 35,
+      "MEDIUM": 3
+    },
+    "rejected": [
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0017",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Description des étapes clés » du cours) :\n« _____ : La ressource représentée par l'URI est l'information sur la météo de Tunis. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0019",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Description des étapes clés » du cours) :\n« _____ : La représentation est la façon dont la ressource est concrètement présentée ou formatée lorsque l'URI est accédée. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0083",
+        "template": "definition_meaning",
+        "question": "D'après le cours, que désigne « Description » ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0084",
+        "template": "definition_term",
+        "question": "Quel terme correspond à la description suivante ?\n« Les requêtes POST sont généralement utilisées pour envoyer des données au serveur pour créer une nouvelle ressource. »",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0088",
+        "template": "definition_meaning",
+        "question": "D'après le cours, que désigne « Description » ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0089",
+        "template": "definition_term",
+        "question": "Quel terme correspond à la description suivante ?\n« Les requêtes PUT sont généralement utilisées pour mettre à jour une ressource existante sur le serveur. »",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0103",
+        "template": "statement_true",
+        "question": "D'après le cours (partie « Paramètres des requêtes »), laquelle de ces affirmations est exacte ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0120",
+        "template": "statement_true",
+        "question": "D'après le cours (partie « Paramètres des requêtes »), laquelle de ces affirmations est exacte ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0107",
+        "template": "statement_true",
+        "question": "D'après le cours (partie « Paramètres des requêtes »), laquelle de ces affirmations est exacte ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0116",
+        "template": "statement_true",
+        "question": "D'après le cours (partie « Paramètres des requêtes »), laquelle de ces affirmations est exacte ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0009",
+        "template": "statement_true",
+        "question": "D'après le cours (partie « Architecture REST »), laquelle de ces affirmations est exacte ?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "40a2d32d01d3",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Messages courts, faciles à traiter par le navigateur et le serveur. »",
+      "options": [
+        "Charge utile (Payload)",
+        "Sans état",
+        "Léger et simple",
+        "Gestion des clés"
+      ],
+      "answer": "Léger et simple",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 1, « Chapitre 3 : les services Web REST ») : « Léger et simple : Messages courts, faciles à traiter par le navigateur et le serveur. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0001",
+      "section_id": 1,
+      "section_title": "Chapitre 3 : les services Web REST",
+      "page": 1,
+      "source_text": "Léger et simple : Messages courts, faciles à traiter par le navigateur et le serveur.",
+      "concept": "Léger et simple",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "85214472cc76",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Auto-descriptif » ?",
+      "options": [
+        "Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe.",
+        "Messages courts, faciles à traiter par le navigateur et le serveur.",
+        "Aucune information de session stockée côté serveur, réduisant la consommation de mémoire.",
+        "L'annotation @PUT est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP PUT."
+      ],
+      "answer": "Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 1, « Chapitre 3 : les services Web REST ») : « Auto-descriptif : Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0002",
+      "section_id": 1,
+      "section_title": "Chapitre 3 : les services Web REST",
+      "page": 1,
+      "source_text": "Auto-descriptif : Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe.",
+      "concept": "Auto-descriptif",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a18c1b75abad",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Aucune information de session stockée côté serveur, réduisant la consommation de mémoire. »",
+      "options": [
+        "Sécurisé",
+        "Utilisation",
+        "Ressource",
+        "Stateless"
+      ],
+      "answer": "Stateless",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 1, « Chapitre 3 : les services Web REST ») : « Stateless : Aucune information de session stockée côté serveur, réduisant la consommation de mémoire. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0003",
+      "section_id": 1,
+      "section_title": "Chapitre 3 : les services Web REST",
+      "page": 1,
+      "source_text": "Stateless : Aucune information de session stockée côté serveur, réduisant la consommation de mémoire.",
+      "concept": "Stateless",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "34916ddebeb6",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Améliore la performance et la montée en charge. »",
+      "options": [
+        "Gestion des clés",
+        "Mise en cache",
+        "Léger et simple",
+        "Charge utile (Payload)"
+      ],
+      "answer": "Mise en cache",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 1, « Chapitre 3 : les services Web REST ») : « Mise en cache : Améliore la performance et la montée en charge. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0004",
+      "section_id": 1,
+      "section_title": "Chapitre 3 : les services Web REST",
+      "page": 1,
+      "source_text": "Mise en cache : Améliore la performance et la montée en charge.",
+      "concept": "Mise en cache",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "35a4969747c9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est un style architectural pour les services Web qui définit un ensemble de contraintes pour l'échange de données et l'invocation de services entre applications distribuées. »",
+      "options": [
+        "PUT",
+        "REST",
+        "POST",
+        "GET"
+      ],
+      "answer": "REST",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 1, « Architecture REST : ») : « REST est un style architectural pour les services Web qui définit un ensemble de contraintes pour l'échange de données et l'invocation de services entre applications distribuées. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0008",
+      "section_id": 2,
+      "section_title": "Architecture REST :",
+      "page": 1,
+      "source_text": "REST est un style architectural pour les services Web qui définit un ensemble de contraintes pour l'échange de données et l'invocation de services entre applications distribuées.",
+      "concept": "REST",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "130e4c6214bf",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« L'URI est une chaîne de caractères utilisée pour identifier une ressource sur le web de manière unique. »",
+      "options": [
+        "Mise en cache",
+        "Gestion des clés",
+        "Ressource spécifique",
+        "URI (Uniform Resource Identifier)"
+      ],
+      "answer": "URI (Uniform Resource Identifier)",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 3, « Description des étapes clés : ») : « URI (Uniform Resource Identifier) : L'URI est une chaîne de caractères utilisée pour identifier une ressource sur le web de manière unique. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0014",
+      "section_id": 4,
+      "section_title": "Description des étapes clés :",
+      "page": 3,
+      "source_text": "URI (Uniform Resource Identifier) : L'URI est une chaîne de caractères utilisée pour identifier une ressource sur le web de manière unique.",
+      "concept": "URI Uniform Resource",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "7b0d0a9aa3f1",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « L'approche de développement d’un Service Web RES » du cours) :\n« Spécifier les codes de statut _____ pour les réponses. »",
+      "options": [
+        "POST",
+        "PUT",
+        "HTTP",
+        "RES"
+      ],
+      "answer": "HTTP",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 4, « L'approche de développement d’un Service Web RES ») : « Spécifier les codes de statut HTTP pour les réponses. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0032",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 4,
+      "source_text": "Spécifier les codes de statut HTTP pour les réponses.",
+      "concept": "L'approche de développement",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2ded4d1b4f35",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Définit l’action implémentée par le service. »",
+      "options": [
+        "Annotation",
+        "Fonction",
+        "Ressource",
+        "Complexité"
+      ],
+      "answer": "Fonction",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « Fonction : Définit l’action implémentée par le service. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0036",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "Fonction : Définit l’action implémentée par le service.",
+      "concept": "Fonction",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2aa5c0d7d144",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « L'approche de développement d’un Service Web RES » du cours) :\n« Détails : Ces annotations sont utilisées pour associer des méthodes Java à des méthodes _____ spécifiques. »",
+      "options": [
+        "PUT",
+        "JAX",
+        "HTTP",
+        "POST"
+      ],
+      "answer": "HTTP",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « Détails : Ces annotations sont utilisées pour associer des méthodes Java à des méthodes HTTP spécifiques. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0037",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "Détails : Ces annotations sont utilisées pour associer des méthodes Java à des méthodes HTTP spécifiques.",
+      "concept": "Détails",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "68691ece4cb7",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « GET » ?",
+      "options": [
+        "Utilisé pour les requêtes de récupération de données.",
+        "Utilisé pour les requêtes de création de nouvelles données.",
+        "Utilisé pour les requêtes de mise à jour de données.",
+        "Spécifie le type accepté en entrée du service."
+      ],
+      "answer": "Utilisé pour les requêtes de récupération de données.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « GET : Utilisé pour les requêtes de récupération de données. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0039",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "GET : Utilisé pour les requêtes de récupération de données.",
+      "concept": "GET",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "875db8390232",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Utilisé pour les requêtes de mise à jour de données. »",
+      "options": [
+        "POST",
+        "DELETE",
+        "PUT",
+        "Utilisation"
+      ],
+      "answer": "PUT",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « PUT : Utilisé pour les requêtes de mise à jour de données. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0040",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "PUT : Utilisé pour les requêtes de mise à jour de données.",
+      "concept": "PUT",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "7c3e3e8cc12c",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « POST » ?",
+      "options": [
+        "Utilisé pour les requêtes de création de nouvelles données.",
+        "Utilisé pour les requêtes de récupération de données.",
+        "Spécifie le type accepté en entrée du service.",
+        "Utilisé pour les requêtes de mise à jour de données."
+      ],
+      "answer": "Utilisé pour les requêtes de création de nouvelles données.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « POST : Utilisé pour les requêtes de création de nouvelles données. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0041",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "POST : Utilisé pour les requêtes de création de nouvelles données.",
+      "concept": "POST",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "fdbd77982f0f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Utilisé pour les requêtes de suppression de données. »",
+      "options": [
+        "DELETE",
+        "PUT",
+        "GET",
+        "POST"
+      ],
+      "answer": "DELETE",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « DELETE : Utilisé pour les requêtes de suppression de données. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0042",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "DELETE : Utilisé pour les requêtes de suppression de données.",
+      "concept": "DELETE",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "48f4872a0997",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Fonction » ?",
+      "options": [
+        "Utilisé pour les requêtes de création de nouvelles données.",
+        "Spécifie le type accepté en entrée du service.",
+        "Utilisé pour les requêtes de mise à jour de données.",
+        "Utilisé pour les requêtes de récupération de données."
+      ],
+      "answer": "Spécifie le type accepté en entrée du service.",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « Fonction : Spécifie le type de la réponse du service. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0044",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "Fonction : Spécifie le type de la réponse du service.",
+      "concept": "Fonction",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3553e3efc080",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Spécifie le type accepté en entrée du service. »",
+      "options": [
+        "Ressource",
+        "Fonction",
+        "Représentation",
+        "Annotation"
+      ],
+      "answer": "Fonction",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « Fonction : Spécifie le type accepté en entrée du service. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0049",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "Fonction : Spécifie le type accepté en entrée du service.",
+      "concept": "Fonction",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a82fc95a262a",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Ressource spécifique » ?",
+      "options": [
+        "L'annotation @PUT est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP PUT.",
+        "Messages courts, faciles à traiter par le navigateur et le serveur.",
+        "Placée sur la classe, indiquant que le chemin de base pour toutes les méthodes de cette classe est /category.",
+        "/category Ainsi, lorsqu'une requête HTTP est envoyée à cette URL, elle est dirigée vers la classe CategoryFacade, où les méthodes définies traiteront la requête en fonction de l'annotation"
+      ],
+      "answer": "/category Ainsi, lorsqu'une requête HTTP est envoyée à cette URL, elle est dirigée vers la classe CategoryFacade, où les méthodes définies traiteront la requête en fonction de l'annotation",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 7, « L' annotation @PATH ») : « Ressource spécifique : /category Ainsi, lorsqu'une requête HTTP est envoyée à cette URL, elle est dirigée vers la classe CategoryFacade, où les méthodes définies traiteront la requête en fonction de l'annotation »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0070",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 7,
+      "source_text": "Ressource spécifique : /category Ainsi, lorsqu'une requête HTTP est envoyée à cette URL, elle est dirigée vers la classe CategoryFacade, où les méthodes définies traiteront la requête en fonction de l'annotation",
+      "concept": "Ressource spécifique",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "b368963c20d3",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « L' annotation @PATH » du cours) :\n« Path et des autres annotations _____-RS présentes dans cette classe. »",
+      "options": [
+        "HTML",
+        "JAX",
+        "API",
+        "RES"
+      ],
+      "answer": "JAX",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 7, « L' annotation @PATH ») : « Path et des autres annotations JAX-RS présentes dans cette classe. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0071",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 7,
+      "source_text": "Path et des autres annotations JAX-RS présentes dans cette classe.",
+      "concept": "annotation @PATH",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9e118bdd0b4a",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« @Path est utilisée pour définir le chemin d'accès relatif de la ressource. »",
+      "options": [
+        "Position",
+        "Utilisation",
+        "Annotation",
+        "Description"
+      ],
+      "answer": "Annotation",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 7, « L' annotation @PATH ») : « Annotation : @Path est utilisée pour définir le chemin d'accès relatif de la ressource. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0075",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 7,
+      "source_text": "Annotation : @Path est utilisée pour définir le chemin d'accès relatif de la ressource.",
+      "concept": "Annotation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "43aefb6cf9f2",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Paramètre » ?",
+      "options": [
+        "/category Ainsi, lorsqu'une requête HTTP est envoyée à cette URL, elle est dirigée vers la classe CategoryFacade, où les méthodes définies traiteront la requête en fonction de l'annotation",
+        "\"category\" spécifie que toutes les requêtes HTTP pour cette ressource commenceront par ce chemin.",
+        "Placée sur la classe, indiquant que le chemin de base pour toutes les méthodes de cette classe est /category.",
+        "@Path est utilisée pour définir le chemin d'accès relatif de la ressource."
+      ],
+      "answer": "\"category\" spécifie que toutes les requêtes HTTP pour cette ressource commenceront par ce chemin.",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 7, « L' annotation @PATH ») : « Paramètre : \"category\" spécifie que toutes les requêtes HTTP pour cette ressource commenceront par ce chemin. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0076",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 7,
+      "source_text": "Paramètre : \"category\" spécifie que toutes les requêtes HTTP pour cette ressource commenceront par ce chemin.",
+      "concept": "Paramètre",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1be2e3d8e4ae",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Placée sur la classe, indiquant que le chemin de base pour toutes les méthodes de cette classe est /category. »",
+      "options": [
+        "Position",
+        "Annotation",
+        "Paramètre",
+        "Ressource"
+      ],
+      "answer": "Position",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 8, « L' annotation @PATH ») : « Position : Placée sur la classe, indiquant que le chemin de base pour toutes les méthodes de cette classe est /category. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0077",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 8,
+      "source_text": "Position : Placée sur la classe, indiquant que le chemin de base pour toutes les méthodes de cette classe est /category.",
+      "concept": "Position",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "cb318278030c",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Description » ?",
+      "options": [
+        "Utilisé pour les requêtes de création de nouvelles données.",
+        "Utilisé pour les requêtes de mise à jour de données.",
+        "L'annotation @PUT est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP PUT.",
+        "Les requêtes PUT sont généralement utilisées pour mettre à jour une ressource existante sur le serveur."
+      ],
+      "answer": "L'annotation @PUT est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP PUT.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 8, « Les Annotations : @GET, @POST, @PUT,@DELETE ») : « Description : L'annotation @GET est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP GET. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0079",
+      "section_id": 8,
+      "section_title": "Les Annotations : @GET, @POST, @PUT,@DELETE",
+      "page": 8,
+      "source_text": "Description : L'annotation @GET est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP GET.",
+      "concept": "Description",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a2bcaa9d2ab1",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Les requêtes GET sont généralement utilisées pour récupérer des données du serveur. »",
+      "options": [
+        "Ressource",
+        "Utilisation",
+        "Sécurisé",
+        "POST"
+      ],
+      "answer": "Utilisation",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 8, « Les Annotations : @GET, @POST, @PUT,@DELETE ») : « Utilisation : Les requêtes GET sont généralement utilisées pour récupérer des données du serveur. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0080",
+      "section_id": 8,
+      "section_title": "Les Annotations : @GET, @POST, @PUT,@DELETE",
+      "page": 8,
+      "source_text": "Utilisation : Les requêtes GET sont généralement utilisées pour récupérer des données du serveur.",
+      "concept": "Utilisation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "f356c1e3ac95",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Paramètres des requêtes » du cours) :\n« _____-RS (Java API for RESTful Web Services) est une API Java pour créer des services web RESTful. »",
+      "options": [
+        "URI",
+        "HTTP",
+        "REST",
+        "JAX"
+      ],
+      "answer": "JAX",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 9, « Paramètres des requêtes ») : « JAX-RS (Java API for RESTful Web Services) est une API Java pour créer des services web RESTful. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0093",
+      "section_id": 9,
+      "section_title": "Paramètres des requêtes",
+      "page": 9,
+      "source_text": "JAX-RS (Java API for RESTful Web Services) est une API Java pour créer des services web RESTful.",
+      "concept": "Paramètres des requêtes",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e3b5c885b556",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Paramètres des requêtes »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Utilisé pour extraire des valeurs à partir de l'HTTP du chemin.",
+        "Utilisé pour extraire des valeurs à partir de l'POST du chemin.",
+        "Utilisé pour extraire des valeurs à partir de l'RS du chemin.",
+        "Utilisé pour extraire des valeurs à partir de l'URI du chemin."
+      ],
+      "answer": "Utilisé pour extraire des valeurs à partir de l'URI du chemin.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 9, « Paramètres des requêtes ») : « Utilisé pour extraire des valeurs à partir de l'URI du chemin. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0095",
+      "section_id": 9,
+      "section_title": "Paramètres des requêtes",
+      "page": 9,
+      "source_text": "Utilisé pour extraire des valeurs à partir de l'URI du chemin.",
+      "concept": "Paramètres des requêtes",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "URI",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "0081da5a0fe2",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Paramètres des requêtes » du cours) :\n« Utilisé pour extraire des paramètres de requête de l'_____. »",
+      "options": [
+        "HTTP",
+        "RES",
+        "URI",
+        "RS"
+      ],
+      "answer": "URI",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 9, « Paramètres des requêtes ») : « Utilisé pour extraire des paramètres de requête de l'URI. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0099",
+      "section_id": 9,
+      "section_title": "Paramètres des requêtes",
+      "page": 9,
+      "source_text": "Utilisé pour extraire des paramètres de requête de l'URI.",
+      "concept": "Paramètres des requêtes",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "38c22fc7d6c6",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Paramètres des requêtes » du cours) :\n« Utilisé pour extraire des valeurs des données de formulaire envoyées par méthode _____. »",
+      "options": [
+        "URI",
+        "RS",
+        "HTTP",
+        "POST"
+      ],
+      "answer": "POST",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 10, « Paramètres des requêtes ») : « Utilisé pour extraire des valeurs des données de formulaire envoyées par méthode POST. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0111",
+      "section_id": 9,
+      "section_title": "Paramètres des requêtes",
+      "page": 10,
+      "source_text": "Utilisé pour extraire des valeurs des données de formulaire envoyées par méthode POST.",
+      "concept": "Paramètres des requêtes",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "bc38657196c1",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Signé numériquement pour garantir son authenticité. »",
+      "options": [
+        "Utilisation",
+        "Ressource",
+        "Sécurisé",
+        "Fonction"
+      ],
+      "answer": "Sécurisé",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 11, « Avantages : ») : « Sécurisé : Signé numériquement pour garantir son authenticité. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0128",
+      "section_id": 13,
+      "section_title": "Avantages :",
+      "page": 11,
+      "source_text": "Sécurisé : Signé numériquement pour garantir son authenticité.",
+      "concept": "Sécurisé",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "dbfc5e67a23c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Ne nécessite pas de stockage côté serveur. »",
+      "options": [
+        "Sans état",
+        "Stateless",
+        "Léger et simple",
+        "Ressource spécifique"
+      ],
+      "answer": "Sans état",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 11, « Avantages : ») : « Sans état : Ne nécessite pas de stockage côté serveur. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0129",
+      "section_id": 13,
+      "section_title": "Avantages :",
+      "page": 11,
+      "source_text": "Sans état : Ne nécessite pas de stockage côté serveur.",
+      "concept": "Sans état",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "024e7a49f72d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Compatible avec divers langages et plateformes. »",
+      "options": [
+        "Standardisé",
+        "Ressource",
+        "Sécurisé",
+        "Représentation"
+      ],
+      "answer": "Standardisé",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 11, « Avantages : ») : « Standardisé : Compatible avec divers langages et plateformes. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0130",
+      "section_id": 13,
+      "section_title": "Avantages :",
+      "page": 11,
+      "source_text": "Standardisé : Compatible avec divers langages et plateformes.",
+      "concept": "Standardisé",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ff1964293841",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Implémentation plus technique. »",
+      "options": [
+        "Représentation",
+        "Complexité",
+        "Auto-descriptif",
+        "Annotation"
+      ],
+      "answer": "Complexité",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 11, « Inconvénients : ») : « Complexité : Implémentation plus technique. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0132",
+      "section_id": 14,
+      "section_title": "Inconvénients :",
+      "page": 11,
+      "source_text": "Complexité : Implémentation plus technique.",
+      "concept": "Complexité",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "510fb15d7b6d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Peut être volumineux et impacter les performances. »",
+      "options": [
+        "Standardisé",
+        "Ressource",
+        "Taille",
+        "Annotation"
+      ],
+      "answer": "Taille",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 11, « Inconvénients : ») : « Taille : Peut être volumineux et impacter les performances. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0133",
+      "section_id": 14,
+      "section_title": "Inconvénients :",
+      "page": 11,
+      "source_text": "Taille : Peut être volumineux et impacter les performances.",
+      "concept": "Taille",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a20e27c69da5",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Requiert une bonne protection des clés de signature. »",
+      "options": [
+        "Léger et simple",
+        "Ressource spécifique",
+        "Mise en cache",
+        "Gestion des clés"
+      ],
+      "answer": "Gestion des clés",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 11, « Inconvénients : ») : « Gestion des clés : Requiert une bonne protection des clés de signature. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0134",
+      "section_id": 14,
+      "section_title": "Inconvénients :",
+      "page": 11,
+      "source_text": "Gestion des clés : Requiert une bonne protection des clés de signature.",
+      "concept": "Gestion des clés",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "58a187368d01",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« (C'est la deuxième partie du jeton) »",
+      "options": [
+        "Charge utile (Payload)",
+        "Léger et simple",
+        "Gestion des clés",
+        "Mise en cache"
+      ],
+      "answer": "Charge utile (Payload)",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 12, « Inconvénients : ») : « Charge utile (Payload): (C'est la deuxième partie du jeton) »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0136",
+      "section_id": 14,
+      "section_title": "Inconvénients :",
+      "page": 12,
+      "source_text": "Charge utile (Payload): (C'est la deuxième partie du jeton)",
+      "concept": "Charge utile Payload",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "95f6ec2b223e",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Architecture REST »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Cette figure représente une architecture JAX (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants.",
+        "Cette figure représente une architecture HTML (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants.",
+        "Cette figure représente une architecture REST (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants.",
+        "Cette figure représente une architecture RS (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants."
+      ],
+      "answer": "Cette figure représente une architecture REST (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 1, « Architecture REST : ») : « Cette figure représente une architecture REST (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0007",
+      "section_id": 2,
+      "section_title": "Architecture REST :",
+      "page": 1,
+      "source_text": "Cette figure représente une architecture REST (Representational State Transfer) simplifiée, mettant en évidence les principes clés et les interactions entre les composants.",
+      "concept": "Architecture REST",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "REST",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "94cc6b263704",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « L'approche de développement d’un Service Web RES » du cours) :\n« Définir les _____ pour les ressources. »",
+      "options": [
+        "HTTP",
+        "RES",
+        "PUT",
+        "URI"
+      ],
+      "answer": "URI",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 4, « L'approche de développement d’un Service Web RES ») : « Définir les URI pour les ressources. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0029",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 4,
+      "source_text": "Définir les URI pour les ressources.",
+      "concept": "L'approche de développement",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "566e5f5455b6",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « L' annotation @PATH »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "L’RS résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode",
+        "L’JAX résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode",
+        "L’URI résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode",
+        "L’HTTP résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode"
+      ],
+      "answer": "L’URI résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 7, « L' annotation @PATH ») : « L’URI résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode: »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0073",
+      "section_id": 7,
+      "section_title": "L' annotation @PATH",
+      "page": 7,
+      "source_text": "L’URI résultante est la concaténation entre le valeur de @path de la classe et celle de la méthode:",
+      "concept": "annotation @PATH",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "URI",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "92bf00df8473",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « L'approche de développement d’un Service Web RES »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Elles indiquent quelle méthode HTTP (GET, PUT, POST, RS) est utilisée pour accéder à une ressource particulière.",
+        "Elles indiquent quelle méthode HTTP (GET, PUT, POST, RES) est utilisée pour accéder à une ressource particulière.",
+        "Elles indiquent quelle méthode HTTP (GET, PUT, POST, URI) est utilisée pour accéder à une ressource particulière.",
+        "Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est utilisée pour accéder à une ressource particulière."
+      ],
+      "answer": "Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est utilisée pour accéder à une ressource particulière.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 5, « L'approche de développement d’un Service Web RES ») : « Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est utilisée pour accéder à une ressource particulière. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0038",
+      "section_id": 6,
+      "section_title": "L'approche de développement d’un Service Web RES",
+      "page": 5,
+      "source_text": "Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est utilisée pour accéder à une ressource particulière.",
+      "concept": "L'approche de développement",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "swapped_term": "DELETE",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "cbcfa458854e",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Fonctionnement d’un Service Web REST »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Cette figure représente un scénario simplifié d'une interaction URI entre un client et un serveur.",
+        "Cette figure représente un scénario simplifié d'une interaction REST entre un client et un serveur.",
+        "Cette figure représente un scénario simplifié d'une interaction HTML entre un client et un serveur.",
+        "Cette figure représente un scénario simplifié d'une interaction JAX entre un client et un serveur."
+      ],
+      "answer": "Cette figure représente un scénario simplifié d'une interaction REST entre un client et un serveur.",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 1, « Fonctionnement d’un Service Web REST ») : « Cette figure représente un scénario simplifié d'une interaction REST entre un client et un serveur. »",
+      "course_id": "ae253a11-91bf-4eff-86eb-4abcba47d517",
+      "sentence_id": "ae253a11-91bf-4eff-86eb-4abcba47d517::0011",
+      "section_id": 3,
+      "section_title": "Fonctionnement d’un Service Web REST",
+      "page": 1,
+      "source_text": "Cette figure représente un scénario simplifié d'une interaction REST entre un client et un serveur.",
+      "concept": "Fonctionnement d’un Service",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "REST",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    }
+  ]
+}

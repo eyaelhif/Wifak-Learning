@@ -1,0 +1,116 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0000,1,Chapitre1 – Introduction au Big Data,NON_IMPORTANT,0.006,,,,Introduction,Chapitre1 – Introduction au Big Data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0001,2,Plan module,NON_IMPORTANT,0.002,,,,,Plan module
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0002,2,Plan module,NON_IMPORTANT,0.434,,,,Langages de requête,"Langages de requête Hadoop :Pig, Hive"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0003,2,Plan module,NON_IMPORTANT,0.203,,,,BDNR,Différences entre une BDNR et une BD relationnelle
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0004,2,Plan module,NON_IMPORTANT,0.16,,,,BD,Typologies des BD non relationnelles
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0005,2,Plan module,NON_IMPORTANT,0.108,,,,Etude d’un SGBDNR,Etude d’un SGBDNR : HBase
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0006,3,Plan,NON_IMPORTANT,0.244,,,,,Les caractéristiques du big data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0007,3,Plan,NON_IMPORTANT,0.055,,,,,Domaines d’application du Big data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0008,4,Introduction,IMPORTANT,0.59,FACT,FACT,EASY,,Déploiement de technologie pour améliorer la productivité
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0009,4,Introduction,IMPORTANT,0.604,DEFINITION,DEFINITION,EASY,,Les données sont les matières premières du monde des affaires
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0010,4,Introduction,IMPORTANT,0.783,DEFINITION,DEFINITION,EASY,,Les valeurs des données et l’analyse de celles-ci ne sont plus remises en question.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0011,5,Introduction,IMPORTANT,0.854,DEFINITION,DEFINITION,EASY,,Les données sont de plus en plus précieuses.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0012,5,Introduction,IMPORTANT,0.7,EVALUATION,ADVANTAGE,EASY,,Les entreprises cherchent à libérer toute la valeur potentielle de leurs données afin d’en tirer des avantages concurrentiels.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0013,5,« que pouvons-nous faire avec ces données ? »,NON_IMPORTANT,0.015,,,,,« que pouvons-nous faire avec ces données ? »
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0014,5,« que pouvons-nous faire avec ces données ? »,IMPORTANT,0.52,FACT,FACT,EASY,,Le traitement en temps réel contribue à l’analyse prédictive.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0015,5,« que pouvons-nous faire avec ces données ? »,IMPORTANT,0.888,FACT,FACT,MEDIUM,,L’analyse prédictive permet aux entreprises d’avoir une idée beaucoup plus claire de l’avenir et peut ouvrir d’excellentes opportunités de génération de valeur à partir des données.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0016,6,Les sources du big data,NON_IMPORTANT,0.003,,,,sources du big,Les sources du big data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0017,7,Expansion volume de données,NON_IMPORTANT,0.004,,,,Expansion volume,Expansion volume de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0018,7,Expansion volume de données,IMPORTANT,0.776,FACT,FACT,MEDIUM,Expansion volume,Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0019,7,Expansion volume de données,IMPORTANT,0.522,FACT,FACT,EASY,Expansion volume,Le total des données existantes a quadruplé dans les trois dernières années
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0020,7,Expansion volume de données,NON_IMPORTANT,0.371,,,,Expansion volume,90% des données dans le monde ont été créées au cours des deux dernières années.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0021,8,Expansion volume de données,NON_IMPORTANT,0.004,,,,Expansion volume,Expansion volume de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0022,8,Expansion volume de données,NON_IMPORTANT,0.221,,,,Expansion volume,Messages sur les réseaux sociaux
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0023,8,Expansion volume de données,NON_IMPORTANT,0.316,,,,Expansion volume,Images numériques et vidéos publiées en ligne
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0024,8,Expansion volume de données,NON_IMPORTANT,0.285,,,,Expansion volume,Enregistrements transactionnels d’achat en ligne
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0025,8,Expansion volume de données,NON_IMPORTANT,0.129,,,,Expansion volume,Signaux GPS de téléphones mobiles
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0026,9,Sources des données : RFID tags,NON_IMPORTANT,0.01,,,,Sources des données,Sources des données : RFID tags
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0027,10,Source de données : Réseaux sociaux,NON_IMPORTANT,0.013,,,,Source de données,Source de données : Réseaux sociaux
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0028,11,Les réseaux de données,NON_IMPORTANT,0.003,,,,réseaux de données,Les réseaux de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0029,11,Les réseaux de données,IMPORTANT,0.683,DEFINITION,DEFINITION,EASY,réseaux de données,La plupart des données sont structurées sous format graph
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0030,12,Modèles de données,NON_IMPORTANT,0.003,,,,Modèles de données,Modèles de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0031,13,Données structurées : Relation,NON_IMPORTANT,0.012,,,,Données structurées,Données structurées : Relation
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0032,13,Données structurées : Relation,NON_IMPORTANT,0.246,,,,Relation,Modèle relationnel de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0033,13,Données structurées : Relation,IMPORTANT,0.785,DEFINITION,DEFINITION,EASY,relation,Une relation est une table avec des lignes et des colonnes
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0034,13,Données structurées : Relation,IMPORTANT,0.576,FACT,FACT,EASY,Relation,Chaque relation a un schéma définissant les types de ses colonnes
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0035,13,Données structurées : Relation,NON_IMPORTANT,0.152,,,,Relation,Le schéma prédéfini est statique
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0036,14,Données semi-structurées : Fichier log,NON_IMPORTANT,0.02,,,,Données semi-structurées,Données semi-structurées : Fichier log
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0037,15,Données semi-structurées : Documents PDF,NON_IMPORTANT,0.017,,,,Données semi-structurées,Données semi-structurées : Documents PDF
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0038,16,Données non-structurées,NON_IMPORTANT,0.004,,,,Données non-structurées,Données non-structurées
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0039,16,Données non-structurées,IMPORTANT,0.506,FACT,FACT,EASY,Données non-structurées,Une seule colonne de type binaire ou chaine de caractère
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0040,17,Définition,IMPORTANT,0.864,DEFINITION,DEFINITION,EASY,IT,Le Big Data est devenu un centre d’intérêt majeur pour le monde IT.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0041,17,Définition,IMPORTANT,0.899,DEFINITION,DEFINITION,EASY,,"En général, ce terme renvoie à des types de données relativement nouveaux (vidéo, images, son, etc.) qui génèrent des fichiers volumineux."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0042,17,Définition,IMPORTANT,0.95,DEFINITION,DEFINITION,EASY,,"Il désigne aussi de grands ensembles de petits volumes de données (commentaires sur les sites Web des réseaux sociaux, photos du fonds marin, images des caméras de surveillance du trafic) qui prennent leur sens lorsqu’ils sont combinés."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0043,17,Définition,IMPORTANT,0.915,DEFINITION,DEFINITION,EASY,Data,"Le plus souvent, ces Big Data connaissent une croissance rapide et certains ensembles de données modestes seront amenés à se développer pour devenir des Big Data."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0044,20,Processus Big data,NON_IMPORTANT,0.004,,,,Processus Big data,Processus Big data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0045,21,La science de données,NON_IMPORTANT,0.004,,,,science de données,La science de données
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0046,21,La science de données,IMPORTANT,0.879,DEFINITION,DEFINITION,EASY,Science de données,Science de données :extraction intelligentes et efficace des connaissances à partir des big data
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0047,21,La science de données,IMPORTANT,0.801,FACT,FACT,EASY,science de données,"La Science de données englobe les activités, outils et méthodes qui permettent d’exploiter les données dans tous les domaines (science, médecine, marketing …)"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0048,21,Data Scientist :,NON_IMPORTANT,0.001,,,,Data Scientist,Data Scientist :
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0049,21,Data Scientist :,NON_IMPORTANT,0.246,,,,Data Scientist,"un nouveau métier caractéristique du Big Data,"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0050,21,Data Scientist :,IMPORTANT,0.848,FACT,FACT,MEDIUM,Data Scientist,"On le retrouve en tête du classement des « jobs les plus sexy du 21e siècle », publié par la Harvard Business Review."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0051,22,Un nouveau métier : le Data Scientist,NON_IMPORTANT,0.022,,,,nouveau métier,Un nouveau métier : le Data Scientist
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0052,22,Un nouveau métier : le Data Scientist,NON_IMPORTANT,0.161,,,,Data Scientist,On associe trois compétences fortes chez un data scientist :
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0053,22,Un nouveau métier : le Data Scientist,NON_IMPORTANT,0.11,,,,Data Scientist,"les méthodes mathématiques et statistiques,"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0054,22,Un nouveau métier : le Data Scientist,NON_IMPORTANT,0.122,,,,Data Scientist,la compréhension des enjeux métier.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0055,22,Un nouveau métier : le Data Scientist,NON_IMPORTANT,0.059,,,,Data Scientist,On distingue deux catégories de data scientists :
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0056,22,Un nouveau métier : le Data Scientist,IMPORTANT,0.933,DEFINITION,DEFINITION,EASY,data architects,Les data architects : définir la plateforme technique et les solutions logicielles adaptées.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0057,22,Un nouveau métier : le Data Scientist,IMPORTANT,0.858,DEFINITION,DEFINITION,EASY,data analysts,Les data analysts : prendront la suite en appliquant des algorithmes prédictifs
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0058,23,Domaines d’application,NON_IMPORTANT,0.002,,,,Domaines d’application,Domaines d’application
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0059,24,Big Data & Marketing prédictif,NON_IMPORTANT,0.005,,,,Big Data &,Big Data & Marketing prédictif
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0060,24,Big Data & Marketing prédictif,IMPORTANT,0.873,DEFINITION,DEFINITION,EASY,Marketing,Marketing : Prédiction basée sur l'intuition et l'irrationnel
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0061,24,Big Data & Marketing prédictif,IMPORTANT,0.627,FACT,FACT,EASY,Big Data &,"sélection arbitraire de quelques facteurs, qui doivent, permettre de créer des segments ou des scoring pertinents : l'âge, le sexe…"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0062,24,Big Data & Marketing prédictif,IMPORTANT,0.905,DEFINITION,DEFINITION,EASY,Marketing prédictif,Marketing prédictif : des prévisions basées sur des données et des probabilités.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0063,24,Big Data & Marketing prédictif,NON_IMPORTANT,0.419,,,,Big Data &,traitement en temps réel d’un grand volume de données : connaissance et définition des besoins et des attentes des clients
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0064,25,CE QUE LES ENTREPRISES Y GAGNENT,NON_IMPORTANT,0.002,,,,CE QUE,CE QUE LES ENTREPRISES Y GAGNENT
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0065,25,CE QUE LES ENTREPRISES Y GAGNENT,NON_IMPORTANT,0.024,,,,CE QUE,AMÉLIORATION DE L'EXPÉRIENCE CONSOMMATEUR
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0066,26,CE QUE LES CONSOMMATEURS APPRÉCIENT,NON_IMPORTANT,0.001,,,,CE QUE,CE QUE LES CONSOMMATEURS APPRÉCIENT
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0067,26,CE QUE LES CONSOMMATEURS APPRÉCIENT,NON_IMPORTANT,0.301,,,,CE QUE,"OFFRES TRANSACTIONNELLES (cadeaux, bons de réduction..)"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0068,26,CE QUE LES CONSOMMATEURS APPRÉCIENT,NON_IMPORTANT,0.309,,,,CE QUE,"OFFRE PERSONNALISÉE (sélection de produits sur mesure, Choix moyen de comm)"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0069,26,CE QUE LES CONSOMMATEURS APPRÉCIENT,NON_IMPORTANT,0.079,,,,CE QUE,SERVICES INNOVANTS (applications smart phones…)
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0070,27,Big Data & Marketing prédictif,NON_IMPORTANT,0.005,,,,Big Data &,Big Data & Marketing prédictif
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0071,28,Comment ?,NON_IMPORTANT,0.001,,,,,Comment ?
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0072,29,Exemple : shoes bar,NON_IMPORTANT,0.013,,,,,Exemple : shoes bar
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0073,29,Exemple : shoes bar,IMPORTANT,0.685,FACT,FACT,EASY,Cibler,Interpeller la clientèle Cibler et recruter de nouveaux clients
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0074,29,Exemple : shoes bar,IMPORTANT,0.732,FACT,FACT,EASY,,"Inciter à la visite avec des actualités et des incentives (couponing, jeux)"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0075,29,Exemple : shoes bar,NON_IMPORTANT,0.27,,,,,Guider le visiteur dans la boutique
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0076,29,Exemple : shoes bar,NON_IMPORTANT,0.311,,,,,Offrir des informations supplémentaires
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0077,29,Exemple : shoes bar,NON_IMPORTANT,0.419,,,,,Permettre l’achat ou la commande sans contact
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0078,29,Exemple : shoes bar,IMPORTANT,0.714,FACT,FACT,EASY,,Proposer des expériences d’achat interactives et inédites via des écrans digitaux
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0079,29,Exemple : shoes bar,NON_IMPORTANT,0.283,,,,,Retargeter en vue d’une visite future
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0080,29,Exemple : shoes bar,IMPORTANT,0.569,FACT,FACT,EASY,,Proposer des contenus additionnels pour favoriser la préférence de marque
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0081,30,MEILLEURE CONNAISSANCE CLIENT,NON_IMPORTANT,0.001,,,,MEILLEURE CONNAISSANCE CLIENT,MEILLEURE CONNAISSANCE CLIENT
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0082,31,Big Data & politique : Election présidentielle,NON_IMPORTANT,0.048,,,,Big Data &,Big Data & politique : Election présidentielle
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0083,32,Big Data & politique : Autres exemples,NON_IMPORTANT,0.024,,,,Big Data &,Big Data & politique : Autres exemples
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0084,32,Big Data & politique : Autres exemples,IMPORTANT,0.647,FACT,FACT,MEDIUM,Big Data &,Élection présidentielle française de 2012 : François Hollande
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0085,32,Big Data & politique : Autres exemples,NON_IMPORTANT,0.194,,,,Tunisie,La Tunisie : élection présidentielle 2014 http://tn.webradar.me/
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0086,33,Big data et administration publique,NON_IMPORTANT,0.008,,,,Big data,Big data et administration publique
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0087,33,Big data et administration publique,IMPORTANT,0.65,DEFINITION,DEFINITION,EASY,Big data,"Dans l’administration publique, des quantités extraordinaires de données sont accumulées au cours de l'exécution des services publics :"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0088,33,Big data et administration publique,IMPORTANT,0.713,FACT,FACT,EASY,Big data,"La gestion des prestations d'aide sociale et de la santé publique,"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0089,33,Big data et administration publique,IMPORTANT,0.525,FACT,FACT,EASY,Big data,La délivrance des passeports et permis de conduire.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0090,33,Big data et administration publique,NON_IMPORTANT,0.466,,,,Big data,La gestion des taxes et recettes …
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0091,34,Big data et sport,NON_IMPORTANT,0.005,,,,Big data,Big data et sport
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0092,34,Big data et sport,NON_IMPORTANT,0.12,,,,Big Data,le Big Data: arme secrète de l'Allemagne au Mondial de football http://www.01net.com/editorial/623742/le-big-data-le- douzieme-homme-de-lequipe-allemande-de-foot/
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0093,35,Big Data et crime,NON_IMPORTANT,0.004,,,,Big Data,Big Data et crime
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0094,35,Big Data et crime,IMPORTANT,0.977,DEFINITION,DEFINITION,EASY,Crime Reduction Utilizing,(Crime Reduction Utilizing Statistical History) est un logiciel qui prélève et rassemble avec l’aide de caméras et des forces de police un maximum de données sur les délits qui surviennent dans un territoire.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0095,35,Big Data et crime,IMPORTANT,0.7,FACT,FACT,MEDIUM,Big Data,"Il s’agit d’envoyer les policiers dans les « hot spots »; là où la probabilité qu’un crime survienne est la plus élevée, et ainsi arrêter un délit avant qu’il ne se produise."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0096,35,Big Data et crime,NON_IMPORTANT,0.27,,,,Big Data,"Depuis son lancement il y a 7 ans,"
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0097,35,Big Data et crime,NON_IMPORTANT,0.457,,,,Big Data,le nombre de meurtres et de cambriolages a diminué de 36% à Memphis.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0098,35,Big Data et crime,NON_IMPORTANT,0.41,,,,Big Data,Le vol de véhicules motorisés a chuté de 55% !
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0099,36,Détection des fraudes,NON_IMPORTANT,0.005,,,,Détection des fraudes,Détection des fraudes
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0100,37,Autres exemples :,NON_IMPORTANT,0.001,,,,Autres exemples,Autres exemples :
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0101,37,Autres exemples :,IMPORTANT,0.59,FACT,FACT,EASY,Autres,Department de la santé et services de l’humanité.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0102,37,Autres exemples :,IMPORTANT,0.902,DEFINITION,DEFINITION,EASY,Institut national,Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0103,37,Autres exemples :,IMPORTANT,0.92,DEFINITION,DEFINITION,EASY,Département d’énergie,Département d’énergie : permettre d'obtenir des observations précises des phénomènes atmosphériques.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0104,38,Challenges : Entreprise,NON_IMPORTANT,0.015,,,,Challenges,Challenges : Entreprise
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0105,38,Challenges : Entreprise,IMPORTANT,0.964,FACT,FACT,EASY,Entreprise,"La croissance des données entraîne en particulier une hausse des coûts du matériel, du logiciel, de la maintenance associée, de l’administration et des services."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0106,38,Challenges : Entreprise,IMPORTANT,0.808,FACT,FACT,EASY,Entreprise,Le Big Data exige un nouvel ensemble de compétences au sein de l’entreprise.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0107,38,Challenges : Entreprise,IMPORTANT,0.957,FACT,FACT,EASY,Entreprise,"Les projets d’analyse Big Data nécessitent des équipes multidisciplinaires, et une collaboration active doit être engagée entre le service informatique et les data scientists."
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0108,39,Challenges : Sécurité,NON_IMPORTANT,0.015,,,,Challenges,Challenges : Sécurité
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0109,40,Challenges : Sécurité,NON_IMPORTANT,0.015,,,,Challenges,Challenges : Sécurité
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0110,40,Challenges : Sécurité,IMPORTANT,0.506,FACT,FACT,EASY,Sécurité,Il y a des sites qui nous suivent discrètement lorsqu'on navigue sur le web.
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0111,41,Challenges : Sécurité,NON_IMPORTANT,0.015,,,,Challenges,Challenges : Sécurité
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0112,41,Challenges : Sécurité,IMPORTANT,0.704,DEFINITION,DEFINITION,EASY,L’Open Data Santé,L’Open Data Santé : rendre publiques les données de la sécurité sociale
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0113,41,Challenges : Sécurité,NON_IMPORTANT,0.297,,,,Sécurité,Détection localisation et recherche web
+129f8555-1c5a-4c98-801c-b2d777ee53fd::0114,41,Respect de la liberté civile.,NON_IMPORTANT,0.009,,,,Respect,Respect de la liberté civile.

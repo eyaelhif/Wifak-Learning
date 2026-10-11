@@ -1,0 +1,650 @@
+{
+  "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+  "source_file": "Chapitre 3.pdf",
+  "report": {
+    "n_generated": 40,
+    "n_valid": 13,
+    "rejections": {
+      "E10": 27
+    },
+    "warnings": {
+      "W1": 1
+    },
+    "by_template": {
+      "evaluation_disadvantage": 1,
+      "definition_term": 5,
+      "cloze_number": 3,
+      "cloze_term": 3,
+      "evaluation_advantage": 1
+    },
+    "by_difficulty": {
+      "EASY": 10,
+      "MEDIUM": 3
+    },
+    "rejected": [
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0045",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0047",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0048",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0059",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0060",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0061",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0063",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0076",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0077",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0078",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0079",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0080",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0082",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0083",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0102",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0103",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0104",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0105",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0106",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0108",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0109",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0123",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0124",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0125",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0126",
+        "template": "evaluation_advantage",
+        "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0128",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0129",
+        "template": "evaluation_disadvantage",
+        "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "5fa70006d13f",
+      "template": "evaluation_disadvantage",
+      "target": null,
+      "question": "D'après le cours, laquelle de ces propositions est un inconvénient ou une limite de Modèle de cycle ?",
+      "options": [
+        "Permet de garantir l'existence d'une documentation bien structurée",
+        "Simple à mettre en place.",
+        "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+        "Vérification objective des spécifications."
+      ],
+      "answer": "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 9, « Modèle de cycle de vie en cascade (3/3) ») : « N’est pas efficace pour les projets qui exigent la prise en considération de risques. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0038",
+      "section_id": 13,
+      "section_title": "Modèle de cycle de vie en cascade (3/3)",
+      "page": 9,
+      "source_text": "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+      "concept": "Modèle de cycle",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "58f173da0edb",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« chaque mini-cycle se déroule en 4 phases »",
+      "options": [
+        "Nouveau",
+        "Scrum",
+        "Interprétation",
+        "RUP"
+      ],
+      "answer": "Interprétation",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 20, « Modèle de cycle de vie en Spirale (2/3) ») : « Interprétation : chaque mini-cycle se déroule en 4 phases »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0081",
+      "section_id": 24,
+      "section_title": "Modèle de cycle de vie en Spirale (2/3)",
+      "page": 20,
+      "source_text": "Interprétation : chaque mini-cycle se déroule en 4 phases",
+      "concept": "Interprétation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "4f2d7f4d8152",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« analyse des risques, maquettes, prototypages »",
+      "options": [
+        "Interprétation",
+        "Nouveau",
+        "Scrum",
+        "RUP"
+      ],
+      "answer": "Nouveau",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 21, « Modèle de cycle de vie en Spirale (3/3) ») : « Nouveau : analyse des risques, maquettes, prototypages »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0087",
+      "section_id": 25,
+      "section_title": "Modèle de cycle de vie en Spirale (3/3)",
+      "page": 21,
+      "source_text": "Nouveau : analyse des risques, maquettes, prototypages",
+      "concept": "Nouveau",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ce2c68459c9f",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « 1. Etude d’opportunité/ Inception/ Pré-Etude » du cours) :\n« Environ _____ des cas d'utilisation sont connus à l'issue de cette phase. »",
+      "options": [
+        "5 %",
+        "20 %",
+        "30 %",
+        "10 %"
+      ],
+      "answer": "10 %",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 30, « 1. Etude d’opportunité/ Inception/ Pré-Etude : ») : « Environ 10 % des cas d'utilisation sont connus à l'issue de cette phase. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0138",
+      "section_id": 35,
+      "section_title": "1. Etude d’opportunité/ Inception/ Pré-Etude :",
+      "page": 30,
+      "source_text": "Environ 10 % des cas d'utilisation sont connus à l'issue de cette phase.",
+      "concept": "1. Etude d’opportunité/",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8f9bd4b1c9cd",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est une instance / implémentation de UP. »",
+      "options": [
+        "Scrum",
+        "Nouveau",
+        "Interprétation",
+        "RUP"
+      ],
+      "answer": "RUP",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 32, « RUP (Rational Unified Process) ») : « RUP est une instance / implémentation de UP. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0149",
+      "section_id": 37,
+      "section_title": "RUP (Rational Unified Process)",
+      "page": 32,
+      "source_text": "RUP est une instance / implémentation de UP.",
+      "concept": "RUP",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2ece1907fa9d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est une démarche de développement qui est souvent utilisé conjointement au langage UML. »",
+      "options": [
+        "Nouveau",
+        "Scrum",
+        "RUP",
+        "Interprétation"
+      ],
+      "answer": "RUP",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 32, « RUP (Rational Unified Process) ») : « RUP est une démarche de développement qui est souvent utilisé conjointement au langage UML. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0150",
+      "section_id": 37,
+      "section_title": "RUP (Rational Unified Process)",
+      "page": 32,
+      "source_text": "RUP est une démarche de développement qui est souvent utilisé conjointement au langage UML.",
+      "concept": "RUP",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "23bd50047e7e",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « 2TUP (2 Track Unified Process) » du cours) :\n« Voit toutes les contraintes et les choix dimensionnant la conception du système (_____+matériel+contrainte d’intégration). »",
+      "options": [
+        "Nouveau",
+        "Scrum",
+        "Interprétation",
+        "outils"
+      ],
+      "answer": "outils",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 40, « 2TUP (2 Track Unified Process) ») : « Voit toutes les contraintes et les choix dimensionnant la conception du système (outils+matériel+contrainte d’intégration). »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0177",
+      "section_id": 47,
+      "section_title": "2TUP (2 Track Unified Process)",
+      "page": 40,
+      "source_text": "Voit toutes les contraintes et les choix dimensionnant la conception du système (outils+matériel+contrainte d’intégration).",
+      "concept": "2TUP 2 Track",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2a3075a05c99",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Les 4 valeurs des méthodes agiles » du cours) :\n« Priorité aux personnes et aux interactions sur les procédures et les _____ ; »",
+      "options": [
+        "outils",
+        "Nouveau",
+        "Scrum",
+        "Interprétation"
+      ],
+      "answer": "outils",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 44, « Les 4 valeurs des méthodes agiles : ») : « Priorité aux personnes et aux interactions sur les procédures et les outils ; »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0197",
+      "section_id": 52,
+      "section_title": "Les 4 valeurs des méthodes agiles :",
+      "page": 44,
+      "source_text": "Priorité aux personnes et aux interactions sur les procédures et les outils ;",
+      "concept": "4 valeurs",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1b86d45f8ec2",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Méthodes agiles » du cours) :\n« Livraison fréquente du logiciel, de _____ à 2 mois, avec une préférence pour les périodes courtes. »",
+      "options": [
+        "4 semaines",
+        "1 semaines",
+        "8 semaines",
+        "2 semaines"
+      ],
+      "answer": "2 semaines",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 45, « Méthodes agiles ») : « Livraison fréquente du logiciel, de 2 semaines à 2 mois, avec une préférence pour les périodes courtes. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0205",
+      "section_id": 53,
+      "section_title": "Méthodes agiles",
+      "page": 45,
+      "source_text": "Livraison fréquente du logiciel, de 2 semaines à 2 mois, avec une préférence pour les périodes courtes.",
+      "concept": "Méthodes agiles",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0501853a126d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« … est une méthode agile utilisée dans le développement de logiciels. »",
+      "options": [
+        "RUP",
+        "Scrum",
+        "Nouveau",
+        "Interprétation"
+      ],
+      "answer": "Scrum",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 47, « Exemple de méthode agile : Scrum ») : « Scrum est une méthode agile utilisée dans le développement de logiciels. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0218",
+      "section_id": 55,
+      "section_title": "Exemple de méthode agile : Scrum",
+      "page": 47,
+      "source_text": "Scrum est une méthode agile utilisée dans le développement de logiciels.",
+      "concept": "Scrum",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "35486bc50ed2",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Complétez (partie « Exemple de méthode agile : Scrum » du cours) :\n« Un projet utilisant Scrum est composé d'une suite d'itérations courtes de l'ordre de 3 à _____ appelées sprints. »",
+      "options": [
+        "3 semaines",
+        "6 semaines",
+        "24 semaines",
+        "12 semaines"
+      ],
+      "answer": "6 semaines",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 47, « Exemple de méthode agile : Scrum ») : « Un projet utilisant Scrum est composé d'une suite d'itérations courtes de l'ordre de 3 à 6 semaines appelées sprints. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0220",
+      "section_id": 55,
+      "section_title": "Exemple de méthode agile : Scrum",
+      "page": 47,
+      "source_text": "Un projet utilisant Scrum est composé d'une suite d'itérations courtes de l'ordre de 3 à 6 semaines appelées sprints.",
+      "concept": "Scrum",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ef9d19235c51",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Objectifs du Chapitre 3 Partie 2 » du cours) :\n« Explorer les instances du processus unifié 2TUP et _____. »",
+      "options": [
+        "UML",
+        "TESTER",
+        "GL",
+        "RUP"
+      ],
+      "answer": "RUP",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 22, « Objectifs du Chapitre 3 Partie 2 ») : « Explorer les instances du processus unifié 2TUP et RUP. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::0094",
+      "section_id": 26,
+      "section_title": "Objectifs du Chapitre 3 Partie 2",
+      "page": 22,
+      "source_text": "Explorer les instances du processus unifié 2TUP et RUP.",
+      "concept": "Objectifs du Chapitre",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ca5123911367",
+      "template": "evaluation_advantage",
+      "target": null,
+      "question": "D'après le cours, laquelle de ces propositions est un avantage de Modèle de cycle ?",
+      "options": [
+        "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+        "N’est pas efficace lorsque les besoins du client ne sont pas stables.",
+        "Détection tardive des erreurs => Augmentation du coût de la correction, etc.",
+        "Simple à mettre en place."
+      ],
+      "answer": "Simple à mettre en place.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 9, « Modèle de cycle de vie en cascade (3/3) ») : « Simple à mettre en place. »",
+      "course_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1",
+      "sentence_id": "1d9bed12-cc76-4f0d-8839-e32506c8f1f1::blk0044",
+      "section_id": "blk13",
+      "section_title": "Modèle de cycle de vie en cascade (3/3)",
+      "page": 9,
+      "source_text": "Simple à mettre en place.",
+      "concept": "Modèle de cycle",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

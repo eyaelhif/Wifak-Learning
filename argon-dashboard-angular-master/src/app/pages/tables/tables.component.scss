@@ -1,0 +1,331 @@
+// Page « Statistiques » — partagé avec la page de statistiques d'un utilisateur.
+// Charte graphique Wifak Bank : bleu nuit, bleu, rouge, gris.
+$navy: #1f436a;
+$ink: #14263d;
+$muted: #808b8c;
+$border: #e2e7ee;
+$stone: #edf0f4;
+$teal: #1c4e8b; // « réussite » : bleu de la charte
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  small {
+    color: $muted;
+    font-size: 0.75rem;
+  }
+}
+
+.section-title {
+  color: $muted;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+}
+
+.kpi-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin-bottom: 1.75rem;
+
+  &.six {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  @media (max-width: 1199px) {
+    &,
+    &.six {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 767px) {
+    &,
+    &.six {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+}
+
+.kpi {
+  background: #fff;
+  border: 1px solid $border;
+  border-radius: 8px;
+  padding: 1.1rem 1.2rem;
+
+  .kpi-label {
+    color: $muted;
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 750;
+
+    i {
+      color: $navy;
+      margin-right: 0.3rem;
+    }
+  }
+
+  strong {
+    color: $ink;
+    display: block;
+    font-size: 1.7rem;
+    font-weight: 850;
+    line-height: 1.15;
+    margin-top: 0.4rem;
+  }
+
+  small {
+    color: $muted;
+    display: block;
+    font-size: 0.74rem;
+    margin-top: 0.25rem;
+  }
+}
+
+.wifak-bloom-card h3 {
+  color: $ink;
+  font-size: 1rem;
+  font-weight: 800;
+  margin: 0 0 0.25rem;
+}
+
+.chart-card,
+.table-card,
+.two-cols {
+  margin-bottom: 1.5rem;
+}
+
+.card-top {
+  align-items: flex-start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.seg-tabs {
+  background: $stone;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 3px;
+
+  button {
+    background: transparent;
+    border: 0;
+    border-radius: 6px;
+    color: $muted;
+    font-size: 0.76rem;
+    font-weight: 750;
+    padding: 0.35rem 0.75rem;
+    cursor: pointer;
+
+    &.active {
+      background: #fff;
+      box-shadow: 0 1px 3px rgba(23, 27, 42, 0.12);
+      color: $ink;
+    }
+  }
+}
+
+.two-cols {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (max-width: 991px) {
+    grid-template-columns: 1fr;
+  }
+
+  h3 {
+    margin-bottom: 1rem;
+  }
+}
+
+.hbar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.hbar-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.3rem;
+
+  span {
+    color: $ink;
+    font-size: 0.84rem;
+    font-weight: 700;
+  }
+
+  strong {
+    color: $ink;
+    font-size: 0.84rem;
+    white-space: nowrap;
+
+    small {
+      color: $muted;
+      font-weight: 500;
+    }
+  }
+}
+
+.hbar-track,
+.mini-track {
+  background: $stone;
+  border-radius: 999px;
+  height: 8px;
+  overflow: hidden;
+
+  div {
+    background: $navy;
+    border-radius: 999px;
+    height: 100%;
+    transition: width 0.4s ease;
+  }
+}
+
+.table-tools {
+  display: flex;
+  gap: 0.5rem;
+
+  input {
+    min-width: 220px;
+  }
+
+  select {
+    min-width: 230px;
+  }
+
+  @media (max-width: 767px) {
+    flex-direction: column;
+    width: 100%;
+
+    input,
+    select {
+      min-width: 0;
+    }
+  }
+}
+
+.table-card {
+  padding-left: 0;
+  padding-right: 0;
+  padding-bottom: 0;
+
+  .card-top {
+    padding: 0 1.5rem;
+  }
+}
+
+.stats-table {
+  td,
+  th {
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+  td small {
+    font-size: 0.74rem;
+  }
+}
+
+.user-cell {
+  align-items: center;
+  display: flex;
+  gap: 0.65rem;
+
+  strong,
+  small {
+    display: block;
+  }
+
+  strong {
+    color: $ink;
+    font-size: 0.85rem;
+  }
+
+  small {
+    color: $muted;
+  }
+}
+
+.avatar-sm {
+  align-items: center;
+  background: linear-gradient(135deg, $navy, #cf293e);
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  flex: 0 0 auto;
+  font-size: 0.7rem;
+  font-weight: 800;
+  height: 34px;
+  justify-content: center;
+  width: 34px;
+}
+
+.time-cell {
+  min-width: 170px;
+}
+
+.time-wrap {
+  align-items: center;
+  display: flex;
+  gap: 0.6rem;
+
+  .mini-track {
+    flex: 1;
+    height: 6px;
+    min-width: 70px;
+  }
+
+  .mini-track.ok div {
+    background: $teal;
+  }
+
+  span {
+    color: $ink;
+    font-size: 0.82rem;
+    font-weight: 700;
+    min-width: 4.5rem;
+  }
+}
+
+.course-cell {
+  max-width: 320px;
+
+  strong,
+  small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  strong {
+    color: $ink;
+    font-size: 0.85rem;
+  }
+
+  small {
+    color: $muted;
+  }
+}
+
+.pub-status {
+  background: rgba(119, 121, 133, 0.12);
+  color: #525f7f;
+
+  &.pub-PENDING_REVIEW { background: rgba(152, 171, 199, 0.25); color: #1f436a; }
+  &.pub-PUBLISHED { background: rgba(28, 78, 139, 0.12); color: #1c4e8b; }
+  &.pub-CHANGES_REQUESTED { background: rgba(207, 41, 62, 0.1); color: #cf293e; }
+  &.pub-REJECTED { background: rgba(159, 40, 52, 0.12); color: #9f2834; }
+}
