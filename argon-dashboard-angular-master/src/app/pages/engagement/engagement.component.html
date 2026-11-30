@@ -1,0 +1,203 @@
+<!-- Engagement — design « Centré sur les apprenants » (charte Wifak Learning) -->
+<div class="eg-page">
+  <!-- ── En-tête ── -->
+  <header class="eg-head">
+    <div>
+      <span class="lab">Suivi</span>
+      <h1>L'<em>engagement</em></h1>
+      <p>Comment les apprenants suivent réellement les cours : profils, authenticité des formations obligatoires et attention.</p>
+    </div>
+    <div class="eg-actions">
+      <span class="source-chip" *ngIf="summary" [class.sim]="isSimulation">
+        <i class="ni" [ngClass]="isSimulation ? 'ni-atom' : 'ni-sound-wave'"></i> {{ sourceLabel }}
+      </span>
+      <small *ngIf="summary">calculé le {{ date(summary.date) }}</small>
+      <button class="eg-btn" type="button" (click)="retrain()" [disabled]="training"
+              title="Analyse les traces enregistrées dans la table learning_events">
+        <i class="fas fa-sync-alt" [class.fa-spin]="training"></i> {{ training ? 'Calcul en cours...' : 'Recalculer' }}
+      </button>
+    </div>
+  </header>
+
+  <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+  <div class="wifak-bloom-card text-center py-5" *ngIf="loading && !summary">Chargement...</div>
+
+  <div class="wifak-bloom-card empty" *ngIf="noResults && !loading">
+    <h3>Aucune analyse pour l'instant</h3>
+    <p>Le calcul n'a jamais été lancé. Clique sur « Recalculer » pour analyser les traces de navigation
+       enregistrées par la plateforme.</p>
+  </div>
+
+  <ng-container *ngIf="summary as s">
+    <!-- ── Chiffres clés : cartes à icônes rondes ── -->
+    <div class="eg-cards">
+      <div class="eg-card" style="--c:#1C4E8B">
+        <span class="eg-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></span>
+        <div><span class="eg-k">Séances analysées</span><b class="eg-v">{{ s.n_seances }}</b></div>
+      </div>
+      <div class="eg-card" style="--c:#3B7AC4">
+        <span class="eg-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span>
+        <div><span class="eg-k">Apprenants</span><b class="eg-v">{{ s.n_apprenants }}</b></div>
+      </div>
+      <div class="eg-card" style="--c:#1F9D55">
+        <span class="eg-ico"><svg viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span>
+        <div><span class="eg-k">Diapositives vues</span><b class="eg-v">{{ s.n_diapositives_vues }}</b></div>
+      </div>
+      <div class="eg-card" style="--c:#CE2A3D">
+        <span class="eg-ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        <div><span class="eg-k">Formations à vérifier</span><b class="eg-v">{{ toVerifyCount }}</b></div>
+      </div>
+    </div>
+
+    <!-- ── Avertissements sur la nature des données ── -->
+    <div class="notice warn" *ngIf="isSimulation">
+      <strong>Données simulées.</strong> Ces résultats viennent d'apprenants fictifs générés pour tester les
+      modèles : ils valident la méthode, ce ne sont pas de vrais apprenants. Clique sur « Recalculer » pour
+      analyser les données de la plateforme.
+    </div>
+    <div class="notice demo" *ngIf="demoSessions > 0">
+      <strong>Jeu de test inclus : {{ demoSessions }} séance{{ demoSessions > 1 ? 's' : '' }} de démonstration sur {{ s.n_seances }}.</strong>
+      Ces apprenants (« Démo n° … », séances marquées <span class="demo-tag">démo</span>) sont générés pour tester
+      les modèles ; ce ne sont pas de vrais apprenants.
+    </div>
+    <div class="notice info" *ngIf="attentionPreTrained">
+      <strong>Peu de données ({{ s.n_seances }} séance{{ s.n_seances > 1 ? 's' : '' }} sur {{ minSessions }} nécessaires).</strong>
+      Le modèle d'attention n'a pas été réentraîné : le modèle de départ (entraîné sur :
+      {{ s.attention?.entraine_sur }}) est appliqué. Les résultats sont indicatifs.
+    </div>
+
+
+    <!-- ── Profils d'apprenants (tous les cours) ── -->
+    <!-- Profils V2 : nom justifié par une preuve chiffrée, composition par source, action suggérée -->
+      <section class="wifak-bloom-card mb-4" *ngIf="profilesOverview as po">
+        <div class="eg-bh"><div><h3>Profils d'apprenants</h3><small>Calculés sur tous les cours (K-means) · chaque nom est justifié par le comportement observé</small></div></div>
+
+        <!-- Séparation des données : jamais de données simulées ou de démonstration présentées comme réelles -->
+        <div class="data-banner" [class.waiting]="!po.donnees_reelles">
+          <strong *ngIf="!po.donnees_reelles"><i class="ni ni-time-alarm"></i> En attente de données réelles</strong>
+          <strong *ngIf="po.donnees_reelles"><i class="ni ni-check-bold"></i> Données réelles incluses</strong>
+          <span>Profils calculés sur :
+            <ng-container *ngFor="let c of sourceCounts; let last = last">
+              <span [class]="'src-' + c.source">{{ sourceName(c.source) }}</span> {{ c.apprenants }} apprenant(s), {{ c.seances }} séance(s){{ last ? '' : ' · ' }}
+            </ng-container>
+          </span>
+          <small *ngIf="!po.donnees_reelles">Aucun employé réel n'a encore été analysé : ces profils illustrent la méthode,
+            ils ne décrivent pas les collaborateurs de Wifak Bank.</small>
+          <small *ngIf="po.raison">{{ po.raison }}</small>
+        </div>
+
+        <p class="muted">Chaque profil est défini par des seuils chiffrés (ligne grise de chaque carte). Il sert à
+          orienter l'accompagnement et ne constitue jamais une évaluation de l'apprenant.
+          <ng-container *ngIf="po.statuts as st"> · {{ st['confirme'] || 0 }} confirmé(s), {{ st['provisoire'] || 0 }}
+            provisoire(s), {{ st['ambigu'] || 0 }} à confirmer</ng-container></p>
+        <div class="pcards">
+          <button type="button" class="pcard" *ngFor="let c of profileCards; let i = index" [attr.style]="'--pc:' + profileColor(i)"
+                  [class.active]="learnerFilter === c.name" [class.warn]="!!c.alerte" (click)="filterLearners(c.name)"
+                  [title]="learnerFilter === c.name ? 'Afficher tous les apprenants' : 'Afficher les apprenants de ce profil'">
+            <div class="pcard-top"><span class="pcard-n">{{ c.n }}</span><strong>{{ c.name }}</strong></div>
+            <p class="pcard-proof">{{ c.preuve }}</p>
+            <div class="pcard-src">
+              <span *ngFor="let x of c.composition" [class]="'src-' + x.source">{{ sourceName(x.source) }} {{ x.pct }} %</span>
+            </div>
+            <p class="pcard-alert" *ngIf="c.alerte"><i class="ni ni-notification-70"></i> {{ c.alerte }}</p>
+            <p class="pcard-action"><i class="ni ni-bulb-61"></i> Action suggérée : {{ c.action }}</p>
+          </button>
+        </div>
+
+        <p class="muted mt-3 mb-1" *ngIf="learnerFilter">Apprenants du profil « {{ learnerFilter }} »
+          (<a href="javascript:void(0)" (click)="filterLearners(null)">tout afficher</a>)</p>
+        <div class="table-responsive mt-2" *ngIf="filteredLearners.length; else noLearner">
+          <table class="table align-items-center table-flush eg-list">
+            <thead><tr><th>Apprenant</th><th>Profil</th><th>Statut</th><th>Confiance</th><th>Évolution</th><th>Séances</th><th>Source</th></tr></thead>
+            <tbody>
+              <tr *ngFor="let l of pagedLearners">
+                <td class="name"><span class="eg-av">{{ learnerInitials(l.user_name) }}</span>{{ l.user_name || ('Apprenant ' + l.user_id) }}</td>
+                <td>{{ l.profil }}<small class="d-block muted" *ngIf="l.statut === 'ambigu'">ou : {{ l.profil_proche }}</small></td>
+                <td><span class="statut" [ngClass]="'st-' + l.statut" [title]="statutHelp(l.statut)">{{ statutLabel(l.statut) }}</span></td>
+                <td [title]="'Écart entre ce profil et le plus proche suivant : ' + Math.round(100 * l.confiance) + ' %'">{{ confidenceLabel(l.confiance) }}</td>
+                <td>{{ trendLabel(l) }}<small class="d-block muted" *ngIf="trajectoryText(l)">{{ trajectoryText(l) }}</small></td>
+                <td>{{ l.n_seances }}</td>
+                <td><span [class]="'src-' + l.source">{{ sourceName(l.source) }}</span></td>
+              </tr>
+            </tbody>
+          </table>
+          <app-pagination [total]="filteredLearners.length" [(page)]="learnersPage" [pageSize]="pageSize" label="apprenants"></app-pagination>
+        </div>
+        <ng-template #noLearner><p class="muted">Aucun apprenant à afficher.</p></ng-template>
+      </section>
+  </ng-container>
+
+  <!-- ── Authenticité des formations obligatoires ── -->
+  <ng-container *ngIf="!loading">
+    <section class="wifak-bloom-card mb-4 eg-auth">
+      <div class="card-top">
+        <div>
+          <h3>Authenticité des cours obligatoires</h3>
+          <p class="muted mb-0">Formation réellement suivie, ou seulement survolée ?</p>
+        </div>
+        <button type="button" class="btn btn-sm btn-outline-primary" [disabled]="authenticityTraining"
+                (click)="recomputeAuthenticity()">
+          {{ authenticityTraining ? 'Mise à jour…' : 'Mettre à jour' }}
+        </button>
+      </div>
+
+      <p class="muted" *ngIf="mandatoryLoading">Chargement des cours obligatoires…</p>
+      <p class="muted" *ngIf="!mandatoryLoading && !mandatoryCourses.length">
+        Aucun cours obligatoire pour le moment. Marquez un cours « Obligatoire » dans la page Cours.</p>
+      <p class="muted" *ngIf="!mandatoryLoading && mandatoryCourses.length && authenticityMissing">
+        Les mesures n'ont pas encore été calculées. Cliquez sur « Mettre à jour ».</p>
+
+      <!-- Un cours obligatoire par carte -->
+      <div class="mandatory-grid" *ngIf="!mandatoryLoading && mandatoryCourses.length">
+        <button type="button" class="mandatory-course" *ngFor="let c of mandatoryCourses; trackBy: trackMandatory"
+                [class.active]="c.id === selectedAuthCourseId" (click)="openAuthCourse(c.id)"
+                [attr.aria-pressed]="c.id === selectedAuthCourseId">
+          <span class="eg-book"><svg viewBox="0 0 24 24"><path d="M7 7h10M7 11h10M7 15h6"/></svg><em>!</em></span>
+          <span class="mc-title">{{ c.title }}</span>
+          <span class="mc-total">{{ authRowsOf(c.id).length }} formation{{ authRowsOf(c.id).length > 1 ? 's' : '' }} terminée{{ authRowsOf(c.id).length > 1 ? 's' : '' }}</span>
+          <span class="eg-abar" *ngIf="authRowsOf(c.id).length">
+            <i class="fiable" [style.flex]="countOf(c.id, 'fiable') || 0.0001"></i>
+            <i class="a_verifier" [style.flex]="countOf(c.id, 'a_verifier') || 0.0001"></i>
+            <i class="douteux" [style.flex]="countOf(c.id, 'douteux') || 0.0001"></i>
+          </span>
+          <span class="mc-levels" *ngIf="authRowsOf(c.id).length; else noFormation">
+            <span class="lvl fiable">{{ countOf(c.id, 'fiable') }} fiable{{ countOf(c.id, 'fiable') > 1 ? 's' : '' }}</span>
+            <span class="lvl a_verifier">{{ countOf(c.id, 'a_verifier') }} à vérifier</span>
+            <span class="lvl douteux">{{ countOf(c.id, 'douteux') }} douteuse{{ countOf(c.id, 'douteux') > 1 ? 's' : '' }}</span>
+          </span>
+          <ng-template #noFormation><span class="mc-empty">Personne ne l'a encore terminé</span></ng-template>
+        </button>
+      </div>
+
+      <!-- Apprenants du cours choisi -->
+      <div class="auth-detail" *ngIf="selectedAuthCourse as sc">
+        <h3>{{ sc.title }} <small class="muted">— {{ selectedAuthRows.length }} apprenant{{ selectedAuthRows.length > 1 ? 's' : '' }}</small></h3>
+        <div class="table-responsive" *ngIf="selectedAuthRows.length; else noLearner">
+          <table class="table align-items-center table-flush auth-table">
+            <thead class="thead-light">
+              <tr><th>Apprenant</th><th>Authenticité</th><th>Avis</th><th>Ce qui a été remarqué</th></tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let r of selectedAuthRows | paginate:authPage:pageSize">
+                <td class="name">{{ r.user_name || ('Apprenant ' + r.user_id) }}</td>
+                <td>
+                  <span class="auth-measure">
+                    <span class="auth-track"><i [ngClass]="r.niveau" [style.width.%]="r.indice"></i></span>
+                    <strong>{{ r.indice | number:'1.0-0' }}</strong><small>/100</small>
+                  </span>
+                </td>
+                <td><span class="auth-badge" [ngClass]="r.niveau">{{ levelLabel(r.niveau) }}</span></td>
+                <td class="reasons">{{ r.raisons.length ? r.raisons.join(' · ') : 'Rien d\'anormal' }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <app-pagination [total]="selectedAuthRows.length" [(page)]="authPage" [pageSize]="pageSize" label="apprenants"></app-pagination>
+        <ng-template #noLearner><p class="muted">Aucun apprenant n'a encore terminé ce cours.</p></ng-template>
+      </div>
+    </section>
+  </ng-container>
+
+
+  <ng-template #dash>—</ng-template>
+</div>

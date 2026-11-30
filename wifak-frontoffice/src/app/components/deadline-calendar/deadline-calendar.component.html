@@ -1,0 +1,84 @@
+<!-- Échéances en « éphéméride » : la feuille du jour, la semaine, la prochaine échéance et la frise des dates limites -->
+<section class="eph-card" aria-label="Calendrier des dates limites">
+  <div class="eph-head">
+    <div>
+      <span class="eph-label">ÉCHÉANCES</span>
+      <h3 class="eph-title">Aujourd'hui &amp; à venir</h3>
+    </div>
+    <div class="eph-head-right">
+      <span class="eph-late" *ngIf="lateCount">{{ lateCount }} en retard</span>
+      <button type="button" class="eph-nav" (click)="changeWeek(-1)" aria-label="Semaine précédente">‹</button>
+      <button type="button" class="eph-nav" (click)="changeWeek(1)" aria-label="Semaine suivante">›</button>
+    </div>
+  </div>
+
+  <div class="eph-top">
+    <!-- Bloc éphéméride : les feuilles des jours passés s'arrachent jusqu'à aujourd'hui -->
+    <div class="eph-block" aria-hidden="true">
+      <div class="eph-rings"><i></i><i></i></div>
+      <div class="eph-bar">{{ todayMonthLabel }}</div>
+      <div class="eph-pages">
+        <div class="eph-leaf tear" *ngFor="let d of tearDays; let k = index" [style.animationDelay]="(0.5 + k * 0.4) + 's'"
+             [style.zIndex]="10 - k">
+          <b>{{ d.day }}</b><span>{{ d.weekday }}</span>
+        </div>
+        <div class="eph-leaf today"><b>{{ todayDay }}</b><span>{{ todayWeekday }}</span></div>
+        <div class="eph-stack"></div>
+      </div>
+    </div>
+
+    <div class="eph-side">
+      <span class="eph-k">{{ weekLabel }}</span>
+      <div class="eph-week">
+        <button type="button" class="eph-day" *ngFor="let d of week; let w = index"
+                [class.today]="d.today" [class.past]="d.date < todayIsoValue" [class.has]="d.items.length"
+                [class.selected]="d.date === selectedDate" [disabled]="!d.items.length" (click)="selectDay(d)"
+                [attr.aria-label]="d.items.length ? (d.items.length + ' échéance(s) le ' + dateLabel(d.date)) : null">
+          <span>{{ weekDays[w] }}</span><b>{{ d.day }}</b>
+          <i class="eph-dot" *ngIf="dayState(d) as st" [ngClass]="st"></i>
+        </button>
+      </div>
+
+      <a class="eph-next" *ngIf="nextItem as n" [routerLink]="['/frontoffice/courses', n.id, 'ai']" [ngClass]="n.state">
+        <span class="eph-k">{{ n.state === 'late' ? 'En retard' : 'Prochaine échéance' }}</span>
+        <strong [title]="n.title">{{ n.title }}</strong>
+        <span class="eph-next-row">
+          <span class="eph-bar-track"><i [style.width.%]="n.progress || 0"></i></span>
+          <em>{{ shortDue(n) }}</em>
+        </span>
+      </a>
+      <div class="eph-next empty" *ngIf="!loading && !nextItem">
+        <span class="eph-k">Prochaine échéance</span>
+        <strong>Rien à rendre pour le moment</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="eph-list-head">
+    <span>{{ selectedDate ? 'Le ' + dateLabel(selectedDate) : "Aujourd'hui · " + todayLongLabel }}</span>
+    <button type="button" class="eph-reset" *ngIf="selectedDate" (click)="selectedDate = null">Tout voir</button>
+  </div>
+
+  <p class="eph-empty" *ngIf="loading">Chargement…</p>
+  <p class="eph-empty" *ngIf="!loading && !items.length">Aucun cours n'a de date limite pour le moment.</p>
+  <p class="eph-empty" *ngIf="!loading && items.length && !listed.length">Rien à rendre prochainement.</p>
+
+  <!-- Frise : l'espace entre deux échéances suit le nombre de jours qui les séparent -->
+  <div class="eph-line" *ngIf="listed.length" [class.scrollable]="listed.length > 4">
+    <a class="eph-item" *ngFor="let i of listed; let k = index; trackBy: trackItem" [ngClass]="i.state"
+       [style.marginTop.px]="gapBefore(k)" [style.animationDelay]="(0.4 + k * 0.1) + 's'"
+       [routerLink]="['/frontoffice/courses', i.id, 'ai']" [title]="i.title">
+      <span class="eph-date"><b>{{ dayNumber(i.date) }}</b><small>{{ shortWeekday(i.date) }}</small></span>
+      <span class="eph-text">
+        <strong>{{ i.title }}</strong>
+        <small>
+          {{ dateLabel(i.date) }}
+          <span class="eph-tag" *ngIf="i.mandatory">Obligatoire</span>
+          <span class="eph-tag video" *ngIf="i.video">Vidéo</span>
+          <span *ngIf="i.progress !== null && i.state !== 'done'"> · {{ i.progress }} %</span>
+        </small>
+      </span>
+      <span class="eph-due">{{ shortDue(i) }}</span>
+    </a>
+  </div>
+</section>

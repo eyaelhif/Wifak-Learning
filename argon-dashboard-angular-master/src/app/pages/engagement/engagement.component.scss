@@ -1,0 +1,641 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+// Page « Engagement » (complète tables.component.scss). Charte Wifak : bleu nuit, bleu, rouge, gris.
+$navy: #1f436a;
+$ink: #14263d;
+$muted: #808b8c;
+$border: #e2e7ee;
+$stone: #edf0f4;
+$blue: #1c4e8b;
+$red: #c0392b;
+$amber: #d99a2b;
+$green: #2e8b57;
+
+.eng-header {
+  align-items: flex-end;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+
+  h1 {
+    color: $ink;
+    font-size: 1.8rem;
+    font-weight: 850;
+    margin: 0;
+  }
+
+  .eng-sub {
+    color: $muted;
+    margin: 0.25rem 0 0;
+  }
+}
+
+.eng-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+
+  small {
+    color: $muted;
+    font-size: 0.75rem;
+  }
+}
+
+.source-chip {
+  background: rgba($blue, 0.1);
+  border-radius: 999px;
+  color: $blue;
+  font-size: 0.78rem;
+  font-weight: 800;
+  padding: 0.35rem 0.8rem;
+
+  &.sim {
+    background: rgba($amber, 0.15);
+    color: darken($amber, 18%);
+  }
+}
+
+.notice {
+  border-left: 4px solid;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+
+  &.warn {
+    background: rgba($amber, 0.1);
+    border-color: $amber;
+    color: darken($amber, 30%);
+  }
+
+  &.demo {
+    background: rgba(#7d5ba6, 0.08);
+    border-color: #7d5ba6;
+    color: #4b3470;
+  }
+
+  &.info {
+    background: rgba($blue, 0.07);
+    border-color: $blue;
+    color: $navy;
+  }
+}
+
+.empty {
+  margin-bottom: 1.5rem;
+
+  p {
+    color: $muted;
+    margin: 0;
+  }
+}
+
+.small-value {
+  font-size: 1.25rem !important;
+}
+
+.muted {
+  color: $muted;
+  font-size: 0.84rem;
+}
+
+.course-pick {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+
+  label {
+    color: $ink;
+    font-weight: 800;
+    margin: 0;
+  }
+
+  select {
+    max-width: 640px;
+  }
+}
+
+.section-title small {
+  font-size: 0.72rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+
+  span {
+    align-items: center;
+    color: $muted;
+    display: inline-flex;
+    font-size: 0.75rem;
+    gap: 0.35rem;
+  }
+
+  i {
+    border-radius: 3px;
+    display: inline-block;
+    height: 12px;
+    width: 12px;
+  }
+}
+
+.demo-tag {
+  background: rgba(#7d5ba6, 0.14);
+  border-radius: 4px;
+  color: #5b3f86;
+  font-size: 0.68rem;
+  font-weight: 800;
+  margin-left: 0.3rem;
+  padding: 0.05rem 0.35rem;
+  text-transform: uppercase;
+}
+
+// ── carte des diapositives ──
+.slide-map {
+  align-items: flex-end;
+  border-bottom: 1px solid $border;
+  display: flex;
+  gap: 4px;
+  height: 200px;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.slide-col {
+  align-items: center;
+  cursor: default;
+  display: flex;
+  flex: 1 0 18px;
+  flex-direction: column;
+  height: 100%;
+  max-width: 48px;
+  outline: none;
+
+  &:hover .slide-bar,
+  &:focus .slide-bar {
+    filter: brightness(0.9);
+    outline: 2px solid $ink;
+  }
+}
+
+.slide-bar-wrap {
+  align-items: flex-end;
+  display: flex;
+  flex: 1;
+  width: 100%;
+}
+
+.slide-bar {
+  border-radius: 4px 4px 0 0;
+  transition: height 0.3s ease;
+  width: 100%;
+}
+
+.slide-num {
+  color: $muted;
+  font-size: 0.68rem;
+  margin-top: 0.25rem;
+}
+
+.slide-tip {
+  background: $stone;
+  border-radius: 6px;
+  color: $ink;
+  font-size: 0.82rem;
+  margin-top: 0.75rem;
+  padding: 0.55rem 0.8rem;
+}
+
+.review {
+  margin-top: 1.25rem;
+
+  h4 {
+    color: $ink;
+    font-size: 0.88rem;
+    font-weight: 800;
+  }
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    align-items: center;
+    color: $ink;
+    display: flex;
+    font-size: 0.84rem;
+    gap: 0.5rem;
+    padding: 0.2rem 0;
+  }
+
+  .dot {
+    border-radius: 50%;
+    display: inline-block;
+    flex: 0 0 auto;
+    height: 10px;
+    width: 10px;
+  }
+}
+
+// ── tableau des séances ──
+.eng-table {
+  tbody tr {
+    cursor: pointer;
+
+    &:hover {
+      background: $stone;
+    }
+
+    &.selected {
+      background: rgba($blue, 0.08);
+      box-shadow: inset 3px 0 0 $blue;
+    }
+  }
+
+  td {
+    font-size: 0.84rem;
+    white-space: nowrap;
+  }
+
+  .name {
+    color: $ink;
+    font-weight: 750;
+  }
+}
+
+.mini-bar {
+  background: $stone;
+  border-radius: 999px;
+  display: inline-block;
+  height: 6px;
+  margin-right: 0.4rem;
+  overflow: hidden;
+  vertical-align: middle;
+  width: 60px;
+
+  i {
+    display: block;
+    height: 100%;
+  }
+}
+
+// ── frise d'attention ──
+.timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.step,
+.legend .st {
+  &.ok { background: $green; }
+  &.warn-survol { background: $amber; }
+  &.warn-autre-onglet { background: $red; }
+  &.warn-inactif { background: #7d5ba6; }
+  &.warn-lent { background: $blue; }
+}
+
+.step {
+  align-items: center;
+  border-radius: 5px;
+  color: #fff;
+  display: flex;
+  font-size: 0.72rem;
+  font-weight: 800;
+  height: 38px;
+  justify-content: center;
+  min-width: 32px;
+  outline: none;
+
+  &:hover,
+  &:focus {
+    box-shadow: 0 0 0 2px $ink;
+  }
+}
+
+// ── profils ──
+.profile-row {
+  align-items: center;
+  display: flex;
+  gap: 0.6rem;
+  margin: 0.45rem 0;
+
+  .pname {
+    color: $ink;
+    flex: 0 0 160px;
+    font-size: 0.84rem;
+    font-weight: 700;
+  }
+
+  .pbar {
+    background: $stone;
+    border-radius: 999px;
+    flex: 1;
+    height: 8px;
+    overflow: hidden;
+
+    i {
+      background: $blue;
+      display: block;
+      height: 100%;
+    }
+  }
+
+  .pval {
+    color: $ink;
+    flex: 0 0 80px;
+    font-size: 0.8rem;
+    text-align: right;
+
+    small {
+      color: $muted;
+    }
+  }
+}
+
+.risk-row {
+  align-items: center;
+  border-bottom: 1px solid $border;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+  padding: 0.55rem 0;
+
+  strong {
+    color: $ink;
+    display: block;
+    font-size: 0.86rem;
+  }
+
+  small {
+    color: $muted;
+    font-size: 0.75rem;
+  }
+}
+
+// ── authenticité des formations ──
+.auth-counts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.25rem 0 0.75rem;
+
+  .lvl {
+    border-radius: 999px;
+    font-size: 0.76rem;
+    font-weight: 700;
+    padding: 0.2rem 0.65rem;
+  }
+}
+
+.auth-badge {
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 800;
+  padding: 0.25rem 0.6rem;
+  white-space: nowrap;
+}
+
+.lvl.fiable, .auth-badge.fiable { background: #e7f6ec; color: #1e7b45; }
+.lvl.a_verifier, .auth-badge.a_verifier { background: #fff4e0; color: #9a5b00; }
+.lvl.douteux, .auth-badge.douteux { background: #fde8ea; color: #b4232f; }
+
+// ── cours obligatoires (une carte par cours) ──
+.mandatory-grid {
+  display: grid;
+  gap: 0.75rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  margin: 1rem 0 0.5rem;
+}
+
+.mandatory-course {
+  background: #fff;
+  border: 1px solid $border;
+  border-radius: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0.85rem 1rem;
+  text-align: left;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+
+  &:hover { border-color: #98abc7; transform: translateY(-1px); }
+  &:focus-visible { outline: 2px solid #5f86bd; outline-offset: 2px; }
+
+  &.active {
+    border-color: $blue;
+    box-shadow: 0 6px 16px rgba(28, 78, 139, 0.14);
+  }
+
+  .mc-title { color: $ink; font-size: 0.92rem; font-weight: 700; overflow-wrap: anywhere; }
+  .mc-total { color: $muted; font-size: 0.76rem; }
+  .mc-empty { color: $muted; font-size: 0.76rem; font-style: italic; }
+
+  .mc-levels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.15rem;
+  }
+
+  .lvl {
+    border-radius: 999px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.15rem 0.5rem;
+  }
+}
+
+// ── apprenants du cours ouvert ──
+.auth-detail {
+  border-top: 1px solid $border;
+  margin-top: 1rem;
+  padding-top: 1rem;
+
+  h3 { color: $ink; font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem; }
+  h3 small { font-size: 0.8rem; font-weight: 500; }
+}
+
+.auth-table {
+  td { vertical-align: middle; }
+  .name { color: $ink; font-weight: 600; }
+  .reasons { color: $muted; font-size: 0.8rem; min-width: 14rem; white-space: normal; }
+}
+
+.auth-measure {
+  align-items: center;
+  display: inline-flex;
+  gap: 0.5rem;
+
+  strong { color: $ink; }
+  small { color: $muted; }
+}
+
+.auth-track {
+  background: $stone;
+  border-radius: 999px;
+  display: inline-block;
+  height: 0.45rem;
+  overflow: hidden;
+  width: 5rem;
+
+  i { border-radius: 999px; display: block; height: 100%; }
+  i.fiable { background: $green; }
+  i.a_verifier { background: $amber; }
+  i.douteux { background: $red; }
+}
+
+
+// ── profils V2 ──
+.pcards {
+  display: grid;
+  gap: 0.8rem;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.pcard {
+  background: #fff;
+  border: 1px solid $stone;
+  border-radius: 0.9rem;
+  cursor: pointer;
+  padding: 0.8rem 0.9rem;
+  text-align: left;
+  transition: border-color 0.15s, box-shadow 0.15s;
+
+  &:hover, &.active { border-color: $blue; box-shadow: 0 6px 18px rgba(0, 84, 166, 0.12); }
+  &.warn { border-left: 4px solid #D61A22; }
+
+  .pcard-top {
+    align-items: baseline; display: flex; justify-content: space-between;
+    strong { color: $ink; font-size: 0.9rem; }
+    span { color: $blue; font-size: 1.1rem; font-weight: 800; }
+  }
+  .pcard-proof { color: $ink; font-size: 0.78rem; margin: 0.35rem 0; }
+  .pcard-src { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.35rem; }
+  .pcard-alert { color: #9F2834; font-size: 0.74rem; margin: 0.25rem 0; }
+  .pcard-action { color: $muted; font-size: 0.74rem; margin: 0; }
+}
+
+[class^='src-'] {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 0.05rem 0.45rem;
+}
+.src-reel { background: rgba(46, 139, 87, 0.14); color: #1e6b41; }
+.src-demonstration { background: rgba(227, 155, 45, 0.16); color: #8a5a10; }
+.src-simulation { background: rgba(107, 79, 160, 0.14); color: #4f3a7a; }
+
+.statut {
+  border-radius: 999px; font-size: 0.7rem; font-weight: 700; padding: 0.1rem 0.5rem;
+  &.st-confirme { background: rgba(0, 84, 166, 0.12); color: #0054A6; }
+  &.st-provisoire { background: rgba(144, 164, 174, 0.25); color: #455a64; }
+  &.st-ambigu { background: rgba(227, 155, 45, 0.18); color: #8a5a10; }
+}
+
+
+.data-banner {
+  background: rgba(46, 139, 87, 0.08);
+  border: 1px solid rgba(46, 139, 87, 0.3);
+  border-radius: 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.8rem;
+  padding: 0.7rem 0.9rem;
+  strong { color: #1e6b41; }
+  small { color: $muted; }
+
+  &.waiting {
+    background: rgba(227, 155, 45, 0.1);
+    border-color: rgba(227, 155, 45, 0.45);
+    strong { color: #8a5a10; }
+  }
+}
+
+
+// ═════════ Design « Centré sur les apprenants » (charte Wifak Learning) ═════════
+:host {
+  --navy: #1C4E8B; --navy-deep: #14355E; --ink: #0A1A2F; --crimson: #CE2A3D;
+  --paper: #F3F6FA; --line: rgba(28, 78, 139, 0.1); --mut: #64748B;
+  display: block;
+}
+$f: 'Plus Jakarta Sans', 'Source Sans 3', system-ui, sans-serif;
+@keyframes egUp { from { opacity: 0; transform: translateY(14px); } }
+
+.eg-page { font-family: $f; color: var(--ink); padding: 24px 28px 40px; min-height: 100%;
+  background-image: linear-gradient(rgba(28, 78, 139, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(28, 78, 139, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  h3 { font-family: $f; font-size: 15px; font-weight: 800; color: var(--ink); margin: 0; } }
+.eg-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;
+  h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); em { font-style: normal; color: var(--navy); } }
+  p { margin: 6px 0 0; color: var(--mut); font-size: 14px; } }
+.lab { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--crimson); margin-bottom: 4px; }
+.eg-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; small { color: var(--mut); font-size: 11.5px; } }
+.eg-btn { display: inline-flex; align-items: center; gap: 8px; font: 700 13px $f; padding: 10px 16px; border-radius: 12px; cursor: pointer;
+  background: #fff; border: 1px solid var(--line); color: var(--navy); &:disabled { opacity: 0.6; } }
+
+.eg-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 22px 0 14px; }
+.eg-card { display: flex; align-items: center; gap: 12px; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 18px;
+  box-shadow: 0 12px 26px -22px rgba(10, 26, 47, 0.5); animation: egUp 0.6s backwards;
+  > div { display: flex; flex-direction: column; min-width: 0; } }
+.eg-ico { flex: none; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; background: var(--c); box-shadow: 0 8px 16px -8px var(--c);
+  svg { width: 24px; height: 24px; fill: none; stroke: #fff; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; } }
+.eg-k { font-size: 10.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--mut); }
+.eg-v { font-size: 32px; line-height: 1.05; letter-spacing: -0.03em; color: var(--ink); }
+
+.eg-page .notice { border-radius: 12px; font-size: 12.5px; }
+.eg-page .wifak-bloom-card { background: #fff; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 12px 26px -22px rgba(10, 26, 47, 0.5); padding: 18px 20px; margin-top: 14px; }
+.eg-bh { margin-bottom: 10px; small { display: block; font-size: 11.5px; color: var(--mut); margin-top: 2px; } }
+.eg-sec { font-family: $f; font-size: 17px; font-weight: 800; color: var(--ink); margin: 28px 0 10px; }
+
+// Profils
+.eg-page .pcards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.eg-page .pcard { text-align: left; font-family: $f; border: 0; border-top: 4px solid var(--pc, #1C4E8B); border-radius: 14px; padding: 14px;
+  background: color-mix(in srgb, var(--pc, #1C4E8B) 8%, #fff); cursor: pointer; transition: transform 0.25s;
+  &:hover { transform: translateY(-3px); }
+  &.active { box-shadow: 0 0 0 2px var(--pc, #1C4E8B); } }
+.eg-page .pcard-top { display: flex; flex-direction: column; gap: 2px; strong { font-size: 12.5px; color: var(--ink); } }
+.pcard-n { font-size: 28px; font-weight: 800; line-height: 1; color: var(--pc, #1C4E8B); }
+.eg-page .pcard-proof, .eg-page .pcard-action, .eg-page .pcard-alert { font-size: 11px; color: var(--mut); margin: 6px 0 0; }
+
+// Listes
+.eg-list, .eg-page .eng-table, .eg-page .auth-table { font-family: $f;
+  thead th { font-size: 10.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--mut); background: none !important; border-bottom: 2px solid var(--ink) !important; border-top: 0; }
+  td { font-size: 12px; font-weight: 600; color: var(--mut); border-top: 1px solid rgba(28, 78, 139, 0.1); vertical-align: middle; }
+  td.name { color: var(--ink); font-weight: 700; } }
+.eg-av { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; margin-right: 8px; font-size: 10px; font-weight: 800; color: #fff;
+  background: linear-gradient(135deg, #1C4E8B, #0A1A2F); vertical-align: middle; }
+
+// Authenticité
+.eg-auth .mandatory-course { position: relative; display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; row-gap: 4px; align-items: center; text-align: left;
+  .mc-title, .mc-total, .eg-abar, .mc-levels, .mc-empty { grid-column: 2; } }
+.eg-book { grid-row: 1 / span 4; position: relative; width: 34px; height: 42px; border-radius: 3px 8px 8px 3px; display: grid; place-items: center;
+  background: linear-gradient(135deg, #1C4E8B, #14355E); box-shadow: inset 4px 0 0 rgba(0, 0, 0, 0.18);
+  svg { width: 16px; height: 16px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; margin-left: 3px; }
+  em { position: absolute; top: -6px; right: -7px; width: 16px; height: 16px; border-radius: 50%; background: #DCE9F8; color: var(--crimson); font: 800 10px $f;
+    font-style: normal; display: grid; place-items: center; box-shadow: 0 0 0 2px #fff; } }
+.eg-abar { display: flex; gap: 2px; height: 8px; border-radius: 9px; overflow: hidden;
+  i { display: block; } .fiable { background: #1F9D55; } .a_verifier { background: #E0A030; } .douteux { background: var(--crimson); } }
+
+@media (max-width: 1199px) { .eg-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .eg-page { padding: 16px; } .eg-cards { grid-template-columns: 1fr; } }
+.eg-courses { display: flex; flex-direction: column; }
+.eg-cl { display: grid; grid-template-columns: 40px 1fr auto; gap: 12px; align-items: center; padding: 10px 6px; border-bottom: 1px solid rgba(28, 78, 139, 0.1); text-decoration: none; color: inherit;
+  &:hover { background: rgba(28, 78, 139, 0.035); text-decoration: none; } }
+.eg-cl .eg-book { grid-row: auto; }
+.eg-clt { min-width: 0; b { display: block; font-size: 13px; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } small { font-size: 11px; color: var(--mut); } }
+.eg-clgo { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 800; color: var(--navy);
+  svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; } }

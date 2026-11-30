@@ -1,253 +1,292 @@
-<div class="page-container">
+<!-- Communauté — design « Escalier 3D + liste + lecture » (charte de l'accueil) -->
+<div class="com-v3">
+  <div class="bp" aria-hidden="true"></div>
 
-  <!-- En-tête -->
-  <div class="page-header">
-    <div class="section-label">ENSEMBLE</div>
-    <h1 class="page-title">La <span class="text-gold">Communauté</span></h1>
-    <p class="page-subtitle">
-      Le classement des apprenants, les formateurs les mieux notés et un espace pour échanger entre collègues.
-    </p>
-    <div class="header-stats" *ngIf="leaderboard">
-      <span><i class="fas fa-user-group"></i> {{ leaderboard.activeLearnersThisWeek }} apprenant{{ leaderboard.activeLearnersThisWeek > 1 ? 's' : '' }} actif{{ leaderboard.activeLearnersThisWeek > 1 ? 's' : '' }} cette semaine</span>
-      <span><i class="fas fa-comments"></i> {{ leaderboard.postsThisWeek }} message{{ leaderboard.postsThisWeek > 1 ? 's' : '' }} cette semaine</span>
+  <!-- En-tête : titre, chiffres et escalier 3D du top 5 -->
+  <header class="ph">
+    <div class="ph-txt">
+      <div class="eyebrow"><i></i>Ensemble</div>
+      <h1>La <em>communauté<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M6 13C70 4 200 3 294 9"/></svg></em></h1>
+      <p>Le <b>classement</b> des apprenants, les <b>formateurs</b> les mieux notés et un espace pour <b>échanger</b> entre collègues.</p>
+      <div class="kpis" *ngIf="leaderboard">
+        <div><b>{{ leaderboard.activeLearnersThisWeek }}</b><span>Actif{{ leaderboard.activeLearnersThisWeek > 1 ? 's' : '' }} cette semaine</span></div>
+        <div><b>{{ leaderboard.postsThisWeek }}</b><span>Message{{ leaderboard.postsThisWeek > 1 ? 's' : '' }} cette semaine</span></div>
+        <div *ngIf="leaderboard.myRank as me"><b>{{ me.rank }}<sup>{{ me.rank === 1 ? 'er' : 'e' }}</sup></b><span>Votre position</span></div>
+      </div>
     </div>
-  </div>
 
-  <!-- Bandeau photo -->
-  <section class="photo-banner" [style.backgroundImage]="bannerImage">
-    <div class="banner-text">
-      <strong>Apprendre ensemble, progresser plus haut.</strong>
-      <span>Gagnez des points, débloquez vos badges et partagez vos réussites avec vos collègues.</span>
+    <div class="iso" *ngIf="stairs.length">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="st3" *ngFor="let l of stairs; let i = index; let last = last" [class.top]="last"
+           [style.--i]="i" [style.--d]="(0.2 + i * 0.14) + 's'">
+        <div class="pz">
+          <span class="avt" [class.l]="last">
+            <img *ngIf="avatar(l.id, l.avatarVersion) as url" [src]="url" alt="">
+            <span *ngIf="!l.avatarVersion">{{ initials(l.fullName) }}</span>
+          </span>
+          <span class="nm2" [title]="l.fullName">{{ l.fullName.split(' ')[0] }}</span>
+          <span class="pt2">{{ formatPoints(l.points) }} pts</span>
+        </div>
+        <div class="cube"><i class="tp"></i><i class="fr"><b>{{ l.rank }}</b></i><i class="sd"></i></div>
+      </div>
+      <div class="me3" *ngIf="leaderboard?.myRank as me">
+        <span class="avt s me">
+          <img *ngIf="avatar(me.id, me.avatarVersion) as url" [src]="url" alt="">
+          <span *ngIf="!me.avatarVersion">{{ initials(me.fullName) }}</span>
+        </span>
+        <div>
+          <b>Vous · {{ me.rank }}<sup>{{ me.rank === 1 ? 'er' : 'e' }}</sup></b>
+          <small *ngIf="gapToNext !== null">+{{ formatPoints(gapToNext) }} pts pour monter</small>
+          <small *ngIf="me.rank === 1">Vous êtes en tête !</small>
+        </div>
+        <svg viewBox="0 0 60 40" aria-hidden="true"><path d="M2 38 Q30 36 56 4"/><path d="M48 4 L56 4 L55 12"/></svg>
+      </div>
     </div>
-  </section>
+  </header>
 
   <div class="error-box" *ngIf="error">{{ error }}</div>
 
-  <!-- ═════ Classement + meilleurs formateurs ═════ -->
-  <div class="top-grid">
-
-    <section class="card leaderboard">
-      <div class="card-head">
-        <div>
-          <span class="card-label">CLASSEMENT</span>
-          <h2>Meilleurs apprenants</h2>
+  <!-- ═════ Ma montée + top 10 | Meilleurs formateurs ═════ -->
+  <div class="duo">
+    <div class="lcol">
+      <section class="card clb">
+        <div class="clh">
+          <div>
+            <span class="lab">Ma montée</span>
+            <h3 *ngIf="leaderboard?.myRank as me; else noRank">
+              <ng-container *ngIf="me.rank > 1 && gapToNext !== null; else atTop">
+                Encore <em>{{ formatPoints(gapToNext) }} pts</em> pour passer {{ me.rank - 1 }}<sup>{{ me.rank - 1 === 1 ? 'er' : 'e' }}</sup>
+              </ng-container>
+              <ng-template #atTop>Vous êtes {{ me.rank }}<sup>{{ me.rank === 1 ? 'er' : 'e' }}</sup> avec {{ formatPoints(me.points) }} pts</ng-template>
+            </h3>
+            <ng-template #noRank><h3>Gagnez vos premiers points</h3></ng-template>
+          </div>
+          <div class="cltip"><i class="fas fa-pen"></i> Sujet <b>+5</b> · <i class="far fa-comment"></i> Réponse <b>+2</b></div>
         </div>
-        <span class="hint">par points gagnés</span>
-      </div>
 
-      <div class="loading" *ngIf="loadingBoard">Chargement du classement…</div>
-
-      <ng-container *ngIf="!loadingBoard && leaderboard">
-        <p class="empty" *ngIf="!leaderboard.learners.length">Personne n'a encore de points : suivez un cours pour ouvrir le classement !</p>
-
-        <!-- Podium -->
-        <div class="podium" *ngIf="podium.length">
-          <div class="podium-place" *ngFor="let p of podium" [ngClass]="'place-' + p.rank" [class.me]="p.me">
-            <div class="podium-avatar">
-              <img *ngIf="avatar(p.id, p.avatarVersion) as url" [src]="url" alt="">
-              <span *ngIf="!p.avatarVersion">{{ initials(p.fullName) }}</span>
-              <b class="medal">{{ p.rank }}</b>
-            </div>
-            <strong class="podium-name" [title]="p.fullName">{{ p.fullName }}</strong>
-            <span class="podium-level">
-              <span class="badge-chip" *ngIf="p.badge as b" [style.background]="b.color"><i class="fas" [ngClass]="b.icon"></i> {{ b.name }}</span>
-              <ng-container *ngIf="!p.badge">{{ p.level }}</ng-container>
-            </span>
-            <div class="podium-step">
-              <span class="podium-points">{{ formatPoints(p.points) }}</span>
-              <small>pts</small>
+        <div class="loading" *ngIf="loadingBoard">Chargement du classement…</div>
+        <div class="ctrk" *ngIf="climbSteps.length">
+          <div class="cs2" *ngFor="let l of climbSteps; let i = index; let last = last"
+               [class.me]="i === 0" [class.next]="i === 1" [class.first]="last && l.rank === 1"
+               [style.--i]="i" [style.--d]="(0.2 + i * 0.1) + 's'">
+            <div class="cbx">
+              <span class="avt s">
+                <img *ngIf="avatar(l.id, l.avatarVersion) as url" [src]="url" alt="">
+                <span *ngIf="!l.avatarVersion">{{ initials(l.fullName) }}</span>
+              </span>
+              <b>{{ l.rank }}<sup>{{ l.rank === 1 ? 'er' : 'e' }}</sup></b>
+              <small>{{ formatPoints(l.points) }}</small>
             </div>
           </div>
         </div>
+        <p class="empty" *ngIf="!loadingBoard && leaderboard && !leaderboard.myRank">Suivez un cours ou participez aux discussions pour entrer dans le classement.</p>
+      </section>
 
-        <!-- Places 4 à 10 -->
-        <ol class="rank-list" *ngIf="others.length">
-          <li *ngFor="let l of others" [class.me]="l.me">
-            <span class="rank">{{ l.rank }}</span>
-            <span class="mini-avatar">
-              <img *ngIf="avatar(l.id, l.avatarVersion) as url" [src]="url" alt="">
-              <span *ngIf="!l.avatarVersion">{{ initials(l.fullName) }}</span>
-            </span>
-            <span class="rank-name">
-              <strong>{{ l.fullName }}<em *ngIf="l.me"> (vous)</em>
-                <span class="badge-icon" *ngIf="l.badge as b" [style.background]="b.color" [title]="'Badge ' + b.name"><i class="fas" [ngClass]="b.icon"></i></span>
-              </strong>
-              <small>{{ l.level }} · {{ l.coursesCompleted }} cours terminé{{ l.coursesCompleted > 1 ? 's' : '' }}</small>
-            </span>
-            <span class="rank-points">{{ formatPoints(l.points) }} <small>pts</small></span>
-          </li>
-        </ol>
-
-        <div class="my-rank" *ngIf="leaderboard.myRank as me">
-          <span>Votre position</span>
-          <strong>{{ me.rank }}<sup>{{ me.rank === 1 ? 'er' : 'e' }}</sup></strong>
-          <span class="sep">·</span>
-          <span>{{ formatPoints(me.points) }} pts · {{ me.level }}</span>
-          <span class="badge-out" *ngIf="meOutsideTop">hors top 10</span>
+      <section class="card t10">
+        <div class="t10h">
+          <div><span class="lab">Classement</span><h3>Top 10 des apprenants</h3></div>
+          <small>par points gagnés</small>
         </div>
-      </ng-container>
-    </section>
-
-    <section class="card teachers">
-      <div class="card-head">
-        <div>
-          <span class="card-label">AU FIL DES COURS</span>
-          <h2>Meilleurs formateurs</h2>
+        <div class="loading" *ngIf="loadingBoard">Chargement du classement…</div>
+        <p class="empty" *ngIf="!loadingBoard && leaderboard && !leaderboard.learners.length">Personne n'a encore de points : suivez un cours pour ouvrir le classement !</p>
+        <div class="t10g" *ngIf="topTenColumns.length">
+          <div class="t10c" *ngFor="let col of topTenColumns">
+            <div class="t1r" *ngFor="let l of col" [class.me]="l.me" [class.pd]="l.rank <= 3">
+              <span class="n">{{ l.rank }}</span>
+              <span class="avt s">
+                <img *ngIf="avatar(l.id, l.avatarVersion) as url" [src]="url" alt="">
+                <span *ngIf="!l.avatarVersion">{{ initials(l.fullName) }}</span>
+              </span>
+              <div>
+                <b>{{ l.fullName }}<em *ngIf="l.me"> (vous)</em>
+                  <span class="bdi" *ngIf="l.badge as b" [style.background]="b.color" [title]="'Badge ' + b.name"><i class="fas" [ngClass]="b.icon"></i></span>
+                </b>
+                <small>{{ l.level }} · {{ l.coursesCompleted }} cours terminé{{ l.coursesCompleted > 1 ? 's' : '' }}</small>
+              </div>
+              <span class="p">{{ formatPoints(l.points) }} <small>pts</small></span>
+            </div>
+          </div>
         </div>
-        <span class="hint">notes et audience</span>
-      </div>
+        <div class="my-rank" *ngIf="meOutsideTop && leaderboard?.myRank as me">
+          Votre position : <b>{{ me.rank }}<sup>e</sup></b> · {{ formatPoints(me.points) }} pts · {{ me.level }} <span class="badge-out">hors top 10</span>
+        </div>
+      </section>
+    </div>
 
+    <section class="card tft">
+      <span class="lab">Au fil des cours</span>
+      <h3>Meilleurs formateurs</h3>
       <div class="loading" *ngIf="loadingBoard">Chargement…</div>
       <p class="empty" *ngIf="!loadingBoard && !leaderboard?.teachers?.length">Aucun cours publié pour le moment.</p>
 
-      <ul class="teacher-list" *ngIf="leaderboard?.teachers?.length">
-        <li *ngFor="let t of leaderboard!.teachers">
-          <span class="teacher-rank">{{ t.rank }}</span>
-          <span class="teacher-avatar">
-            <img *ngIf="avatar(t.id, t.avatarVersion) as url" [src]="url" alt="">
-            <span *ngIf="!t.avatarVersion">{{ initials(t.fullName) }}</span>
+      <div class="tf1" *ngIf="topTeacher as t">
+        <span class="crown">N° 1</span>
+        <span class="avt l">
+          <img *ngIf="avatar(t.id, t.avatarVersion) as url" [src]="url" alt="">
+          <span *ngIf="!t.avatarVersion">{{ initials(t.fullName) }}</span>
+        </span>
+        <div>
+          <b>{{ t.fullName }}</b>
+          <span class="stz" *ngIf="t.averageRating !== null; else noRating1">
+            <i *ngFor="let s of stars(t.averageRating)" class="fa-star" [ngClass]="s ? 'fas' : 'far'"></i><b>{{ formatRating(t.averageRating) }}</b>
           </span>
-          <div class="teacher-body">
-            <div class="teacher-top">
-              <strong>{{ t.fullName }}</strong>
-              <span class="rating" *ngIf="t.averageRating !== null; else noRating">
-                <i *ngFor="let s of stars(t.averageRating)" class="fa-star" [ngClass]="s ? 'fas' : 'far'"></i>
-                <b>{{ t.averageRating }}</b>
-              </span>
-              <ng-template #noRating><span class="rating muted">pas encore noté</span></ng-template>
+          <ng-template #noRating1><small>pas encore noté</small></ng-template>
+          <small>{{ t.publishedCourses }} cours publié{{ t.publishedCourses > 1 ? 's' : '' }} · {{ t.learners }} apprenant{{ t.learners > 1 ? 's' : '' }} · {{ t.completions }} réussite{{ t.completions > 1 ? 's' : '' }}</small>
+        </div>
+      </div>
+
+      <ng-container *ngIf="otherTeachers.length">
+        <span class="sub2">Classement des autres formateurs</span>
+        <div class="tls">
+          <div class="tli" *ngFor="let t of otherTeachers">
+            <span class="n">{{ t.rank }}</span>
+            <span class="avt s">
+              <img *ngIf="avatar(t.id, t.avatarVersion) as url" [src]="url" alt="">
+              <span *ngIf="!t.avatarVersion">{{ initials(t.fullName) }}</span>
+            </span>
+            <div>
+              <b>{{ t.fullName }}</b>
+              <small>{{ t.publishedCourses }} cours · {{ t.learners }} apprenant{{ t.learners > 1 ? 's' : '' }} · {{ t.completions }} réussite{{ t.completions > 1 ? 's' : '' }}</small>
             </div>
-            <small>{{ t.publishedCourses }} cours publié{{ t.publishedCourses > 1 ? 's' : '' }} · {{ t.learners }} apprenant{{ t.learners > 1 ? 's' : '' }} · {{ t.completions }} réussite{{ t.completions > 1 ? 's' : '' }}</small>
-            <div class="teacher-bar"><div [style.width.%]="(t.learners / maxTeacherLearners) * 100"></div></div>
+            <em [class.nr]="t.averageRating === null">{{ t.averageRating === null ? '—' : '★ ' + formatRating(t.averageRating) }}</em>
           </div>
-        </li>
-      </ul>
+        </div>
+      </ng-container>
     </section>
   </div>
 
-  <!-- ═════ Discussions ═════ -->
+  <!-- ═════ Discussions : liste + lecture ═════ -->
   <section class="discussions">
-    <div class="disc-header">
-      <div>
-        <span class="card-label">DISCUSSIONS</span>
-        <h2>Échangez avec les autres apprenants</h2>
-      </div>
-      <button type="button" class="btn-primary" (click)="composerOpen = !composerOpen">
+    <div class="sh2">
+      <div><span class="lab">Discussions</span><h2>Les sujets du moment</h2></div>
+      <button type="button" class="btn btn-sm" [ngClass]="composerOpen ? 'btn-o' : 'btn-p'" (click)="composerOpen = !composerOpen">
         <i class="fas" [ngClass]="composerOpen ? 'fa-xmark' : 'fa-pen'"></i> {{ composerOpen ? 'Fermer' : 'Nouveau sujet' }}
       </button>
     </div>
 
     <!-- Nouveau sujet -->
-    <form class="card composer" *ngIf="composerOpen" (ngSubmit)="publish()">
-      <input class="field" name="title" [(ngModel)]="newTitle" maxlength="150"
-             placeholder="Titre de votre question ou de votre sujet">
-      <div class="tag-picker">
+    <form class="card cmp" *ngIf="composerOpen" (ngSubmit)="publish()">
+      <input class="field" name="title" [(ngModel)]="newTitle" maxlength="150" placeholder="Titre de votre question ou de votre sujet">
+      <div class="tp">
         <span>Thème :</span>
-        <button type="button" *ngFor="let t of tags" class="chip" [class.active]="newTag === t" (click)="newTag = t">{{ t }}</button>
+        <button type="button" *ngFor="let t of tags" class="chp" [class.on]="newTag === t" (click)="newTag = t">{{ t }}</button>
       </div>
-      <textarea class="field" name="content" [(ngModel)]="newContent" rows="4" maxlength="3000"
-                placeholder="Partagez une question, une astuce ou une expérience…"></textarea>
-      <div class="composer-foot">
+      <textarea class="field" name="content" [(ngModel)]="newContent" rows="4" maxlength="3000" placeholder="Partagez une question, une astuce ou une expérience…"></textarea>
+      <div class="cf">
         <small class="error-text" *ngIf="publishError">{{ publishError }}</small>
-        <small *ngIf="!publishError">Lancer une discussion rapporte <strong>+5 points</strong>, répondre <strong>+2 points</strong>.</small>
-        <button type="submit" class="btn-primary" [disabled]="publishing">{{ publishing ? 'Publication…' : 'Publier' }}</button>
+        <small *ngIf="!publishError">Lancer une discussion rapporte <b>+5 points</b>, répondre <b>+2 points</b>.</small>
+        <button type="submit" class="btn btn-p btn-sm" [disabled]="publishing">{{ publishing ? 'Publication…' : 'Publier' }}</button>
       </div>
     </form>
 
-    <!-- Filtres -->
-    <div class="tag-filter">
-      <button type="button" class="chip" [class.active]="!activeTag" (click)="filterBy(null)">Tous les sujets</button>
-      <button type="button" class="chip" *ngFor="let t of tags" [class.active]="activeTag === t" (click)="filterBy(t)">{{ t }}</button>
+    <!-- Filtres par thème -->
+    <div class="fl">
+      <button type="button" [class.on]="!activeTag" (click)="filterBy(null)">Tous les sujets</button>
+      <button type="button" *ngFor="let t of tags" [class.on]="activeTag === t" (click)="filterBy(t)">{{ t }}</button>
     </div>
 
     <div class="loading" *ngIf="loadingPosts">Chargement des discussions…</div>
 
-    <div class="card empty-card" *ngIf="!loadingPosts && !posts.length">
-      <i class="fas fa-comments"></i>
+    <div class="card emp" *ngIf="!loadingPosts && !posts.length">
       <p>Aucune discussion {{ activeTag ? 'sur « ' + activeTag + ' » ' : '' }}pour le moment.</p>
-      <button type="button" class="btn-primary" (click)="composerOpen = true">Lancer la première discussion</button>
+      <button type="button" class="btn btn-p btn-sm" (click)="composerOpen = true">Lancer la première discussion</button>
     </div>
 
-    <article class="card post" *ngFor="let post of posts | paginate:postPage:6; trackBy: trackById">
-      <header class="post-head">
-        <span class="post-avatar">
-          <img *ngIf="avatar(post.author.id, post.author.avatarVersion) as url" [src]="url" alt="">
-          <span *ngIf="!post.author.avatarVersion">{{ initials(post.author.fullName) }}</span>
-        </span>
-        <div class="post-meta">
-          <strong>{{ post.author.fullName }}</strong>
-          <span class="role" [ngClass]="'role-' + post.author.role">{{ post.author.role }}</span>
-          <span class="badge-chip" *ngIf="post.author.badge as b" [style.background]="b.color" [title]="b.description"><i class="fas" [ngClass]="b.icon"></i> {{ b.name }}</span>
-          <span class="level" *ngIf="!post.author.badge">{{ post.author.level }}</span>
-          <small>{{ timeAgo(post.createdAt) }}</small>
+    <div class="md2" *ngIf="!loadingPosts && posts.length">
+      <!-- Liste des sujets -->
+      <div class="mdc">
+        <div class="card mdl">
+          <button type="button" class="mi" *ngFor="let post of pagedPosts; trackBy: trackById"
+                  [class.on]="selectedPost?.id === post.id" (click)="select(post)">
+            <i class="bar"></i>
+            <span class="mtx">
+              <b>{{ post.title }}</b>
+              <small>{{ post.author.fullName }} · {{ timeAgo(post.createdAt) }}<ng-container *ngIf="post.tag"> · {{ post.tag }}</ng-container></small>
+            </span>
+            <span class="cn2">
+              <span [class.on]="post.likedByMe"><i class="fa-heart" [ngClass]="post.likedByMe ? 'fas' : 'far'"></i> {{ post.likes }}</span>
+              <span><i class="far fa-comment"></i> {{ post.replyCount }}</span>
+            </span>
+          </button>
         </div>
-        <span class="post-tag" *ngIf="post.tag">{{ post.tag }}</span>
-      </header>
-
-      <h3 class="post-title">{{ post.title }}</h3>
-      <p class="post-content">{{ post.content }}</p>
-
-      <div class="post-actions">
-        <button type="button" class="action" [class.liked]="post.likedByMe" (click)="toggleLike(post)">
-          <i class="fa-heart" [ngClass]="post.likedByMe ? 'fas' : 'far'"></i> {{ post.likes }}
-        </button>
-        <button type="button" class="action" (click)="startReply(post)">
-          <i class="far fa-comment"></i> Répondre
-        </button>
-        <span class="count" *ngIf="post.replyCount">{{ post.replyCount }} réponse{{ post.replyCount > 1 ? 's' : '' }}</span>
-        <button type="button" class="action danger" *ngIf="post.canDelete" (click)="remove(post)">
-          <i class="far fa-trash-can"></i> Supprimer
-        </button>
+        <app-pagination [total]="posts.length" [page]="postPage" (pageChange)="onPostPageChange($event)"
+                        [pageSize]="postPageSize" label="discussions"></app-pagination>
       </div>
 
-      <form class="reply-box" *ngIf="replyingTo === post.id" (ngSubmit)="sendReply(post)">
-        <textarea class="field" name="reply" [(ngModel)]="replyDraft" rows="2" maxlength="3000"
-                  [placeholder]="'Répondre à ' + post.author.fullName + '…'"></textarea>
-        <button type="submit" class="btn-primary small" [disabled]="sendingReply || !replyDraft.trim()">Envoyer</button>
-      </form>
+      <!-- Lecture du sujet choisi -->
+      <article class="card mdr" *ngIf="selectedPost as post">
+        <span class="tg2" *ngIf="post.tag"><i></i>{{ post.tag }}</span>
+        <h3>{{ post.title }}</h3>
+        <div class="tma">
+          <span class="avt s">
+            <img *ngIf="avatar(post.author.id, post.author.avatarVersion) as url" [src]="url" alt="">
+            <span *ngIf="!post.author.avatarVersion">{{ initials(post.author.fullName) }}</span>
+          </span>
+          <b>{{ post.author.fullName }}</b>
+          <span class="role" [ngClass]="'role-' + post.author.role">{{ post.author.role }}</span>
+          <span class="bdc" *ngIf="post.author.badge as b" [style.background]="b.color" [title]="b.description"><i class="fas" [ngClass]="b.icon"></i> {{ b.name }}</span>
+          <span class="level" *ngIf="!post.author.badge">{{ post.author.level }}</span>
+          <small>· {{ timeAgo(post.createdAt) }}</small>
+        </div>
 
-      <!-- Réponses (et réponses aux réponses) -->
-      <div class="replies" *ngIf="post.replies.length">
-        <ng-container *ngFor="let r of visibleReplies(post); trackBy: trackById">
-          <ng-container *ngTemplateOutlet="replyTpl; context: { $implicit: r, depth: 1 }"></ng-container>
-        </ng-container>
-        <button type="button" class="more" *ngIf="post.replies.length > 2" (click)="expanded[post.id] = !expanded[post.id]">
-          {{ expanded[post.id] ? 'Masquer les réponses' : 'Voir les ' + post.replies.length + ' réponses' }}
-        </button>
-      </div>
-    </article>
+        <p class="post-content">{{ post.content }}</p>
 
-    <app-pagination [total]="posts.length" [(page)]="postPage" [pageSize]="6" label="discussions"></app-pagination>
+        <div class="pa">
+          <button type="button" class="ac" [class.lk]="post.likedByMe" (click)="toggleLike(post)">
+            <i class="fa-heart" [ngClass]="post.likedByMe ? 'fas' : 'far'"></i> {{ post.likes }}
+          </button>
+          <button type="button" class="ac" (click)="startReply(post)"><i class="far fa-comment"></i> Répondre</button>
+          <span class="cnt" *ngIf="post.replyCount">{{ post.replyCount }} réponse{{ post.replyCount > 1 ? 's' : '' }}</span>
+          <button type="button" class="ac dg" *ngIf="post.canDelete" (click)="remove(post)"><i class="far fa-trash-can"></i> Supprimer</button>
+        </div>
+
+        <form class="rbx" *ngIf="replyingTo === post.id" (ngSubmit)="sendReply(post)">
+          <textarea class="field" name="reply" [(ngModel)]="replyDraft" rows="2" maxlength="3000"
+                    [placeholder]="'Répondre à ' + post.author.fullName + '…'"></textarea>
+          <button type="submit" class="btn btn-p btn-sm" [disabled]="sendingReply || !replyDraft.trim()">Envoyer</button>
+        </form>
+
+        <div class="rps" *ngIf="post.replies.length">
+          <ng-container *ngFor="let r of visibleReplies(post); trackBy: trackById">
+            <ng-container *ngTemplateOutlet="replyTpl; context: { $implicit: r, depth: 1 }"></ng-container>
+          </ng-container>
+          <button type="button" class="more" *ngIf="post.replies.length > 2" (click)="expanded[post.id] = !expanded[post.id]">
+            {{ expanded[post.id] ? 'Masquer les réponses' : 'Voir les ' + post.replies.length + ' réponses' }}
+          </button>
+        </div>
+      </article>
+    </div>
   </section>
 </div>
 
 <!-- Une réponse (affichée récursivement, retrait limité à 2 niveaux) -->
 <ng-template #replyTpl let-r let-depth="depth">
-  <div class="reply" [class.nested]="depth > 1">
-    <span class="reply-avatar">
+  <div class="rp" [class.nested]="depth > 1">
+    <span class="avt s">
       <img *ngIf="avatar(r.author.id, r.author.avatarVersion) as url" [src]="url" alt="">
       <span *ngIf="!r.author.avatarVersion">{{ initials(r.author.fullName) }}</span>
     </span>
-    <div class="reply-body">
-      <div class="reply-meta">
-        <strong>{{ r.author.fullName }}</strong>
+    <div class="rb">
+      <div class="rm">
+        <b>{{ r.author.fullName }}</b>
         <span class="role" [ngClass]="'role-' + r.author.role">{{ r.author.role }}</span>
-        <span class="badge-icon" *ngIf="r.author.badge as b" [style.background]="b.color" [title]="'Badge ' + b.name"><i class="fas" [ngClass]="b.icon"></i></span>
+        <span class="bdi" *ngIf="r.author.badge as b" [style.background]="b.color" [title]="'Badge ' + b.name"><i class="fas" [ngClass]="b.icon"></i></span>
         <small>{{ timeAgo(r.createdAt) }}</small>
       </div>
-      <p><span class="reply-to" *ngIf="r.replyToName">@{{ r.replyToName }}</span> {{ r.content }}</p>
-      <div class="post-actions small">
-        <button type="button" class="action" [class.liked]="r.likedByMe" (click)="toggleLike(r)">
+      <p><span class="at" *ngIf="r.replyToName">@{{ r.replyToName }}</span> {{ r.content }}</p>
+      <div class="pa sm">
+        <button type="button" class="ac" [class.lk]="r.likedByMe" (click)="toggleLike(r)">
           <i class="fa-heart" [ngClass]="r.likedByMe ? 'fas' : 'far'"></i> {{ r.likes }}
         </button>
-        <button type="button" class="action" (click)="startReply(r)"><i class="far fa-comment"></i> Répondre</button>
-        <button type="button" class="action danger" *ngIf="r.canDelete" (click)="remove(r)"><i class="far fa-trash-can"></i></button>
+        <button type="button" class="ac" (click)="startReply(r)"><i class="far fa-comment"></i> Répondre</button>
+        <button type="button" class="ac dg" *ngIf="r.canDelete" (click)="remove(r)"><i class="far fa-trash-can"></i></button>
       </div>
-      <form class="reply-box" *ngIf="replyingTo === r.id" (ngSubmit)="sendReply(r)">
+      <form class="rbx" *ngIf="replyingTo === r.id" (ngSubmit)="sendReply(r)">
         <textarea class="field" name="reply" [(ngModel)]="replyDraft" rows="2" maxlength="3000"
                   [placeholder]="'Répondre à ' + r.author.fullName + '…'"></textarea>
-        <button type="submit" class="btn-primary small" [disabled]="sendingReply || !replyDraft.trim()">Envoyer</button>
+        <button type="submit" class="btn btn-p btn-sm" [disabled]="sendingReply || !replyDraft.trim()">Envoyer</button>
       </form>
-      <div class="replies inner" *ngIf="r.replies?.length">
+      <div class="rps inner" *ngIf="r.replies?.length">
         <ng-container *ngFor="let child of r.replies; trackBy: trackById">
           <ng-container *ngTemplateOutlet="replyTpl; context: { $implicit: child, depth: depth + 1 }"></ng-container>
         </ng-container>

@@ -31,13 +31,6 @@ export interface CourseChapter {
   images?: string[];
 }
 
-export interface Flashcard {
-  question: string;
-  answer: string;
-  difficulty: string;
-  source?: string | null;
-}
-
 export interface QuizQuestion {
   question: string;
   options: string[];
@@ -62,7 +55,6 @@ export interface CourseAnalysis {
   tables: TextBlock[];
   examples: TextBlock[];
   important_concepts: string[];
-  flashcards: Flashcard[];
   quiz: QuizQuestion[];
   structured_content: TextBlock[];
   metadata: Record<string, any>;
@@ -74,6 +66,56 @@ export interface AskResponse {
   question: string;
   answer: string;
   sources: TextBlock[];
+}
+
+/** Cours cité par l'assistant du catalogue (id du cours dans la base + titre). */
+export interface PlatformCourseLink {
+  course_id?: number | string | null;
+  python_course_id?: string | null;
+  title?: string | null;
+}
+
+/** Passage source d'une réponse de l'assistant du catalogue, avec son cours. */
+export interface PlatformSource extends TextBlock {
+  course_id?: number | string | null;
+  course_title?: string | null;
+}
+
+/** Réponse de l'assistant du catalogue (questions sur tous les cours publiés). */
+export interface PlatformAskResponse {
+  question: string;
+  answer: string;
+  found: boolean;
+  /** llm | extractive | catalog | not_found | no_course */
+  mode: string;
+  course?: PlatformCourseLink | null;
+  sources: PlatformSource[];
+  related: PlatformCourseLink[];
+}
+
+/**
+ * Événement d'une réponse EN DIRECT de l'assistant (flux NDJSON : un objet JSON par ligne).
+ * - status : intention comprise par l'agent (cours, catalogue, progression…) ;
+ * - course : cours qui répond (assistant du catalogue) ;
+ * - reset  : nouvelle rédaction, effacer le texte affiché ;
+ * - draft  : ligne en cours d'écriture (pas encore vérifiée) ;
+ * - line   : ligne terminée et vérifiée dans le cours ;
+ * - drop   : ligne terminée mais non fondée sur le cours, retirée ;
+ * - final  : réponse finale vérifiée (mêmes champs que la réponse classique) ;
+ * - error  : erreur.
+ */
+export interface ChatStreamEvent {
+  type: 'status' | 'course' | 'reset' | 'draft' | 'line' | 'drop' | 'final' | 'error';
+  text?: string;
+  message?: string;
+  course?: PlatformCourseLink | null;
+  // champs de la réponse finale (type « final »)
+  answer?: string;
+  found?: boolean;
+  mode?: string;
+  intent?: string;
+  sources?: PlatformSource[];
+  related?: PlatformCourseLink[];
 }
 
 export interface SearchResponse {

@@ -1,0 +1,268 @@
+Etape 0 - 02/11/2026  1:57:17,99 
+..............................................                           [100%]
+============================== warnings summary ===============================
+.venv\Lib\site-packages\anyio\pytest_plugin.py:14
+  C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\.venv\Lib\site-packages\anyio\pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+46 passed, 1 warning in 39.96s
+{
+ "cours": 31,
+ "generees": 282,
+ "validees": 222,
+ "choisies": 118,
+ "cours_sans_quiz": 7,
+ "cours_quiz_incomplet": 15,
+ "gabarits_choisis": {
+  "definition_term": 52,
+  "cloze_term": 16,
+  "definition_meaning": 16,
+  "association_category": 6,
+  "cloze_number": 5,
+  "evaluation_advantage": 4,
+  "statement_true": 4,
+  "order_steps": 4,
+  "true_false": 3,
+  "evaluation_disadvantage": 3,
+  "evaluation_not_advantage": 3,
+  "evaluation_not_disadvantage": 2
+ },
+ "rejets": {
+  "E10": 38,
+  "E6": 14,
+  "E12": 3,
+  "E19": 1,
+  "E11": 1,
+  "E17": 1,
+  "E16": 1,
+  "E5": 1
+ },
+ "rejetees_enregistrees": 60,
+ "moteurs_semantiques": {
+  "ollama:paraphrase-multilingual": 25,
+  "non utilisé (aucune recherche de distracteur)": 6
+ },
+ "replis_moteur": 0
+}
+Détail : C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\data\quiz_eval\audit_ref0_ollama.json
+{
+ "cours": 31,
+ "generees": 282,
+ "validees": 222,
+ "choisies": 118,
+ "cours_sans_quiz": 7,
+ "cours_quiz_incomplet": 15,
+ "gabarits_choisis": {
+  "definition_term": 52,
+  "cloze_term": 16,
+  "definition_meaning": 16,
+  "association_category": 6,
+  "cloze_number": 5,
+  "evaluation_advantage": 4,
+  "statement_true": 4,
+  "order_steps": 4,
+  "true_false": 3,
+  "evaluation_disadvantage": 3,
+  "evaluation_not_advantage": 3,
+  "evaluation_not_disadvantage": 2
+ },
+ "rejets": {
+  "E10": 38,
+  "E6": 14,
+  "E12": 3,
+  "E19": 1,
+  "E11": 1,
+  "E17": 1,
+  "E16": 1,
+  "E5": 1
+ },
+ "rejetees_enregistrees": 60,
+ "moteurs_semantiques": {
+  "ollama:paraphrase-multilingual": 25,
+  "non utilisé (aucune recherche de distracteur)": 6
+ },
+ "replis_moteur": 0
+}
+Détail : C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\data\quiz_eval\audit_ref0_ollama_b.json
+{
+ "cours": 31,
+ "generees": 284,
+ "validees": 225,
+ "choisies": 118,
+ "cours_sans_quiz": 7,
+ "cours_quiz_incomplet": 15,
+ "gabarits_choisis": {
+  "definition_term": 51,
+  "cloze_term": 17,
+  "definition_meaning": 15,
+  "association_category": 6,
+  "cloze_number": 5,
+  "evaluation_advantage": 4,
+  "true_false": 4,
+  "statement_true": 4,
+  "order_steps": 4,
+  "evaluation_disadvantage": 3,
+  "evaluation_not_advantage": 3,
+  "evaluation_not_disadvantage": 2
+ },
+ "rejets": {
+  "E10": 38,
+  "E6": 14,
+  "E12": 3,
+  "E11": 1,
+  "E17": 1,
+  "E16": 1,
+  "E5": 1
+ },
+ "rejetees_enregistrees": 59,
+ "moteurs_semantiques": {
+  "spacy": 25,
+  "non utilisé (aucune recherche de distracteur)": 6
+ },
+ "replis_moteur": 0
+}
+Détail : C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\data\quiz_eval\audit_ref0_spacy.json
+--- ancien audit / nouvel outil (doit etre IDENTIQUES) 
+CONDITIONS : conditions non enregistrées dans au moins une mesure (mesure antérieure à l'étape 0)
+IDENTIQUES : 31 cours, 222 questions validées, 118 choisies (rejetées non comparées : absentes d'une mesure)
+--- deux passages avec Ollama (doit etre IDENTIQUES) 
+IDENTIQUES : 31 cours, 222 questions validées, 118 choisies
+--- avec / sans Ollama (mesure la dependance a Ollama) 
+CONDITIONS : moteur de sens imposé différent(e) : config / spacy
+CONDITIONS : réglages différents : {'quiz_distractors_semantic': 'ollama', 'quiz_distractors_embed_model': 'paraphrase-multilingual', 'type_rules_v2': True, 'quiz_rewrite_llm': True, 'quiz_rewrite_timeout': 45, 'ollama_model': 'llama3.2:latest', 'chat_model': None, 'ollama_base_url': 'http://localhost:11434'} / {'quiz_distractors_semantic': 'spacy', 'quiz_distractors_embed_model': 'paraphrase-multilingual', 'type_rules_v2': True, 'quiz_rewrite_llm': True, 'quiz_rewrite_timeout': 45, 'ollama_model': 'llama3.2:latest', 'chat_model': None, 'ollama_base_url': 'http://localhost:11434'}
+CONDITIONS : moteur de sens différent pour 1.Langage SQL.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour BackToDeepLearning.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Capture d'écran 2026-10-21 133124.png : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chap1_Introduction_Big_Data.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chap1GL-Introduction.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chap2_Hadoop.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour chap4_MapReduce.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chapitre-2-Ingénierie-des-Exigences.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour chapitre4.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chapitre 2 - CI-Jenkins.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chapitre 3.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Chapitre 4  Architecture & Conception de logiciels.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Clustering.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Convention de Stage.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour DeepLearning_WordEmbeddings.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour DeepLearningIntro.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour DevOps 3 - Livraison continue_Docker.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Evaluation.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour LectureSentimentAnalysis_HybridMethods.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour LectureSentimentAnalysis_Intro.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Sequence_Modeling_Part1.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour SonarQube.pdf : ollama:paraphrase-multilingual / spacy
+CONDITIONS : moteur de sens différent pour Three-Lines-Model-Updated-French.pdf : ollama:paraphrase-multilingual / spacy
+DIFFÉRENT : 1.Langage SQL.pdf — disparues [], nouvelles [], modifiées ['04b58f6b5ab8', 'e63b0c55a010', '3945c9dc891a', 'f25ed33951f4']
+DIFFÉRENT : AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf — disparues ['1ea5f2317016'], nouvelles ['436bd0e385ab', 'e83007e2b47c'], modifiées ['829efe72e48a', 'b9b70d37686b']
+DIFFÉRENT : BackToDeepLearning.pdf — disparues ['1ebd1571747d', '480725170dbc'], nouvelles ['215d0d7bb503', '6881c98c35f8', '95188c8fbb3c'], modifiées ['132429d07a22', '5651602a30ef', 'ec567e5ddb24', 'd09193ff402a', '80329d8bc944', 'dddeaf35db28', '90b7e7efd1e3']
+DIFFÉRENT : Chap1_Introduction_Big_Data.pdf — disparues [], nouvelles [], modifiées ['477302a06ba7', 'f1a2e4441137', 'b85e5232d47b', 'f4e93edf8651']
+DIFFÉRENT : Chap1GL-Introduction.pdf — disparues [], nouvelles [], modifiées ['d3c80e898177']
+DIFFÉRENT : Chap2_Hadoop.pdf — disparues [], nouvelles [], modifiées ['1d05204720dd', '4b0dabd863ba', '4974b8a9f673', '50c8eecb3369']
+DIFFÉRENT : chap4_MapReduce.pdf — disparues [], nouvelles [], modifiées ['acf0b8e1d140', '74e05d8b7c12', '688cc4816747', '09ad347e583f']
+DIFFÉRENT : Chapitre-2-Ingénierie-des-Exigences.pdf — disparues [], nouvelles [], modifiées ['e2142230cfac']
+DIFFÉRENT : chapitre4.pdf — disparues [], nouvelles [], modifiées ['38c22fc7d6c6', 'c582c3beaa9c', 'c1bdd0b5cd78', '2e8fae4f9c6d', '0081da5a0fe2', '40a2d32d01d3', '9dca37e1a389', '94cc6b263704', '26b098602a93', '5636d31157d1', '2aa5c0d7d144', '130e4c6214bf', '7b0d0a9aa3f1', '34916ddebeb6', '9e118bdd0b4a', '35a4969747c9']
+DIFFÉRENT : Chapitre 2 - CI-Jenkins.pdf — disparues [], nouvelles [], modifiées ['06b4d15ab011', 'a442552b1846', '228ba0ae6a91', '01429af9bacc', '8fb519dfdc09', 'c25f8229b970', '5844900df7ee', '68f3e37bd4df', 'ae02eee59cb5']
+DIFFÉRENT : Chapitre 3.pdf — disparues [], nouvelles [], modifiées ['8f9bd4b1c9cd', '2b92deef6284', '0501853a126d', 'ef9d19235c51', '2ece1907fa9d']
+DIFFÉRENT : Chapitre 4  Architecture & Conception de logiciels.pdf — disparues [], nouvelles [], modifiées ['2f7bb3f224f2', '5fce39dea50d', 'c2ff1d596e7a', 'b551ae462340', '8169392dfa51', '9b86833b48a4', '2fe27c09a35f']
+DIFFÉRENT : Clustering.pdf — disparues [], nouvelles ['7eeffc09f4cc'], modifiées ['3d1bbd7752c1', 'd1cf71713247', '1f1056e448c7']
+DIFFÉRENT : DeepLearning_WordEmbeddings.pdf — disparues [], nouvelles [], modifiées ['a1bd3a385022', 'ee4c912ffa26']
+DIFFÉRENT : DeepLearningIntro.pdf — disparues [], nouvelles [], modifiées ['45fcdb4a60f0']
+DIFFÉRENT : DevOps 3 - Livraison continue_Docker.pdf — disparues [], nouvelles [], modifiées ['f43281968c21', '528687f4056c', '894fcdaa8f50', '13fdb98de317', 'ea68a6c76586', '8a7a327d427b', '1728c286c244', '66ba2959cd2e', 'f01f4a3da7cf', '4c98371c2052', '344d6aa03715']
+DIFFÉRENT : Evaluation.pdf — disparues [], nouvelles [], modifiées ['69664bc4a0f5']
+DIFFÉRENT : IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf — disparues [], nouvelles [], modifiées ['0b800d1150b4', 'e701d7270655', '728f5f3af213', 'bd6837a616b1', 'c7f45143a1db', '3a37c15759c9', '19e6a6bcfa77', '2c59c76f7b9e', 'b8ecda246d07', 'a8b50e7c21c6', 'e8320c660f16', '0bb5f32b88d6', 'bf2701d80fad', 'b2637aa373b5', 'adb9d6804ad0', '2902c42c82e8', 'c85f1331cae7', '532fc5a02f1c', '57ab14cdaeb5', '8ab78cb4e982', 'ffd867a0fd06', 'a14f6db3beeb', 'd14954eaba89', '71922c251aef', 'b67418bb456f', '521ba0e67002', '2db0e445a731', 'b13d82aabcda', '44acca06d57a', '426b86511902', '19038c27ebe0', '326e68835f86', '8f90e4564fb0', '8a451c974a8a', '4a3fda361d7c', '7dbf7c003688', '558c10b66a89', '00abadb476dd', 'f36d1d18be21', 'd71adcb6f274', '1de044c1b43f', '8541ae668dae', '6877d55e2b7d', '0056e3331fdc', '7d8a99dc495c', '93f856174b85', '2c79e7c437ec', '2b6cfb5d653a', '20ddbc90197e', '366fabd3ae0a', 'e518411b5711', 'ce5aa3ef9361', '1665e12ad4fb', '36d77d133733', '19fcd09e62dd', 'cf017b684bec']
+DIFFÉRENT : LectureSentimentAnalysis_HybridMethods.pdf — disparues [], nouvelles [], modifiées ['c7c14f962e79', '9387220d8c3c', '68886617533a', 'eb53954c650c', 'c792756d79a6']
+DIFFÉRENT : LectureSentimentAnalysis_Intro.pdf — disparues [], nouvelles [], modifiées ['7e140fd8765b', '6de849123dcb', '22b5a5501ea2', '4e3d15f869c2', '24ac558c43d9']
+DIFFÉRENT : Sequence_Modeling_Part1.pdf — disparues [], nouvelles [], modifiées ['253ead6da89c']
+DIFFÉRENT : SonarQube.pdf — disparues [], nouvelles [], modifiées ['5c6df41b14d9']
+DIFFÉRENT : Three-Lines-Model-Updated-French.pdf — disparues [], nouvelles [], modifiées ['cbdcd3d8eb38', '435e12c7a857', 'f25a9042078c', '16ee4977bfbb', '54a1ff0c5d64']
+{
+ "moyenne_cours": {
+  "p@5": 0.667,
+  "p@8": 0.583,
+  "p@10": 0.567,
+  "r@8": 0.261,
+  "ndcg@8": 0.675,
+  "ap": 0.618,
+  "hasard": 0.281
+ },
+ "candidates": {
+  "precision": 0.571,
+  "rappel": 0.714,
+  "n": 70
+ }
+}
+{
+ "cours": 31,
+ "candidates": 1558,
+ "dans_parties_exemples": 87,
+ "part_max_une_partie_moyenne": 0.375
+}
+Rapport : C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\data\quiz_eval\eval_importance_ranking.md
+passage 1 : {'non_concernee': 80, 'refusee_rewrite_ok': 30, 'acceptee': 8}
+passage 2 : {'non_concernee': 80, 'refusee_rewrite_ok': 30, 'acceptee': 8}
+{
+ "questions_choisies": 118,
+ "concernees": 38,
+ "statuts": {
+  "non_concernee": 80,
+  "refusee_rewrite_ok": 30,
+  "acceptee": 8
+ },
+ "par_gabarit": {
+  "association_category": {
+   "refusee_rewrite_ok": 6
+  },
+  "cloze_number": {
+   "non_concernee": 5
+  },
+  "cloze_term": {
+   "non_concernee": 16
+  },
+  "definition_meaning": {
+   "refusee_rewrite_ok": 14,
+   "acceptee": 2
+  },
+  "definition_term": {
+   "non_concernee": 52
+  },
+  "evaluation_advantage": {
+   "refusee_rewrite_ok": 3,
+   "acceptee": 1
+  },
+  "evaluation_disadvantage": {
+   "acceptee": 2,
+   "refusee_rewrite_ok": 1
+  },
+  "evaluation_not_advantage": {
+   "acceptee": 3
+  },
+  "evaluation_not_disadvantage": {
+   "refusee_rewrite_ok": 2
+  },
+  "order_steps": {
+   "non_concernee": 4
+  },
+  "statement_true": {
+   "refusee_rewrite_ok": 4
+  },
+  "true_false": {
+   "non_concernee": 3
+  }
+ },
+ "erreurs_revalidation": {},
+ "secondes_moyennes_par_appel": 2.77,
+ "reproductibilite": {
+  "comparees": 38,
+  "identiques": 37
+ },
+ "questions_choisies_identiques_a_la_reference": true,
+ "cours_differents_de_la_reference": []
+}
+Rapport : C:\Users\chaim\Desktop\eya\ProjetPFE\Wifak-Learning\ocr-ai-service\data\quiz_eval\eval_rewrite_ref0.md

@@ -1,0 +1,2265 @@
+{
+  "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+  "source_file": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+  "report": {
+    "n_generated": 83,
+    "n_valid": 67,
+    "rejections": {
+      "E10": 12,
+      "E6": 4
+    },
+    "warnings": {
+      "W3": 12
+    },
+    "by_template": {
+      "cloze_term": 15,
+      "definition_term": 30,
+      "statement_true": 4,
+      "definition_meaning": 8,
+      "cloze_number": 7,
+      "association_category": 3
+    },
+    "by_difficulty": {
+      "EASY": 49,
+      "HARD": 6,
+      "MEDIUM": 12
+    },
+    "rejected": [
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0248",
+        "template": "cloze_term",
+        "question": "Fill in the blank: “Overcoming the Obstacles As part of the process of assessing its _____, an organization identifies the relevant obstacles to change.”",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0290",
+        "template": "cloze_term",
+        "question": "Fill in the blank: “Although different frameworks may not contain exactly the same elements as _____, they should have elements that encompass, in general, all the themes in COSO.”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0293",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0328",
+        "template": "statement_true",
+        "question": "Which of these statements is true?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0329",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0330",
+        "template": "statement_true",
+        "question": "Which of these statements is true?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0690",
+        "template": "statement_true",
+        "question": "Which of these statements is true?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0777",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0816",
+        "template": "cloze_term",
+        "question": "Fill in the blank: “Control Objective—_____ provide reasonable assurance that system changes of financial reporting significance are authorized and appropriately tested before being moved to production.”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0828",
+        "template": "statement_true",
+        "question": "Which of these statements is true?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0866",
+        "template": "cloze_term",
+        "question": "Fill in the blank (“Appendix D—Application Controls”): “Predefined data listings—_____ that provide the user with predefined lists of acceptable data.”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1035",
+        "template": "cloze_term",
+        "question": "Fill in the blank: “Implementation plans did not _____ should be included as part of include communication plans.”",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1098",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0769",
+        "template": "statement_true",
+        "question": "Which of these statements is true?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1127",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      },
+      {
+        "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0913",
+        "template": "statement_true",
+        "question": "Which statement is correct?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "0420b4a5d780",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Such systems, whether _____ or otherwise, are deeply integrated in initiating, authorizing, recording, processing and reporting financial transactions.”",
+      "options": [
+        "CIA",
+        "ERP",
+        "CA",
+        "NSA"
+      ],
+      "answer": "ERP",
+      "answer_index": 1,
+      "explanation": "From the course (p. 12, “The Foundation for Reliable Financial Reporting”): “Such systems, whether ERP or otherwise, are deeply integrated in initiating, authorizing, recording, processing and reporting financial transactions.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0118",
+      "section_id": 10,
+      "section_title": "The Foundation for Reliable Financial Reporting",
+      "page": 12,
+      "source_text": "Such systems, whether ERP or otherwise, are deeply integrated in initiating, authorizing, recording, processing and reporting financial transactions.",
+      "concept": "Foundation for Reliable",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d632fe5e2d14",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Whether through a unified _____ system or a disparate collection of operational and financial management software applications, IT is the foundation of an effective system of internal control”",
+      "options": [
+        "ERP",
+        "CIA",
+        "IV",
+        "AG"
+      ],
+      "answer": "ERP",
+      "answer_index": 0,
+      "explanation": "From the course (p. 13, “The Foundation for Reliable Financial Reporting”): “Whether through a unified ERP system or a disparate collection of operational and financial management software applications, IT is the foundation of an effective system of internal control”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0133",
+      "section_id": 10,
+      "section_title": "The Foundation for Reliable Financial Reporting",
+      "page": 13,
+      "source_text": "Whether through a unified ERP system or a disparate collection of operational and financial management software applications, IT is the foundation of an effective system of internal control",
+      "concept": "Foundation for Reliable",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "da4d14ee8320",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are updated and changed as necessary to correspond with changes in internal control or financial reporting processes”?",
+      "options": [
+        "Ensuring that IT controls",
+        "statement that the certifying officers",
+        "Evidence that the changed controls",
+        "controls at service organizations"
+      ],
+      "answer": "Ensuring that IT controls",
+      "answer_index": 0,
+      "explanation": "From the course (p. 14, “The Foundation for Reliable Financial Reporting”): “Ensuring that IT controls are updated and changed as necessary to correspond with changes in internal control or financial reporting processes”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0145",
+      "section_id": 10,
+      "section_title": "The Foundation for Reliable Financial Reporting",
+      "page": 14,
+      "source_text": "Ensuring that IT controls are updated and changed as necessary to correspond with changes in internal control or financial reporting processes",
+      "concept": "Ensuring that IT",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "2d1390c5fb7d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are required to align IT with business requirements.”?",
+      "options": [
+        "requirements of Sarbanes-Oxley",
+        "Control activities",
+        "Ensuring that IT controls",
+        "Monitoring and reporting"
+      ],
+      "answer": "Monitoring and reporting",
+      "answer_index": 3,
+      "explanation": "From the course (p. 16, “IT Control Environment”): “Monitoring and reporting are required to align IT with business requirements.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0189",
+      "section_id": 11,
+      "section_title": "IT Control Environment",
+      "page": 16,
+      "source_text": "Monitoring and reporting are required to align IT with business requirements.",
+      "concept": "Monitoring and reporting",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "91ec691fd979",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Former or disgruntled employees can be a threat to a system; therefore, terminated employee passwords and user _____ should be revoked immediately.”",
+      "options": [
+        "IDs",
+        "ERP",
+        "IV",
+        "CA"
+      ],
+      "answer": "IDs",
+      "answer_index": 0,
+      "explanation": "From the course (p. 17, “Access to Programs and Data”): “Former or disgruntled employees can be a threat to a system; therefore, terminated employee passwords and user IDs should be revoked immediately.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0206",
+      "section_id": 13,
+      "section_title": "Access to Programs and Data",
+      "page": 17,
+      "source_text": "Former or disgruntled employees can be a threat to a system; therefore, terminated employee passwords and user IDs should be revoked immediately.",
+      "concept": "Access to Programs",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "969022bc7bfc",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… refers to the readiness of the organization to embrace change.”?",
+      "options": [
+        "Application controls",
+        "General controls",
+        "current state",
+        "Scope There"
+      ],
+      "answer": "current state",
+      "answer_index": 2,
+      "explanation": "From the course (p. 19, “Managing the Human Element of Change”): “The current state refers to the readiness of the organization to embrace change.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0236",
+      "section_id": 14,
+      "section_title": "Managing the Human Element of Change",
+      "page": 19,
+      "source_text": "The current state refers to the readiness of the organization to embrace change.",
+      "concept": "current state",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "bfa22d445a86",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are naturally resistant to change, and people need to understand the purpose of change and the benefits of it.”?",
+      "options": [
+        "Controls",
+        "Issue",
+        "Organizations",
+        "COSO"
+      ],
+      "answer": "Organizations",
+      "answer_index": 2,
+      "explanation": "From the course (p. 20, “Managing the Human Element of Change”): “Organizations are naturally resistant to change, and people need to understand the purpose of change and the benefits of it.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0253",
+      "section_id": 14,
+      "section_title": "Managing the Human Element of Change",
+      "page": 20,
+      "source_text": "Organizations are naturally resistant to change, and people need to understand the purpose of change and the benefits of it.",
+      "concept": "Organizations",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8f3eef4b7a62",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are long and complicated, so regular communication is important.”?",
+      "options": [
+        "Application controls",
+        "Communication plans",
+        "requirements of Sarbanes-Oxley",
+        "Sarbanes-Oxley projects"
+      ],
+      "answer": "Sarbanes-Oxley projects",
+      "answer_index": 3,
+      "explanation": "From the course (p. 20, “Managing the Human Element of Change”): “Sarbanes-Oxley projects are long and complicated, so regular communication is important.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0261",
+      "section_id": 14,
+      "section_title": "Managing the Human Element of Change",
+      "page": 20,
+      "source_text": "Sarbanes-Oxley projects are long and complicated, so regular communication is important.",
+      "concept": "Sarbanes-Oxley projects",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "757d3643bc76",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are complicated and the wide variety of opinions on what constitutes the right amount of work suggests that training and education are essential for a successful project.”?",
+      "options": [
+        "requirements of Sarbanes-Oxley",
+        "Monitoring and reporting",
+        "Sarbanes-Oxley projects",
+        "Service Auditor Issue"
+      ],
+      "answer": "requirements of Sarbanes-Oxley",
+      "answer_index": 0,
+      "explanation": "From the course (p. 20, “Managing the Human Element of Change”): “The requirements of Sarbanes-Oxley are complicated and the wide variety of opinions on what constitutes the right amount of work suggests that training and education are essential for a successful project.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0268",
+      "section_id": 14,
+      "section_title": "Managing the Human Element of Change",
+      "page": 20,
+      "source_text": "The requirements of Sarbanes-Oxley are complicated and the wide variety of opinions on what constitutes the right amount of work suggests that training and education are essential for a successful project.",
+      "concept": "requirements of Sarbanes-Oxley",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "84be62ca1d1f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… is a voluntary private-sector organization dedicated to improving the quality of financial reporting through business ethics, effective internal control and corporate governance.”?",
+      "options": [
+        "IV",
+        "COSO",
+        "SEC",
+        "CIA"
+      ],
+      "answer": "COSO",
+      "answer_index": 1,
+      "explanation": "From the course (p. 22, “Setting the Ground Rules”): “COSO is a voluntary private-sector organization dedicated to improving the quality of financial reporting through business ethics, effective internal control and corporate governance.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0277",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 22,
+      "source_text": "COSO is a voluntary private-sector organization dedicated to improving the quality of financial reporting through business ethics, effective internal control and corporate governance.",
+      "concept": "COSO",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2b21e2f3c00f",
+      "template": "statement_true",
+      "target": null,
+      "question": "Which statement is correct?",
+      "options": [
+        "The sections that follow provide further insight into CA and its implications for IT.",
+        "The sections that follow provide further insight into COSO and its implications for IT.",
+        "The sections that follow provide further insight into SEC and its implications for IT.",
+        "The sections that follow provide further insight into IV and its implications for IT."
+      ],
+      "answer": "The sections that follow provide further insight into COSO and its implications for IT.",
+      "answer_index": 1,
+      "explanation": "From the course (p. 22, “Setting the Ground Rules”): “The sections that follow provide further insight into COSO and its implications for IT.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0281",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 22,
+      "source_text": "The sections that follow provide further insight into COSO and its implications for IT.",
+      "concept": "Setting the Ground",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "COSO",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e136148d16b8",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Known as the _____ report, it provides a suitable and available framework for purposes of management’s assessment.”",
+      "options": [
+        "SEC",
+        "AG",
+        "COSO",
+        "ASIS"
+      ],
+      "answer": "COSO",
+      "answer_index": 2,
+      "explanation": "From the course (p. 22, “Setting the Ground Rules”): “Known as the COSO report, it provides a suitable and available framework for purposes of management’s assessment.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0286",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 22,
+      "source_text": "Known as the COSO report, it provides a suitable and available framework for purposes of management’s assessment.",
+      "concept": "Setting the Ground",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ff3f8b657733",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “For that reason, the performance and reporting directions in this standard are based on the _____ framework.”",
+      "options": [
+        "COSO",
+        "CIA",
+        "CA",
+        "SEC"
+      ],
+      "answer": "COSO",
+      "answer_index": 0,
+      "explanation": "From the course (p. 22, “Setting the Ground Rules”): “For that reason, the performance and reporting directions in this standard are based on the COSO framework.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0287",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 22,
+      "source_text": "For that reason, the performance and reporting directions in this standard are based on the COSO framework.",
+      "concept": "Setting the Ground",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5dec7c067cf6",
+      "template": "statement_true",
+      "target": null,
+      "question": "Which of these statements is true?",
+      "options": [
+        "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the IV framework.",
+        "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the SEC framework.",
+        "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the COSO framework.",
+        "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the CA framework."
+      ],
+      "answer": "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the COSO framework.",
+      "answer_index": 2,
+      "explanation": "From the course (p. 23, “Setting the Ground Rules”): “For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the COSO framework.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0292",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 23,
+      "source_text": "For Sarbanes-Oxley compliance efforts, it is important to demonstrate how IT controls support the COSO framework.",
+      "concept": "Setting the Ground",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "COSO",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3c173441f455",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "Which definition matches “Following the description”?",
+      "options": [
+        "A fundamental component of the COSO model and should take into consideration IT operations that support financial reporting.",
+        "Embedded within software programs to prevent or detect unauthorized transactions.",
+        "High-level IT considerations as they relate to the specific component.",
+        "Included in the appendices as considerations for compliance with the Sarbanes-Oxley Act."
+      ],
+      "answer": "High-level IT considerations as they relate to the specific component.",
+      "answer_index": 2,
+      "explanation": "From the course (p. 23, “Setting the Ground Rules”): “Following the description are high-level IT considerations as they relate to the specific component.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0295",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 23,
+      "source_text": "Following the description are high-level IT considerations as they relate to the specific component.",
+      "concept": "Following the description",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "74a4323ff6ae",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are included in the appendices as considerations for compliance with the Sarbanes-Oxley Act.”?",
+      "options": [
+        "More detailed IT control objectives",
+        "Evidence that the changed controls",
+        "Adequate segregation of duties",
+        "requirements of Sarbanes-Oxley"
+      ],
+      "answer": "More detailed IT control objectives",
+      "answer_index": 0,
+      "explanation": "From the course (p. 23, “Setting the Ground Rules”): “More detailed IT control objectives are included in the appendices as considerations for compliance with the Sarbanes-Oxley Act.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0296",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 23,
+      "source_text": "More detailed IT control objectives are included in the appendices as considerations for compliance with the Sarbanes-Oxley Act.",
+      "concept": "More detailed IT",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d9a6faa11407",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are the policies, procedures and practices that are put into place so that business objectives are achieved and risk mitigation strategies are carried out.”?",
+      "options": [
+        "Entity-level controls",
+        "Application controls",
+        "General controls",
+        "Control activities"
+      ],
+      "answer": "Control activities",
+      "answer_index": 3,
+      "explanation": "From the course (p. 24, “Control Activities”): “Control activities are the policies, procedures and practices that are put into place so that business objectives are achieved and risk mitigation strategies are carried out.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0323",
+      "section_id": 18,
+      "section_title": "Control Activities",
+      "page": 24,
+      "source_text": "Control activities are the policies, procedures and practices that are put into place so that business objectives are achieved and risk mitigation strategies are carried out.",
+      "concept": "Control activities",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8e3086ddeabe",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are developed to specifically address each control objective to mitigate the risks identified.”?",
+      "options": [
+        "General controls",
+        "Application controls",
+        "Control activities",
+        "Preventive controls"
+      ],
+      "answer": "Control activities",
+      "answer_index": 2,
+      "explanation": "From the course (p. 24, “Control Activities”): “Control activities are developed to specifically address each control objective to mitigate the risks identified.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0324",
+      "section_id": 18,
+      "section_title": "Control Activities",
+      "page": 24,
+      "source_text": "Control activities are developed to specifically address each control objective to mitigate the risks identified.",
+      "concept": "Control activities",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "2c4eac241046",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What does “Application controls” mean?",
+      "options": [
+        "Necessary so stakeholders are kept informed of progress and their responsibilities.",
+        "Embedded within software programs to prevent or detect unauthorized transactions.",
+        "Required to align IT with business requirements.",
+        "A fundamental component of the COSO model and should take into consideration IT operations that support financial reporting."
+      ],
+      "answer": "Embedded within software programs to prevent or detect unauthorized transactions.",
+      "answer_index": 1,
+      "explanation": "From the course (p. 24, “Control Activities”): “Application controls are embedded within software programs to prevent or detect unauthorized transactions.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0332",
+      "section_id": 18,
+      "section_title": "Control Activities",
+      "page": 24,
+      "source_text": "Application controls are embedded within software programs to prevent or detect unauthorized transactions.",
+      "concept": "Application controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e9b70b227399",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are a fundamental component of the COSO model and should take into consideration IT operations that support financial reporting.”?",
+      "options": [
+        "Application controls",
+        "Following the description",
+        "General controls",
+        "Entity-level controls"
+      ],
+      "answer": "Entity-level controls",
+      "answer_index": 3,
+      "explanation": "From the course (p. 33, “3. Document Controls”): “Entity-level controls are a fundamental component of the COSO model and should take into consideration IT operations that support financial reporting.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0462",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 33,
+      "source_text": "Entity-level controls are a fundamental component of the COSO model and should take into consideration IT operations that support financial reporting.",
+      "concept": "Entity-level controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8ebb4f5699ff",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… Are Relevant Controls Financial risks are not all equal in likelihood and materiality.”?",
+      "options": [
+        "Identify Which Controls",
+        "Manual controls",
+        "Automated controls",
+        "General controls"
+      ],
+      "answer": "Identify Which Controls",
+      "answer_index": 0,
+      "explanation": "From the course (p. 35, “3. Document Controls”): “Identify Which Controls Are Relevant Controls Financial risks are not all equal in likelihood and materiality.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0494",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 35,
+      "source_text": "Identify Which Controls Are Relevant Controls Financial risks are not all equal in likelihood and materiality.",
+      "concept": "Identify Which Controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "1aa328e2e5ae",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are typically more effective than detective controls.”?",
+      "options": [
+        "Preventive controls",
+        "Application controls",
+        "General controls",
+        "Manual controls"
+      ],
+      "answer": "Preventive controls",
+      "answer_index": 0,
+      "explanation": "From the course (p. 35, “3. Document Controls”): “Preventive controls are typically more effective than detective controls.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0509",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 35,
+      "source_text": "Preventive controls are typically more effective than detective controls.",
+      "concept": "Preventive controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "3c4fe2f10e1f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are more reliable than manual controls.”?",
+      "options": [
+        "General controls",
+        "Application controls",
+        "Preventive controls",
+        "Automated controls"
+      ],
+      "answer": "Automated controls",
+      "answer_index": 3,
+      "explanation": "From the course (p. 35, “3. Document Controls”): “Automated controls are more reliable than manual controls.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0512",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 35,
+      "source_text": "Automated controls are more reliable than manual controls.",
+      "concept": "Automated controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "777befc4109b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are also subject to human error.”?",
+      "options": [
+        "Manual processes",
+        "Control activities",
+        "Automated controls",
+        "Manual controls"
+      ],
+      "answer": "Manual processes",
+      "answer_index": 0,
+      "explanation": "From the course (p. 35, “3. Document Controls”): “Manual processes are also subject to human error.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0514",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 35,
+      "source_text": "Manual processes are also subject to human error.",
+      "concept": "Manual processes",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0494fcfc544e",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Statement of the control objective designed to reduce the risk of the process or subprocess to an acceptable level and a description of its alignment to the _____ framework”",
+      "options": [
+        "COSO",
+        "IV",
+        "BP",
+        "AG"
+      ],
+      "answer": "COSO",
+      "answer_index": 0,
+      "explanation": "From the course (p. 36, “3. Document Controls”): “Statement of the control objective designed to reduce the risk of the process or subprocess to an acceptable level and a description of its alignment to the COSO framework”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0533",
+      "section_id": 23,
+      "section_title": "3. Document Controls",
+      "page": 36,
+      "source_text": "Statement of the control objective designed to reduce the risk of the process or subprocess to an acceptable level and a description of its alignment to the COSO framework",
+      "concept": "3. Document Controls",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "510fed92136c",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “However, the _____ goes on to describe three conditions under which an IT general control deficiency could result in more than a deficiency and could perhaps be a “material weakness.””",
+      "options": [
+        "IV",
+        "AG",
+        "PCAOB",
+        "CIA"
+      ],
+      "answer": "PCAOB",
+      "answer_index": 2,
+      "explanation": "From the course (p. 42, “5. Prioritize and Remediate Deficiencies”): “However, the PCAOB goes on to describe three conditions under which an IT general control deficiency could result in more than a deficiency and could perhaps be a “material weakness.””",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0597",
+      "section_id": 25,
+      "section_title": "5. Prioritize and Remediate Deficiencies",
+      "page": 42,
+      "source_text": "However, the PCAOB goes on to describe three conditions under which an IT general control deficiency could result in more than a deficiency and could perhaps be a “material weakness.”",
+      "concept": "5. Prioritize",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "COMPARISON",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "7f67a63d28b6",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Reviewing recent SEC and _____ guidance and speeches to determine if changes in interpretation could impact the future approach”",
+      "options": [
+        "PCAOB",
+        "ERP",
+        "IV",
+        "AG"
+      ],
+      "answer": "PCAOB",
+      "answer_index": 0,
+      "explanation": "From the course (p. 44, “6. Build Sustainability”): “Reviewing recent SEC and PCAOB guidance and speeches to determine if changes in interpretation could impact the future approach”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0633",
+      "section_id": 26,
+      "section_title": "6. Build Sustainability",
+      "page": 44,
+      "source_text": "Reviewing recent SEC and PCAOB guidance and speeches to determine if changes in interpretation could impact the future approach",
+      "concept": "6. Build Sustainability",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1719de50f3a4",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “For the latest on requirements for section 404 requirements, refer to the _____’s website.”",
+      "options": [
+        "OXLEY",
+        "IV",
+        "SEC",
+        "AG"
+      ],
+      "answer": "SEC",
+      "answer_index": 2,
+      "explanation": "From the course (p. 49, “Appendix A—Sarbanes-Oxley Primer”): “For the latest on requirements for section 404 requirements, refer to the SEC’s website.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0704",
+      "section_id": 27,
+      "section_title": "Appendix A—Sarbanes-Oxley Primer",
+      "page": 49,
+      "source_text": "For the latest on requirements for section 404 requirements, refer to the SEC’s website.",
+      "concept": "Appendix A—Sarbanes-Oxley Primer",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "69fcab4e3ebc",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “Furthermore, nonaccelerated filers have until 15 December _____ provide an auditors attestation report on internal control, as required by Section 404 (B).”",
+      "options": [
+        "8032 to",
+        "2008 to",
+        "4016 to",
+        "1004 to"
+      ],
+      "answer": "2008 to",
+      "answer_index": 1,
+      "explanation": "From the course (p. 49, “Appendix A—Sarbanes-Oxley Primer”): “Furthermore, nonaccelerated filers have until 15 December 2008 to provide an auditors attestation report on internal control, as required by Section 404 (B).”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0706",
+      "section_id": 27,
+      "section_title": "Appendix A—Sarbanes-Oxley Primer",
+      "page": 49,
+      "source_text": "Furthermore, nonaccelerated filers have until 15 December 2008 to provide an auditors attestation report on internal control, as required by Section 404 (B).",
+      "concept": "Appendix A—Sarbanes-Oxley Primer",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "477fbf4ff7bc",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What does “statement that the certifying officers” mean?",
+      "options": [
+        "Operating effectively through direct testing or other means",
+        "Updated and changed as necessary to correspond with changes in internal control or financial reporting processes",
+        "Responsible for establishing and maintaining internal control over financial reporting",
+        "Included in the appendices as considerations for compliance with the Sarbanes-Oxley Act."
+      ],
+      "answer": "Responsible for establishing and maintaining internal control over financial reporting",
+      "answer_index": 2,
+      "explanation": "From the course (p. 50, “Appendix A—Sarbanes-Oxley Primer”): “A statement that the certifying officers are responsible for establishing and maintaining internal control over financial reporting”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0709",
+      "section_id": 27,
+      "section_title": "Appendix A—Sarbanes-Oxley Primer",
+      "page": 50,
+      "source_text": "A statement that the certifying officers are responsible for establishing and maintaining internal control over financial reporting",
+      "concept": "Appendix A—Sarbanes-Oxley Primer",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d12df223d65a",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Under the Sarbanes-Oxley Act, standards for the auditor’s attestation are now the responsibility of the _____.”",
+      "options": [
+        "PCAOB",
+        "IV",
+        "SEC",
+        "AG"
+      ],
+      "answer": "PCAOB",
+      "answer_index": 0,
+      "explanation": "From the course (p. 52, “Internal Control Over Financial Reporting”): “Under the Sarbanes-Oxley Act, standards for the auditor’s attestation are now the responsibility of the PCAOB.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0733",
+      "section_id": 28,
+      "section_title": "Internal Control Over Financial Reporting",
+      "page": 52,
+      "source_text": "Under the Sarbanes-Oxley Act, standards for the auditor’s attestation are now the responsibility of the PCAOB.",
+      "concept": "Internal Control Over",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "3a97b8d65621",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Figure 10 illustrates the IT processes of _____ and maps their relationship to the appropriate COSO component.”",
+      "options": [
+        "BP",
+        "CA",
+        "COBIT",
+        "IV"
+      ],
+      "answer": "COBIT",
+      "answer_index": 2,
+      "explanation": "From the course (p. 54, “Appendix B—COSO and COBIT”): “Figure 10 illustrates the IT processes of COBIT and maps their relationship to the appropriate COSO component.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0750",
+      "section_id": 29,
+      "section_title": "Appendix B—COSO and COBIT",
+      "page": 54,
+      "source_text": "Figure 10 illustrates the IT processes of COBIT and maps their relationship to the appropriate COSO component.",
+      "concept": "Appendix B—COSO",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "873e43c81005",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… is a comprehensive framework for management of the governance of risk and control of IT, comprising four domains, 34 IT processes and 215 control objectives.”?",
+      "options": [
+        "COSO",
+        "AG",
+        "IV",
+        "COBIT"
+      ],
+      "answer": "COBIT",
+      "answer_index": 3,
+      "explanation": "From the course (p. 55, “Appendix B—COSO and COBIT”): “COBIT is a comprehensive framework for management of the governance of risk and control of IT, comprising four domains, 34 IT processes and 215 control objectives.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0754",
+      "section_id": 29,
+      "section_title": "Appendix B—COSO and COBIT",
+      "page": 55,
+      "source_text": "COBIT is a comprehensive framework for management of the governance of risk and control of IT, comprising four domains, 34 IT processes and 215 control objectives.",
+      "concept": "COBIT",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1dc669ac6967",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “Furthermore, each IT control objective has been reconciled to _____ to support alignment with an organization’s overall Sarbanes-Oxley program.”",
+      "options": [
+        "CIA",
+        "COSO",
+        "IV",
+        "CA"
+      ],
+      "answer": "COSO",
+      "answer_index": 1,
+      "explanation": "From the course (p. 55, “Appendix B—COSO and COBIT”): “Furthermore, each IT control objective has been reconciled to COSO to support alignment with an organization’s overall Sarbanes-Oxley program.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0770",
+      "section_id": 29,
+      "section_title": "Appendix B—COSO and COBIT",
+      "page": 55,
+      "source_text": "Furthermore, each IT control objective has been reconciled to COSO to support alignment with an organization’s overall Sarbanes-Oxley program.",
+      "concept": "Appendix B—COSO",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0bf4361862ac",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “This definition has been applied to the controls in figures _____ 27 to identify those that are commonly required to comply with Sarbanes-Oxley.”",
+      "options": [
+        "30 to",
+        "15 to",
+        "60 to",
+        "8 to"
+      ],
+      "answer": "15 to",
+      "answer_index": 1,
+      "explanation": "From the course (p. 61, “Monitoring”): “This definition has been applied to the controls in figures 15 to 27 to identify those that are commonly required to comply with Sarbanes-Oxley.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0811",
+      "section_id": 34,
+      "section_title": "Monitoring",
+      "page": 61,
+      "source_text": "This definition has been applied to the controls in figures 15 to 27 to identify those that are commonly required to comply with Sarbanes-Oxley.",
+      "concept": "Monitoring",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "730f16752695",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “Note that in the titles of figures _____ 27, COBIT control objectives are listed in parentheses.”",
+      "options": [
+        "30 to",
+        "15 to",
+        "8 to",
+        "60 to"
+      ],
+      "answer": "15 to",
+      "answer_index": 1,
+      "explanation": "From the course (p. 61, “Monitoring”): “Note that in the titles of figures 15 to 27, COBIT control objectives are listed in parentheses.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0812",
+      "section_id": 34,
+      "section_title": "Monitoring",
+      "page": 61,
+      "source_text": "Note that in the titles of figures 15 to 27, COBIT control objectives are listed in parentheses.",
+      "concept": "Monitoring",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2248dfb34a0f",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What is “Controls”?",
+      "options": [
+        "Required to align IT with business requirements.",
+        "Long and complicated, so regular communication is important.",
+        "Designed to support initiating, recording, processing and reporting financial information.",
+        "The readiness of the organization to embrace change."
+      ],
+      "answer": "Designed to support initiating, recording, processing and reporting financial information.",
+      "answer_index": 2,
+      "explanation": "From the course (p. 77, “Figure 25—Manage Data (DS11) Control Guidance”): “Controls are designed to support initiating, recording, processing and reporting financial information.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0830",
+      "section_id": 37,
+      "section_title": "Figure 25—Manage Data (DS11) Control Guidance",
+      "page": 77,
+      "source_text": "Controls are designed to support initiating, recording, processing and reporting financial information.",
+      "concept": "Controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "28a5bfe93d3d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are subject to the inherent risk of human error and, as a result, are often considered less reliable.”?",
+      "options": [
+        "Automated controls",
+        "Manual processes",
+        "Application controls",
+        "Manual controls"
+      ],
+      "answer": "Manual controls",
+      "answer_index": 3,
+      "explanation": "From the course (p. 83, “Appendix D—Application Controls”): “Manual controls are subject to the inherent risk of human error and, as a result, are often considered less reliable.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0858",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 83,
+      "source_text": "Manual controls are subject to the inherent risk of human error and, as a result, are often considered less reliable.",
+      "concept": "Manual controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "82ea0411d42c",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What does “System-generated reports” mean?",
+      "options": [
+        "Most commonly found in hybrid controls since they provide data for management review.",
+        "Embedded within software programs to prevent or detect unauthorized transactions.",
+        "Transferred completely and Valuation accurately to the shipping and invoicing activities.",
+        "Valid and are entered for Completeness"
+      ],
+      "answer": "Most commonly found in hybrid controls since they provide data for management review.",
+      "answer_index": 0,
+      "explanation": "From the course (p. 83, “Appendix D—Application Controls”): “System-generated reports are most commonly found in hybrid controls since they provide data for management review.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0874",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 83,
+      "source_text": "System-generated reports are most commonly found in hybrid controls since they provide data for management review.",
+      "concept": "System-generated reports",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "414569c12e35",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “Therefore, after five years of compliance, a company could save _____ of effort if they selected to document and test automated controls.”",
+      "options": [
+        "10,250 hours",
+        "20,5 hours",
+        "5,12 hours",
+        "41 hours"
+      ],
+      "answer": "10,250 hours",
+      "answer_index": 0,
+      "explanation": "From the course (p. 84, “Appendix D—Application Controls”): “Therefore, after five years of compliance, a company could save 10,250 hours of effort if they selected to document and test automated controls.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0894",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 84,
+      "source_text": "Therefore, after five years of compliance, a company could save 10,250 hours of effort if they selected to document and test automated controls.",
+      "concept": "Appendix D—Application Controls",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c2ae0b8cc25b",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “The control objectives presented in figures _____ 38 should not be considered an exhaustive list, but rather an example of controls that are commonly enabled by application systems.”",
+      "options": [
+        "62 to",
+        "31 to",
+        "16 to",
+        "124 to"
+      ],
+      "answer": "31 to",
+      "answer_index": 1,
+      "explanation": "From the course (p. 86, “Appendix D—Application Controls”): “The control objectives presented in figures 31 to 38 should not be considered an exhaustive list, but rather an example of controls that are commonly enabled by application systems.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0915",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 86,
+      "source_text": "The control objectives presented in figures 31 to 38 should not be considered an exhaustive list, but rather an example of controls that are commonly enabled by application systems.",
+      "concept": "Appendix D—Application Controls",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b5e392a92a86",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank: “Figures _____ 38 refer to controls that extend into applications and business processes that contribute to financial “statement assertions,” including completeness, accuracy, valuation and authorization controls.”",
+      "options": [
+        "31 to",
+        "124 to",
+        "16 to",
+        "62 to"
+      ],
+      "answer": "31 to",
+      "answer_index": 0,
+      "explanation": "From the course (p. 86, “Appendix D—Application Controls”): “Figures 31 to 38 refer to controls that extend into applications and business processes that contribute to financial “statement assertions,” including completeness, accuracy, valuation and authorization controls.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0917",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 86,
+      "source_text": "Figures 31 to 38 refer to controls that extend into applications and business processes that contribute to financial “statement assertions,” including completeness, accuracy, valuation and authorization controls.",
+      "concept": "Appendix D—Application Controls",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "db1648449b15",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are generated for use to identify Completeness posting errors/out-of-balance conditions.”?",
+      "options": [
+        "Identify Which Controls",
+        "Existence Variance reports",
+        "Existence Cash receipts data",
+        "Existence Transactions"
+      ],
+      "answer": "Existence Variance reports",
+      "answer_index": 1,
+      "explanation": "From the course (p. 88, “Appendix D—Application Controls”): “Existence Variance reports are generated for use to identify Completeness posting errors/out-of-balance conditions.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0925",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 88,
+      "source_text": "Existence Variance reports are generated for use to identify Completeness posting errors/out-of-balance conditions.",
+      "concept": "Existence Variance reports",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "55d17d68275d",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What does “Account codes and transaction amounts” mean?",
+      "options": [
+        "Accurate Completeness and complete, with exceptions reported.",
+        "Most commonly found in hybrid controls since they provide data for management review.",
+        "Either rejected, or accepted and Completeness identified, on exception reports in the event of Existence",
+        "Generated for use to identify Completeness posting errors/out-of-balance conditions."
+      ],
+      "answer": "Accurate Completeness and complete, with exceptions reported.",
+      "answer_index": 0,
+      "explanation": "From the course (p. 88, “Appendix D—Application Controls”): “Account codes and transaction amounts are accurate Completeness and complete, with exceptions reported.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0929",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 88,
+      "source_text": "Account codes and transaction amounts are accurate Completeness and complete, with exceptions reported.",
+      "concept": "Account codes",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "284febdff41a",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are either rejected, or accepted and Completeness identified, on exception reports in the event of Existence”?",
+      "options": [
+        "Account codes and transaction amounts",
+        "Existence Cash receipts data",
+        "Existence Transactions",
+        "Existence Variance reports"
+      ],
+      "answer": "Existence Transactions",
+      "answer_index": 2,
+      "explanation": "From the course (p. 88, “Appendix D—Application Controls”): “Existence Transactions are either rejected, or accepted and Completeness identified, on exception reports in the event of Existence”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0941",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 88,
+      "source_text": "Existence Transactions are either rejected, or accepted and Completeness identified, on exception reports in the event of Existence",
+      "concept": "Existence Transactions",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "cd494cf2dfb6",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are transferred completely and Valuation accurately to the shipping and invoicing activities.”?",
+      "options": [
+        "Control activities",
+        "Valuation Order entry data",
+        "Existence Cash receipts data",
+        "Account codes and transaction amounts"
+      ],
+      "answer": "Valuation Order entry data",
+      "answer_index": 1,
+      "explanation": "From the course (p. 91, “Appendix D—Application Controls”): “Valuation Order entry data are transferred completely and Valuation accurately to the shipping and invoicing activities.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0950",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 91,
+      "source_text": "Valuation Order entry data are transferred completely and Valuation accurately to the shipping and invoicing activities.",
+      "concept": "Valuation Order entry",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "5d38e203cb06",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are valid and are entered for Completeness”?",
+      "options": [
+        "Valuation Order entry data",
+        "Existence Cash receipts data",
+        "Existence Transactions",
+        "Existence Variance reports"
+      ],
+      "answer": "Existence Cash receipts data",
+      "answer_index": 1,
+      "explanation": "From the course (p. 91, “Appendix D—Application Controls”): “Existence Cash receipts data are valid and are entered for Completeness”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0964",
+      "section_id": 39,
+      "section_title": "Appendix D—Application Controls",
+      "page": 91,
+      "source_text": "Existence Cash receipts data are valid and are entered for Completeness",
+      "concept": "Existence Cash receipts",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6a61eed5117c",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What is “Communication plans”?",
+      "options": [
+        "Embedded within software programs to prevent or detect unauthorized transactions.",
+        "Necessary so stakeholders are kept informed of progress and their responsibilities.",
+        "More reliable than manual controls.",
+        "A fundamental component of the COSO model and should take into consideration IT operations that support financial reporting."
+      ],
+      "answer": "Necessary so stakeholders are kept informed of progress and their responsibilities.",
+      "answer_index": 1,
+      "explanation": "From the course (p. 108, “Lessons Learned”): “Communication plans are necessary so stakeholders are kept informed of progress and their responsibilities.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1054",
+      "section_id": 48,
+      "section_title": "Lessons Learned",
+      "page": 108,
+      "source_text": "Communication plans are necessary so stakeholders are kept informed of progress and their responsibilities.",
+      "concept": "Communication plans",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6dc824524b97",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are several issues that may result in the scope of the SAS 70 report not being sufficient to provide the evidence that the service organization’s controls are operating effectively.”?",
+      "options": [
+        "General controls",
+        "Evidence that the changed controls",
+        "Scope There",
+        "Application controls"
+      ],
+      "answer": "Scope There",
+      "answer_index": 2,
+      "explanation": "From the course (p. 114, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Scope There are several issues that may result in the scope of the SAS 70 report not being sufficient to provide the evidence that the service organization’s controls are operating effectively.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1099",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 114,
+      "source_text": "Scope There are several issues that may result in the scope of the SAS 70 report not being sufficient to provide the evidence that the service organization’s controls are operating effectively.",
+      "concept": "Scope There",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "8f453d74b07b",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are operating effectively through direct testing or other means”?",
+      "options": [
+        "Evidence that the changed controls",
+        "statement that the certifying officers",
+        "Obtaining evidence that the controls",
+        "Scope There"
+      ],
+      "answer": "Obtaining evidence that the controls",
+      "answer_index": 2,
+      "explanation": "From the course (p. 115, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Obtaining evidence that the controls are operating effectively through direct testing or other means”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1106",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 115,
+      "source_text": "Obtaining evidence that the controls are operating effectively through direct testing or other means",
+      "concept": "Obtaining evidence that",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2bfa602e9bae",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are usually designed in such a manner that effective internal control over the processes requires the user organizations to implement certain controls.”?",
+      "options": [
+        "controls at service organizations",
+        "Adequate segregation of duties",
+        "statement that the certifying officers",
+        "procedures to be performed"
+      ],
+      "answer": "controls at service organizations",
+      "answer_index": 0,
+      "explanation": "From the course (p. 116, “Appendix L—Issues in Using SAS 70 Examination Reports”): “The controls at service organizations are usually designed in such a manner that effective internal control over the processes requires the user organizations to implement certain controls.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1123",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 116,
+      "source_text": "The controls at service organizations are usually designed in such a manner that effective internal control over the processes requires the user organizations to implement certain controls.",
+      "concept": "controls at service",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "92f7a57e76ab",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are operating effectively may be more difficult to obtain.”?",
+      "options": [
+        "Obtaining evidence that the controls",
+        "Scope There",
+        "Ensuring that IT controls",
+        "Evidence that the changed controls"
+      ],
+      "answer": "Evidence that the changed controls",
+      "answer_index": 3,
+      "explanation": "From the course (p. 117, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Evidence that the changed controls are operating effectively may be more difficult to obtain.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1134",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 117,
+      "source_text": "Evidence that the changed controls are operating effectively may be more difficult to obtain.",
+      "concept": "Evidence that",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "140667d98d61",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… are discussed in PCAOB Auditing Standard No.”?",
+      "options": [
+        "controls at service organizations",
+        "procedures to be performed",
+        "Ensuring that IT controls",
+        "Qualifications and Exceptions Issue"
+      ],
+      "answer": "procedures to be performed",
+      "answer_index": 1,
+      "explanation": "From the course (p. 117, “Appendix L—Issues in Using SAS 70 Examination Reports”): “The procedures to be performed are discussed in PCAOB Auditing Standard No.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1144",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 117,
+      "source_text": "The procedures to be performed are discussed in PCAOB Auditing Standard No.",
+      "concept": "procedures to be",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "54dc0074a63f",
+      "template": "definition_term",
+      "target": null,
+      "question": "What is the name for: “The report covers controls placed in operation but does not include tests of operating effectiveness.”?",
+      "options": [
+        "Issue",
+        "General controls",
+        "Organizations",
+        "Scope There"
+      ],
+      "answer": "Issue",
+      "answer_index": 0,
+      "explanation": "From the course (p. 118, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Issue: The report covers controls placed in operation but does not include tests of operating effectiveness.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1149",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 118,
+      "source_text": "Issue: The report covers controls placed in operation but does not include tests of operating effectiveness.",
+      "concept": "Issue",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "01787aeb2e1a",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term is defined as: “The opinion of the service auditor or the exceptions reported within the Information Provided by the Service Auditor section of the report result”?",
+      "options": [
+        "Qualifications and Exceptions Issue",
+        "Service Auditor Issue",
+        "procedures to be performed",
+        "Account codes and transaction amounts"
+      ],
+      "answer": "Qualifications and Exceptions Issue",
+      "answer_index": 0,
+      "explanation": "From the course (p. 119, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Qualifications and Exceptions Issue: The opinion of the service auditor or the exceptions reported within the Information Provided by the Service Auditor section of the report result”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1171",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 119,
+      "source_text": "Qualifications and Exceptions Issue: The opinion of the service auditor or the exceptions reported within the Information Provided by the Service Auditor section of the report result",
+      "concept": "Qualifications and Exceptions",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "4efdf3afeb33",
+      "template": "definition_term",
+      "target": null,
+      "question": "What is the name for: “The reputation, competence, independence and professional standing of the service auditor are not sufficient to support management’s assessment and the auditor’s opinion.”?",
+      "options": [
+        "Qualifications and Exceptions Issue",
+        "Scope There",
+        "Entity-level controls",
+        "Service Auditor Issue"
+      ],
+      "answer": "Service Auditor Issue",
+      "answer_index": 3,
+      "explanation": "From the course (p. 120, “Appendix L—Issues in Using SAS 70 Examination Reports”): “Service Auditor Issue: The reputation, competence, independence and professional standing of the service auditor are not sufficient to support management’s assessment and the auditor’s opinion.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1178",
+      "section_id": 52,
+      "section_title": "Appendix L—Issues in Using SAS 70 Examination Reports",
+      "page": 120,
+      "source_text": "Service Auditor Issue: The reputation, competence, independence and professional standing of the service auditor are not sufficient to support management’s assessment and the auditor’s opinion.",
+      "concept": "Service Auditor Issue",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "ab2f1d459077",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term completes this definition: “… is an important consideration in determining if a company’s control activities are effective in achieving the objectives of internal control.”?",
+      "options": [
+        "controls at service organizations",
+        "General controls",
+        "More detailed IT control objectives",
+        "Adequate segregation of duties"
+      ],
+      "answer": "Adequate segregation of duties",
+      "answer_index": 3,
+      "explanation": "From the course (p. 121, “Appendix M—Segregation of Duties in Significant Accounting Applications”): “Adequate segregation of duties is an important consideration in determining if a company’s control activities are effective in achieving the objectives of internal control.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1186",
+      "section_id": 53,
+      "section_title": "Appendix M—Segregation of Duties in Significant Accounting Applications",
+      "page": 121,
+      "source_text": "Adequate segregation of duties is an important consideration in determining if a company’s control activities are effective in achieving the objectives of internal control.",
+      "concept": "Adequate segregation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "25dbd342d3a4",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank: “However, this traditional notion of segregation of duties needs to be refined in a fully automated _____ system environment.”",
+      "options": [
+        "ERP",
+        "IV",
+        "JD",
+        "CA"
+      ],
+      "answer": "ERP",
+      "answer_index": 0,
+      "explanation": "From the course (p. 122, “Appendix M—Segregation of Duties in Significant Accounting Applications”): “However, this traditional notion of segregation of duties needs to be refined in a fully automated ERP system environment.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1210",
+      "section_id": 53,
+      "section_title": "Appendix M—Segregation of Duties in Significant Accounting Applications",
+      "page": 122,
+      "source_text": "However, this traditional notion of segregation of duties needs to be refined in a fully automated ERP system environment.",
+      "concept": "Appendix M—Segregation",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "APPLICATION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "05f111e43f66",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "What is “What follows”?",
+      "options": [
+        "An illustration of an approach to highlight conflicting duties performed as it relates to a sales application.",
+        "An example of applying this concept to the purchase-to-pay business function.",
+        "More reliable than manual controls.",
+        "Two examples of tools/templates that companies might be able to leverage/adapt for their environments."
+      ],
+      "answer": "Two examples of tools/templates that companies might be able to leverage/adapt for their environments.",
+      "answer_index": 3,
+      "explanation": "From the course (p. 122, “Appendix M—Segregation of Duties in Significant Accounting Applications”): “What follows are two examples of tools/templates that companies might be able to leverage/adapt for their environments.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::1214",
+      "section_id": 53,
+      "section_title": "Appendix M—Segregation of Duties in Significant Accounting Applications",
+      "page": 122,
+      "source_text": "What follows are two examples of tools/templates that companies might be able to leverage/adapt for their environments.",
+      "concept": "What follows",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "30f6b42617b7",
+      "template": "statement_true",
+      "target": null,
+      "question": "About “Appendix A—Sarbanes-Oxley Primer”, which statement is correct?",
+      "options": [
+        "Designing controls necessary to meet the Sarbanes-Oxley projects",
+        "Designing controls necessary to meet the requirements of Sarbanes-Oxley",
+        "Designing controls necessary to meet the Monitoring and reporting",
+        "Designing controls necessary to meet the Ensuring that IT controls"
+      ],
+      "answer": "Designing controls necessary to meet the requirements of Sarbanes-Oxley",
+      "answer_index": 1,
+      "explanation": "From the course (p. 47, “Appendix A—Sarbanes-Oxley Primer”): “Designing controls necessary to meet the requirements of Sarbanes-Oxley”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0687",
+      "section_id": 27,
+      "section_title": "Appendix A—Sarbanes-Oxley Primer",
+      "page": 47,
+      "source_text": "Designing controls necessary to meet the requirements of Sarbanes-Oxley",
+      "concept": "Appendix A—Sarbanes-Oxley Primer",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "swapped_term": "requirements of Sarbanes-Oxley",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "67909d7a4cca",
+      "template": "cloze_number",
+      "target": null,
+      "question": "Fill in the blank (“Appendix B—COSO and COBIT”): “Refer to figure _____ see this reconciliation.”",
+      "options": [
+        "40 to",
+        "20 to",
+        "5 to",
+        "10 to"
+      ],
+      "answer": "10 to",
+      "answer_index": 3,
+      "explanation": "From the course (p. 55, “Appendix B—COSO and COBIT”): “Refer to figure 10 to see this reconciliation.”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0771",
+      "section_id": 29,
+      "section_title": "Appendix B—COSO and COBIT",
+      "page": 55,
+      "source_text": "Refer to figure 10 to see this reconciliation.",
+      "concept": "Appendix B—COSO",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "08251d9ec15d",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (“Appendix A—Sarbanes-Oxley Primer”): “Assessing the _____ of the IT control environment”",
+      "options": [
+        "General controls",
+        "Monitoring and reporting",
+        "Risk Assessment",
+        "current state"
+      ],
+      "answer": "current state",
+      "answer_index": 3,
+      "explanation": "From the course (p. 47, “Appendix A—Sarbanes-Oxley Primer”): “Assessing the current state of the IT control environment”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0686",
+      "section_id": 27,
+      "section_title": "Appendix A—Sarbanes-Oxley Primer",
+      "page": 47,
+      "source_text": "Assessing the current state of the IT control environment",
+      "concept": "Appendix A—Sarbanes-Oxley Primer",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "9dd27d5a14b9",
+      "template": "statement_true",
+      "target": null,
+      "question": "About “Executive Summary”, which statement is correct?",
+      "options": [
+        "Issues in and approach for using CA 70 examination reports",
+        "Issues in and approach for using CIA 70 examination reports",
+        "Issues in and approach for using SEC 70 examination reports",
+        "Issues in and approach for using SAS 70 examination reports"
+      ],
+      "answer": "Issues in and approach for using SAS 70 examination reports",
+      "answer_index": 3,
+      "explanation": "From the course (p. 10, “Executive Summary”): “Issues in and approach for using SAS 70 examination reports”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0097",
+      "section_id": 9,
+      "section_title": "Executive Summary",
+      "page": 10,
+      "source_text": "Issues in and approach for using SAS 70 examination reports",
+      "concept": "Executive Summary",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "en",
+      "swapped_term": "SAS",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "fc9f2896041b",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Fill in the blank (“Setting the Ground Rules”): “Specifically, the SEC referred to _____.1”",
+      "options": [
+        "CA",
+        "COSO",
+        "COBIT",
+        "IV"
+      ],
+      "answer": "COSO",
+      "answer_index": 1,
+      "explanation": "From the course (p. 22, “Setting the Ground Rules”): “Specifically, the SEC referred to COSO.1”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::0276",
+      "section_id": 15,
+      "section_title": "Setting the Ground Rules",
+      "page": 22,
+      "source_text": "Specifically, the SEC referred to COSO.1",
+      "concept": "Setting the Ground",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "HARD",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "634e630743aa",
+      "template": "association_category",
+      "target": "Nature of technology",
+      "question": "In “2.Assess IT Risk”, which category does “Nature of technology” belong to?",
+      "options": [
+        "existence variance reports",
+        "experienced or inexperienced",
+        "centralized or decentralized",
+        "complex or simple"
+      ],
+      "answer": "complex or simple",
+      "answer_index": 3,
+      "explanation": "From the course (p. 32, “2.Assess IT Risk”): “Nature of technology (complex or simple)”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::blk0272",
+      "section_id": "blk22",
+      "section_title": "2.Assess IT Risk",
+      "page": 32,
+      "source_text": "Nature of technology (complex or simple)",
+      "concept": "2.Assess IT Risk",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "c76f7a86ef1d",
+      "template": "association_category",
+      "target": "Nature of people",
+      "question": "In “2.Assess IT Risk”, which category does “Nature of people” belong to?",
+      "options": [
+        "experienced or inexperienced",
+        "centralized or decentralized",
+        "complex or simple",
+        "service auditor issue"
+      ],
+      "answer": "experienced or inexperienced",
+      "answer_index": 0,
+      "explanation": "From the course (p. 32, “2.Assess IT Risk”): “Nature of people (experienced or inexperienced)”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::blk0273",
+      "section_id": "blk22",
+      "section_title": "2.Assess IT Risk",
+      "page": 32,
+      "source_text": "Nature of people (experienced or inexperienced)",
+      "concept": "2.Assess IT Risk",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "f6cbb276bf27",
+      "template": "association_category",
+      "target": "Nature of processes",
+      "question": "In “2.Assess IT Risk”, which category does “Nature of processes” belong to?",
+      "options": [
+        "experienced or inexperienced",
+        "complex or simple",
+        "manual processes",
+        "centralized or decentralized"
+      ],
+      "answer": "centralized or decentralized",
+      "answer_index": 3,
+      "explanation": "From the course (p. 32, “2.Assess IT Risk”): “Nature of processes (centralized or decentralized)”",
+      "course_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+      "sentence_id": "1ffb6454-7965-42a4-adec-9aa6d668d2fb::blk0274",
+      "section_id": "blk22",
+      "section_title": "2.Assess IT Risk",
+      "page": 32,
+      "source_text": "Nature of processes (centralized or decentralized)",
+      "concept": "2.Assess IT Risk",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

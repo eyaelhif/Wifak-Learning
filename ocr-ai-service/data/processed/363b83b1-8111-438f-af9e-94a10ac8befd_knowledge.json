@@ -1,0 +1,859 @@
+{
+ "version": 1,
+ "course_id": "363b83b1-8111-438f-af9e-94a10ac8befd",
+ "source_file": "Capture d'écran 2026-10-30 000816.png",
+ "engine": "docling",
+ "engine_reason": "document Docling exploitable (5 titres, 100% des mots)",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "vkhvhvhkvhvkvhkvkv",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "SOMMAIRE",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "SOMMAIRE"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "2.1.1. REGIME DE DROIT COMMUN",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "SOMMAIRE",
+    "2.1.1. REGIME DE DROIT COMMUN"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "2.1.2. REGIME DEROGATOIRE",
+   "level": 3,
+   "parent": "s2",
+   "path": [
+    "SOMMAIRE",
+    "2.1.1. REGIME DE DROIT COMMUN",
+    "2.1.2. REGIME DEROGATOIRE"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s4",
+   "title": "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "SOMMAIRE",
+    "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s5",
+   "title": "2-4 MARCHE MONETAIRE EN DEVISES",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "SOMMAIRE",
+    "2-4 MARCHE MONETAIRE EN DEVISES"
+   ],
+   "page": 1
+  }
+ ],
+ "lists": [],
+ "units": [
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:1",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "PREMIERE PARTIE — TEXTES DE BASE",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "SOMMAIRE"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0000",
+    "text": "PREMIERE PARTIE — TEXTES DE BASE"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Loi n°76-18 du 21 janvier 1976, portant refonte et codification de la législation des changes et du commerce extérieur régissant les relations entre la Tunisie et les pays étrangers",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "SOMMAIRE"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0001",
+    "text": "- Loi n°76-18 du 21 janvier 1976, portant refonte et codification de la législation des changes et du commerce extérieur régissant les relations entre la Tunisie et les pays étrangers"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Décret n°77-608 du 27 juillet 1977, fixant les conditions d'application de la loi n°76-18 du 21 janvier 1976, portant refonte et codification de la législation des changes et du commerce extérieur régissant les relations entre la Tunisie et les pays étrangers",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "SOMMAIRE"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0002",
+    "text": "- Décret n°77-608 du 27 juillet 1977, fixant les conditions d'application de la loi n°76-18 du 21 janvier 1976, portant refonte et codification de la législation des changes et du commerce extérieur régissant les relations entre la Tunisie et les pays étrangers"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "DEUXIEME PARTIE - PRINCIPAUX TEXTES D'APPLICATION",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "SOMMAIRE"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0003",
+    "text": "DEUXIEME PARTIE - PRINCIPAUX TEXTES D'APPLICATION"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "2-1 NOTION DE RESIDENCE",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "SOMMAIRE"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2-1 NOTION DE RESIDENCE"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Avis de change n°3 du ministre du plan et des finances relatif à la définition de la notion de résidence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0005",
+    "text": "- Avis de change n°3 du ministre du plan et des finances relatif à la définition de la notion de résidence"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Code de prestation des services financiers aux non-résidents (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0007",
+    "text": "- Code de prestation des services financiers aux non-résidents (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Loi n°92-81 du 3 août 1992, portant création des pares d'activités économiques (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0008",
+    "text": "- Loi n°92-81 du 3 août 1992, portant création des pares d'activités économiques (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Code d'incitations aux investissements (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 12,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0009",
+    "text": "- Code d'incitations aux investissements (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Loi n°9442 du 7 mars 1994, fixant le régime applicable à l'exercice des activités des sociétés de commerce international (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0010",
+    "text": "- Loi n°9442 du 7 mars 1994, fixant le régime applicable à l'exercice des activités des sociétés de commerce international (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Code des hydrocarbures (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0011",
+    "text": "- Code des hydrocarbures (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Loi n°2001-94 du 7 août 2001, relative aux établissements de santé prétant la totalité de leurs services au profit des non-résidents (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 15,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0012",
+    "text": "- Loi n°2001-94 du 7 août 2001, relative aux établissements de santé prétant la totalité de leurs services au profit des non-résidents (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:13",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Code minier (Extrait)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Code minier (Extrait)"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:14",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "2-2 EXECUTION DES REGLEMENTS AVEC L'ETRANGER",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0013",
+    "text": "2-2 EXECUTION DES REGLEMENTS AVEC L'ETRANGER"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:15",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Aus de change n°4 du ministre du plan et des finances relatif à l'exécution des paiements entre la Tunisie et l'étranger",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0014",
+    "text": "- Aus de change n°4 du ministre du plan et des finances relatif à l'exécution des paiements entre la Tunisie et l'étranger"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:16",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Circulaire aux LA.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 19,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Circulaire aux LA."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:17",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "n°94-03 du 17 février 1994 relative aux modalités d'exécution des paiements en provenance et à destination de l'étranger.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 19,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0015",
+    "text": "n°94-03 du 17 février 1994 relative aux modalités d'exécution des paiements en provenance et à destination de l'étranger."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:18",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Circulaire aux LA.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 20,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Circulaire aux LA."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:19",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "n°92-06 du 25 mars 1992 relative à la procédure unifiée des règlements bilaréraux entre les Etats de l'Union du Maghreb Arabe",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "SOMMAIRE",
+     "2.1.1. REGIME DE DROIT COMMUN",
+     "2.1.2. REGIME DEROGATOIRE"
+    ],
+    "block_index": 20,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0016",
+    "text": "n°92-06 du 25 mars 1992 relative à la procédure unifiée des règlements bilaréraux entre les Etats de l'Union du Maghreb Arabe"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:20",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Circulaire aux LA.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s4",
+    "section_path": [
+     "SOMMAIRE",
+     "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME"
+    ],
+    "block_index": 22,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Circulaire aux LA."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:21",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "n°2016-01 du 08 février 2016 relative au marché des changes et instruments de couverture des risques de change et de taux d'intérét",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s4",
+    "section_path": [
+     "SOMMAIRE",
+     "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME"
+    ],
+    "block_index": 22,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0018",
+    "text": "n°2016-01 du 08 février 2016 relative au marché des changes et instruments de couverture des risques de change et de taux d'intérét"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:22",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Circulaire aux LA.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s4",
+    "section_path": [
+     "SOMMAIRE",
+     "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME"
+    ],
+    "block_index": 23,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Circulaire aux LA."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:23",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "°97-08 du 9 mai 1997 règles relatives à la surveillance des positions de change",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s4",
+    "section_path": [
+     "SOMMAIRE",
+     "2-3 MARCHE DES CHANGES AU COMPTANT ET A TERME"
+    ],
+    "block_index": 23,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0019",
+    "text": "°97-08 du 9 mai 1997 règles relatives à la surveillance des positions de change"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:24",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Avis de change du ministre des finances réglementant les placements et les emplois des devises non cessibles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s5",
+    "section_path": [
+     "SOMMAIRE",
+     "2-4 MARCHE MONETAIRE EN DEVISES"
+    ],
+    "block_index": 25,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0021",
+    "text": "- Avis de change du ministre des finances réglementant les placements et les emplois des devises non cessibles"
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:25",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "- Circulaire aux LA.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s5",
+    "section_path": [
+     "SOMMAIRE",
+     "2-4 MARCHE MONETAIRE EN DEVISES"
+    ],
+    "block_index": 26,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "- Circulaire aux LA."
+   }
+  },
+  {
+   "id": "k:363b83b1-8111-438f-af9e-94a10ac8befd:26",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "n°92-13 du 10 juin 1992 relative au marché monétaire en devises, placements et emplois des devises non cessibles et refinancement en devises auprès de la BCT.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s5",
+    "section_path": [
+     "SOMMAIRE",
+     "2-4 MARCHE MONETAIRE EN DEVISES"
+    ],
+    "block_index": 26,
+    "block_type": "paragraph",
+    "sentence_id": "363b83b1-8111-438f-af9e-94a10ac8befd::0022",
+    "text": "n°92-13 du 10 juin 1992 relative au marché monétaire en devises, placements et emplois des devises non cessibles et refinancement en devises auprès de la BCT."
+   }
+  }
+ ],
+ "relations": [],
+ "stats": {
+  "unites": 26,
+  "par_categorie": {
+   "UNKNOWN": 26
+  },
+  "unknown": 26,
+  "unknown_raisons": {
+   "partie méta (plan, objectifs, références)": 26
+  },
+  "sections": 5,
+  "listes": 0,
+  "listes_numerotees": 0,
+  "relations": {},
+  "blocs_texte": 22,
+  "blocs_couverts": 21,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.7307692307692307,
+  "secondes": 0.0062
+ }
+}

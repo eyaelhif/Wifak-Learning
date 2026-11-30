@@ -1,133 +1,135 @@
-<main class="auth-container">
-  <!-- Diagonal accent lines -->
-  <div class="diagonal-pattern"></div>
+<main class="wl-login">
+  <!-- ===== Scène Origami : le logo se déplie, puis s'incline avec la souris ===== -->
+  <section class="wl-stage" #stage>
+    <svg class="wl-facets" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <path *ngFor="let t of facets" [attr.d]="t.d" [attr.fill]="t.fill"></path>
+    </svg>
 
-  <div class="auth-wrapper">
-    <div class="auth-panels">
-      <!-- LEFT PANEL — Sign in -->
-      <section class="auth-panel signin-panel">
-        <div class="panel-content">
-          <div class="brand-section">
-            <div class="brand-icon">
-              <img src="assets/img/brand/wifak-logo.png" alt="Wifak Learning" class="brand-logo">
-            </div>
-            <div class="brand-text">
-              <div class="brand-name">Wifak Learning</div>
-              <div class="brand-subtitle">Le savoir, affiné.</div>
-            </div>
-          </div>
-
-          <h1 class="panel-title">Bon retour !</h1>
-          <p class="panel-description">
-            Connectez-vous pour poursuivre votre parcours sur Wifak Learning et reprendre là où vous vous étiez arrêté.
-          </p>
-
-          <!-- Login form -->
-          <div class="form-section" *ngIf="!showRegister">
-            <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-            <form [formGroup]="form" (ngSubmit)="login()">
-              <div class="form-group">
-                <input type="email" placeholder="Votre adresse e-mail" class="form-input" formControlName="email">
-              </div>
-              <div class="form-group">
-                <input type="password" placeholder="Mot de passe" class="form-input" formControlName="password">
-              </div>
-
-              <button type="submit" class="btn-primary-gradient" [disabled]="loading">
-                {{ loading ? 'Connexion...' : 'Se connecter' }}
-              </button>
-            </form>
-          </div>
-
-          <!-- Divider -->
-          <div class="divider" *ngIf="!showRegister">
-            <div class="divider-line"></div>
-            <span class="divider-text">ou</span>
-            <div class="divider-line"></div>
-          </div>
-
-          <!-- OAuth -->
-          <div class="oauth-section" *ngIf="!showRegister">
-            <button type="button" class="oauth-btn">
-              <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true">
-                <path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.1 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.3-.4-3.5z"/>
-              </svg>
-              <span>Continuer avec Google</span>
-            </button>   
-          </div>
-
-          <p class="terms-text" *ngIf="!showRegister">
-            En créant un compte, j'accepte les conditions d'utilisation<br>
-            et la politique de confidentialité de Wifak Learning.
-          </p>
-          <button type="button" (click)="toggleRegister()" class="toggle-link" *ngIf="!showRegister">
-            Pas encore de compte ? Inscrivez-vous
-          </button>
-        </div>
-      </section>
-
-      <!-- RIGHT PANEL — Sign up -->
-      <section class="auth-panel signup-panel" [class.show-register]="showRegister">
-        <div class="panel-content">
-          <div class="brand-section">
-            <div class="brand-icon">
-              <img src="assets/img/brand/wifak-logo.png" alt="Wifak Learning" class="brand-logo">
-            </div>
-            <div class="brand-text">
-              <div class="brand-name">Wifak Learning</div>
-              <div class="brand-subtitle">Créez votre compte</div>
-            </div>
-          </div>
-
-          <h1 class="panel-title">Créer un compte</h1>
-          <p class="panel-description">
-            Rejoignez Wifak Learning et commencez votre parcours de formation dès aujourd'hui.
-          </p>
-
-          <div class="form-section">
-            <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-            <form [formGroup]="registerForm" (ngSubmit)="register()">
-              <div class="form-group">
-                <input type="text" placeholder="Nom complet" class="form-input" formControlName="fullName">
-              </div>
-              <div class="form-group">
-                <input type="email" placeholder="Votre adresse e-mail" class="form-input" formControlName="email">
-              </div>
-              <div class="form-group">
-                <input type="password" placeholder="Mot de passe" class="form-input" formControlName="password"
-                       autocomplete="new-password"
-                       [class.is-invalid]="registerForm.get('password')?.touched && registerForm.get('password')?.invalid">
-                <ul class="password-rules">
-                  <li *ngFor="let rule of passwordRules" [class.ok]="ruleOk(rule)">
-                    <span class="rule-icon">{{ ruleOk(rule) ? '✓' : '✗' }}</span>{{ rule.label }}
-                  </li>
-                </ul>
-              </div>
-              <div class="checkbox-group">
-                <input type="checkbox" id="login-register-terms" class="checkbox-input" formControlName="terms">
-                <label for="login-register-terms" class="checkbox-label">
-                  J'accepte la <a href="#" class="terms-link">politique de confidentialité</a>
-                </label>
-              </div>
-              <button type="submit" class="btn-primary-gradient" [disabled]="loading">
-                {{ loading ? 'Création du compte...' : 'Créer mon compte' }}
-              </button>
-            </form>
-          </div>
-
-          <button type="button" (click)="toggleRegister()" class="toggle-link">
-            Vous avez déjà un compte ? Connectez-vous
-          </button>
-        </div>
-      </section>
-
-      <!-- SLIDING PATTERN CARD -->
-      <div class="sliding-pattern" [ngClass]="{'show-register': showRegister}">
-        <div class="pattern-content">
-          <img src="assets/img/brand/ribbon.jpg" alt="Ruban Wifak Learning" class="pattern-image">
-          <div class="version-tag">V1.1.2</div>
-        </div>
-      </div>
+    <div class="wl-logo" #logo role="img" aria-label="Wifak Bank">
+      <svg *ngFor="let f of feathers" class="wl-layer" [ngClass]="f.cls" viewBox="60 0 328 447" aria-hidden="true">
+        <g class="wl-feather">
+          <path [attr.d]="f.base" [attr.fill]="f.baseColor"></path>
+          <path class="wl-shade" [attr.d]="f.shade" [attr.fill]="f.shadeColor"></path>
+        </g>
+      </svg>
+      <svg class="wl-layer wl-word" viewBox="60 0 328 447" aria-hidden="true">
+        <path [attr.d]="wordAr" fill="#1c4e8b" fill-rule="evenodd"></path>
+        <path [attr.d]="wordLat" fill="#1c4e8b" fill-rule="evenodd"></path>
+      </svg>
     </div>
-  </div>
+
+    <div class="wl-tag">
+      <small>Espace de formation</small>
+      Le savoir, affiné.
+    </div>
+  </section>
+
+  <!-- ===== Panneau marine : connexion / inscription ===== -->
+  <section class="wl-panel">
+    <div class="wl-panel-in">
+
+      <!-- Connexion -->
+      <div class="wl-form" *ngIf="!showRegister">
+        <span class="wl-eyebrow">Wifak Learning</span>
+        <h1>Bon retour</h1>
+        <p class="wl-sub">Connectez-vous pour reprendre votre parcours de formation.</p>
+
+        <div class="wl-alert" *ngIf="error" role="alert">{{ error }}</div>
+
+        <form [formGroup]="form" (ngSubmit)="login()" novalidate>
+          <div class="wl-field" [class.wl-invalid]="form.get('email')?.touched && form.get('email')?.invalid">
+            <label for="wl-login-email">Adresse e-mail</label>
+            <div class="wl-input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg>
+              <input id="wl-login-email" type="email" autocomplete="username" placeholder="Votre adresse e-mail" formControlName="email">
+            </div>
+          </div>
+
+          <div class="wl-field" [class.wl-invalid]="form.get('password')?.touched && form.get('password')?.invalid">
+            <label for="wl-login-password">Mot de passe</label>
+            <div class="wl-input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v11H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <input id="wl-login-password" [type]="showPassword ? 'text' : 'password'" autocomplete="current-password" placeholder="Votre mot de passe" formControlName="password">
+              <button type="button" class="wl-eye" (click)="showPassword = !showPassword" [attr.aria-label]="showPassword ? 'Masquer le mot de passe' : 'Afficher le mot de passe'">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <label class="wl-check" for="wl-login-remember">
+            <input id="wl-login-remember" type="checkbox" formControlName="remember">
+            Se souvenir de moi
+          </label>
+
+          <button type="submit" class="wl-btn" [disabled]="loading">
+            <span class="wl-loader" *ngIf="loading" aria-hidden="true"><i></i><i></i><i></i></span>
+            {{ loading ? 'Connexion…' : 'Se connecter' }}
+          </button>
+        </form>
+
+        <p class="wl-switch">Pas encore de compte ?
+          <button type="button" (click)="toggleRegister()">Inscrivez-vous</button>
+        </p>
+      </div>
+
+      <!-- Inscription -->
+      <div class="wl-form" *ngIf="showRegister">
+        <span class="wl-eyebrow">Wifak Learning</span>
+        <h1>Créer un compte</h1>
+        <p class="wl-sub">Rejoignez Wifak Learning et commencez votre parcours de formation.</p>
+
+        <div class="wl-alert" *ngIf="error" role="alert">{{ error }}</div>
+
+        <form [formGroup]="registerForm" (ngSubmit)="register()" novalidate>
+          <div class="wl-field">
+            <label for="wl-reg-name">Nom complet</label>
+            <div class="wl-input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2M12 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+              <input id="wl-reg-name" type="text" autocomplete="name" placeholder="Nom complet" formControlName="fullName">
+            </div>
+          </div>
+
+          <div class="wl-field">
+            <label for="wl-reg-email">Adresse e-mail</label>
+            <div class="wl-input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM22 6l-10 7L2 6"/></svg>
+              <input id="wl-reg-email" type="email" autocomplete="email" placeholder="Votre adresse e-mail" formControlName="email">
+            </div>
+          </div>
+
+          <div class="wl-field" [class.wl-invalid]="registerForm.get('password')?.touched && registerForm.get('password')?.invalid">
+            <label for="wl-reg-password">Mot de passe</label>
+            <div class="wl-input">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v11H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg>
+              <input id="wl-reg-password" [type]="showPassword ? 'text' : 'password'" autocomplete="new-password" placeholder="Mot de passe" formControlName="password">
+              <button type="button" class="wl-eye" (click)="showPassword = !showPassword" [attr.aria-label]="showPassword ? 'Masquer le mot de passe' : 'Afficher le mot de passe'">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+              </button>
+            </div>
+            <ul class="wl-rules">
+              <li *ngFor="let rule of passwordRules" [class.ok]="ruleOk(rule)">
+                <span>{{ ruleOk(rule) ? '✓' : '•' }}</span>{{ rule.label }}
+              </li>
+            </ul>
+          </div>
+
+          <label class="wl-check" for="wl-reg-terms">
+            <input id="wl-reg-terms" type="checkbox" formControlName="terms">
+            J'accepte la politique de confidentialité
+          </label>
+
+          <button type="submit" class="wl-btn" [disabled]="loading">
+            <span class="wl-loader" *ngIf="loading" aria-hidden="true"><i></i><i></i><i></i></span>
+            {{ loading ? 'Création du compte…' : 'Créer mon compte' }}
+          </button>
+        </form>
+
+        <p class="wl-switch">Vous avez déjà un compte ?
+          <button type="button" (click)="toggleRegister()">Connectez-vous</button>
+        </p>
+      </div>
+
+      <span class="wl-version">Wifak Bank · Plateforme interne · V1.1.2</span>
+    </div>
+  </section>
 </main>

@@ -21,6 +21,8 @@ const routes: Routes = [
     children: [
       { path: 'home', component: HomeComponent },
       { path: 'courses', component: CoursesComponent },
+      // Même catalogue, limité aux cours vidéo (onglet « Vidéos » du menu)
+      { path: 'videos', component: CoursesComponent, data: { mode: 'video' } },
       { path: 'courses/:id/ai', component: AiAnalysisComponent },
       { path: 'courses/:id/video', component: CourseVideoComponent },
       { path: 'courses/:id/read', component: CourseReadComponent },

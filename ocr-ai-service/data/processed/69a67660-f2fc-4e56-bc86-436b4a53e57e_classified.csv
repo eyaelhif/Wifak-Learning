@@ -1,0 +1,21 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0000,1,"Spring Boot, Maven et persistance des données avec Spring Data JPA",NON_IMPORTANT,0.022,,,,JPA,"Spring Boot, Maven et persistance des données avec Spring Data JPA"
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0001,1,"Spring Boot, Maven et persistance des données avec Spring Data JPA",NON_IMPORTANT,0.039,PROCESS,PROCESS,HARD,SI,Architecture des SI - UP ASI
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0002,1,"Spring Boot, Maven et persistance des données avec Spring Data JPA",NON_IMPORTANT,0.068,FACT,FACT,HARD,E204,Bureaux E204 | E304 a Délivrée par la
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0003,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.002,,,,Plan,eSDr 7 D Plan du chapitre
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0004,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.002,,,,,Ce chapitre aborde les points suivants :
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0005,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.371,,,,Spring Boot,* Spring Boot - Définition et Avantages.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0006,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.415,,,,Definition,+ Maven - Definition et Cycle de Build.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0007,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.081,,,,POM,* Arborescence et POM.xmil.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0008,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.093,,,,Gestion,+ Gestion des dépendances.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0009,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.098,,,,JPA,JPA/ Hibernate / Spring Data JPA.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0010,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.067,,,,JPA,* Entite JPA & Annotations.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0011,2,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.076,,,,Spring Boot,* Lombok avec Spring Boot.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0012,3,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.032,,,,,Lors de la creation du notre projet on va utiliser les 4 starters :
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0013,3,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.806,,,,Spring Data JPA,Spring Data JPA: pour gérer la persistance des données et le mapping objet-relationnel avec MySQL.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0014,3,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.787,,,,MySQL Driver,MySQL Driver : pour établir la connexion entre Spring Boot et la base de données MySQL.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0015,3,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.822,,,,Lombok,"Lombok: pour eliminer le code boilerplate (getters, setters, constructeurs...) (détaillé dans la suite du chapitre)."
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0016,3,eSDr 7 D Plan du chapitre,NON_IMPORTANT,0.712,,,,Spring Web,Spring Web: pour creer les APIs REST et exposer les endpoints de l'application.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0017,4,D> Spring Boot — Avantages (Gestion des configurations),NON_IMPORTANT,0.007,,,,D> Spring Boot,D> Spring Boot — Avantages (Gestion des configurations)
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0018,4,D> Spring Boot — Avantages (Gestion des configurations),IMPORTANT,0.69,EVALUATION,ADVANTAGE,EASY,D> Spring Boot,Spring Boot facilite la gestion des configurations en centralisant les configurations dans un seul fichier.
+69a67660-f2fc-4e56-bc86-436b4a53e57e::0019,4,D> Spring Boot — Avantages (Gestion des configurations),IMPORTANT,0.655,EVALUATION,ADVANTAGE,EASY,D> Spring Boot,"Ainsi en se focalisant sur le métier au lieu de la configuration, le développeur devient beaucoup plus productif."

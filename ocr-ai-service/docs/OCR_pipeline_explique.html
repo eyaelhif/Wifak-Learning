@@ -1,0 +1,623 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wifak Learning : lecture des cours (OCR) de A à Z</title>
+<style>
+:root{
+  --navy:#0D47A1; --navy-d:#0A3477; --red:#E53935; --grey:#90A4AE; --line:#CFD8DC; --bg:#F8F9FA;
+  --ink:#1F2A37; --muted:#5B6B7A; --ok:#2E7D32; --warn:#B26A00; --card:#fff; --code:#0F1B2D;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--navy)}
+code,kbd{font-family:Consolas,"SFMono-Regular",Menlo,monospace;font-size:.88em;background:#EEF2F5;border:1px solid #E1E7EC;border-radius:5px;padding:.05em .35em}
+pre{background:var(--code);color:#E3ECF7;border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:.84rem;line-height:1.55}
+code,.fn{overflow-wrap:anywhere}
+pre code{background:none;border:0;padding:0;color:inherit;overflow-wrap:normal}
+.grid2>*,.grid3>*,.step>*{min-width:0}
+.layout{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;max-width:1280px;margin:0 auto;padding:24px 16px 80px}
+nav.toc{position:sticky;top:16px;align-self:start;max-height:calc(100vh - 32px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px}
+nav.toc b{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 6px 8px}
+nav.toc a{display:block;text-decoration:none;color:var(--ink);font-size:.88rem;padding:5px 8px;border-radius:7px}
+nav.toc a:hover{background:var(--bg);color:var(--navy)}
+nav.toc a.sub{padding-left:22px;font-size:.83rem;color:var(--muted)}
+main{min-width:0}
+header.hero{background:linear-gradient(135deg,var(--navy),var(--navy-d));color:#fff;border-radius:16px;padding:32px 34px;margin-bottom:26px}
+header.hero .eyebrow{color:#FFCDD2;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+header.hero h1{margin:8px 0 10px;font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.2}
+header.hero p{margin:0;max-width:75ch;color:#E3ECF7}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px 30px;margin-bottom:22px}
+h2{color:var(--navy);font-size:1.45rem;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--navy)}
+h3{color:var(--navy-d);font-size:1.12rem;margin:24px 0 8px}
+h4{margin:16px 0 6px;font-size:1rem}
+p,li{max-width:80ch}
+.muted{color:var(--muted)}
+.pill{display:inline-block;font-size:.74rem;font-weight:700;border-radius:99px;padding:2px 10px;margin-right:6px;vertical-align:middle}
+.pill.new{background:#FDECEA;color:var(--red)}
+.pill.opt{background:#EEF2F5;color:var(--muted)}
+.pill.def{background:#E3F2E5;color:var(--ok)}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff}
+.card h4{margin-top:0;color:var(--navy)}
+.callout{border:1px solid var(--line);border-left:4px solid var(--navy);background:rgba(13,71,161,.04);border-radius:10px;padding:12px 16px;margin:14px 0}
+.callout.red{border-left-color:var(--red);background:rgba(229,57,53,.05)}
+.callout.green{border-left-color:var(--ok);background:rgba(46,125,50,.05)}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:10px 0 6px}
+.tw{overflow-x:auto;border:1px solid var(--line);border-radius:10px}
+th{background:var(--navy);color:#fff;text-align:left;padding:9px 12px;font-weight:600;white-space:nowrap}
+td{padding:8px 12px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--bg)}
+td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.good{color:var(--ok);font-weight:700}.bad{color:var(--red);font-weight:700}
+details{border:1px solid var(--line);border-radius:10px;margin:10px 0;background:#fff}
+details>summary{cursor:pointer;padding:10px 14px;font-weight:600;color:var(--navy);list-style:none}
+details>summary::before{content:"▸ ";color:var(--grey)}
+details[open]>summary::before{content:"▾ "}
+details>div{padding:0 16px 12px}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;margin:18px 0}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.step.new .n{background:var(--red)}
+.fn{font-family:Consolas,Menlo,monospace;font-size:.85rem;color:var(--navy-d)}
+ul.fnlist{padding-left:18px}
+ul.fnlist li{margin:4px 0}
+svg{max-width:100%;height:auto;display:block}
+.diagram{border:1px solid var(--line);border-radius:12px;padding:10px;background:#fff;overflow-x:auto}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:20px}
+@media (max-width:900px){
+  .layout{grid-template-columns:1fr}
+  nav.toc{position:static;max-height:none}
+  .grid2,.grid3{grid-template-columns:1fr}
+  section{padding:20px 18px}
+}
+@media print{nav.toc{display:none}.layout{grid-template-columns:1fr}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="layout">
+
+<nav class="toc" aria-label="Sommaire">
+  <b>Sommaire</b>
+  <a href="#resume">1. En bref</a>
+  <a href="#archi">2. Architecture</a>
+  <a href="#io">3. Entrées et sorties</a>
+  <a href="#pipeline">4. Le pipeline de A à Z</a>
+  <a class="sub" href="#p-amont">Étapes 1-2 : réception, statistiques</a>
+  <a class="sub" href="#p-natif">Étape 3 : page numérique</a>
+  <a class="sub" href="#p-scan">Étape 4 : page scannée</a>
+  <a class="sub" href="#p-post">Étapes 5-7 : nettoyage, structure</a>
+  <a class="sub" href="#p-doc">Étape 8 : document du lecteur</a>
+  <a class="sub" href="#p-aval">Étapes 9-10 : suite et affichage</a>
+  <a href="#tech">5. Technologies et modèles</a>
+  <a href="#reglages">6. Réglages</a>
+  <a href="#mesures">7. Mesures réelles</a>
+  <a href="#avantages">8. Avantages</a>
+  <a href="#limites">9. Limites</a>
+  <a href="#tester">10. Tester soi-même</a>
+  <a href="#fichiers">11. Carte des fichiers</a>
+  <a href="#glossaire">12. Glossaire</a>
+</nav>
+
+<main>
+<header class="hero">
+  <div class="eyebrow">Wifak Learning · service <code style="background:rgba(255,255,255,.15);border:0;color:#fff">ocr-ai-service</code></div>
+  <h1>Comment un PDF de cours devient un cours lisible</h1>
+  <p>Ce document explique toute la chaîne de lecture des cours : ce qui entre, chaque étape et ses fonctions, les technologies et les modèles, ce qui sort, les mesures réelles, les avantages et les limites. Il décrit le code tel qu'il est au 30/10/2026.</p>
+</header>
+
+<!-- 1 -->
+<section id="resume">
+  <h2>1. En bref</h2>
+  <div class="grid3">
+    <div class="card"><h4>Page numérique</h4><p>Le PDF contient déjà le texte : il est lu <b>tel quel</b> avec <b>PyMuPDF</b>, sans reconnaissance de caractères. Il n'y a donc aucune faute de lecture. C'est le cas de la plupart des diapositives exportées.</p></div>
+    <div class="card"><h4>Page scannée</h4><p>La page n'est qu'une image. Elle est rendue à 300 dpi, nettoyée avec <b>OpenCV</b>, puis lue par <b>Tesseract</b> (français + anglais). <b>PaddleOCR</b> est une option.</p></div>
+    <div class="card"><h4>Mise en forme <span class="pill new">nouveau</span></h4><p><b>Docling</b> repère la structure (titres, listes, tableaux, code, images, ordre de lecture) et <b>PyMuPDF</b> fournit les polices, les positions et les images d'origine. Le résultat est un document hiérarchique pour le lecteur de cours.</p></div>
+  </div>
+  <div class="callout">
+    <b>Le principe :</b> tout se fait <b>en local</b>, sans API externe. Les modèles (Docling, PaddleOCR) sont téléchargés une seule fois à l'installation, et plus jamais pendant le traitement d'un cours.
+  </div>
+</section>
+
+<!-- 2 -->
+<section id="archi">
+  <h2>2. Architecture</h2>
+  <p>Quatre applications travaillent ensemble. La lecture du PDF se fait entièrement dans le service Python.</p>
+  <div class="diagram">
+  <svg viewBox="0 -6 1060 306" role="img" aria-label="Architecture : back office, backend Spring Boot, service Python, base MySQL, front office">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0L10,5L0,10z" fill="#0D47A1"/></marker></defs>
+    <g font-family="Segoe UI,Arial" font-size="13">
+      <rect x="10" y="40" width="170" height="70" rx="10" fill="#fff" stroke="#90A4AE"/>
+      <text x="95" y="68" text-anchor="middle" font-weight="700" fill="#0D47A1">Back office</text>
+      <text x="95" y="88" text-anchor="middle" fill="#5B6B7A">Angular · port 4201</text>
+      <text x="95" y="128" text-anchor="middle" fill="#5B6B7A" font-size="12">le formateur importe le PDF</text>
+
+      <rect x="250" y="40" width="190" height="70" rx="10" fill="#fff" stroke="#90A4AE"/>
+      <text x="345" y="68" text-anchor="middle" font-weight="700" fill="#0D47A1">Backend</text>
+      <text x="345" y="88" text-anchor="middle" fill="#5B6B7A">Spring Boot · 8089 /eya/api</text>
+
+      <rect x="510" y="20" width="300" height="250" rx="12" fill="#F3F7FD" stroke="#0D47A1" stroke-width="1.5"/>
+      <text x="660" y="44" text-anchor="middle" font-weight="700" fill="#0D47A1">Service Python (FastAPI · 8001 /api/v1)</text>
+      <rect x="530" y="60" width="260" height="34" rx="7" fill="#fff" stroke="#CFD8DC"/><text x="660" y="82" text-anchor="middle">POST /courses/analyze</text>
+      <rect x="530" y="102" width="260" height="34" rx="7" fill="#fff" stroke="#CFD8DC"/><text x="660" y="124" text-anchor="middle">OCRService : texte + images</text>
+      <rect x="530" y="144" width="260" height="34" rx="7" fill="#fff" stroke="#CFD8DC"/><text x="660" y="166" text-anchor="middle">CourseStructureAnalyzer : chapitres</text>
+      <rect x="530" y="186" width="260" height="34" rx="7" fill="#FDECEA" stroke="#E53935"/><text x="660" y="208" text-anchor="middle" font-size="12">CourseDocumentBuilder : Docling + PyMuPDF</text>
+      <rect x="530" y="228" width="260" height="30" rx="7" fill="#fff" stroke="#CFD8DC"/><text x="660" y="248" text-anchor="middle" fill="#5B6B7A">mots-clés · résumés · quiz · index</text>
+
+      <rect x="880" y="40" width="170" height="70" rx="10" fill="#fff" stroke="#90A4AE"/>
+      <text x="965" y="68" text-anchor="middle" font-weight="700" fill="#0D47A1">MySQL</text>
+      <text x="965" y="88" text-anchor="middle" fill="#5B6B7A">analysis_json (LONGTEXT)</text>
+
+      <rect x="880" y="180" width="170" height="70" rx="10" fill="#fff" stroke="#90A4AE"/>
+      <text x="965" y="208" text-anchor="middle" font-weight="700" fill="#0D47A1">Front office</text>
+      <text x="965" y="228" text-anchor="middle" fill="#5B6B7A">Angular · port 4200</text>
+
+      <path d="M180 75H246" stroke="#0D47A1" stroke-width="2" marker-end="url(#ar)"/>
+      <path d="M440 75H506" stroke="#0D47A1" stroke-width="2" marker-end="url(#ar)"/>
+      <text x="473" y="66" text-anchor="middle" font-size="11" fill="#5B6B7A">PDF</text>
+      <path d="M506 150C480 150,470 140,444 100" stroke="#0D47A1" stroke-width="2" fill="none" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+      <text x="455" y="160" font-size="11" fill="#5B6B7A">analyse JSON</text>
+      <path d="M345 40V10H965V36" stroke="#0D47A1" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+      <text x="655" y="8" text-anchor="middle" font-size="11" fill="#5B6B7A" dy="-1"></text>
+      <path d="M965 110V176" stroke="#0D47A1" stroke-width="2" marker-end="url(#ar)"/>
+      <text x="958" y="148" font-size="11" fill="#5B6B7A" text-anchor="end">via le backend</text>
+      <text x="600" y="296" text-anchor="middle" font-size="11" fill="#5B6B7A">le backend enregistre le JSON reçu tel quel dans MySQL ; les images sont servies par le service Python (/storage/…)</text>
+    </g>
+  </svg>
+  </div>
+  <h3>Le service Python, vu de l'intérieur</h3>
+  <p><code>OCRService</code> est une classe assemblée à partir de 10 « mixins ». Un mixin est un fichier spécialisé qui apporte un groupe de fonctions, ce qui découpe 5 000 lignes en modules lisibles :</p>
+  <div class="tw"><table>
+    <thead><tr><th>Mixin (fichier)</th><th>Rôle</th></tr></thead>
+    <tbody>
+      <tr><td><code>MetricsMixin</code> (ocr/metrics.py)</td><td>Taille du texte courant, classement des tailles de titre, part de gras d'une page</td></tr>
+      <tr><td><code>TypographyMixin</code> (ocr/typography.py)</td><td>Puces, « est-ce un titre ? » (<span class="fn">_line_tier</span>), signatures, marges</td></tr>
+      <tr><td><code>RegionGeometryMixin</code> (ocr/region_geometry.py)</td><td>Rectangles : fusion, recouvrement, découpe des zones en images</td></tr>
+      <tr><td><code>FormulaMixin</code> (ocr/formulas.py)</td><td>Formules, matrices, vecteurs</td></tr>
+      <tr><td><code>VisualRegionMixin</code> (ocr/visual_regions.py)</td><td>Encadrés colorés ou bordés, tableaux à grille, schémas, planches fléchées</td></tr>
+      <tr><td><code>ImageMixin</code> (ocr/images.py)</td><td>Images embarquées, logos de gabarit, taille réelle d'affichage</td></tr>
+      <tr><td><code>LayoutMixin</code> (ocr/layout.py)</td><td>Colonnes, ordre final texte + images, éléments côte à côte</td></tr>
+      <tr><td><code>LineAnalysisMixin</code> (ocr/lines.py)</td><td>Lignes de texte natives : niveau de titre, listes, gras</td></tr>
+      <tr><td><code>OcrFallbackMixin</code> (ocr/ocr_fallback.py)</td><td>Tout l'OCR des pages scannées (Tesseract / PaddleOCR / PP-DocLayout)</td></tr>
+      <tr><td><code>HeaderFooterMixin</code> (ocr/headers.py)</td><td>En-têtes et pieds de page répétés</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 3 -->
+<section id="io">
+  <h2>3. Entrées et sorties</h2>
+  <div class="grid2">
+    <div class="card">
+      <h4>Entrée</h4>
+      <ul>
+        <li>Un fichier envoyé à <code>POST /api/v1/courses/analyze</code> : <b>PDF</b> (numérique, scanné ou mixte) ou <b>image</b> (PNG, JPG…).</li>
+        <li>Le titre saisi par le formateur, s'il existe : il est prioritaire sur le titre détecté.</li>
+        <li>Le fichier est rangé dans <code>storage/uploads/&lt;id&gt;/original.pdf</code>.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>Sortie</h4>
+      <ul>
+        <li>Une réponse JSON <code>CourseAnalysisResponse</code> : titre, chapitres, <code>structured_content</code>, <b><code>document</code></b> (nouveau), mots-clés, résumés, quiz, métadonnées.</li>
+        <li>Les images extraites, dans <code>storage/results/images/&lt;id&gt;/</code>, servies à l'adresse <code>http://127.0.0.1:8001/storage/…</code></li>
+        <li>Un suivi de progression : <code>GET /courses/progress/{job_id}</code>.</li>
+      </ul>
+    </div>
+  </div>
+  <h3>Sortie intermédiaire de l'OCR : <code>ExtractedDocument</code></h3>
+  <pre><code>ExtractedDocument
+ ├─ filename, mime_type, language ("fr" / "en", par langdetect)
+ ├─ raw_text      : texte de toutes les pages
+ ├─ cleaned_text  : texte nettoyé (TextCleaner)
+ └─ pages : [OcrPage]
+      ├─ page_number, text
+      ├─ confidence  : 99 si page numérique (texte exact), sinon moyenne Tesseract
+      ├─ images      : chemins des images extraites
+      └─ elements    : la page dans l'ordre de lecture
+           {"kind": "heading", "text": "Les commandes SQL", "level": 2, "y": 112.0, "x": 300.5, "bold": true}
+           {"kind": "text",    "text": "SELECT, INSERT…", "is_list": true, "marker": "•"}
+           {"kind": "image" | "box" | "table" | "formula", "image": "storage/results/images/…png", "y": …}</code></pre>
+  <h3>Sortie finale pour le lecteur : le champ <code>document</code> <span class="pill new">nouveau</span></h3>
+  <pre><code>{
+  "version": 1, "engine": "docling+pymupdf",          // ou "pipeline", "docling+pymupdf+ocr"
+  "title": "Chapitre 3 : les services Web REST",
+  "pages": [{"number": 1, "width": 595, "height": 842, "orientation": "portrait", "has_text_layer": true}],
+  "metadata": {"author": "…", "producer": "…", "page_count": 16},
+  "outline": [ {"id": "s1", "level": 1, "title": "Principes de REST", "page": 3, "children": [ … ]} ],
+  "blocks": [
+    {"type": "heading",  "level": 1, "text": "Principes de REST", "id": "s1", "why": "style du titre"},
+    {"type": "paragraph","text": "…"},
+    {"type": "list", "ordered": false, "items": [{"text": "Hue :", "level": 0}, {"text": "Front-end…", "level": 1}]},
+    {"type": "table", "rows": [["Fonctions","Rôle"], …], "image": "…png", "caption": "…"},
+    {"type": "figure", "image": "…png", "caption": "Figure 1 – …", "width": 0.62},
+    {"type": "code", "text": "SELECT … FROM …"},
+    {"type": "callout", "role": "definition", "text": "…"}
+  ],
+  "stats": {"sections": 19, "figures": 1, "tables": 2, "furniture_removed": 4, "recovered_lines": 1, …}
+}</code></pre>
+  <p class="muted">Le backend Java stocke la réponse telle quelle (<code>analysis_json</code>). Le nouveau champ n'a donc demandé aucune modification côté Java.</p>
+</section>
+
+<!-- 4 -->
+<section id="pipeline">
+  <h2>4. Le pipeline de A à Z</h2>
+  <p>Point d'entrée : <span class="fn">CourseAnalysisService._analyze_upload</span> (<code>app/services/course_analysis_service.py</code>). Chaque étape met à jour la barre de progression du back office.</p>
+
+  <div class="diagram">
+  <svg viewBox="0 0 1060 210" role="img" aria-label="Pipeline en dix étapes">
+    <g font-family="Segoe UI,Arial" font-size="12">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="#90A4AE"/></marker></defs>
+      <g>
+        <rect x="8" y="20" width="110" height="56" rx="8" fill="#0D47A1"/><text x="63" y="44" fill="#fff" text-anchor="middle" font-weight="700">1 · Réception</text><text x="63" y="62" fill="#E3ECF7" text-anchor="middle">fichier + job</text>
+        <rect x="136" y="20" width="120" height="56" rx="8" fill="#0D47A1"/><text x="196" y="44" fill="#fff" text-anchor="middle" font-weight="700">2 · Statistiques</text><text x="196" y="62" fill="#E3ECF7" text-anchor="middle">tout le document</text>
+        <rect x="274" y="0" width="150" height="46" rx="8" fill="#1565C0"/><text x="349" y="20" fill="#fff" text-anchor="middle" font-weight="700">3 · Page numérique</text><text x="349" y="36" fill="#E3ECF7" text-anchor="middle">PyMuPDF</text>
+        <rect x="274" y="54" width="150" height="46" rx="8" fill="#1565C0"/><text x="349" y="74" fill="#fff" text-anchor="middle" font-weight="700">4 · Page scannée</text><text x="349" y="90" fill="#E3ECF7" text-anchor="middle">OpenCV + Tesseract</text>
+        <rect x="442" y="20" width="120" height="56" rx="8" fill="#0D47A1"/><text x="502" y="44" fill="#fff" text-anchor="middle" font-weight="700">5 · Nettoyage</text><text x="502" y="62" fill="#E3ECF7" text-anchor="middle">en-têtes, langue</text>
+        <rect x="580" y="20" width="110" height="56" rx="8" fill="#90A4AE"/><text x="635" y="44" fill="#fff" text-anchor="middle" font-weight="700">6 · IA (option)</text><text x="635" y="62" fill="#fff" text-anchor="middle">Ollama, désactivé</text>
+        <rect x="708" y="20" width="110" height="56" rx="8" fill="#0D47A1"/><text x="763" y="44" fill="#fff" text-anchor="middle" font-weight="700">7 · Structure</text><text x="763" y="62" fill="#E3ECF7" text-anchor="middle">chapitres</text>
+        <rect x="836" y="20" width="110" height="56" rx="8" fill="#E53935"/><text x="891" y="44" fill="#fff" text-anchor="middle" font-weight="700">8 · Document</text><text x="891" y="62" fill="#fff" text-anchor="middle" font-size="11">Docling+PyMuPDF</text>
+        <rect x="964" y="20" width="88" height="56" rx="8" fill="#0D47A1"/><text x="1008" y="44" fill="#fff" text-anchor="middle" font-weight="700">9-10</text><text x="1008" y="62" fill="#E3ECF7" text-anchor="middle">IA · affichage</text>
+        <path d="M118 48H132M256 40L270 25M256 56L270 75M424 25L438 40M424 75L438 56M562 48H576M690 48H704M818 48H832M946 48H960" stroke="#90A4AE" stroke-width="2" marker-end="url(#a2)"/>
+      </g>
+      <text x="530" y="130" text-anchor="middle" fill="#5B6B7A">Étapes 1 à 5 : <tspan font-weight="700" fill="#0D47A1">OCRService.extract_document</tspan> · étape 7 : <tspan font-weight="700" fill="#0D47A1">CourseStructureAnalyzer.analyze</tspan> · étape 8 : <tspan font-weight="700" fill="#E53935">CourseDocumentBuilder.build</tspan></text>
+      <text x="530" y="156" text-anchor="middle" fill="#5B6B7A">Chaque page passe par l'étape 3 OU l'étape 4 selon qu'elle a, ou non, une couche texte (au moins 10 caractères).</text>
+      <text x="530" y="182" text-anchor="middle" fill="#5B6B7A">Un PDF « mixte » mélange les deux. À l'étape 8, les pages numériques passent par Docling et les pages scannées gardent notre OCR.</text>
+    </g>
+  </svg>
+  </div>
+
+  <!-- 1-2 -->
+  <h3 id="p-amont">Étapes 1 et 2 : réception et statistiques du document</h3>
+  <div class="step"><div class="n">1</div><div>
+    <p><b>Réception.</b> La route <code>POST /courses/analyze</code> range le fichier et crée un « job » de progression. Puis <span class="fn">OCRService.extract_document(file_path, mime_type)</span> appelle <span class="fn">_process_pdf</span> pour un PDF, ou <span class="fn">_process_image</span> pour une image (une image est traitée comme une page scannée).</p>
+  </div></div>
+  <div class="step"><div class="n">2</div><div>
+    <p><b>Statistiques sur TOUT le document</b>, avant de lire les pages. Ce calcul global rend les décisions cohérentes d'une page à l'autre.</p>
+    <ul class="fnlist">
+      <li><span class="fn">_compute_template_xrefs</span> : une image présente sur au moins 40 % des pages (et au moins 3) est un logo ou un décor du modèle. Elle est ignorée.</li>
+      <li><span class="fn">_global_body_size</span> : la taille de police du texte courant (la plus fréquente). C'est la référence pour dire « plus grand que le texte ».</li>
+      <li><span class="fn">_global_heading_levels</span> : le classement des tailles de titre. Une même taille donne toujours le même niveau, quelle que soit la page.</li>
+      <li><code>seen_hashes</code> : l'empreinte de chaque image extraite. Une image identique n'est enregistrée qu'une fois.</li>
+    </ul>
+  </div></div>
+
+  <!-- 3 -->
+  <h3 id="p-natif">Étape 3 : page numérique (couche texte)</h3>
+  <div class="step"><div class="n">3</div><div>
+    <p>Pour chaque page, <span class="fn">_render_page</span> produit d'abord une image à 300 dpi, avec PyMuPDF (sans Poppler). Elle sert à découper les zones visuelles. Ensuite :</p>
+    <details open><summary>3a. Lire les lignes et mesurer la page</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_page_lines_with_bbox</span> : chaque ligne avec son texte, son rectangle et sa police (<code>page.get_text("dict")</code>).</li>
+        <li><span class="fn">_page_body_size</span> : la taille du texte de CETTE page. Elle remplace la référence globale seulement si la page a au moins 200 caractères et une taille très différente (plus de 40 % d'écart).</li>
+        <li><span class="fn">_page_bold_ratio</span> : si plus de 40 % du texte est « gras », le gras n'est pas fiable sur cette page. Certains PDF LaTeX déclarent tout en gras.</li>
+        <li><span class="fn">_detect_columns</span> : cherche une gouttière verticale vide pour savoir si la page a une ou plusieurs colonnes. Le texte est alors lu colonne par colonne.</li>
+      </ul>
+    </div></details>
+    <details><summary>3b. Repérer les zones à garder en image</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_detect_box_regions</span> / <span class="fn">_detect_bordered_box_regions</span> : encadrés colorés ou bordés (définition, exemple…), avec leur rôle via <span class="fn">_infer_box_role</span>.</li>
+        <li><span class="fn">_detect_table_regions</span> : tableaux à grille réelle (traits vectoriels).</li>
+        <li><span class="fn">_detect_figure_regions</span>, <span class="fn">_detect_arrow_annotated_regions</span> : schémas, planches avec flèches et libellés.</li>
+        <li><span class="fn">_detect_math_regions</span> : formules, matrices, vecteurs. Repérées par les polices mathématiques (cmmi, stix…) et les symboles (∑ ∫ ≤ α…).</li>
+        <li><span class="fn">_cluster_rects</span>, <span class="fn">_drop_contained_regions</span>, <span class="fn">_drop_content_duplicate_regions</span> : fusion des zones qui se recouvrent, pour qu'un contenu ne donne jamais plusieurs morceaux.</li>
+        <li>Classement par priorité : <b>tableau &gt; encadré/figure &gt; formule</b>. Puis <span class="fn">_crop_regions</span> découpe chaque zone en image.</li>
+      </ul>
+      <div class="callout red"><b>Conséquence importante :</b> le texte DANS ces zones est retiré du flux, puisqu'il est dans l'image. C'est fidèle à l'œil, mais ce texte n'est plus du vrai texte. Sur le cours REST, 43 % du texte finissait ainsi en images, ce qui est la principale raison de l'étape 8.</div>
+    </div></details>
+    <details><summary>3c. Images embarquées</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_extract_page_images</span> : images « raster » du PDF (photos, captures).</li>
+        <li>Une image est gardée selon sa taille <b>réellement affichée</b> (<span class="fn">_image_render_rect</span>), pas sa résolution. Elle est écartée si elle mesure moins de 48 pt de côté, si elle occupe moins de 1,2 % de la page, ou si elle est plus de 10 fois plus longue que large (un filet).</li>
+      </ul>
+    </div></details>
+    <details><summary>3d. Titres, listes, ordre final</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_parse_lines</span> : pour chaque ligne, <span class="fn">_line_tier</span> décide si c'est un titre (niveau 1), un sous-titre (niveau 2) ou du texte. Les indices utilisés sont la taille par rapport au texte courant, le gras fiable, la longueur, la ponctuation, les puces, les signatures et la position dans la marge. Le niveau est ensuite aligné sur le classement global.</li>
+        <li>Les lignes de liste gardent leur puce (<code>marker</code>) et leur retrait (<code>indent</code>), d'où leur niveau d'imbrication.</li>
+        <li><span class="fn">_assemble_elements</span> : texte et images sont fusionnés dans l'ordre de lecture (colonne par colonne, puis de haut en bas). <span class="fn">_group_side_by_side</span> garde côte à côte une image et un texte qui l'étaient dans l'original.</li>
+        <li>La page reçoit une confiance de 99 : le texte natif est exact.</li>
+      </ul>
+    </div></details>
+  </div></div>
+
+  <!-- 4 -->
+  <h3 id="p-scan">Étape 4 : page scannée (sans couche texte)</h3>
+  <div class="step"><div class="n">4</div><div>
+    <p>La page est une image. <span class="fn">_ocr_page_lines(image)</span> la lit, puis <span class="fn">_finish_ocr_pages</span> classe les titres <b>après</b> avoir lu toutes les pages, pour comparer les tailles sur l'ensemble du document.</p>
+    <details open><summary>4a. Préparer l'image (OpenCV)</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_prepare_for_ocr</span> : passage en niveaux de gris, puis agrandissement jusqu'à 2 400 px de côté si l'image est plus petite (interpolation Lanczos). Ensuite, un filtre bilatéral lisse le bruit sans adoucir les bords des lettres, et un seuillage d'Otsu produit une version noir et blanc.</li>
+        <li><span class="fn">_stroke_maps</span> / <span class="fn">_word_stroke</span> : l'<b>épaisseur des traits</b> de chaque mot, mesurée par transformée de distance. Un scan ne dit pas si un texte est « gras » : on le mesure. Le calcul gère aussi le texte clair sur fond foncé.</li>
+        <li><span class="fn">_glyph_height</span> : la hauteur réelle des lettres, qui donne la « taille de police » d'un scan.</li>
+      </ul>
+    </div></details>
+    <details open><summary>4b. Lire le texte (le moteur OCR)</summary><div>
+      <ul class="fnlist">
+        <li><b>Par défaut, Tesseract</b> : <span class="fn">_tesseract_segments</span> appelle <code>pytesseract.image_to_data(lang="fra+eng", config="--oem 3 --psm 3")</code>.
+          <ul>
+            <li><code>--oem 3</code> : moteur par défaut (réseau LSTM).</li>
+            <li><code>--psm 3</code> : découpage automatique de la page, adapté aux diapositives à plusieurs blocs.</li>
+            <li>Sortie : chaque mot avec sa boîte, sa confiance (0-100) et sa position (bloc, paragraphe, ligne).</li>
+          </ul></li>
+        <li><b>Option PaddleOCR</b> (<code>OCR_ENGINE=paddle</code>) : <span class="fn">_paddle_reader</span> / <span class="fn">_paddle_segments</span>. Détection des lignes par <code>PP-OCRv5_mobile_det</code>, reconnaissance latine (langue <code>fr</code>). oneDNN est désactivé : il plante sous Windows.</li>
+        <li><b>Option PP-DocLayout</b> (<code>OCR_LAYOUT=true</code>) : <span class="fn">_layout_regions</span> étiquette les zones de la page (titre, texte, image, tableau, en-tête) avec <code>PP-DocLayout_plus-L</code>. <span class="fn">_units_to_segments</span> regroupe alors les lignes par zone, ce qui empêche de mélanger deux colonnes. Enfin, <span class="fn">_apply_layout</span> combine ces étiquettes avec nos règles.</li>
+      </ul>
+    </div></details>
+    <details><summary>4c. Comprendre la page lue</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_find_figures</span> / <span class="fn">_layout_figures</span> : zones d'image (schémas, photos) découpées dans le scan. <span class="fn">_has_grid</span> repère les tableaux.</li>
+        <li><span class="fn">_mark_logos</span> : une image presque identique (empreinte <span class="fn">_dhash</span>) sur plusieurs pages est un logo, retiré.</li>
+        <li><span class="fn">_repeated_furniture</span> : textes répétés en haut ou en bas des pages (« mobilier »).</li>
+        <li><span class="fn">_classify_page</span> : chaque ligne devient titre ou texte, selon la hauteur des lettres et l'épaisseur des traits rapportées au corps du document, la forme du texte et sa position. <span class="fn">_is_noise</span>, <span class="fn">_is_debris</span> et <span class="fn">_is_garbage</span> retirent les faux caractères.</li>
+        <li><span class="fn">_merge_heading_lines</span> : un titre sur deux lignes devient un seul titre. <span class="fn">_ocr_assign_levels</span> fixe les niveaux sur tout le document.</li>
+        <li><span class="fn">_ocr_fix_text</span> : corrections typographiques sûres (espaces, apostrophes, ligatures). Aucun mot n'est réécrit.</li>
+        <li><span class="fn">_ocr_elements</span>, <span class="fn">_save_figures</span>, <span class="fn">_interleave_visuals</span> : produisent les mêmes <code>elements</code> qu'une page numérique, avec les images replacées à leur position.</li>
+      </ul>
+    </div></details>
+  </div></div>
+
+  <!-- 5-7 -->
+  <h3 id="p-post">Étapes 5 à 7 : nettoyage, IA facultative, structure</h3>
+  <div class="step"><div class="n">5</div><div>
+    <ul class="fnlist">
+      <li><span class="fn">_strip_repeated_headers_footers</span> : retire les 3 premières et 3 dernières lignes répétées sur la majorité des pages (numéros, copyright, nom du module). Les textes reconnus comme titres ne sont jamais retirés.</li>
+      <li><span class="fn">_audit_pages</span> : signale dans le journal une page anormalement courte ou un taux élevé de pages scannées. Le contenu n'est jamais modifié.</li>
+      <li><span class="fn">TextCleaner.clean</span> puis <span class="fn">LanguageService.detect_language</span> (langdetect) : texte propre et langue du cours.</li>
+    </ul>
+  </div></div>
+  <div class="step"><div class="n">6</div><div>
+    <p><span class="pill opt">option, désactivée</span> <span class="fn">OcrImproverService.improve</span> : correction par un modèle local <b>Ollama Llama 3.2 (3B)</b>. Elle ne s'applique qu'aux textes OCR (confiance &lt; 95), jamais au texte natif. Elle est désactivée par défaut (<code>enable_ocr_improvement=False</code>) car un modèle de langage peut reformuler.</p>
+  </div></div>
+  <div class="step"><div class="n">7</div><div>
+    <p><span class="fn">CourseStructureAnalyzer.analyze(text, pages)</span> (<code>structure_analyzer.py</code>) : il construit les <b>chapitres</b> et le <code>structured_content</code> (titres, paragraphes, listes, images) à partir des <code>elements</code> de chaque page. Il choisit aussi le titre du cours : <span class="fn">_cover_title</span> (première page), sinon <span class="fn">_pick_course_title</span>. Le titre saisi par le formateur reste prioritaire.</p>
+    <p class="muted">C'est la structure qu'utilisent les diapositives, le quiz et la recherche, et le lecteur l'affiche en mode de secours.</p>
+  </div></div>
+
+  <!-- 8 -->
+  <h3 id="p-doc">Étape 8 : le document du lecteur (Docling + PyMuPDF) <span class="pill new">nouveau</span></h3>
+  <div class="step new"><div class="n">8</div><div>
+    <p><span class="fn">CourseDocumentBuilder.build(file_path, pages, course_id, title)</span> (<code>app/services/course_document.py</code>). En cas d'erreur, il renvoie <code>None</code> : <b>l'import du cours n'est jamais bloqué</b>.</p>
+    <details open><summary>8a. PyMuPDF : les faits techniques (PdfFacts)</summary><div>
+      <ul class="fnlist">
+        <li>Pour chaque page : largeur, hauteur, orientation (portrait/paysage), rotation, présence d'une couche texte (au moins 10 caractères).</li>
+        <li>Pour chaque ligne : texte, rectangle, taille, gras. Le corps du texte (taille la plus fréquente) et les métadonnées (titre, auteur, logiciel) sont aussi relevés.</li>
+        <li><span class="fn">style_at</span> : taille et gras d'une zone désignée par Docling.</li>
+        <li><span class="fn">save_region</span> : l'<b>image originale</b> embarquée si elle couvre la zone, sinon un rendu net (×2) de la zone. Une image déjà vue (même empreinte) n'est pas dupliquée.</li>
+      </ul>
+    </div></details>
+    <details open><summary>8b. Docling : la structure (DoclingSource)</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_docling_converter</span> : convertisseur créé une fois, <b>strictement hors ligne</b> (<code>HF_HUB_OFFLINE=1</code>). Modèles lus dans <code>models/docling</code> : mise en page « heron » et TableFormer en mode précis. S'ils manquent, on revient à la chaîne actuelle.</li>
+        <li><code>doc.iterate_items()</code> donne les éléments dans l'<b>ordre de lecture</b>, chacun avec sa catégorie : <code>title</code>, <code>section_header</code>, <code>text</code>, <code>list_item</code>, <code>table</code> (grille de cellules), <code>picture</code>, <code>caption</code>, <code>formula</code>, <code>code</code>, <code>footnote</code>, <code>page_header</code>/<code>page_footer</code> (mobilier).</li>
+        <li><span class="fn">_patch_options_hash</span> : rustine de compatibilité avec pydantic 2.9, qui ne touche pas aux fichiers de Docling.</li>
+        <li><b>Docling ne fait pas d'OCR</b> (<code>docling_ocr=False</code>). Les pages scannées gardent notre OCR (étape 4), ce qui évite une extraction redondante. <span class="fn">_merge_by_page</span> assemble un PDF mixte page par page.</li>
+      </ul>
+    </div></details>
+    <details open><summary>8c. Garantie de fidélité</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_recover_missing_text</span> : chaque ligne du texte natif (PyMuPDF) est cherchée dans la sortie Docling (mots consécutifs, pages voisines comprises). Une ligne absente est <b>rajoutée à sa place</b>. <span class="fn">_insert_at</span> la range après le dernier bloc de la même colonne situé au-dessus.</li>
+        <li>Ne sont pas rajoutés : numéros, dates, en-têtes et pieds répétés sur 3 pages ou plus, et texte à l'intérieur d'un schéma de taille notable (il reste visible dans l'image).</li>
+      </ul>
+    </div></details>
+    <details><summary>8d. Corrections communes et hiérarchie</summary><div>
+      <ul class="fnlist">
+        <li><span class="fn">_prepare_raw</span> :
+          <ul>
+            <li>une image au même emplacement sur 3 pages ou plus est un logo, retiré ;</li>
+            <li>un « titre » qui commence par une puce devient un élément de liste ;</li>
+            <li>le niveau des listes vient du retrait réel (bord gauche, à 6 pt près) ;</li>
+            <li>un titre en haut de page, lu après le contenu, remonte en tête de sa page.</li>
+          </ul></li>
+        <li><span class="fn">parse_numbering</span> : reconnaît « 2.1.3 », « Chapitre 2 », « II. », « Article 5 », « Annexe A », « Conclusion », « Références »… Les faux numéros (« 15 minutes », « 2024 Rapport ») sont refusés.</li>
+        <li><span class="fn">heading_shape_ok</span> : refuse ce qui n'a pas la forme d'un titre (phrase longue, ligne de code, début en minuscule, virgule finale).</li>
+        <li><span class="fn">HierarchyResolver</span>, en quatre temps :
+          <ol>
+            <li><span class="fn">_accept</span> : un titre proposé par Docling est refusé s'il n'a aucun signal (ni plus grand, ni gras, ni numéro). Un titre proposé par le style seul doit être très net (gras et plus de 1,3 fois le corps, ou plus de 1,5 fois le corps). Les mots-outils seuls (« Entre : ») ne sont jamais des titres.</li>
+            <li><span class="fn">_one_title_per_slide</span> : sur des diapositives, un seul titre par page. Les étiquettes de schéma restent du texte.</li>
+            <li><span class="fn">_levels</span> : le niveau vient d'abord de la numérotation, puis du style aligné sur les titres numérotés, puis des écarts de taille de plus de 15 %. Les libellés « Avantages : » se rangent sous la section qui les précède. Un PDF d'un seul « Chapitre N » prend ce chapitre comme titre.</li>
+            <li><span class="fn">_monotonic</span> et <span class="fn">renormalize</span> : aucun saut de niveau, et le sommaire commence toujours au niveau 1 (3 niveaux au plus).</li>
+          </ol>
+        </li>
+        <li><span class="fn">assemble</span> : produit les blocs et le sommaire. Un paragraphe coupé en fin de ligne est recollé, sans changer le texte. Une légende est rattachée à sa figure ou à son tableau. Les encadrés sont repérés seulement s'ils commencent par « Définition : », « Exemple : », « Remarque : »… Un même titre sur des diapositives consécutives forme une seule section.</li>
+      </ul>
+      <p>Chaque titre garde la raison de son niveau (<code>why</code>), ce qui permet de comprendre et de corriger une décision.</p>
+    </div></details>
+  </div></div>
+
+  <!-- 9-10 -->
+  <h3 id="p-aval">Étapes 9 et 10 : la suite et l'affichage</h3>
+  <div class="step"><div class="n">9</div><div>
+    <p>Hors OCR : mots-clés, résumés, quiz, puis indexation du cours pour l'assistant (recherche vectorielle). Ces étapes utilisent le texte et la structure produits ci-dessus.</p>
+  </div></div>
+  <div class="step"><div class="n">10</div><div>
+    <p>Le backend enregistre la réponse. Le front office l'affiche dans la page <code>courses/:id/ai</code>, onglet « Lecture du cours » (<code>CourseReaderComponent</code>). On y trouve un sommaire hiérarchique repliable, la section courante surlignée, la navigation directe, la progression, les tableaux en HTML, les images agrandissables, le code et les encadrés. Pour une ancienne analyse sans <code>document</code>, <code>toReaderDocument</code> reconstruit la vue à partir de <code>structured_content</code>.</p>
+  </div></div>
+</section>
+
+<!-- 5 -->
+<section id="tech">
+  <h2>5. Technologies et modèles</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Technologie</th><th>Version</th><th>Rôle dans le projet</th><th>Modèle d'IA ?</th></tr></thead>
+    <tbody>
+      <tr><td><b>PyMuPDF</b> (fitz)</td><td>1.28</td><td>Couche texte, polices, positions, images embarquées, rendu des pages, métadonnées</td><td>Non : lecture directe du PDF</td></tr>
+      <tr><td><b>Tesseract</b> + pytesseract</td><td>5.5</td><td>OCR des pages scannées, français + anglais</td><td>Oui : réseau LSTM (fichiers <code>tessdata</code>)</td></tr>
+      <tr><td><b>OpenCV</b> (contrib)</td><td>4.10</td><td>Gris, agrandissement, filtre bilatéral, Otsu, transformée de distance (épaisseur des traits)</td><td>Non</td></tr>
+      <tr><td>Pillow, NumPy</td><td>11.3 / 2.3</td><td>Images et calculs</td><td>Non</td></tr>
+      <tr><td><b>Docling</b> <span class="pill new">nouveau</span></td><td>2.125</td><td>Structure des pages numériques : titres, listes, tableaux, code, légendes, ordre de lecture</td><td>Oui : mise en page « docling-layout-heron » (détection de zones) + <b>TableFormer</b> (structure des tableaux), dans <code>models/docling</code></td></tr>
+      <tr><td><b>PaddleOCR</b> / PaddlePaddle <span class="pill opt">option</span></td><td>3.7 / 3.3.1</td><td>Autre moteur OCR pour les scans</td><td>Oui : <code>PP-OCRv5_mobile_det</code> + reconnaissance latine</td></tr>
+      <tr><td><b>PP-DocLayout</b> <span class="pill opt">option</span></td><td>plus-L</td><td>Étiquettes de mise en page des scans</td><td>Oui : <code>PP-DocLayout_plus-L</code></td></tr>
+      <tr><td>langdetect</td><td>1.0.9</td><td>Langue du cours</td><td>Modèle statistique (n-grammes)</td></tr>
+      <tr><td>Ollama · Llama 3.2 <span class="pill opt">option, désactivée</span></td><td>3B</td><td>Correction du texte OCR</td><td>Oui : modèle de langage local</td></tr>
+      <tr><td>FastAPI, pydantic</td><td>0.111 / 2.9.2</td><td>API du service. pydantic est figé à 2.9.2 pour le chatbot (LlamaIndex 0.12.3)</td><td>Non</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout">Le texte d'une page numérique n'est <b>jamais deviné</b> : il est lu dans le PDF. Les modèles d'IA servent à <b>lire une image</b> (Tesseract, PaddleOCR) et à <b>reconnaître une mise en page</b> (Docling, PP-DocLayout). Ils n'écrivent pas le contenu.</div>
+</section>
+
+<!-- 6 -->
+<section id="reglages">
+  <h2>6. Réglages (<code>app/core/config.py</code>, modifiables dans <code>.env</code>)</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Réglage</th><th>Valeur</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td><code>prefer_pdf_text_layer</code></td><td>True</td><td>Lire la couche texte quand elle existe</td></tr>
+      <tr><td><code>pdf_dpi</code></td><td>300</td><td>Résolution du rendu des pages (découpes, OCR)</td></tr>
+      <tr><td><code>tesseract_langs</code> / <code>tesseract_psm</code></td><td>fra+eng / 3</td><td>Langues et découpage automatique de Tesseract</td></tr>
+      <tr><td><code>ocr_engine</code></td><td>tesseract</td><td><code>paddle</code> pour PaddleOCR</td></tr>
+      <tr><td><code>ocr_layout</code></td><td>False</td><td>True : PP-DocLayout en plus (environ 6 s par page)</td></tr>
+      <tr><td><code>detect_bordered_boxes</code>, <code>extract_math_as_image</code>, <code>extract_grid_tables</code></td><td>activés</td><td>Garder encadrés, formules et tableaux en images (chaîne actuelle)</td></tr>
+      <tr><td><code>min_image_render_pt</code> / <code>min_image_page_ratio</code> / <code>max_image_aspect_ratio</code></td><td>48 / 0,012 / 10</td><td>Seuils « vraie figure » contre « décoration »</td></tr>
+      <tr><td><code>docling_enabled</code></td><td>True</td><td>Utiliser Docling pour le document du lecteur</td></tr>
+      <tr><td><code>docling_artifacts_path</code></td><td>models/docling</td><td>Dossier des modèles, préparé par <code>python -m scripts.prepare_docling</code></td></tr>
+      <tr><td><code>docling_ocr</code></td><td>False</td><td>Docling ne refait pas l'OCR des scans</td></tr>
+      <tr><td><code>enable_ocr_improvement</code></td><td>False</td><td>Correction par Ollama des textes OCR</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 7 -->
+<section id="mesures">
+  <h2>7. Mesures réelles</h2>
+  <p class="muted">Toutes ces mesures ont été faites sur ce PC, avec de vrais documents de la plateforme. Rien n'est estimé.</p>
+
+  <h3>Pages scannées : 92 pages, 123 titres relevés à la main (29/10/2026)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Mode</th><th>Titres retrouvés</th><th>Faux titres</th><th>Mots retrouvés / justes</th><th>Temps par page</th></tr></thead>
+    <tbody>
+      <tr><td><b>Tesseract 300 dpi (par défaut)</b></td><td class="num good">116 / 123 (94 %)</td><td class="num">18</td><td class="num">82 % / 87 %</td><td class="num good">~1,5 s</td></tr>
+      <tr><td>Tesseract + PP-DocLayout</td><td class="num">112 / 123 (91 %)</td><td class="num good">14</td><td class="num">80 % / 90 %</td><td class="num">~6 s</td></tr>
+      <tr><td>PaddleOCR 150 dpi</td><td class="num">102 / 123 (83 %)</td><td class="num bad">51</td><td class="num">88 % / 86 %</td><td class="num bad">~21 s</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Pages numériques : titres (mêmes 92 pages)</h3>
+  <div class="tw"><table>
+    <thead><tr><th></th><th>Titres retrouvés</th><th>Faux titres</th><th>Titre du cours juste</th></tr></thead>
+    <tbody>
+      <tr><td>Avant les corrections</td><td class="num">97 / 123 (79 %)</td><td class="num">5</td><td class="num">15 / 24</td></tr>
+      <tr><td>Après</td><td class="num good">109 / 123 (89 %)</td><td class="num good">4</td><td class="num good">19 / 24</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Document du lecteur : texte du PDF conservé comme vrai texte (8 PDF, 30/10/2026)</h3>
+  <p class="muted">Ces chiffres excluent les en-têtes et pieds de page. Le texte affiché seulement à l'intérieur d'une image n'est pas compté.</p>
+  <div class="tw"><table>
+    <thead><tr><th>PDF</th><th>Chaîne actuelle</th><th>Docling + PyMuPDF</th><th>Remarque</th></tr></thead>
+    <tbody>
+      <tr><td>Services Web REST (16 p.)</td><td class="num bad">57 %</td><td class="num good">99,9 %</td><td>21 blocs de code reconnus</td></tr>
+      <tr><td>Langage SQL (6 p.)</td><td class="num bad">75 %</td><td class="num good">99,8 %</td><td>code + 2 tableaux</td></tr>
+      <tr><td>Génie logiciel, diapositives (20 p.)</td><td class="num">89 %</td><td class="num good">98,5 %</td><td>58 sections avant, 19 après</td></tr>
+      <tr><td>Hadoop, diapositives (14 p.)</td><td class="num">95 %</td><td class="num">95,9 %</td><td>reste : étiquettes de schémas</td></tr>
+      <tr><td>Notice Amazon, 2 colonnes (9 p.)</td><td class="num">99,7 %</td><td class="num">99,9 %</td><td>titres EN/FR enfin séparés</td></tr>
+      <tr><td>Article commerce mondial (2 p.)</td><td class="num">98 %</td><td class="num">99,5 %</td><td></td></tr>
+      <tr><td>Accord de prévoyance (4 p.)</td><td class="num">100 %</td><td class="num">100 %</td><td>2 tableaux reconnus</td></tr>
+      <tr><td>Convention de stage (scan)</td><td colspan="2">notre OCR dans les deux cas</td><td>ARTICLE 1-5, puis 5.1-5.3 au bon niveau</td></tr>
+    </tbody>
+  </table></div>
+  <p>Durée de l'étape 8 avec Docling : de 5 à 50 s par PDF sur ce PC, contre moins d'une seconde pour la chaîne actuelle. Elle se fait une seule fois, à l'import du cours.</p>
+</section>
+
+<!-- 8 -->
+<section id="avantages">
+  <h2>8. Avantages</h2>
+  <div class="grid2">
+    <div class="card"><h4>Exactitude</h4><p>Le texte numérique est lu, pas reconnu : zéro faute sur les PDF numériques. La garantie de fidélité rajoute toute ligne oubliée par la mise en page.</p></div>
+    <div class="card"><h4>Tout en local</h4><p>Il n'y a aucune API externe ni aucun envoi des cours. Les modèles sont préparés une fois, puis tout fonctionne hors ligne.</p></div>
+    <div class="card"><h4>Robuste</h4><p>Chaque option (Docling, PaddleOCR, PP-DocLayout, Ollama) a un repli. Une erreur dans le document du lecteur ne bloque jamais l'import du cours.</p></div>
+    <div class="card"><h4>Cohérent sur tout le document</h4><p>Tailles de référence et niveaux de titre sont calculés sur l'ensemble du document. Un même style donne donc le même niveau partout.</p></div>
+    <div class="card"><h4>Explicable</h4><p>Chaque titre garde la raison de son niveau (<code>why</code>). Les mesures se refont avec les routes et scripts de développement.</p></div>
+    <div class="card"><h4>Couvre tous les cas</h4><p>Le service traite les PDF numériques, scannés et mixtes, en portrait ou en paysage, à une ou plusieurs colonnes, avec tableaux, code, formules et images, en français comme en anglais.</p></div>
+  </div>
+</section>
+
+<!-- 9 -->
+<section id="limites">
+  <h2>9. Limites connues</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Limite</th><th>Où</th><th>Effet</th></tr></thead>
+    <tbody>
+      <tr><td>Zéro faute impossible à garantir sur un scan</td><td>OCR</td><td>Par exemple « Etudiant » sans accent, ou un mot sous un tampon</td></tr>
+      <tr><td>Texte clair sur image foncée</td><td>Tesseract</td><td>4 titres sur 123 non lus</td></tr>
+      <tr><td>Chaîne actuelle : encadrés, tableaux et code gardés en images</td><td>Étape 3b</td><td>Visibles mais non recherchables. C'est corrigé dans le lecteur par Docling.</td></tr>
+      <tr><td>Étiquettes de schémas</td><td>Docling et OCR</td><td>Restent dans l'image (choix voulu). Hadoop est à 95,9 % pour cette raison.</td></tr>
+      <tr><td>Supports aux tailles de police incohérentes</td><td>Hiérarchie</td><td>Niveaux cohérents mais imparfaits (cours REST)</td></tr>
+      <tr><td>Titres en italique à peine plus grands que le texte</td><td>Pages numériques</td><td>Non repérés (SOX)</td></tr>
+      <tr><td>Couverture dont le titre est une image</td><td>Titre du cours</td><td>Pas de titre lisible. Le titre saisi par le formateur le remplace.</td></tr>
+      <tr><td>Durée</td><td>Docling</td><td>De 5 à 50 s de plus par PDF à l'import</td></tr>
+      <tr><td>Versions liées</td><td>Environnement</td><td>Docling 2.125, la version la plus récente compatible avec pydantic 2.9.2, elle-même imposée par LlamaIndex 0.12.3</td></tr>
+      <tr><td>Anciens cours</td><td>Lecteur</td><td>Pas de champ <code>document</code> : affichage de secours tant que le cours n'est pas réimporté</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 10 -->
+<section id="tester">
+  <h2>10. Tester soi-même</h2>
+  <pre><code>:: dans ocr-ai-service, une seule fois (avec Internet)
+.venv\Scripts\python -m scripts.install_docling      &lt;- installe la version de Docling compatible
+.venv\Scripts\python -m scripts.prepare_docling      &lt;- télécharge les modèles dans models\docling
+.venv\Scripts\python -m scripts.check_env            &lt;- 13 vérifications de l'environnement
+
+:: tests automatiques
+.venv\Scripts\python -m pytest tests/test_course_document.py tests/test_ocr_headings.py -q
+
+:: mesures sur 8 PDF réels -> models\titles\document_&lt;moteur&gt;.json
+.venv\Scripts\python -m scripts.run_document_eval pipeline
+.venv\Scripts\python -m scripts.run_document_eval auto
+
+:: comparaison des moteurs OCR (service lancé, ordinateur local uniquement)
+POST http://127.0.0.1:8001/api/v1/dev/ocr_compare?tag=essai</code></pre>
+  <div class="callout red">Les routes <code>/api/v1/dev/*</code> sont des outils de développement. Il faut les retirer avant la livraison.</div>
+</section>
+
+<!-- 11 -->
+<section id="fichiers">
+  <h2>11. Carte des fichiers</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Fichier</th><th>Lignes</th><th>Contenu</th></tr></thead>
+    <tbody>
+      <tr><td><code>app/services/course_analysis_service.py</code></td><td class="num">243</td><td>Chef d'orchestre de l'analyse (étapes 1 à 10)</td></tr>
+      <tr><td><code>app/services/ocr_service.py</code></td><td class="num">537</td><td><code>OCRService</code> : boucle sur les pages, choix numérique ou scanné</td></tr>
+      <tr><td><code>app/services/ocr/lines.py</code></td><td class="num">951</td><td>Lignes natives, titres, listes</td></tr>
+      <tr><td><code>app/services/ocr/ocr_fallback.py</code></td><td class="num">1 466</td><td>OCR des scans (Tesseract, PaddleOCR, PP-DocLayout)</td></tr>
+      <tr><td><code>app/services/ocr/layout.py</code></td><td class="num">425</td><td>Colonnes et ordre final</td></tr>
+      <tr><td><code>app/services/ocr/visual_regions.py</code></td><td class="num">420</td><td>Encadrés, tableaux, schémas</td></tr>
+      <tr><td><code>app/services/ocr/formulas.py</code></td><td class="num">332</td><td>Formules</td></tr>
+      <tr><td><code>app/services/ocr/typography.py</code></td><td class="num">313</td><td>Règles « est-ce un titre ? »</td></tr>
+      <tr><td><code>app/services/ocr/images.py</code></td><td class="num">281</td><td>Images embarquées, logos</td></tr>
+      <tr><td><code>app/services/ocr/region_geometry.py</code></td><td class="num">256</td><td>Géométrie des zones</td></tr>
+      <tr><td><code>app/services/ocr/metrics.py</code> · <code>headers.py</code></td><td class="num">150 · 75</td><td>Statistiques · en-têtes et pieds</td></tr>
+      <tr><td><code>app/services/structure_analyzer.py</code></td><td class="num">1 001</td><td>Chapitres et <code>structured_content</code></td></tr>
+      <tr><td><code>app/services/course_document.py</code> <span class="pill new">nouveau</span></td><td class="num">≈1 200</td><td>Docling + PyMuPDF, fidélité, hiérarchie, document du lecteur</td></tr>
+      <tr><td><code>app/evaluation/document_eval.py</code> · <code>scripts/*.py</code> <span class="pill new">nouveau</span></td><td></td><td>Mesures, installation et vérification</td></tr>
+      <tr><td><code>tests/test_course_document.py</code> · <code>tests/test_ocr_headings.py</code></td><td></td><td>16 + 11 tests</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 12 -->
+<section id="glossaire">
+  <h2>12. Glossaire</h2>
+  <div class="grid2">
+    <div><p><b>OCR</b> : reconnaissance de caractères. On transforme une image de texte en texte.</p>
+    <p><b>Couche texte</b> : texte réellement contenu dans un PDF numérique, lisible sans OCR.</p>
+    <p><b>dpi</b> : points par pouce. 300 dpi donne une image nette pour l'OCR.</p>
+    <p><b>Mobilier de page</b> : en-têtes, pieds, numéros, logos répétés. Ce n'est pas du contenu.</p>
+    <p><b>Corps du texte</b> : taille de police la plus fréquente, qui sert de référence.</p></div>
+    <div><p><b>Mise en page (layout)</b> : repérage des zones d'une page (titre, paragraphe, tableau, image) et de leur ordre de lecture.</p>
+    <p><b>LSTM</b> : type de réseau de neurones utilisé par Tesseract pour lire une ligne.</p>
+    <p><b>TableFormer</b> : modèle de Docling qui retrouve les lignes et les colonnes d'un tableau.</p>
+    <p><b>Otsu</b> : méthode qui choisit automatiquement le seuil noir/blanc d'une image.</p>
+    <p><b>Mixin</b> : classe qui apporte un groupe de fonctions à une autre classe.</p></div>
+  </div>
+</section>
+
+<footer>Wifak Learning · lecture des cours (OCR) · document rédigé à partir du code et des mesures du 30/10/2026</footer>
+</main>
+</div>
+</body>
+</html>

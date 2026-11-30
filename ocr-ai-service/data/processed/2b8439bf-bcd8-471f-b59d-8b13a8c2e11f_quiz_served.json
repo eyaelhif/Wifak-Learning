@@ -1,0 +1,130 @@
+[
+  {
+    "question_id": "5cbde13b01c9",
+    "template": "definition_term",
+    "question": "Comment appelle-t-on : « utilisé dans l'intégration continue (CI/CD, DevOps) » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Modèle Relationnel",
+      "@Entity (Obligatoire)",
+      "Mode Standalone",
+      "MySQL Driver"
+    ],
+    "answer": "Mode Standalone",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0053",
+    "page": 10
+  },
+  {
+    "question_id": "a25e9501080e",
+    "template": "cloze_term",
+    "question": "Complétez (« Installation ») : « Intégré par défaut dans IntelliJ _____ (nous utiliserons ce mode) »",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "IDEA",
+      "CRUD",
+      "ORM",
+      "TP"
+    ],
+    "answer": "IDEA",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0054",
+    "page": 10
+  },
+  {
+    "question_id": "ee6e95548f5d",
+    "template": "cloze_term",
+    "question": "Complétez (« POM - Project Object Model ») : « Le fichier _____ est le fichier de configuration central de tout projet Maven. »",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "entité",
+      "src/main/resources",
+      "pom.xml",
+      "Hibernate"
+    ],
+    "answer": "pom.xml",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0057",
+    "page": 11
+  },
+  {
+    "question_id": "d56d2b0c0f6c",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « code source et fichiers source principaux. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "entité",
+      "Maven",
+      "src",
+      "Lombok"
+    ],
+    "answer": "src",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0070",
+    "page": 14
+  },
+  {
+    "question_id": "245037b2369c",
+    "template": "cloze_term",
+    "question": "Complétez (« Stack de Persistance – JDBC : Définition &… ») : « C'est une _____ pour les programmes utilisant la plateforme Java. »",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "API",
+      "ORM",
+      "SQL",
+      "JDBC"
+    ],
+    "answer": "API",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0089",
+    "page": 17
+  },
+  {
+    "question_id": "1e0e3456eae3",
+    "template": "cloze_term",
+    "question": "Complétez (« Stack de Persistance – JDBC : Définition &… ») : « Utilisation du _____ rend la couche d'accès aux données difficilement maintenable. »",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "JDBC",
+      "SQL",
+      "API",
+      "ORM"
+    ],
+    "answer": "SQL",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0093",
+    "page": 17
+  },
+  {
+    "question_id": "d0180ba3b9d9",
+    "template": "definition_term",
+    "question": "Quel terme complète cette définition : « … est un Framework open source gérant la persistance des objets en base de données relationnelle. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "src",
+      "entité",
+      "Lombok",
+      "Hibernate"
+    ],
+    "answer": "Hibernate",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0105",
+    "page": 19
+  },
+  {
+    "question_id": "9b1a7821d2cf",
+    "template": "definition_term",
+    "question": "Quel terme complète cette définition : « … est une classe dont les instances peuvent être persistantes. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Hibernate",
+      "entité",
+      "src",
+      "Lombok"
+    ],
+    "answer": "entité",
+    "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0116",
+    "page": 21
+  }
+]

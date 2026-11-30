@@ -1,141 +1,149 @@
-<div class="wifak-bloom-page profile-page">
-  <div class="wifak-bloom-header">
-    <div>
-      <p class="wifak-bloom-eyebrow">Compte</p>
-      <h1 class="wifak-bloom-title">Mon profil</h1>
-      <p class="wifak-bloom-subtitle">Vos informations, votre photo et les cours que vous animez ou suivez.</p>
-    </div>
-  </div>
+<!-- Mon profil — design « Identité bleu nuit » (charte Wifak Learning) -->
+<div class="mp-page">
+  <header class="mp-head">
+    <span class="lab">Compte</span>
+    <h1>Mon <em>profil</em></h1>
+    <p>Vos informations, votre photo et les cours que vous animez ou suivez.</p>
+  </header>
 
-  <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-  <div class="alert alert-success" *ngIf="success">{{ success }}</div>
-  <div class="profile-card text-center py-5" *ngIf="loading && !profile">Chargement du profil...</div>
+  <div class="mp-alert ko" *ngIf="error">{{ error }}</div>
+  <div class="mp-alert ok" *ngIf="success">{{ success }}</div>
+  <div class="mp-empty" *ngIf="loading && !profile">Chargement du profil...</div>
 
-  <div class="profile-grid" *ngIf="profile">
-    <!-- ── Carte d'identité ─────────────────────────────────────────── -->
-    <section class="profile-card identity-card full-row">
-      <div class="avatar-block">
-        <div class="avatar-ring" [class.is-loading]="uploadingAvatar">
+  <ng-container *ngIf="profile">
+    <!-- ── Carte d'identité (bleu nuit, comme la barre de navigation) ── -->
+    <section class="mp-id">
+      <div class="mp-avblock">
+        <div class="mp-av" [class.is-loading]="uploadingAvatar">
           <img *ngIf="avatarUrl" [src]="avatarUrl" alt="Photo de profil">
-          <span *ngIf="!avatarUrl" class="avatar-initials">{{ initials }}</span>
-          <label class="avatar-upload" title="Changer la photo">
+          <span *ngIf="!avatarUrl">{{ initials }}</span>
+          <label class="mp-cam" title="Changer la photo">
             <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" (change)="onAvatarSelected($event)" [disabled]="uploadingAvatar">
-            <i class="ni ni-camera-compact"></i>
+            <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
           </label>
         </div>
-        <div class="avatar-actions">
-          <label class="link-btn">
+        <div class="mp-avlinks">
+          <label>
             <input type="file" accept="image/png,image/jpeg,image/webp,image/gif" (change)="onAvatarSelected($event)" [disabled]="uploadingAvatar">
             {{ uploadingAvatar ? 'Envoi...' : (profile.hasAvatar ? 'Changer la photo' : 'Ajouter une photo') }}
           </label>
-          <button type="button" class="link-btn muted" *ngIf="profile.hasAvatar && !uploadingAvatar" (click)="removeAvatar()">Retirer</button>
+          <button type="button" class="mu" *ngIf="profile.hasAvatar && !uploadingAvatar" (click)="removeAvatar()">Retirer</button>
         </div>
-        <small class="avatar-error" *ngIf="avatarError">{{ avatarError }}</small>
+        <small class="mp-averr" *ngIf="avatarError">{{ avatarError }}</small>
       </div>
 
-      <div class="identity-body">
-        <div class="identity-head">
+      <div class="mp-idbody">
+        <div class="mp-name">
           <h2 *ngIf="!editingName">{{ profile.fullName }}</h2>
-          <form class="name-form" *ngIf="editingName" (ngSubmit)="saveName()">
-            <input class="form-control form-control-sm" name="fullName" [(ngModel)]="nameDraft" maxlength="100" required>
-            <button class="btn btn-sm btn-primary" type="submit" [disabled]="savingName">{{ savingName ? '...' : 'Enregistrer' }}</button>
-            <button class="btn btn-sm btn-neutral" type="button" (click)="editingName = false">Annuler</button>
+          <form class="mp-nameform" *ngIf="editingName" (ngSubmit)="saveName()">
+            <input name="fullName" [(ngModel)]="nameDraft" maxlength="100" required>
+            <button class="ok" type="submit" [disabled]="savingName">{{ savingName ? '...' : 'Enregistrer' }}</button>
+            <button type="button" (click)="editingName = false">Annuler</button>
           </form>
-          <button class="icon-btn" type="button" *ngIf="!editingName" (click)="startEditName()" title="Modifier le nom" aria-label="Modifier le nom">
-            <i class="ni ni-ruler-pencil"></i>
+          <button class="mp-edit" type="button" *ngIf="!editingName" (click)="startEditName()" title="Modifier le nom" aria-label="Modifier le nom">
+            <svg viewBox="0 0 24 24"><path d="M4 20h4L19 9a2.8 2.8 0 00-4-4L4 16z"/></svg>
           </button>
         </div>
 
-        <dl class="info-list">
-          <div><dt>Date d'inscription :</dt><dd>{{ formatDate(profile.createdAt) }}</dd></div>
-          <div><dt>Rôle :</dt><dd>{{ profile.role === 'ADMIN' ? 'Administrateur' : 'Collaborateur' }}</dd></div>
-          <div><dt>E-mail :</dt><dd>{{ profile.email }}</dd></div>
-          <div><dt>Dernière connexion :</dt><dd>{{ formatDate(profile.lastLoginAt, true) }}</dd></div>
-          <div>
-            <dt>Statut :</dt>
-            <dd><span class="status-dot" [class.off]="!profile.active"></span>{{ profile.active ? 'Compte actif' : 'Compte désactivé' }}</dd>
-          </div>
+        <dl class="mp-info">
+          <div><dt>Date d'inscription</dt><dd>{{ formatDate(profile.createdAt) }}</dd></div>
+          <div><dt>Rôle</dt><dd>{{ profile.role === 'ADMIN' ? 'Administrateur' : 'Collaborateur' }}</dd></div>
+          <div><dt>E-mail</dt><dd>{{ profile.email }}</dd></div>
+          <div><dt>Dernière connexion</dt><dd>{{ formatDate(profile.lastLoginAt, true) }}</dd></div>
+          <div><dt>Statut</dt><dd><i class="mp-dot" [class.off]="!profile.active"></i>{{ profile.active ? 'Compte actif' : 'Compte désactivé' }}</dd></div>
         </dl>
 
-        <div class="profil-chips">
-          <span class="profil-chip" *ngFor="let p of profile.profils">{{ p }}</span>
-          <span class="profil-chip muted" *ngIf="!profile.profils.length">Aucun profil</span>
+        <div class="mp-chips">
+          <span *ngFor="let p of profile.profils" [class.adm]="p.toUpperCase().includes('ADMIN')">{{ p }}</span>
+          <span class="none" *ngIf="!profile.profils.length">Aucun profil</span>
         </div>
       </div>
     </section>
 
-    <!-- ── Mes cours (frise) ──────────────────────────────────────────── -->
-    <section class="profile-card courses-card">
-      <div class="courses-head">
-        <h3>Mes cours</h3>
-        <div class="tabs" *ngIf="profile.createdCourses.length && profile.followedCourses.length">
-          <button type="button" [class.active]="coursesTab === 'created'" (click)="coursesTab = 'created'">Créés ({{ profile.createdCourses.length }})</button>
-          <button type="button" [class.active]="coursesTab === 'followed'" (click)="coursesTab = 'followed'">Suivis ({{ profile.followedCourses.length }})</button>
+    <div class="mp-grid">
+      <!-- ── Mes cours (frise) ── -->
+      <section class="mp-box">
+        <div class="mp-boxh">
+          <h3>Mes cours</h3>
+          <div class="mp-tabs" *ngIf="profile.createdCourses.length && profile.followedCourses.length">
+            <button type="button" [class.on]="coursesTab === 'created'" (click)="coursesTab = 'created'">Créés ({{ profile.createdCourses.length }})</button>
+            <button type="button" [class.on]="coursesTab === 'followed'" (click)="coursesTab = 'followed'">Suivis ({{ profile.followedCourses.length }})</button>
+          </div>
         </div>
-      </div>
 
-      <!-- Cours créés -->
-      <ol class="timeline" *ngIf="coursesTab === 'created' && profile.createdCourses.length">
-        <li *ngFor="let c of profile.createdCourses; let i = index" [class.done]="c.hasAiAnalysis">
-          <span class="timeline-dot"></span>
-          <div class="timeline-card" [ngClass]="tint(i)">
-            <div class="timeline-top">
-              <strong>{{ c.title }}</strong>
-              <span class="state-badge" [class.ok]="c.hasAiAnalysis">
-                {{ c.hasAiAnalysis ? 'Publié' : 'Créé le ' + (c.createdAt | date:'dd/MM/yyyy') }}
-              </span>
+        <!-- Cours créés -->
+        <ol class="mp-frise" *ngIf="coursesTab === 'created' && profile.createdCourses.length">
+          <li *ngFor="let c of profile.createdCourses | paginate:createdPage:coursesPageSize" [class.done]="c.hasAiAnalysis">
+            <span class="mp-fd"></span>
+            <div class="mp-fc">
+              <span class="mp-book"><svg viewBox="0 0 24 24"><path d="M7 7h10M7 11h10M7 15h6"/></svg></span>
+              <div class="mp-ft">
+                <div class="mp-fh">
+                  <strong>{{ c.title }}</strong>
+                  <span class="mp-st" [class.ok]="c.hasAiAnalysis">{{ c.hasAiAnalysis ? 'Publié' : 'Créé le ' + (c.createdAt | date:'dd/MM/yyyy') }}</span>
+                </div>
+                <p>{{ c.category || 'Cours' }} · {{ c.learners }} apprenant{{ c.learners > 1 ? 's' : '' }} · {{ c.completed }} terminé{{ c.completed > 1 ? 's' : '' }}</p>
+                <div class="mp-fb">
+                  <small *ngIf="c.ratingCount; else noRating">★ {{ c.ratingAverage | number:'1.1-1' }} ({{ c.ratingCount }} avis)</small>
+                  <ng-template #noRating><small class="none">Pas encore noté</small></ng-template>
+                  <a class="mp-go" [routerLink]="['/admin/courses', c.id, 'details']" title="Voir les détails du cours">
+                    <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+                  </a>
+                </div>
+              </div>
             </div>
-            <p>{{ c.category || 'Cours' }} · {{ c.learners }} apprenant{{ c.learners > 1 ? 's' : '' }} · {{ c.completed }} terminé{{ c.completed > 1 ? 's' : '' }}</p>
-            <div class="timeline-bottom">
-              <small *ngIf="c.ratingCount; else noRating">★ {{ c.ratingAverage | number:'1.1-1' }} ({{ c.ratingCount }} avis)</small>
-              <ng-template #noRating><small>Pas encore noté</small></ng-template>
-              <a class="round-link" [routerLink]="['/admin/courses', c.id, 'details']" title="Voir les détails du cours">
-                <i class="ni ni-bold-right"></i>
-              </a>
-            </div>
-          </div>
-        </li>
-      </ol>
+          </li>
+        </ol>
+        <app-pagination *ngIf="coursesTab === 'created'" [total]="profile.createdCourses.length" [(page)]="createdPage"
+                        [pageSize]="coursesPageSize" label="cours"></app-pagination>
 
-      <!-- Cours suivis -->
-      <ol class="timeline" *ngIf="coursesTab === 'followed' && profile.followedCourses.length">
-        <li *ngFor="let c of profile.followedCourses; let i = index" [class.done]="c.completed">
-          <span class="timeline-dot"></span>
-          <div class="timeline-card" [ngClass]="tint(i)">
-            <div class="timeline-top">
-              <strong>{{ c.title }}</strong>
-              <span class="state-badge" [class.ok]="c.completed">
-                {{ c.completed ? 'Terminé' : 'Commencé' }}
-              </span>
+        <!-- Cours suivis -->
+        <ol class="mp-frise" *ngIf="coursesTab === 'followed' && profile.followedCourses.length">
+          <li *ngFor="let c of profile.followedCourses | paginate:followedPage:coursesPageSize" [class.done]="c.completed">
+            <span class="mp-fd"></span>
+            <div class="mp-fc">
+              <span class="mp-book"><svg viewBox="0 0 24 24"><path d="M7 7h10M7 11h10M7 15h6"/></svg></span>
+              <div class="mp-ft">
+                <div class="mp-fh">
+                  <strong>{{ c.title }}</strong>
+                  <span class="mp-st" [class.ok]="c.completed" [class.go]="!c.completed">{{ c.completed ? 'Terminé' : 'Commencé' }}</span>
+                </div>
+                <div class="mp-pg"><s><i [style.width.%]="c.progress" [class.ok]="c.completed"></i></s><b>{{ c.progress }} %</b></div>
+                <div class="mp-fb">
+                  <small class="none">{{ c.completed ? 'terminé le ' + formatDate(c.completedAt) : 'vu le ' + formatDate(c.lastAccessedAt) }}</small>
+                </div>
+              </div>
             </div>
-            <div class="mini-progress"><div [style.width.%]="c.progress"></div></div>
-            <div class="timeline-bottom">
-              <small>{{ c.progress }} % · {{ c.completed ? 'terminé le ' + formatDate(c.completedAt) : 'vu le ' + formatDate(c.lastAccessedAt) }}</small>
-            </div>
-          </div>
-        </li>
-      </ol>
+          </li>
+        </ol>
+        <app-pagination *ngIf="coursesTab === 'followed'" [total]="profile.followedCourses.length" [(page)]="followedPage"
+                        [pageSize]="coursesPageSize" label="cours"></app-pagination>
 
-      <div class="empty-courses" *ngIf="(coursesTab === 'created' && !profile.createdCourses.length) || (coursesTab === 'followed' && !profile.followedCourses.length)">
-        <p>Vous n'avez pas encore de cours.</p>
-        <a class="btn btn-sm btn-primary" routerLink="/admin/courses/new">Créer un cours</a>
-      </div>
-    </section>
+        <div class="mp-nocourse" *ngIf="(coursesTab === 'created' && !profile.createdCourses.length) || (coursesTab === 'followed' && !profile.followedCourses.length)">
+          <p>Vous n'avez pas encore de cours.</p>
+          <a class="mp-btn" routerLink="/admin/courses/new">Créer un cours</a>
+        </div>
+      </section>
 
-    <!-- ── Mon activité (carte foncée, comme la carte « abonnement » de la maquette) ── -->
-    <section class="profile-card activity-card">
-      <h3>Mon activité sur Wifak Learning</h3>
-      <div class="points-line" *ngIf="points">
-        <strong>{{ points.total }}</strong> points
-        <span>· niveau {{ points.level.name }}</span>
-      </div>
-      <ul>
-        <li><strong>{{ profile.stats.createdCourses }}</strong> cours créé{{ profile.stats.createdCourses > 1 ? 's' : '' }}</li>
-        <li><strong>{{ profile.stats.learners }}</strong> apprenant{{ profile.stats.learners > 1 ? 's' : '' }} sur mes cours</li>
-        <li><strong>{{ profile.stats.reviews ? (profile.stats.averageRating | number:'1.1-1') + ' ★' : '—' }}</strong> note moyenne ({{ profile.stats.reviews }} avis)</li>
-        <li><strong>{{ profile.stats.completedCourses }}/{{ profile.stats.followedCourses }}</strong> cours suivis terminés</li>
-      </ul>
-      <a class="activity-btn" routerLink="/admin/courses">Voir mes cours</a>
-    </section>
-  </div>
+      <!-- ── Mon activité (carte blanche) ── -->
+      <section class="mp-act">
+        <h3>Mon activité sur Wifak Learning</h3>
+        <div class="mp-pts" *ngIf="points">
+          <span class="mp-ring"><svg viewBox="0 0 24 24"><path d="M8 4h8v5a4 4 0 01-8 0z"/><path d="M8 6H5a3 3 0 003 4M16 6h3a3 3 0 01-3 4M12 13v4M8 20h8"/></svg></span>
+          <div><b>{{ points.total }}</b> points<small>niveau {{ points.level.name }}</small></div>
+        </div>
+        <ul>
+          <li><span><svg viewBox="0 0 24 24"><path d="M5 4h10a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M5 17a3 3 0 013-3h10"/></svg></span>
+            <b>{{ profile.stats.createdCourses }}</b> cours créé{{ profile.stats.createdCourses > 1 ? 's' : '' }}</li>
+          <li><span><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg></span>
+            <b>{{ profile.stats.learners }}</b> apprenant{{ profile.stats.learners > 1 ? 's' : '' }} sur mes cours</li>
+          <li><span><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></span>
+            <b>{{ profile.stats.reviews ? (profile.stats.averageRating | number:'1.1-1') + ' ★' : '—' }}</b> note moyenne ({{ profile.stats.reviews }} avis)</li>
+          <li><span><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg></span>
+            <b>{{ profile.stats.completedCourses }}/{{ profile.stats.followedCourses }}</b> cours suivis terminés</li>
+        </ul>
+        <a class="mp-btn full" routerLink="/admin/courses">Voir mes cours</a>
+      </section>
+    </div>
+  </ng-container>
 </div>

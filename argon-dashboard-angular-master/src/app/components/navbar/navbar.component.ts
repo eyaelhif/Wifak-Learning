@@ -57,7 +57,8 @@ export class NavbarComponent implements OnInit, OnDestroy {
 
   openNotification(n: AppNotification): void {
     const go = () => {
-      if (n.link) {
+      // Les rappels de cours mènent au frontoffice : pas de page correspondante ici.
+      if (n.link && !n.link.startsWith('/frontoffice')) {
         this.router.navigateByUrl(n.link);
       }
     };
@@ -102,6 +103,11 @@ export class NavbarComponent implements OnInit, OnDestroy {
         }
     }
     return 'Wifak Learning';
+  }
+
+  get initials(): string {
+    const name = (this.currentUser?.fullName || 'Wifak Learning').trim();
+    return name.split(/\s+/).slice(0, 2).map((part) => part.charAt(0)).join('').toUpperCase();
   }
 
   logout(): void {

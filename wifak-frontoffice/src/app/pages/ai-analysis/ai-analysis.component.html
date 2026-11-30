@@ -1,19 +1,33 @@
 <div class="ai-page">
+  <div class="bp" aria-hidden="true"></div>
   <section class="ai-header">
     <div class="header-left">
       <div class="section-label">Cours interactif · Intelligence artificielle</div>
-      <h1>Studio de diapositives Wifak Learning</h1>
+      <h1>{{ (slides.length && slides[0].type === 'intro' && slides[0].title) || 'Studio de diapositives Wifak Learning' }}</h1>
       <p>
         Apprends plus efficacement grâce à des diapositives interactives générées automatiquement à partir de ton cours.
       </p>
-    </div>
-    <div class="status-panel" *ngIf="analysis">
+      <div class="status-panel" *ngIf="analysis">
       <span class="status-dot"></span>
       <div>
         <strong>{{ analysis.confidence }}% Précision OCR</strong>
         <small>{{ analysis.metadata['pages'] || 1 }} Page(s) traitée(s)</small>
       </div>
     </div>
+    </div>
+    <nav class="tabs" *ngIf="analysis">
+      <button type="button" [class.active]="activeTab === 'reader'" (click)="activeTab = 'reader'"
+              [disabled]="quizInProgress" [title]="quizInProgress ? 'Indisponible pendant le quiz' : ''">
+        <i class="fas fa-book-open-reader"></i> Lecture du cours
+      </button>
+      <button type="button" [class.active]="activeTab === 'slides'" (click)="activeTab = 'slides'">
+        <i class="fas fa-desktop"></i> Diapositives interactives
+      </button>
+      <button type="button" [class.active]="activeTab === 'search'" (click)="activeTab = 'search'"
+              [disabled]="quizInProgress" [title]="quizInProgress ? 'Indisponible pendant le quiz' : ''">
+        <i class="fas fa-search-plus"></i> Recherche avancée
+      </button>
+    </nav>
   </section>
 
   <div *ngIf="error" class="error-box">{{ error }}</div>
@@ -30,49 +44,63 @@
   </section>
 
   <ng-container *ngIf="analysis">
-    <!-- Tabs Navigation -->
-    <nav class="tabs">
-      <button type="button" [class.active]="activeTab === 'slides'" (click)="activeTab = 'slides'">
-        <i class="fas fa-desktop"></i> Diapositives interactives
-      </button>
-      <button type="button" [class.active]="activeTab === 'flashcards'" (click)="activeTab = 'flashcards'">
-        <i class="fas fa-clone"></i> Fiches de révision
-      </button>
-      <button type="button" [class.active]="activeTab === 'assistant'" (click)="activeTab = 'assistant'">
-        <i class="fas fa-comments"></i> Assistant IA
-        <span class="tab-count" *ngIf="chat.length">{{ chat.length }}</span>
-      </button>
-      <button type="button" [class.active]="activeTab === 'search'" (click)="activeTab = 'search'">
-        <i class="fas fa-search-plus"></i> Recherche avancée
-      </button>
-    </nav>
+
+    <!-- LECTURE DU COURS : support numérique continu (sommaire hiérarchique) -->
+    <div class="tab-content" *ngIf="activeTab === 'reader'">
+      <app-course-reader
+        [analysis]="analysis"
+        imageBase="http://127.0.0.1:8001/"
+        [startFraction]="readerStartFraction"
+        [hasQuiz]="quizIndex >= 0"
+        [quizLocked]="quizInProgress"
+        [readPercent]="readingPercent"
+        (sectionChange)="onReaderSection($event)"
+        (startQuiz)="openQuizFromReader()">
+      </app-course-reader>
+    </div>
 
     <!-- TAB 1: SLIDES INTERACTIVES -->
     <div class="tab-content" *ngIf="activeTab === 'slides'">
+      <div class="slides-layout">
+      <!-- Sommaire de gauche : chapitres du cours ; le chapitre en cours de lecture est mis en avant -->
+      <aside class="course-outline" aria-label="Chapitres du cours" [class.quiz-locked]="quizInProgress">
+        <div class="outline-head">
+          <span class="outline-label">Ton parcours</span>
+          <strong>{{ readingPercent }} % <small>du cours lu</small></strong>
+        </div>
+        <div class="outline-bar"><div [style.width.%]="readingPercent"></div></div>
+
+        <ol class="outline-list" #outlineList>
+          <li *ngFor="let entry of outline" [class.open]="isEntryActive(entry)">
+            <button type="button" class="outline-item" (click)="goToSlide(entry.index)" [title]="entry.title"
+                    [class.active]="isEntryActive(entry)" [class.read]="isEntryRead(entry)"
+                    [attr.aria-current]="isEntryActive(entry) ? 'step' : null">
+              <span class="outline-num">
+                <i class="fas" *ngIf="entry.icon" [ngClass]="entry.icon"></i>
+                <ng-container *ngIf="!entry.icon">
+                  <i class="fas fa-check" *ngIf="isEntryRead(entry); else chapterNumber"></i>
+                  <ng-template #chapterNumber>{{ entry.number }}</ng-template>
+                </ng-container>
+              </span>
+              <span class="outline-title">{{ entry.title }}</span>
+            </button>
+            <!-- Sections du chapitre en cours -->
+            <ul class="outline-sections" *ngIf="isEntryActive(entry) && entry.sections.length">
+              <li *ngFor="let section of entry.sections">
+                <button type="button" (click)="goToSlide(section.index)" [title]="section.title"
+                        [class.active]="section.index === currentSlideIndex">{{ section.title }}</button>
+              </li>
+            </ul>
+          </li>
+        </ol>
+      </aside>
+
       <div class="slides-container">
         
         <!-- Slide Progress Bar -->
         <div class="slides-progress">
           <div class="progress-bar" [style.width.%]="((currentSlideIndex + 1) / slides.length) * 100"></div>
           <span class="progress-text">Diapositive {{ currentSlideIndex + 1 }} sur {{ slides.length }}</span>
-        </div>
-
-        <!-- Accès direct : sommaire + numéro de page, au lieu de tourner les
-             pages une à une avec « Suivant » / « Précédent ». -->
-        <div class="slide-jump">
-          <label class="jump-toc">
-            <span class="jump-label">Sommaire</span>
-            <select [ngModel]="currentSlideIndex" (ngModelChange)="goToSlide($event)" aria-label="Aller à une partie du cours">
-              <option *ngFor="let s of slides; let idx = index" [ngValue]="idx">{{ slideLabel(s, idx) }}</option>
-            </select>
-          </label>
-          <form class="jump-page" (ngSubmit)="jumpToPage(pageBox.value)">
-            <span class="jump-label">Page</span>
-            <input #pageBox type="number" min="1" [max]="slides.length" [value]="currentSlideIndex + 1"
-                   aria-label="Numéro de page" (change)="jumpToPage(pageBox.value)" />
-            <span class="jump-total">/ {{ slides.length }}</span>
-            <button type="submit">Aller</button>
-          </form>
         </div>
 
         <!-- Reprise de la lecture à la dernière page consultée -->
@@ -277,20 +305,46 @@
           <!-- Slide content: QUIZ (At the end of all slides) -->
           <div class="slide-content quiz-slide" *ngIf="slide.type === 'quiz'">
             <h2 class="slide-title">{{ slide.title }}</h2>
-            <p class="quiz-intro-text">{{ slide.content }}</p>
 
-            <div class="quiz-questions-scroll">
+            <!-- Avant le quiz : règles + bouton (le quiz ne commence qu'après confirmation) -->
+            <div class="quiz-gate" *ngIf="!quizInProgress && !quizFinished">
+              <p class="quiz-intro-text">{{ slide.content }}</p>
+              <p class="quiz-gate-count"><i class="fas fa-list-ol"></i> {{ quizTotal }} questions</p>
+              <button type="button" class="btn-primary" (click)="requestStartQuiz()">
+                <i class="fas fa-play"></i> Commencer le quiz
+              </button>
+            </div>
+
+            <!-- Pendant le quiz -->
+            <div class="quiz-live" *ngIf="quizInProgress" role="status">
+              <span><i class="fas fa-lock"></i> Quiz en cours · {{ quizAnsweredCount }} / {{ quizTotal }} réponses</span>
+              <button type="button" class="btn-ghost" (click)="requestFinishQuiz()">Terminer le quiz</button>
+            </div>
+
+            <!-- Quiz terminé : la note est figée -->
+            <div class="quiz-result" *ngIf="quizFinished">
+              <div class="quiz-score">
+                <strong>{{ quizCorrectCount }} / {{ quizTotal }}</strong>
+                <span>{{ quizScorePercent }} %</span>
+              </div>
+              <div>
+                <h3>Quiz terminé</h3>
+                <p>{{ quizEndMessage }}</p>
+              </div>
+            </div>
+
+            <div class="quiz-questions-scroll" *ngIf="quizInProgress || quizFinished">
               <article class="quiz-card" *ngFor="let item of analysis.quiz; let i = index; trackBy: trackByIndex">
                 <div class="quiz-card-header">
                   <span class="q-num">Question {{ i + 1 }}</span>
                   <span class="q-diff">{{ item.difficulty | uppercase }}</span>
                 </div>
                 <h3>{{ item.question }}</h3>
-                <div class="quiz-options" [class.locked]="isAnswered(i)">
+                <div class="quiz-options" [class.locked]="isAnswered(i) || !quizInProgress">
                   <button
                     type="button"
                     *ngFor="let option of item.options"
-                    [disabled]="isAnswered(i)"
+                    [disabled]="isAnswered(i) || !quizInProgress"
                     [attr.aria-pressed]="selectedAnswers[i] === option"
                     [class.selected]="selectedAnswers[i] === option"
                     [class.correct]="selectedAnswers[i] && isCorrect(i, option)"
@@ -305,6 +359,10 @@
                   </span>
                   <p>{{ item.explanation }}</p>
                   <small class="locked-note"><i class="fas fa-lock"></i> Réponse enregistrée : elle ne peut plus être modifiée.</small>
+                </div>
+                <div class="explanation-box unanswered" *ngIf="quizFinished && !selectedAnswers[i]">
+                  <span class="status-indicator">Sans réponse</span>
+                  <p>Cette question compte comme fausse.</p>
                 </div>
               </article>
             </div>
@@ -378,7 +436,7 @@
 
         <!-- Slide Controls -->
         <div class="slides-controls">
-          <button type="button" class="btn-control" [disabled]="currentSlideIndex === 0" (click)="prevSlide()">
+          <button type="button" class="btn-control" [disabled]="currentSlideIndex === 0 || quizInProgress" (click)="prevSlide()">
             <i class="fas fa-chevron-left"></i> Précédent
           </button>
           
@@ -391,7 +449,7 @@
             </span>
           </div>
 
-          <button type="button" class="btn-control" [disabled]="currentSlideIndex === slides.length - 1" (click)="nextSlide()">
+          <button type="button" class="btn-control" [disabled]="currentSlideIndex === slides.length - 1 || quizInProgress" (click)="nextSlide()">
             Suivant <i class="fas fa-chevron-right"></i>
           </button>
         </div>
@@ -399,104 +457,7 @@
 
 
       </div>
-    </div>
-
-    <!-- TAB 2: FLASHCARDS -->
-    <div class="tab-content" *ngIf="activeTab === 'flashcards'">
-      <div class="cards-grid">
-        <article class="flashcard" *ngFor="let card of analysis.flashcards">
-          <div class="flashcard-inner">
-            <div class="flashcard-front">
-              <span class="card-badge">{{ card.source | uppercase }}</span>
-              <p class="question">{{ card.question }}</p>
-              <span class="flip-hint">Cliquer pour voir la réponse</span>
-            </div>
-            <div class="flashcard-back">
-              <p class="answer">{{ card.answer }}</p>
-            </div>
-          </div>
-        </article>
       </div>
-    </div>
-
-    <!-- TAB 3: ASSISTANT IA (conversation) -->
-    <div class="tab-content" *ngIf="activeTab === 'assistant'">
-      <section class="assistant">
-        <header class="assistant-hero" [class.compact]="chat.length">
-          <app-assistant-orb [size]="chat.length ? 110 : 180" [active]="asking"></app-assistant-orb>
-          <h2 class="assistant-name">Assistant Wifak Learning</h2>
-          <p class="assistant-tagline">Posez vos questions sur le cours en toute simplicité</p>
-        </header>
-
-        <!-- Suggestions quand la conversation est vide -->
-        <div class="assistant-suggestions" *ngIf="!chat.length">
-          <button type="button" *ngFor="let q of suggestedQuestions" (click)="askSuggestion(q)">{{ q }}</button>
-        </div>
-
-        <!-- Fil de la conversation : chaque question reste affichée avec sa réponse -->
-        <div class="assistant-thread" *ngIf="chat.length">
-          <article class="turn" *ngFor="let turn of chat; let i = index; let last = last; trackBy: trackByTurn"
-                   [class.is-current]="last">
-            <div class="turn-question">
-              <span class="turn-label">{{ last ? 'Question actuelle' : 'Question ' + (i + 1) }}</span>
-              <h3>« {{ turn.question }} »</h3>
-            </div>
-
-            <div class="answer-card" [class.is-error]="turn.status === 'error'">
-              <div class="answer-card-head">
-                <span class="bot-icon" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V4"/><circle cx="12" cy="3" r="1"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
-                </span>
-                <strong>Réponse de l'Assistant Wifak</strong>
-                <span class="verified" *ngIf="turn.status === 'done' && turn.sources.length">Extraits vérifiés</span>
-              </div>
-
-              <div class="typing" *ngIf="turn.status === 'pending'" aria-label="L'assistant réfléchit">
-                <span></span><span></span><span></span>
-              </div>
-
-              <div class="answer-body" *ngIf="turn.status === 'done'">
-                <ng-container *ngFor="let part of turn.parts">
-                  <p *ngIf="part.kind === 'p'">{{ part.text }}</p>
-                  <ul *ngIf="part.kind === 'ul'">
-                    <li *ngFor="let item of part.items">{{ item }}</li>
-                  </ul>
-                </ng-container>
-              </div>
-
-              <div class="answer-error" *ngIf="turn.status === 'error'">
-                <p>{{ turn.answer }}</p>
-                <button type="button" class="btn-ghost" (click)="retry(turn)">Réessayer</button>
-              </div>
-
-              <details class="answer-sources" *ngIf="turn.status === 'done' && turn.sources.length">
-                <summary>Sources de référence ({{ turn.sources.length }})</summary>
-                <ul>
-                  <li *ngFor="let src of turn.sources">
-                    <button type="button" class="page-chip" *ngIf="src.page != null"
-                            [disabled]="!hasPageNumbers" (click)="openSourcePage(src.page)"
-                            title="Ouvrir cette page du cours">Page {{ src.page }}</button>
-                    <span>{{ src.content | slice:0:150 }}{{ src.content.length > 150 ? '…' : '' }}</span>
-                  </li>
-                </ul>
-              </details>
-            </div>
-          </article>
-          <div #chatEnd></div>
-        </div>
-
-        <!-- Zone de saisie -->
-        <form class="assistant-composer" (ngSubmit)="ask()">
-          <input name="question" [(ngModel)]="question" autocomplete="off"
-                 placeholder="Pose ta question sur le cours..." [disabled]="asking" />
-          <button type="submit" [disabled]="asking || question.trim().length < 3" aria-label="Envoyer la question">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg>
-          </button>
-        </form>
-        <div class="assistant-footer" *ngIf="chat.length">
-          <button type="button" class="btn-ghost" (click)="clearChat()" [disabled]="asking">Nouvelle conversation</button>
-        </div>
-      </section>
     </div>
 
     <!-- TAB 4: RECHERCHE AVANCÉE -->
@@ -524,6 +485,41 @@
         </div>
       </section>
     </div>
+
+    <!-- Fenêtre : commencer le quiz maintenant ? -->
+    <div class="quiz-modal-backdrop" *ngIf="showQuizConfirm" (click)="cancelStartQuiz()">
+      <div class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quizStartTitle" (click)="$event.stopPropagation()">
+        <h3 id="quizStartTitle"><i class="fas fa-flag-checkered"></i> Commencer le quiz maintenant ?</h3>
+        <p>Tu as terminé le cours. Le quiz compte {{ quizTotal }} questions.</p>
+        <ul class="quiz-rules">
+          <li><i class="fas fa-robot"></i> L'assistant IA et la recherche sont désactivés pendant le quiz.</li>
+          <li><i class="fas fa-lock"></i> Tu ne pourras pas revenir aux diapositives.</li>
+          <li><i class="fas fa-window-restore"></i> Si tu changes d'onglet ou quittes la page, le quiz se termine.</li>
+          <li><i class="fas fa-star-half-alt"></i> Ta note sera celle obtenue au moment où le quiz se termine ; une question sans réponse compte comme fausse.</li>
+        </ul>
+        <div class="quiz-modal-actions">
+          <button type="button" class="btn-ghost" (click)="cancelStartQuiz()">Pas encore</button>
+          <button type="button" class="btn-primary" [disabled]="startingQuiz" (click)="confirmStartQuiz()">
+            {{ startingQuiz ? 'Démarrage...' : 'Commencer le quiz' }}
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fenêtre : terminer le quiz avant d'avoir tout répondu ? -->
+    <div class="quiz-modal-backdrop" *ngIf="showQuizFinishConfirm" (click)="showQuizFinishConfirm = false">
+      <div class="quiz-modal" role="dialog" aria-modal="true" aria-labelledby="quizFinishTitle" (click)="$event.stopPropagation()">
+        <h3 id="quizFinishTitle">Terminer le quiz maintenant ?</h3>
+        <p>Il reste {{ quizTotal - quizAnsweredCount }} question(s) sans réponse : elles compteront comme fausses. Ta note sera définitive.</p>
+        <div class="quiz-modal-actions">
+          <button type="button" class="btn-ghost" (click)="showQuizFinishConfirm = false">Continuer le quiz</button>
+          <button type="button" class="btn-primary" (click)="finishQuiz('TERMINE')">Terminer</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Message bref quand une action est bloquée pendant le quiz -->
+    <div class="quiz-notice" *ngIf="quizNotice" role="status">{{ quizNotice }}</div>
 
   </ng-container>
 </div>

@@ -14,6 +14,8 @@ Gabarit choisi selon le type (avec repli si le gabarit ne s'applique pas) :
 | ADVANTAGE              | « Lequel est un avantage de C ? »         | la phrase         | inconvénients du cours                |
 | FACT, PROCESS, autres  | phrase à compléter (« … _____ … »)        | terme / nombre    | termes proches du cours / variantes numériques |
 | toute phrase avec un terme du cours | « Laquelle de ces affirmations est exacte ? » | la phrase du cours | la même phrase où le terme est remplacé par un autre terme du cours |
+| idem (Quiz 1)          | « Vrai ou faux ? « … » »                  | Vrai / Faux       | (phrase montrée vraie, ou fausse avec un terme DÉFINI échangé) |
+| liste numérotée d'étapes (Quiz 1) | « Remettez dans l'ordre : (A) … (B) … » | « B → C → A » | ordres voisins (2 étapes échangées, inversé, décalé) |
 
 Phrases candidates : d'abord les phrases IMPORTANT (Phase 7) et les mieux classées de chaque cours
 (`quiz_candidate`, top 10 % par score d'importance, voir `predictor.py`) ; puis, pour couvrir tout le
@@ -22,6 +24,10 @@ meilleur score, hors titres, questions, sections méta et phrases trop courtes. 
 marquées `priority = secondary` et ne passent qu'après les phrases IMPORTANT au moment du choix.
 Ajout après le premier test dans l'application : le modèle d'importance, strict, ne gardait
 que 11 phrases sur 118 dans « LectureSentimentAnalysis_Intro », presque toutes sur une page.
+
+Formulation des énoncés, choix des réponses et contrôles anti-bruit : `app/quiz/quality.py`
+(formulations variées sans « D'après le cours », contexte seulement s'il aide, une langue par quiz,
+réponses génériques ou déformées par l'OCR écartées, « Lequel n'est PAS un avantage ? »).
 
 Usage :
     python -m app.quiz.question_generator --latest
@@ -34,14 +40,16 @@ import hashlib
 import json
 import random
 import re
+from collections import Counter
 from pathlib import Path
 
 try:
     from app.nlp.feature_extraction import CUES, SECTION_CUES
     from app.nlp.concept_extraction import _title_concept
     from app.nlp.preprocessing import STOPWORDS, preprocess
-    from app.quiz.distractor_generator import (CourseVocabulary, norm, numeric_distractors,
+    from app.quiz.distractor_generator import (_BAD_TERM, CourseVocabulary, norm, numeric_distractors,
                                                split_definition, term_kind, _ACRONYM, _NUM_UNIT)
+    from app.quiz import quality as qa
 except Exception:  # noqa: BLE001
     raise
 
@@ -59,7 +67,12 @@ T = {
            "cloze_proc": "Complétez cette étape :\n« {s} »",
            "assoc_cat": "D'après le cours (partie « {sec} »), quel terme est associé à « {item} » ?",
            "assoc_ex": "D'après le cours (partie « {sec} »), à quel terme correspondent les exemples « {ex} » ?",
-           "of": " de {c}", "expl": "D'après le cours (p. {p}, « {sec} ») : « {t} »"},
+           "of": " de {c}", "expl": "D'après le cours (p. {p}, « {sec} ») : « {t} »",
+           "tf": "Vrai ou faux ?\n« {s} »", "tf_sec": "Vrai ou faux (partie « {sec} » du cours) ?\n« {s} »",
+           "true": "Vrai", "false": "Faux", "tf_proof": " — et le cours dit aussi : « {t} »",
+           "order": "Remettez dans l'ordre les étapes de « {sec} » : {items}",
+           "order_nosec": "Remettez ces étapes dans l'ordre du cours : {items}",
+           "order_expl": "D'après le cours (p. {p}, « {sec} ») : {t}"},
     "en": {"def": "Which term matches the following description?\n“{d}”",
            "dis": "According to the course, which of these statements is a drawback or limitation{c}?",
            "adv": "According to the course, which of these statements is an advantage{c}?",
@@ -70,7 +83,12 @@ T = {
            "cloze_proc": "Complete this step:\n“{s}”",
            "assoc_cat": "According to the course (part “{sec}”), which term is associated with “{item}”?",
            "assoc_ex": "According to the course (part “{sec}”), which term do the examples “{ex}” illustrate?",
-           "of": " of {c}", "expl": "From the course (p. {p}, “{sec}”): “{t}”"},
+           "of": " of {c}", "expl": "From the course (p. {p}, “{sec}”): “{t}”",
+           "tf": "True or false?\n“{s}”", "tf_sec": "True or false (course part “{sec}”)?\n“{s}”",
+           "true": "True", "false": "False", "tf_proof": " — and the course also says: “{t}”",
+           "order": "Put the steps of “{sec}” in the right order: {items}",
+           "order_nosec": "Put these steps in the order given in the course: {items}",
+           "order_expl": "From the course (p. {p}, “{sec}”): {t}"},
 }
 
 
@@ -80,6 +98,17 @@ def _lang(s: dict) -> str:
 
 def _clean(text: str, lang: str) -> str:
     return preprocess(text, lang).clean
+
+
+def _weak(answer: str, vocab: CourseVocabulary, allow_topic: bool = True) -> bool:
+    """Réponse qui n'est pas une notion à retenir (quality.weak_answer) : « Erreur », « Principe n 4 »…"""
+    return qa.weak_answer(answer, getattr(vocab, "course_words", None), getattr(vocab, "n_sentences", 0),
+                          allow_topic=allow_topic) is not None
+
+
+def _noisy(text: str, vocab: CourseVocabulary) -> bool:
+    """Texte qu'on ne peut pas montrer dans un énoncé : mise en forme, date, mots déformés par l'OCR…"""
+    return qa.noise_reason(text, getattr(vocab, "course_words", None)) is not None
 
 
 def _qid(sentence_id: str, template: str) -> str:
@@ -123,25 +152,45 @@ def q_definition(s: dict, vocab: CourseVocabulary) -> dict | None:
     if _GARBLED.search(definition) or _truncated(definition) or _formula(definition) \
             or "→" in definition or definition.count(":") >= 2:
         return None                             # plusieurs lignes fusionnées (« … → Nouveau password : sonar … »)
-    if _weak_term(term, _clean(s["text"], lang), vocab):
+    if _weak_term(term, _clean(s["text"], lang), vocab) or _weak(term, vocab):
         return None
     desc = _mask(definition, term).rstrip(" ,;:")
     if re.match(r"(?i)^(?:est|sont|désigne|consiste|signifie|is|are|means|refers)\b", desc):
         desc = "… " + desc                     # « … est une méthode légère … »
     if len(desc.split()) < 3 or desc.count("…") > 1 or ("…" in desc and not desc.startswith("… ")):
         return None                             # « permet de configurer l’…. », « garantie d’une … maximale »
+    desc = re.sub(r"\s+([.,;:])", r"\1", desc).strip().strip("\"“”«»").strip()
+    if len(desc.split()) > qa.MAX_QUOTE_WORDS or _noisy(desc, vocab) or qa.bad_description(desc):
+        return None                             # description trop longue ou bruitée (« 7 milliards de dollars Erreur : … »)
     def ok(t: str) -> bool:                    # pas un exemple (« window ») comme distracteur
         src = vocab.defined_src.get(norm(t)) or {}
         return not _weak_term(t, _clean(src.get("text", ""), _lang(src)) if src else t, vocab)
+    singular = lang == "fr" and re.match(r"(?i)^…\s+est\b", desc) and not _plural_fr(term)
+    def ok(t: str, _ok=ok) -> bool:            # « … est une instance de UP » : pas « Méthodes agiles » (pluriel)
+        return _ok(t) and not (singular and _plural_fr(t))
     others = [t for t in vocab.defined_terms() if norm(t) != norm(term) and ok(t)]
     # d'abord les autres termes DÉFINIS (même nature), les plus proches du contexte
     ranked = [t for t in vocab.similar_terms(term, s["text"], k=12, same_kind=False) if ok(t)]
-    dis = [t for t in ranked if t in others][:3]
+    dis = [t for t in ranked if t in others and not _weak(t, vocab)][:3]
     if len(dis) < 3:
-        dis += [t for t in ranked if t not in dis][: 3 - len(dis)]
+        dis += [t for t in ranked if t not in dis and not _weak(t, vocab)][: 3 - len(dis)]
     if len(dis) < 3:
         return None
-    return _assemble(s, "definition_term", T[lang]["def"].format(d=desc), term, dis, lang)
+    key = "def_blank" if desc.startswith("… ") else "def"
+    return _assemble(s, "definition_term", qa.pick(lang, key, s["sentence_id"]).format(d=desc), term, dis, lang)
+
+
+_SINGULAR_S = {"processus", "corpus", "virus", "accès", "acces", "cas", "temps", "succès", "succes", "progrès", "bus",
+               "os", "fois", "index", "prix", "choix", "flux"}
+
+
+def _plural_fr(term: str) -> bool:
+    """Groupe nominal français nettement au PLURIEL : nom ET mot suivant au pluriel (« Méthodes agiles »,
+    « Tests unitaires »). Un seul mot en -s (« Jenkins », « Kubernetes ») ou un sigle : pas tranché."""
+    w = [x.lower() for x in re.findall(r"[A-Za-zÀ-ÿ]+", term)]
+    if len(w) < 2 or _ACRONYM.fullmatch(term.strip()):
+        return False
+    return all(len(x) > 3 and x[-1] in "sx" and x not in _SINGULAR_S for x in w[:2])
 
 
 def _formula(text: str) -> bool:
@@ -191,12 +240,12 @@ def q_meaning(s: dict, vocab: CourseVocabulary) -> dict | None:
     if not d:
         return None
     term, _ = d
-    if _weak_term(term, _clean(s["text"], lang), vocab):
-        return None
+    if _weak_term(term, _clean(s["text"], lang), vocab) or _weak(term, vocab):
+        return None                             # « Que désigne « Erreur » ? », « … « Ten tasks » ? »
     defs = _definitions(vocab)
     answer = defs.get(norm(term))
-    if not answer:
-        return None
+    if not answer or qa.bad_description(answer):
+        return None                             # « Stockage des données » -> « HDFS (…) » : sens inversé
     stems = {w[:5] for w in norm(term).split() if len(w) >= 5}
     if f" {norm(term)} " in f" {norm(answer)} " or any(w[:5] in stems for w in norm(answer).split()):
         return None                             # la définition redonne (un mot du) terme : réponse évidente
@@ -211,18 +260,21 @@ def q_meaning(s: dict, vocab: CourseVocabulary) -> dict | None:
     for x in same + ranked + list(ok.values()):
         # un distracteur qui contient le terme interrogé (« Set of synonyms » pour « Synonyms »)
         # serait un piège : il semble parler du terme alors qu'il définit autre chose
-        if any(w[:5] in stems for w in norm(x).split()):
+        if any(w[:5] in stems for w in norm(x).split()) or qa.bad_description(x):
             continue
         if x not in dis and norm(x) != norm(answer):
             dis.append(x)
     dis = dis[:3]
     if len(dis) < 3:
         return None
-    q = {"fr": "D'après le cours, que désigne « {t} » ?", "en": "According to the course, what does “{t}” refer to?"}
-    return _assemble(s, "definition_meaning", q[lang].format(t=term), answer, dis, lang)
+    # options = des définitions : courtes et de même forme, sinon la question est posée dans l'autre sens
+    if not qa.options_ok([answer, *dis]) or any(_noisy(x, vocab) for x in [answer, *dis]):
+        return None
+    stem = qa.pick(lang, qa.meaning_key(answer), s["sentence_id"]).format(t=term)
+    return _assemble(s, "definition_meaning", stem, answer, dis, lang)
 
 
-def q_evaluation(s: dict, pool: dict, polarity: str) -> dict | None:
+def q_evaluation(s: dict, pool: dict, polarity: str, vocab: CourseVocabulary | None = None) -> dict | None:
     lang = _lang(s)
     opposite = "ADVANTAGE" if polarity == "DISADVANTAGE" else "DISADVANTAGE"
     answer = _eval_text(s)
@@ -230,16 +282,39 @@ def q_evaluation(s: dict, pool: dict, polarity: str) -> dict | None:
         return None
     # distracteurs : énoncés de polarité opposée SUR LE MÊME SUJET (sinon la réponse se devine
     # au sujet : « inconvénient des VMs » avec trois avantages des conteneurs). Pas assez -> repli.
+    if any(norm(x["text"]) == norm(answer) for x in pool.get(opposite, [])):
+        return None                             # la réponse est aussi rangée dans l'autre polarité : conflit
     topics = {t for t in (_topic(s), norm(s.get("concept") or "")) if t}
-    dis = [x["text"] for x in pool.get(opposite, [])
-           if norm(x["text"]) != norm(answer) and (x["topics"] & topics)
-           and not _truncated(x["text"]) and not _GARBLED.search(x["text"])][:3]
+    cand = [x for x in pool.get(opposite, [])
+            if norm(x["text"]) != norm(answer) and (x["topics"] & topics)
+            and not _truncated(x["text"]) and not _GARBLED.search(x["text"])]
+    # d'abord la liste opposée de la MÊME partie (« Cascade : avantages / inconvénients ») : un sujet trop
+    # large (« modèle de cycle ») mêlerait les listes du modèle en V, en spirale…
+    cand.sort(key=lambda x: (x["src"] or {}).get("section_id") != s.get("section_id"))
+    dis = [x["text"] for x in cand][:3]
     if len(dis) < 3:
         return None
-    c = s.get("concept") or ""
-    ctext = T[lang]["of"].format(c=c) if c else ""
+    if not qa.options_ok([answer, *dis]) or any(_noisy(x, vocab or _NoVocab()) for x in [answer, *dis]):
+        return None
     key = "dis" if polarity == "DISADVANTAGE" else "adv"
-    return _assemble(s, f"evaluation_{polarity.lower()}", T[lang][key].format(c=ctext), answer, dis, lang)
+    stem = qa.pick(lang, key, s["sentence_id"]).format(c=_concept_of(s, lang))
+    return _assemble(s, f"evaluation_{polarity.lower()}", stem, answer, dis, lang)
+
+
+class _NoVocab:
+    course_words = None
+    n_sentences = 0
+
+
+
+
+def _concept_of(s: dict, lang: str) -> str:
+    """« de Docker » si le concept est un vrai nom de sujet ; rien s'il est tronqué ou générique
+    (« de Modèle de cycle », « de VMs dans le »)."""
+    c = re.sub(r"\s+", " ", (s.get("concept") or "")).strip(" :-–")
+    if not c or len(c.split()) > 4 or _TRUNC_END.search(c) or qa.weak_answer(c) is not None:
+        return ""
+    return qa.STEMS["fr" if lang == "fr" else "en"]["of"].format(c=c)
 
 
 # puces « o » ou « I » d'OCR au milieu d'une ligne (« target I The model »), symboles en série,
@@ -249,7 +324,7 @@ _GARBLED = re.compile(r"(?:^|\s)o\s+[A-Z]|(?<=\w)\s+I\s+[A-Z][a-z]|\s{2,}|[^\w\s
 _TRUNC_END = re.compile(r"(?i)\b(?:le|la|les|l|un|une|des|de|du|d|au|aux|à|et|ou|en|sur|sous|dans|par|pour|avec|"
                         r"qui|que|dont|son|sa|ses|leur|leurs|ce|cette|ces|différentes?|plusieurs|permettant|"
                         r"est|sont|être|the|a|an|of|to|in|on|for|with|by|and|or|which|that|its|their|from|as|at|"
-                        r"is|are|be|was|were)\s*$")
+                        r"is|are|be|was|were|depuis|vers|entre|selon|than|into)\s*$")
 
 
 _FRAGMENT_START = re.compile(r"^(?:de|du|des|d['’]|la|le|les|et|ou|qui|que|à|en|of|the|and|or|to|which|that|with|for|in)\s", )
@@ -296,6 +371,9 @@ def _cloze_target(text: str, vocab: CourseVocabulary, allow_numbers: bool = True
             continue                            # « … the Japanese robot who left 18 » : ligne coupée, la suite manque
         if re.match(r"\s*[-–]\s*\d", text[m.end():]) or re.search(r"\d\s*[-–]\s*$", text[:m.start()]):
             continue                            # « lignes 45-65 » : borne d'un intervalle, pas un fait
+        if (re.match(r"\s*(?:à|a|to|et|and|ou|or)\s+\d", text[m.end():], re.I)
+                or re.search(r"\d\s*\w{0,8}\s+(?:à|to|et|and|ou|or)\s*$", text[:m.start()], re.I)):
+            continue                            # Quiz 1 : « de 2 semaines à 2 mois », « de 3 à 4 semaines » : borne
         prev = re.findall(r"[A-Za-zÀ-ÿ]+", text[:m.start()][-25:])
         if (not m.group(2) and re.fullmatch(r"\d", val) and prev and prev[-1].lower() not in STOPWORDS
                 and re.search(r"[\s(]$", text[:m.start()]) and not text[:m.start()].rstrip().endswith(":")):
@@ -351,16 +429,25 @@ def q_cloze(s: dict, vocab: CourseVocabulary, strong_only: bool = False) -> dict
     ou les sigles peuvent être cachés — un concept approximatif (« Isolation au niveau ») donnait
     des trous sans réponse unique."""
     lang = _lang(s)
-    text = _clean(s["text"], lang)
+    text = qa.strip_label(_clean(s["text"], lang))
+    if not text or qa.repeated(text) or qa.depends_on_slide(text):
+        return None                             # ligne d'exemple (« Data : … ») ou lignes fusionnées
     if len(text.split()) < 6 or _GARBLED.search(text) or _truncated(text) or _fragment(text):
         return None
     tgt = _cloze_target(text, vocab, strong_only=strong_only)
     if not tgt:
         return None
     answer, kind = tgt
+    if len(text.split()) > qa.MAX_QUOTE_WORDS or _noisy(text, vocab):
+        return None                             # phrase trop longue ou bruitée (OCR, mise en forme)
     if kind == "term":
         if not _term_position_ok(text, answer, allow_head=not strong_only) or _weak_term(answer, text, vocab):
             return None
+        if _weak(answer, vocab, allow_topic=False):
+            return None                         # « machine », « outils », « SQL » dans le cours SQL : trou sans intérêt
+        m = re.search(rf"(?<!\w){re.escape(answer)}(?!\w)", text)
+        if m and (text[m.end():m.end() + 1] in "-/_" or text[max(m.start() - 1, 0):m.start()] in "-/_"):
+            return None                         # « JAX-RS » : le trou couperait un nom composé
         if re.search(rf"(?<!\w){re.escape(answer)}\s*\d", text):
             return None                         # « STEP 1 : … » : une étiquette numérotée, pas une notion
         if _ACRONYM.fullmatch(answer) and _expands(answer, text):
@@ -371,17 +458,71 @@ def q_cloze(s: dict, vocab: CourseVocabulary, strong_only: bool = False) -> dict
     if kind == "number":
         dis = numeric_distractors(answer)
     else:
-        dis = vocab.similar_terms(answer, text, k=3)
+        before = blanked.split(BLANK, 1)[0]
+        dis = [d for d in vocab.similar_terms(answer, text, k=12)
+               if _fits_article(before, d, vocab, lang) and not _weak(d, vocab)][:3]   # pas « outils », « Erreur »
     if len(dis) < 3:
-        return None
-    sec = _section_label(s)
+        return None                             # pas trois mauvaises réponses correctes : pas de question
+    sec = qa.short_section(_section_label(s))
     if s.get("knowledge_type") == "PROCESS":
-        qtext = T[lang]["cloze_proc"].format(s=blanked)
-    elif sec:
-        qtext = T[lang]["cloze_sec"].format(s=blanked, sec=sec)   # le contexte aide à comprendre la phrase
+        qtext = qa.pick(lang, "cloze_proc", s["sentence_id"]).format(s=blanked)
+    elif sec and qa.needs_context(blanked):
+        # contexte seulement pour une phrase courte, qui se comprend mal seule
+        qtext = qa.pick(lang, "cloze_sec", s["sentence_id"]).format(s=blanked, sec=sec)
     else:
-        qtext = T[lang]["cloze"].format(s=blanked)
+        qtext = qa.pick(lang, "cloze", s["sentence_id"]).format(s=blanked)
     return _assemble(s, f"cloze_{kind}", qtext, answer, dis, lang)
+
+
+_VOWEL = re.compile(r"^[aeiouyàâäéèêëîïôöùûüœh]", re.I)
+
+
+def _attested(vocab: CourseVocabulary, article: str, term: str) -> int:
+    pat = re.compile(rf"(?i)(?<!\w){article}\s+{re.escape(term)}(?!\w)")
+    return sum(len(pat.findall(t)) for t in vocab.texts)
+
+
+def _fits_article(before: str, candidate: str, vocab: CourseVocabulary, lang: str = "fr") -> bool:
+    """Une mauvaise réponse doit entrer dans le trou SANS faute de grammaire, sinon elle se repère :
+    « l'_____ » demande une voyelle, « le / la _____ » une consonne ; le genre (le / la, un / une) est
+    vérifié d'après les emplois du terme dans le cours ; « an / a _____ » en anglais. Sans indice, accepté."""
+    arts = r"(?:l|d|qu)['’]|le|la|un|une|du|au" if lang == "fr" else r"an|a"      # « a » : verbe en français
+    m = re.search(rf"(?i)(?:^|[\s(«“\"'’])({arts})\s*$", before)
+    if not m:
+        return True
+    art = m.group(1).lower().replace("’", "'")
+    if _ACRONYM.fullmatch(candidate):
+        # sigle : on ne tranche que sur les lettres dont le son est sûr. « l'_____ » + « SQL » (« esse ») : oui,
+        # + « BPMN » (« bé ») : non ; « le _____ » + « UML » (« u ») : non. F, H, L, M, N, R, S, X, Y : sigle
+        # lu lettre par lettre (« l'HTML ») ou comme un mot (« le RUP ») selon l'usage : accepté.
+        if lang != "fr":
+            return True
+        first = candidate[:1].upper()
+        if art in ("l'", "d'", "qu'"):
+            return first not in "BCDGJKPQTVWZ"
+        if art in ("le", "la", "du", "au"):
+            return first not in "AEIOU"
+        return True
+    vowel = bool(_VOWEL.match(candidate))
+    if art in ("l'", "d'", "qu'"):
+        return vowel
+    if art in ("du", "au"):                     # contraction de « le » : nom masculin, sans élision
+        if re.match(r"(?i)^[aeiouyàâäéèêëîïôöùûüœ]", candidate):
+            return False                        # « du entrepôt » : il faudrait « de l'entrepôt » (« du Hadoop » : oui)
+        return not (_attested(vocab, "la", candidate) and not _attested(vocab, "le", candidate))
+    if art in ("le", "la"):
+        if vowel:
+            return False
+        other = "la" if art == "le" else "le"
+        return not (_attested(vocab, other, candidate) and not _attested(vocab, art, candidate))
+    if art in ("un", "une"):
+        other = "une" if art == "un" else "un"
+        return not (_attested(vocab, other, candidate) and not _attested(vocab, art, candidate))
+    if art == "an":
+        return vowel
+    if art == "a":
+        return not vowel or candidate[:1].lower() in "hu"
+    return True
 
 
 def _section_label(s: dict) -> str:
@@ -392,48 +533,310 @@ def _section_label(s: dict) -> str:
     return sec[:70]
 
 
-def q_statement(s: dict, vocab: CourseVocabulary) -> dict | None:
-    """« Laquelle de ces affirmations est exacte ? » : la phrase du cours + 3 variantes fausses
-    où un terme du cours est remplacé par un autre terme du cours (même nature, même thème).
-    Vérifie la compréhension de la relation exprimée, pas seulement un mot isolé."""
+# ── Affirmations fausses DÉMONTRÉES (affirmation exacte, vrai / faux) ─────────────
+# Remplacer un terme par un autre ne rend pas une phrase fausse (« Un projet utilisant Nouveau est
+# composé de sprints », « architecture GET (Representational State Transfer) » au rejeu des 31 cours).
+# Une variante fausse n'est donc produite que si le COURS la contredit explicitement :
+#   - « definition » : la phrase définit T (« T : D », « T est un D ») et l'autre terme T' a sa PROPRE
+#     définition D' dans le cours, différente de D et sans lien avec T (sinon « T' est D » pourrait être vrai) ;
+#   - « number » : la phrase donne une valeur chiffrée AVEC unité, sans « environ / au moins / jusqu'à » :
+#     toute autre valeur est contredite par le cours.
+# La preuve (phrase du cours qui contredit) accompagne la question (`falsity_evidence`) ; sans preuve,
+# pas de question (contrôle E18 du validateur).
+_APPROX_BEFORE = re.compile(r"(?i)(?:environ|près de|presque|plus de|moins de|au moins|au plus|jusqu['’]à|"
+                            r"jusqu'a|about|around|approximately|nearly|almost|over|under|more than|less than|"
+                            r"at least|at most|up to|~|≈|>|<|≥|≤)\s*$")
+# « environ toutes les 5 minutes » : l'approximation peut précéder le nombre de quelques mots
+_APPROX_NEAR = re.compile(r"(?i)\b(?:environ|approximativement|presque|about|around|approximately|nearly|roughly)\b")
+DEF_OVERLAP_MAX = 0.4           # au-delà, les deux définitions se recouvrent : la variante pourrait être vraie
+
+
+def _overlap(a: str, b: str) -> float:
+    ta = {w for w in norm(a).split() if len(w) > 2 and w not in STOPWORDS}
+    tb = {w for w in norm(b).split() if len(w) > 2 and w not in STOPWORDS}
+    return len(ta & tb) / max(1, min(len(ta), len(tb)))
+
+
+def _definition_contradictions(text: str, vocab: CourseVocabulary, k: int) -> tuple[str, list] | None:
+    d = split_definition(text)
+    if not d or not re.match(r"^[^:]{2,40}:\s", text):
+        return None                             # glossaire « T : D » seulement (« X are Y » : souvent une ligne de tableau)
+    term, definition = d
+    key = norm(term)
+    if key not in vocab.defined or _weak(term, vocab, allow_topic=False) or _weak_term(term, text, vocab):
+        return None
+    head = re.search(rf"(?<!\w){re.escape(term)}(?!\w)", text)
+    if not head or head.start() != 0:
+        return None                             # terme en tête, sans article (« La Stockage des données : … »)
+    if _ACRONYM.fullmatch(term) and _initials_of(term, definition):
+        return None                             # « BERT : Bi-directional Encoder Representations… » : se devine
+    own = vocab.defined_src.get(key) or {}
+    out = []
+    for alt in vocab.similar_terms(term, text, k=25, same_kind=False):
+        ka = norm(alt)
+        other = vocab.defined.get(ka)
+        if not other or ka == key or _weak(alt, vocab, allow_topic=False) or _BAD_TERM.match(alt):
+            continue
+        src = vocab.defined_src.get(ka) or {}
+        # FRÈRES seulement : définis dans la MÊME partie du cours (« Lexique Docker », « Avantages ») et de
+        # même nature (une qualité « Léger » n'est pas un logiciel). Deux éléments d'une même liste ont
+        # des définitions qui s'excluent : c'est ce qui rend la variante démontrablement fausse.
+        if src.get("section_id") != own.get("section_id") or bool(polarity(src)) != bool(polarity(own)):
+            continue
+        if f" {ka} " in f" {norm(own.get('section_title') or '')} ":
+            continue                            # notion PARENTE (« conteneurisation » sous « … : la conteneurisation ») :
+                                                # ce qui est vrai d'un élément l'est souvent de son parent
+        alt_text = _clean(src.get("text", ""), _lang(src)) if src else ""
+        if not alt_text or _weak_term(alt, alt_text, vocab) or not _statement_text(dict(src), vocab):
+            continue                            # la preuve elle-même doit être une phrase propre du cours
+        if _overlap(other, definition) >= DEF_OVERLAP_MAX:
+            continue
+        if f" {ka} " in f" {norm(definition)} " or f" {key} " in f" {norm(other)} ":
+            continue                            # l'une des notions sert à définir l'autre : lien, pas contradiction
+        false = alt + text[head.end():]
+        out.append((false, {"kind": "definition", "swapped": [term, alt],
+                            "contradicted_by": src.get("text") or f"{alt} : {other}",
+                            "sentence_id": src.get("sentence_id"), "page": src.get("page")}))
+        if len(out) == k:
+            break
+    return (term, out) if out else None
+
+
+def _initials_of(acronym: str, text: str) -> bool:
+    """Les lettres du sigle sont les initiales, dans l'ordre, des mots en majuscule du texte."""
+    letters = acronym.rstrip("s").upper()
+    caps = "".join(w[0] for w in re.findall(r"[A-ZÀ-Ý][\w-]*", text))
+    it = iter(caps.upper())
+    return len(letters) >= 2 and all(ch in it for ch in letters)
+
+
+def _number_contradictions(text: str, vocab: CourseVocabulary, k: int) -> tuple[str, list] | None:
+    if len(re.findall(r"\d+(?:[.,]\d+)*", text)) != 1:
+        return None                             # une seule valeur : sinon des statistiques mêlées (« 884,647 tokens… »)
+    tgt = _cloze_target(text, vocab, allow_numbers=True)
+    if not tgt or tgt[1] != "number":
+        return None
+    value = tgt[0]
+    if re.search(r"\d[,.]\d{3}(?!\d)", value):
+        return None                             # « 10,250 hours » : séparateur de milliers ou décimale ? ambigu
+    m = re.search(rf"(?<![\w.]){re.escape(value)}(?![\w.])", text)
+    if not m or _APPROX_BEFORE.search(text[:m.start()]) or _APPROX_NEAR.search(text[max(0, m.start() - 30):m.start()]):
+        return None
+    out = []
+    for alt in numeric_distractors(value, k=k):
+        out.append((text[:m.start()] + alt + text[m.end():],
+                    {"kind": "number", "swapped": [value, alt], "contradicted_by": text}))
+    return (value, out) if out else None
+
+
+def _statement_text(s: dict, vocab: CourseVocabulary) -> str | None:
+    """Phrase du cours utilisable telle quelle comme affirmation (vraie)."""
     lang = _lang(s)
     text = _clean(s["text"], lang).rstrip(" ,;:")
     n = len(text.split())
     if n < 6 or n > 25:
         return None                             # au-delà : souvent plusieurs lignes de diapositive fusionnées
-    if _GARBLED.search(text) or _truncated(text) or _fragment(text) or re.search(r"[‘“]", text):
-        return None                             # exemples cités dans la phrase (« ‘I am sad’ ») : lignes fusionnées
-    if n < 8:
+    if _GARBLED.search(text) or _truncated(text) or _fragment(text) or re.search(r"[‘“\"]", text) \
+            or _noisy(text, vocab) or _DOC_REFERENCE.search(text) or not text[:1].isalnum() \
+            or qa._CITATION.search(text):
+        return None                             # citation, référence, puce « > » : pas une affirmation à juger
+    if qa.bad_statement(text) and not split_definition(text):
+        return None                             # une définition « X : … » reste une affirmation vérifiable
+    if _ACRONYM.search(text) and any(_expands(a, text) for a in _ACRONYM.findall(text)):
+        return None                             # « REST (Representational State Transfer) » : la réponse se lit
+    return text
+
+
+def _falsifications(s: dict, vocab: CourseVocabulary, k: int):
+    text = _statement_text(s, vocab)
+    if not text:
         return None
-    # seuls les termes « forts » (définis dans le cours ou sigles) sont échangés : un concept
-    # approximatif (« Isolation au niveau ») donnait des variantes absurdes ; un nombre aussi
-    tgt = _cloze_target(text, vocab, allow_numbers=False, strong_only=True)
-    if not tgt:
+    found = _definition_contradictions(text, vocab, k) or _number_contradictions(text, vocab, k)
+    return (text, *found) if found else None
+
+
+def q_statement(s: dict, vocab: CourseVocabulary) -> dict | None:
+    """« Laquelle de ces affirmations est exacte ? » : la phrase du cours + 3 variantes que le cours
+    CONTREDIT (voir plus haut). Pas trois contradictions démontrées -> pas de question."""
+    found = _falsifications(s, vocab, 3)
+    if not found or len(found[2]) < 3:
         return None
-    term, kind = tgt
-    pat = re.compile(rf"(?<!\w){re.escape(term)}(?!\w)")
-    # refus : terme en tête (étiquette), dans une énumération, dans un nom composé (« Docker API »
-    # -> « RAM API »), ou sigle développé dans la phrase (réponse évidente)
-    if not _term_position_ok(text, term, allow_head=False):
+    text, target, variants = found
+    lang = _lang(s)
+    sec = qa.short_section(_section_label(s))
+    q = (qa.pick(lang, "stmt_sec", s["sentence_id"]).format(sec=sec) if sec and qa.needs_context(text)
+         else qa.pick(lang, "stmt", s["sentence_id"]))
+    out = _assemble(s, "statement_true", q, text, [v for v, _e in variants], lang)
+    out["swapped_term"] = target
+    out["falsity_evidence"] = [e for _v, e in variants]
+    return out
+
+
+# Phrase qui parle du document lui-même, pas de la matière : rien à apprendre en vrai / faux.
+_DOC_REFERENCE = re.compile(r"(?i)\b(?:figures?|fig\.|appendix|appendices|annexes?|tableau \d|table \d|"
+                            r"(?:this|the following|these) (?:publication|document|paper|report|section|chapter)s?|"
+                            r"(?:ce|cette|ces) (?:document|publication|chapitre|section|partie)s?|"
+                            r"ci-dessous|ci-après|(?:sections?|chapters?) (?:that )?follows?|as follows|see (?:below|above))\b")
+
+
+def q_true_false(s: dict, vocab: CourseVocabulary) -> dict | None:
+    """« Vrai ou faux ? » sur une phrase du cours. Seulement si une version fausse DÉMONTRÉE existe
+    (sinon presque toutes les réponses seraient « Vrai ») ; vraie ou fausse : pile ou face stable.
+    Version fausse : la preuve (phrase du cours qui la contredit) est gardée et citée dans l'explication."""
+    found = _falsifications(s, vocab, 1)
+    if not found:
         return None
-    if _ACRONYM.fullmatch(term) and _expands(term, text):
-        return None
-    # même nature seulement (sigle <-> sigle, expression <-> expression) : « Un projet dans Étapes du
-    # build » à la place de « Un projet dans CI » serait éliminé sans lire la phrase
-    # évaluation humaine : « le code SOURCE » échangé avec « BON », « JAMAIS » (mots en capitales pris pour des
-    # sigles) donnait des affirmations absurdes -> seulement des termes DÉFINIS ou cités au moins 2 fois
-    def solid(a: str) -> bool:
-        return norm(a) in vocab.defined or sum(t.count(a) for t in vocab.texts) >= 2
-    alts = [a for a in vocab.similar_terms(term, text, k=10) if term_kind(a) == term_kind(term) and solid(a)][:3]
-    if len(alts) < 3:
-        return None
-    false = [pat.sub(a, text, count=1) for a in alts]
-    if any(f == text for f in false):
-        return None
-    sec = _section_label(s)
-    q = T[lang]["stmt"].format(sec=sec) if sec else T[lang]["stmt_nosec"]
-    out = _assemble(s, "statement_true", q, text, false, lang)
-    out["swapped_term"] = term
+    text, _target, variants = found
+    lang = _lang(s)
+    rng = random.Random(int(hashlib.md5(f"{s['sentence_id']}|tf".encode()).hexdigest(), 16))
+    truth = rng.random() >= 0.5
+    shown, evidence = (text, None) if truth else variants[0]
+    sec = qa.short_section(_section_label(s))
+    question = (T[lang]["tf_sec"].format(sec=sec, s=shown) if sec and qa.needs_context(shown)
+                else T[lang]["tf"].format(s=shown))
+    yes, no = T[lang]["true"], T[lang]["false"]
+    out = _assemble(s, "true_false", question, yes if truth else no, [no if truth else yes], lang)
+    out.update(options=[yes, no], answer_index=0 if truth else 1, shown_statement=shown)
+    if evidence:
+        out["falsity_evidence"] = [evidence]
+        if evidence["kind"] == "definition":    # la phrase du cours qui définit l'autre terme
+            out["explanation"] += T[lang]["tf_proof"].format(t=_clean(evidence["contradicted_by"], lang))
+    return out
+
+
+# ── Quiz 1 — « Remettre dans l'ordre » (en QCM) ────────────────────────────────
+# Seulement les listes NUMÉROTÉES du cours (« 1. Création du job. 2. Configuration… ») dont l'ordre a
+# un sens : la plupart des éléments commencent par une action (« Créer », « Compilation », « define »),
+# ou la partie parle d'étapes / de cycle / de pipeline et les éléments ne sont pas des définitions
+# (« URI : … », « Ressource : … » : une liste numérotée n'est pas toujours une suite d'étapes).
+_STEP = re.compile(r"^\s*(?:(?:étape|step|phase)\s*(\d{1,2})\s*[:.)\-–]?|(\d{1,2})\s*[.)]|(\d{1,2})\s*[-–]\s)"
+                   r"\s*(?P<rest>\S.*)$", re.I)
+_ORDER_CUE = re.compile(r"\b(?:étapes?|steps?|processus|process|procédure|procedure|cycle|pipeline|workflow|"
+                        r"algorithm\w*|algorithme|déroulement|démarche|how to)\b", re.I)
+_EN_ACTIONS = {"define", "compute", "create", "build", "run", "install", "configure", "train", "update",
+               "initialize", "initialise", "choose", "select", "apply", "repeat", "calculate", "deploy", "test",
+               "write", "add", "open", "start", "stop", "check", "collect", "split", "load", "save", "evaluate",
+               "iterate", "send", "read", "fetch", "push", "pull", "commit", "compile", "package", "launch",
+               "set", "get", "remove", "clean", "prepare", "validate", "analyse", "analyze", "measure"}
+_NOT_VERB = {"premier", "dernier", "entier", "leur", "notre", "votre", "autre", "entre", "contre", "pour",
+             "cluster", "docker", "master", "serveur", "dossier", "fichier", "cahier", "papier", "clavier",
+             "métier", "plaisir", "avenir", "désir", "loisir", "noir", "soir", "miroir", "espoir", "titre",
+             "filtre", "centre", "ordre", "nombre", "membre", "chiffre", "livre", "libre", "propre", "lettre",
+             "paramètre", "registre", "container", "conteneur", "manager", "worker", "user", "owner", "layer",
+             "mètre", "fenêtre", "maître", "autour", "après", "parmi", "other", "under", "after", "never"}
+ORDER_MIN, ORDER_MAX, ORDER_ITEM_WORDS = 3, 5, 14
+
+
+def _is_action(item: str) -> bool:
+    words = re.findall(r"[A-Za-zÀ-ÿ'’]+", item)
+    if not words:
+        return False
+    w = words[0].lower()
+    if w in ("se", "s'", "s’", "to") and len(words) > 1:
+        w = words[1].lower()
+    w = re.sub(r"^[sl]['’]", "", w)
+    if w in _EN_ACTIONS:
+        return True
+    if len(w) > 5 and w.endswith(("tion", "sion", "ment", "age")):
+        return True                             # « Compilation », « Lancement », « Nettoyage »
+    return len(w) >= 5 and w.endswith(("er", "ir", "re")) and w not in _NOT_VERB   # infinitif
+
+
+def _step_runs(lines: list[dict]) -> list[list[tuple[int, str, dict]]]:
+    """Suites numérotées 1, 2, 3… consécutives dans une même partie du cours."""
+    runs, cur = [], []
+    for ln in lines:
+        text = re.sub(r"\s+", " ", ln.get("text") or "").strip()
+        if "title" in str(ln.get("block_type") or ""):
+            if cur:
+                runs.append(cur)
+            cur = []
+            continue
+        m = _STEP.match(text)
+        if not m:
+            if cur and "image" not in str(ln.get("block_type") or ""):
+                runs.append(cur)
+                cur = []
+            continue
+        k = int(next(g for g in m.groups()[:3] if g))
+        item = (k, m.group("rest").strip().rstrip(" ;.,"), ln)
+        if cur and k == cur[-1][0] + 1 and ln.get("section_title") == cur[-1][2].get("section_title"):
+            cur.append(item)
+        elif k == 1:
+            if cur:
+                runs.append(cur)
+            cur = [item]
+        elif cur:
+            runs.append(cur)
+            cur = []
+    if cur:
+        runs.append(cur)
+    return [r for r in runs if len(r) >= ORDER_MIN]
+
+
+def order_questions(lines: list[dict], vocab: CourseVocabulary) -> list[dict]:
+    """« Remettez dans l'ordre les étapes… » : les étapes sont montrées mélangées (A, B, C…), les
+    options sont des ordres (« B → C → A »), un seul est celui du cours. Distracteurs : l'ordre du
+    cours avec deux étapes voisines échangées, inversé ou décalé (plausibles, jamais justes)."""
+    from itertools import permutations
+    out, seen = [], set()
+    for run in _step_runs(lines):
+        items = [t for _k, t, _ln in run]
+        key = tuple(norm(t) for t in items)
+        if key in seen or len(set(key)) != len(key):
+            continue
+        seen.add(key)
+        first = run[0][2]
+        lang = _lang(first)
+        section = first.get("section_title") or ""
+        actions = sum(_is_action(t) for t in items) / len(items)
+        defs = sum(bool(re.match(r"^[^:]{1,40}\s[:→]\s", t)) for t in items) / len(items)
+        if not (actions >= 2 / 3 or (_ORDER_CUE.search(section) and defs < 0.5)):
+            continue
+        if any(len(t.split()) > ORDER_ITEM_WORDS or len(t) < 3 or _noisy(t, vocab) for t in items):
+            continue
+        rng = random.Random(int(hashlib.md5(f"{first['sentence_id']}|order".encode()).hexdigest(), 16))
+        size = min(len(items), ORDER_MAX)
+        start = rng.randrange(len(items) - size + 1)
+        steps = items[start:start + size]
+        shown = list(range(size))
+        while shown == sorted(shown):
+            rng.shuffle(shown)
+        letter = {idx: chr(65 + pos) for pos, idx in enumerate(shown)}    # étape -> lettre affichée
+
+        def seq(order):
+            return " → ".join(letter[i] for i in order)
+
+        truth = list(range(size))
+        cands = []
+        for i in range(size - 1):                   # deux étapes voisines échangées
+            o = truth[:]
+            o[i], o[i + 1] = o[i + 1], o[i]
+            cands.append(o)
+        cands += [truth[::-1], truth[1:] + truth[:1], truth[-1:] + truth[:-1]]
+        if size <= 4:
+            cands += [list(p) for p in permutations(truth)]
+        answer = seq(truth)
+        dis = []
+        for o in cands:
+            if seq(o) != answer and seq(o) not in dis:
+                dis.append(seq(o))
+        head, tail = dis[:max(0, size - 1)], dis[max(0, size - 1):]
+        rng.shuffle(head)
+        dis = (head + tail)[:3]
+        if len(dis) < 3:
+            continue
+        sec = qa.short_section(_section_label(first))
+        listing = " ; ".join(f"({letter[i]}) {steps[i]}" for i in shown)
+        question = (T[lang]["order"].format(sec=sec, items=listing) if sec
+                    else T[lang]["order_nosec"].format(items=listing))
+        s = dict(first, text=" ; ".join(steps), knowledge_type="PROCESS")
+        q = _assemble(s, "order_steps", question, answer, dis, lang)
+        q["explanation"] = T[lang]["order_expl"].format(
+            p=first.get("page", "?"), sec=first.get("section_title", ""),
+            t=" ; ".join(f"{n + 1}. {t}" for n, t in enumerate(steps)))
+        q["source_text"] = " ; ".join(steps)
+        out.append(q)
     return out
 
 
@@ -555,9 +958,11 @@ def association_questions(sentences: list[dict], vocab: CourseVocabulary) -> lis
                 dis += _fill(vocab, label, s["text"], excl, 3 - len(dis), lower=label[:1].islower())
                 if len(dis) < 3:
                     continue
-                sec = _section_label(s) or s.get("concept") or ""
-                out.append(_assemble(s, "association_category", T[lang]["assoc_cat"].format(sec=sec, item=item),
-                                     label, dis[:3], lang, target=item))
+                sec = qa.short_section(_section_label(s) or s.get("concept") or "")
+                if not sec or _weak(label, vocab):
+                    continue
+                stem = qa.pick(lang, "assoc_cat", f"{s['sentence_id']}|{item}").format(sec=sec, item=item)
+                out.append(_assemble(s, "association_category", stem, label, dis[:3], lang, target=item))
         # exemples -> terme
         items = {norm(i): i for _, i, _ in ex}
         if len(ex) >= MIN_LIST and len(items) == len(ex):
@@ -570,10 +975,12 @@ def association_questions(sentences: list[dict], vocab: CourseVocabulary) -> lis
                 dis += _head_fill(item, texts, excl, 3 - len(dis))
                 if len(dis) < 3:
                     continue
-                sec = _section_label(s) or s.get("concept") or ""
-                out.append(_assemble(s, "association_examples",
-                                     T[lang]["assoc_ex"].format(sec=sec, ex=", ".join(_label_parts(label))),
-                                     item, dis[:3], lang, target=item))
+                sec = qa.short_section(_section_label(s) or s.get("concept") or "")
+                if not sec or _weak(item, vocab):
+                    continue
+                stem = qa.pick(lang, "assoc_ex", f"{s['sentence_id']}|{item}").format(
+                    sec=sec, ex=", ".join(_label_parts(label)))
+                out.append(_assemble(s, "association_examples", stem, item, dis[:3], lang, target=item))
     return out
 
 
@@ -581,6 +988,9 @@ def association_questions(sentences: list[dict], vocab: CourseVocabulary) -> lis
 _POL_WORDS = re.compile(r"(?i)\b(?:advantages?|drawbacks?|disadvantages?|limitations?|limits?|benefits?|pros|cons|"
                         r"avantages?|inconv[ée]nients?|limites?|atouts?|of|the|de|des|du|les)\b")
 _TRAIL_CONNECTOR = re.compile(r"(?i)\s+(?:while|whereas|and|or|but|mais|et|ou|alors que|tandis que)\s*$")
+# sous-titre « Problème : » / « Problem: » seul : présente le problème qu'une solution résout (« Patron MVC »),
+# ce ne sont pas des inconvénients (audit des distracteurs : 3 « pourrait être juste » sur MVC)
+_PROBLEM_HEADER = re.compile(r"(?i)\s*(?:le |the )?(?:probl[eè]mes?|problems?)(?: pos[ée]s?)?\s*[:.\-–]?\s*")
 
 
 def inline_polarity_items(sentences: list[dict]) -> list[tuple[dict, str, str]]:
@@ -592,6 +1002,9 @@ def inline_polarity_items(sentences: list[dict]) -> list[tuple[dict, str, str]]:
         n = len(t.split())
         key = (s.get("section_id"), s.get("page"))
         if n <= 4 and not t.endswith("."):
+            if _PROBLEM_HEADER.fullmatch(t):
+                cur = None                      # « Problème : » (MVC) : l'énoncé du problème résolu, pas des inconvénients
+                continue
             pol = ("DISADVANTAGE" if CUES["cue_disadvantage"].search(t) else
                    "ADVANTAGE" if CUES["cue_advantage"].search(t) else None)
             if pol:
@@ -639,8 +1052,12 @@ def _eval_text(s: dict) -> str:
 def evaluation_pool(sentences: list[dict], extra: list[tuple[dict, str, str]] = ()) -> dict[str, list[dict]]:
     pool: dict[str, list[dict]] = {"ADVANTAGE": [], "DISADVANTAGE": []}
     for s, pol, topic in extra:
-        pool[pol].append({"text": _eval_text(s),
+        pool[pol].append({"text": _eval_text(s), "src": s, "label": topic or s.get("concept") or "",
                           "topics": {t for t in (_topic(s), norm(topic)) if t}})
+    # liste du cours sous un sous-titre « Avantages » / « Inconvénients » : elle fait foi. Une phrase que le
+    # classifieur range dans l'autre polarité (« N'est pas efficace lorsque … », lu comme un avantage à cause
+    # de « efficace ») n'entre pas dans le réservoir : sinon la bonne réponse serait fausse.
+    listed = {pol: {norm(x["text"]) for x in items} for pol, items in pool.items()}
     for s in sentences:
         if s.get("importance") == "IMPORTANT" or s.get("quiz_candidate"):
             pol = polarity(s)
@@ -648,9 +1065,47 @@ def evaluation_pool(sentences: list[dict], extra: list[tuple[dict, str, str]] = 
                 txt = _eval_text(s)            # « Léger : Les conteneurs … » -> « Les conteneurs … »
                 if any(norm(x["text"]) == norm(txt.rstrip(" ,;:")) for x in pool[pol]):
                     continue
-                pool[pol].append({"text": txt.rstrip(" ,;:"),
+                if norm(txt.rstrip(" ,;:")) in listed["DISADVANTAGE" if pol == "ADVANTAGE" else "ADVANTAGE"]:
+                    continue
+                pool[pol].append({"text": txt.rstrip(" ,;:"), "src": s, "label": s.get("concept") or "",
                                   "topics": {t for t in (_topic(s), norm(s.get("concept") or "")) if t}})
     return pool
+
+
+def negative_evaluation_questions(pool: dict, vocab: CourseVocabulary) -> list[dict]:
+    """« Lequel de ces éléments n'est PAS un avantage de Docker ? » : trois avantages du cours sur le
+    même sujet + un inconvénient du même sujet (la bonne réponse), et inversement. L'apprenant doit
+    connaître toute la liste, pas seulement reconnaître une phrase."""
+    out = []
+    for target, others, key, tpl in (("DISADVANTAGE", "ADVANTAGE", "not_adv", "evaluation_not_advantage"),
+                                     ("ADVANTAGE", "DISADVANTAGE", "not_dis", "evaluation_not_disadvantage")):
+        topics = Counter(t for x in pool.get(others, []) for t in x["topics"])
+        for topic, n in topics.items():
+            if n < 3:
+                continue
+            same = [x for x in pool[others] if topic in x["topics"] and not _truncated(x["text"])
+                    and not _GARBLED.search(x["text"])][:3]
+            odd = [x for x in pool.get(target, []) if topic in x["topics"] and not _truncated(x["text"])
+                   and not _GARBLED.search(x["text"])]
+            if len(same) < 3 or not odd:
+                continue
+            ans = odd[0]
+            src = ans.get("src") or {}
+            if not src.get("sentence_id"):
+                continue
+            texts = [ans["text"], *(x["text"] for x in same)]
+            if len({norm(t) for t in texts}) < 4 or not qa.options_ok(texts) or any(_noisy(t, vocab) for t in texts):
+                continue
+            lang = _lang(src)
+            s = dict(src, concept=ans.get("label") or src.get("concept"))
+            stem = qa.pick(lang, key, f"{src['sentence_id']}|{key}").format(c=_concept_of(s, lang))
+            q = _assemble(s, tpl, stem, ans["text"], [x["text"] for x in same], lang, target=key)
+            what = {"fr": ("un inconvénient", "un avantage"), "en": ("a drawback", "an advantage")}[lang]
+            kind = what if key == "not_adv" else what[::-1]
+            q["explanation"] = ({"fr": f"« {ans['text']} » est {kind[0]}, pas {kind[1]}. ",
+                                 "en": f"“{ans['text']}” is {kind[0]}, not {kind[1]}. "}[lang] + q["explanation"])
+            out.append(q)
+    return out
 
 
 def _safe(make):
@@ -708,10 +1163,14 @@ def generate_questions(classified: dict, blocks: list[dict] | None = None) -> li
     """Une question (au plus) par phrase candidate, gabarit selon le type, avec replis.
     `blocks` (structured_content de l'analyse OCR), si fourni, sert aux questions sur les listes."""
     from app.ml.difficulty import prior_difficulty
-    sentences = classified.get("sentences", [])
+    # une seule langue par quiz : celle du cours (une ligne anglaise dans un cours français ne
+    # donne plus une question en anglais au milieu des autres)
+    lang = qa.course_language(classified.get("sentences", []), classified.get("language"))
+    sentences = [dict(s, language=lang) for s in classified.get("sentences", [])]
     vocab = CourseVocabulary(sentences)
-    lines = structure_lines(blocks, classified.get("course_id") or "course",
-                            (sentences[0].get("language") if sentences else "") or "") if blocks else sentences
+    vocab.course_words = qa.course_word_counts([s.get("text") or "" for s in sentences])
+    vocab.n_sentences = len(sentences)
+    lines = structure_lines(blocks, classified.get("course_id") or "course", lang) if blocks else sentences
     listed = inline_polarity_items(lines)
     pool = evaluation_pool(sentences, listed)
     out = []
@@ -721,19 +1180,23 @@ def generate_questions(classified: dict, blocks: list[dict] | None = None) -> li
         kt, sub = s.get("knowledge_type"), s.get("knowledge_subtype")
         if kt == "DEFINITION":
             # alternance terme -> définition / définition -> terme (variété sur les cours « glossaire »)
-            n_def = sum(1 for q in out if q["template"].startswith("definition"))
+            n_def = sum(1 for q in out if q["template"].startswith(("definition", "true_false")))
             first, second = (q_meaning, q_definition) if n_def % 2 else (q_definition, q_meaning)
             chain = [lambda s=s, f=first: f(s, vocab), lambda s=s, f=second: f(s, vocab),
                      lambda s=s: q_cloze(s, vocab), lambda s=s: q_statement(s, vocab)]
+            if n_def % 3 == 2:
+                # variété : une définition sur trois en « Vrai ou faux » (seulement si un terme FRÈRE
+                # défini dans la même partie la contredit, sinon on passe au gabarit suivant)
+                chain.insert(0, lambda s=s: q_true_false(s, vocab))
         elif kt == "EVALUATION" and sub in ("ADVANTAGE", "DISADVANTAGE"):
-            chain = [lambda s=s, sub=sub: q_evaluation(s, pool, sub), lambda s=s: q_statement(s, vocab),
+            chain = [lambda s=s, sub=sub: q_evaluation(s, pool, sub, vocab), lambda s=s: q_statement(s, vocab),
                      lambda s=s: q_cloze(s, vocab)]
         else:
-            # alternance : une phrase sur deux commence par l'affirmation exacte (variété)
-            first = q_statement if len(out) % 2 else q_cloze
-            second = q_cloze if first is q_statement else q_statement
-            chain = [lambda s=s, f=first: f(s, vocab), lambda s=s, f=second: f(s, vocab),
-                     lambda s=s: q_definition(s, vocab)]
+            # rotation (variété) : phrase à trous, affirmation exacte, vrai ou faux (Quiz 1)
+            rot = [q_cloze, q_statement, q_true_false]
+            k = len(out) % 3
+            order = rot[k:] + rot[:k]
+            chain = [lambda s=s, f=f: f(s, vocab) for f in order] + [lambda s=s: q_definition(s, vocab)]
         for make in chain:
             q = _safe(make)
             if q:
@@ -753,12 +1216,14 @@ def generate_questions(classified: dict, blocks: list[dict] | None = None) -> li
                 q["priority"] = "secondary"
                 out.append(q)
                 break
-    # questions « structurelles » : listes du cours (associations, avantages / inconvénients listés)
-    structural = [lambda: association_questions(lines, vocab)]
+    # questions « structurelles » : listes du cours (associations, avantages / inconvénients listés,
+    # « lequel n'est PAS un avantage ? »)
+    structural = [lambda: association_questions(lines, vocab), lambda: negative_evaluation_questions(pool, vocab),
+                  lambda: order_questions(lines, vocab) if blocks else []]
     for s, pol, topic in listed:
         s2 = dict(s, knowledge_type="EVALUATION", knowledge_subtype=pol, concept=topic or s.get("concept"))
         s2["difficulty"] = s.get("difficulty") or prior_difficulty(s2, "EVALUATION")[0]
-        structural.append(lambda s2=s2, pol=pol: [q_evaluation(s2, pool, pol)])
+        structural.append(lambda s2=s2, pol=pol: [q_evaluation(s2, pool, pol, vocab)])
     for make in structural:
         for q in _safe(make) or []:
             if not q:

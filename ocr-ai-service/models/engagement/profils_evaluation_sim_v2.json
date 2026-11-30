@@ -1,0 +1,728 @@
+{
+ "tag": "sim_v2",
+ "module": "app.engagement.profiles_v2",
+ "fit": {},
+ "simulateur": "v2",
+ "sources": {
+  "simulation": {
+   "source": "simulation",
+   "n_apprenants": 240,
+   "n_seances": 1688,
+   "k": 6,
+   "profils": {
+    "Profil mixte · bonne progression": 53,
+    "Survoleur": 44,
+    "Distrait (autres onglets)": 41,
+    "Profil mixte · progression faible": 40,
+    "Lecteur approfondi": 32,
+    "Inactif devant l'écran": 30
+   },
+   "interne": {
+    "silhouette": 0.281331,
+    "davies_bouldin": 1.246873,
+    "calinski_harabasz": 70.815163
+   },
+   "verite": {
+    "ari": 0.796631,
+    "ami": 0.804052,
+    "tableau": {
+     "attentif": {
+      "Distrait (autres onglets)": 0,
+      "Inactif devant l'écran": 1,
+      "Lecteur approfondi": 8,
+      "Profil mixte · bonne progression": 53,
+      "Profil mixte · progression faible": 2,
+      "Survoleur": 0
+     },
+     "decrocheur": {
+      "Distrait (autres onglets)": 0,
+      "Inactif devant l'écran": 4,
+      "Lecteur approfondi": 1,
+      "Profil mixte · bonne progression": 0,
+      "Profil mixte · progression faible": 35,
+      "Survoleur": 0
+     },
+     "distrait": {
+      "Distrait (autres onglets)": 40,
+      "Inactif devant l'écran": 2,
+      "Lecteur approfondi": 1,
+      "Profil mixte · bonne progression": 0,
+      "Profil mixte · progression faible": 2,
+      "Survoleur": 0
+     },
+     "inactif": {
+      "Distrait (autres onglets)": 0,
+      "Inactif devant l'écran": 23,
+      "Lecteur approfondi": 0,
+      "Profil mixte · bonne progression": 0,
+      "Profil mixte · progression faible": 1,
+      "Survoleur": 0
+     },
+     "lecteur_lent": {
+      "Distrait (autres onglets)": 0,
+      "Inactif devant l'écran": 0,
+      "Lecteur approfondi": 22,
+      "Profil mixte · bonne progression": 0,
+      "Profil mixte · progression faible": 0,
+      "Survoleur": 0
+     },
+     "survoleur": {
+      "Distrait (autres onglets)": 1,
+      "Inactif devant l'écran": 0,
+      "Lecteur approfondi": 0,
+      "Profil mixte · bonne progression": 0,
+      "Profil mixte · progression faible": 0,
+      "Survoleur": 44
+     }
+    }
+   },
+   "stabilite": {
+    "n_tirages": 100,
+    "ari_hors_sac_moyen": 0.890997,
+    "ari_hors_sac_p05": 0.762699,
+    "jaccard_par_profil": {
+     "Profil mixte · bonne progression": 0.908204,
+     "Inactif devant l'écran": 0.925439,
+     "Lecteur approfondi": 0.865401,
+     "Survoleur": 0.975393,
+     "Distrait (autres onglets)": 0.896935,
+     "Profil mixte · progression faible": 0.89982
+    }
+   },
+   "quiz": {
+    "circulaire": true,
+    "moyennes": {
+     "Distrait (autres onglets)": {
+      "mean": 0.643,
+      "count": 37
+     },
+     "Inactif devant l'écran": {
+      "mean": 0.726,
+      "count": 18
+     },
+     "Lecteur approfondi": {
+      "mean": 0.864,
+      "count": 30
+     },
+     "Profil mixte · bonne progression": {
+      "mean": 0.872,
+      "count": 53
+     },
+     "Profil mixte · progression faible": {
+      "mean": 0.75,
+      "count": 1
+     },
+     "Survoleur": {
+      "mean": 0.596,
+      "count": 41
+     }
+    },
+    "H": 93.482124,
+    "p_value": 0.0,
+    "epsilon2": 0.52518,
+    "n": 179,
+    "k": 5,
+    "deux_a_deux_holm": [
+     {
+      "a": "Profil mixte · bonne progression",
+      "b": "Survoleur",
+      "p": 0.0,
+      "p_holm": 0.0
+     },
+     {
+      "a": "Distrait (autres onglets)",
+      "b": "Profil mixte · bonne progression",
+      "p": 0.0,
+      "p_holm": 0.0
+     },
+     {
+      "a": "Lecteur approfondi",
+      "b": "Survoleur",
+      "p": 0.0,
+      "p_holm": 0.0
+     },
+     {
+      "a": "Distrait (autres onglets)",
+      "b": "Lecteur approfondi",
+      "p": 1e-06,
+      "p_holm": 7e-06
+     },
+     {
+      "a": "Inactif devant l'écran",
+      "b": "Profil mixte · bonne progression",
+      "p": 4e-05,
+      "p_holm": 0.00024
+     },
+     {
+      "a": "Inactif devant l'écran",
+      "b": "Survoleur",
+      "p": 0.000173,
+      "p_holm": 0.000865
+     },
+     {
+      "a": "Inactif devant l'écran",
+      "b": "Lecteur approfondi",
+      "p": 0.00182,
+      "p_holm": 0.00728
+     },
+     {
+      "a": "Distrait (autres onglets)",
+      "b": "Inactif devant l'écran",
+      "p": 0.04925,
+      "p_holm": 0.147749
+     },
+     {
+      "a": "Distrait (autres onglets)",
+      "b": "Survoleur",
+      "p": 0.138481,
+      "p_holm": 0.276962
+     },
+     {
+      "a": "Lecteur approfondi",
+      "b": "Profil mixte · bonne progression",
+      "p": 0.863092,
+      "p_holm": 0.863092
+     }
+    ]
+   },
+   "k_auto": 6,
+   "choix_k": [
+    {
+     "k": 2,
+     "silhouette": 0.205154,
+     "davies_bouldin": 1.872487,
+     "calinski_harabasz": 56.493913,
+     "stabilite": 0.453665,
+     "plus_petit": 99,
+     "part_plus_petit": 0.462617,
+     "inertie": 1182.805213,
+     "admissible": false,
+     "rang_moyen": 7.0
+    },
+    {
+     "k": 3,
+     "silhouette": 0.270815,
+     "davies_bouldin": 1.408806,
+     "calinski_harabasz": 69.515567,
+     "stabilite": 0.872363,
+     "plus_petit": 34,
+     "part_plus_petit": 0.158879,
+     "inertie": 902.999673,
+     "admissible": true,
+     "rang_moyen": 2.5
+    },
+    {
+     "k": 4,
+     "silhouette": 0.267683,
+     "davies_bouldin": 1.454822,
+     "calinski_harabasz": 66.627561,
+     "stabilite": 0.734934,
+     "plus_petit": 33,
+     "part_plus_petit": 0.154206,
+     "inertie": 767.487901,
+     "admissible": true,
+     "rang_moyen": 5.0
+    },
+    {
+     "k": 5,
+     "silhouette": 0.293675,
+     "davies_bouldin": 1.240652,
+     "calinski_harabasz": 66.374943,
+     "stabilite": 0.780728,
+     "plus_petit": 28,
+     "part_plus_petit": 0.130841,
+     "inertie": 659.814857,
+     "admissible": true,
+     "rang_moyen": 3.0
+    },
+    {
+     "k": 6,
+     "silhouette": 0.293746,
+     "davies_bouldin": 1.22882,
+     "calinski_harabasz": 66.912609,
+     "stabilite": 0.87099,
+     "plus_petit": 28,
+     "part_plus_petit": 0.130841,
+     "inertie": 574.281649,
+     "admissible": true,
+     "rang_moyen": 1.5
+    },
+    {
+     "k": 7,
+     "silhouette": 0.269128,
+     "davies_bouldin": 1.260516,
+     "calinski_harabasz": 61.959778,
+     "stabilite": 0.78273,
+     "plus_petit": 27,
+     "part_plus_petit": 0.126168,
+     "inertie": 535.777721,
+     "admissible": true,
+     "rang_moyen": 3.75
+    },
+    {
+     "k": 8,
+     "silhouette": 0.259542,
+     "davies_bouldin": 1.345059,
+     "calinski_harabasz": 57.068703,
+     "stabilite": 0.736516,
+     "plus_petit": 12,
+     "part_plus_petit": 0.056075,
+     "inertie": 509.657677,
+     "admissible": true,
+     "rang_moyen": 5.25
+    }
+   ],
+   "n_confirmes": 214,
+   "forme_sur": "confirmes",
+   "noms": {
+    "0": "Profil mixte · bonne progression",
+    "1": "Inactif devant l'écran",
+    "2": "Lecteur approfondi",
+    "3": "Survoleur",
+    "4": "Distrait (autres onglets)",
+    "5": "Profil mixte · progression faible"
+   },
+   "preuves": {
+    "0": "aucun comportement ne concerne au moins 60% des apprenants du profil (survoleur, distrait, inactif : survoleur 0%, distrait 11%, inactif devant l'écran 0% ; lecture attentive 53%)",
+    "1": "reste inactif 27% du temps (moyenne 10%) — vrai pour 96% des apprenants du profil",
+    "2": "62% des apprenants du profil lisent sans distraction notable (survol < 20 %, hors page < 10 %, inactivité < 10 %) ; 75% d'entre eux lisent nettement plus lentement que le temps attendu",
+    "3": "survole 35% des diapositives (moyenne 10%) — vrai pour 91% des apprenants du profil",
+    "4": "passe 33% du temps sur un autre onglet (moyenne 17%) — vrai pour 98% des apprenants du profil",
+    "5": "aucun comportement ne concerne au moins 60% des apprenants du profil (survoleur, distrait, inactif : survoleur 0%, distrait 57%, inactif devant l'écran 0% ; lecture attentive 4%); progression faible (39% du cours)"
+   },
+   "statuts": {
+    "confirme": 196,
+    "provisoire": 26,
+    "ambigu": 18
+   },
+   "sources": {
+    "Distrait (autres onglets)": {
+     "n": 41,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Inactif devant l'écran": {
+     "n": 30,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Lecteur approfondi": {
+     "n": 32,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Profil mixte · bonne progression": {
+     "n": 53,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Profil mixte · progression faible": {
+     "n": 40,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Survoleur": {
+     "n": 44,
+     "composition": {
+      "simulation": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    }
+   },
+   "sensibilite_ablation": {
+    "k_fixe": 6,
+    "sensibilite": {
+     "plafonds_1_99": {
+      "ari_vs_reference": 0.94,
+      "noms_changes": 0.025,
+      "ari_verite": 0.767,
+      "silhouette": 0.275
+     },
+     "plafonds_10_90": {
+      "ari_vs_reference": 0.918,
+      "noms_changes": 0.575,
+      "ari_verite": 0.746,
+      "silhouette": 0.274
+     },
+     "seuils_noms_x0.75": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.742,
+      "ari_verite": 0.797,
+      "silhouette": 0.281
+     },
+     "seuils_noms_x1.25": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.797,
+      "silhouette": 0.281
+     },
+     "k_5": {
+      "ari_vs_reference": 0.794,
+      "noms_changes": 0.521,
+      "ari_verite": 0.707,
+      "silhouette": 0.284
+     },
+     "k_7": {
+      "ari_vs_reference": 0.836,
+      "noms_changes": 0.588,
+      "ari_verite": 0.693,
+      "silhouette": 0.258
+     },
+     "graines_ari_moyen": 0.987
+    },
+    "ablation": {
+     "sans_lecture": {
+      "ari_vs_reference": 0.51,
+      "noms_changes": 0.863,
+      "ari_verite": 0.401,
+      "silhouette": 0.258
+     },
+     "sans_attention": {
+      "ari_vs_reference": 0.515,
+      "noms_changes": 0.812,
+      "ari_verite": 0.455,
+      "silhouette": 0.299
+     },
+     "sans_engagement": {
+      "ari_vs_reference": 0.591,
+      "noms_changes": 0.325,
+      "ari_verite": 0.559,
+      "silhouette": 0.284
+     },
+     "sans_regularite": {
+      "ari_vs_reference": 0.892,
+      "noms_changes": 0.562,
+      "ari_verite": 0.725,
+      "silhouette": 0.327
+     }
+    }
+   }
+  },
+  "demonstration": {
+   "source": "demonstration",
+   "n_apprenants": 40,
+   "n_seances": 211,
+   "k": 2,
+   "profils": {
+    "Profil mixte": 32,
+    "Survoleur": 8
+   },
+   "interne": {
+    "silhouette": 0.303633,
+    "davies_bouldin": 1.118214,
+    "calinski_harabasz": 14.089554
+   },
+   "verite": {
+    "ari": 0.16968,
+    "ami": 0.362454,
+    "tableau": {
+     "attentif": {
+      "Profil mixte": 7,
+      "Survoleur": 0
+     },
+     "decrocheur": {
+      "Profil mixte": 2,
+      "Survoleur": 1
+     },
+     "distrait_onglets": {
+      "Profil mixte": 11,
+      "Survoleur": 0
+     },
+     "inactif": {
+      "Profil mixte": 6,
+      "Survoleur": 0
+     },
+     "lecteur_lent": {
+      "Profil mixte": 6,
+      "Survoleur": 0
+     },
+     "survoleur": {
+      "Profil mixte": 0,
+      "Survoleur": 7
+     }
+    }
+   },
+   "stabilite": {
+    "n_tirages": 100,
+    "ari_hors_sac_moyen": 0.750336,
+    "ari_hors_sac_p05": -0.059399,
+    "jaccard_par_profil": {
+     "Survoleur": 0.821894,
+     "Profil mixte": 0.910966
+    }
+   },
+   "quiz": {
+    "circulaire": true,
+    "moyennes": {
+     "Profil mixte": {
+      "mean": 0.732,
+      "count": 28
+     },
+     "Survoleur": {
+      "mean": 0.7,
+      "count": 5
+     }
+    },
+    "H": 0.097537,
+    "p_value": 0.754806,
+    "epsilon2": 0.003048,
+    "n": 33,
+    "k": 2,
+    "deux_a_deux_holm": [
+     {
+      "a": "Profil mixte",
+      "b": "Survoleur",
+      "p": 0.774661,
+      "p_holm": 0.774661
+     }
+    ]
+   },
+   "k_auto": 2,
+   "choix_k": [
+    {
+     "k": 2,
+     "silhouette": 0.351462,
+     "davies_bouldin": 0.895984,
+     "calinski_harabasz": 11.997865,
+     "stabilite": 0.60896,
+     "plus_petit": 5,
+     "part_plus_petit": 0.151515,
+     "inertie": 142.751273,
+     "admissible": true,
+     "rang_moyen": 4.25
+    },
+    {
+     "k": 3,
+     "silhouette": 0.341122,
+     "davies_bouldin": 1.143275,
+     "calinski_harabasz": 12.152621,
+     "stabilite": 0.451337,
+     "plus_petit": 5,
+     "part_plus_petit": 0.151515,
+     "inertie": 109.381704,
+     "admissible": false,
+     "rang_moyen": 6.25
+    },
+    {
+     "k": 4,
+     "silhouette": 0.323089,
+     "davies_bouldin": 1.109533,
+     "calinski_harabasz": 13.934944,
+     "stabilite": 0.624878,
+     "plus_petit": 4,
+     "part_plus_petit": 0.121212,
+     "inertie": 81.09616,
+     "admissible": true,
+     "rang_moyen": 5.5
+    },
+    {
+     "k": 5,
+     "silhouette": 0.348353,
+     "davies_bouldin": 0.94212,
+     "calinski_harabasz": 14.452569,
+     "stabilite": 0.709878,
+     "plus_petit": 2,
+     "part_plus_petit": 0.060606,
+     "inertie": 64.607648,
+     "admissible": false,
+     "rang_moyen": 3.25
+    },
+    {
+     "k": 6,
+     "silhouette": 0.366783,
+     "davies_bouldin": 0.909781,
+     "calinski_harabasz": 13.944248,
+     "stabilite": 0.681507,
+     "plus_petit": 2,
+     "part_plus_petit": 0.060606,
+     "inertie": 55.272245,
+     "admissible": false,
+     "rang_moyen": 2.5
+    },
+    {
+     "k": 7,
+     "silhouette": 0.36237,
+     "davies_bouldin": 0.849562,
+     "calinski_harabasz": 15.180087,
+     "stabilite": 0.660951,
+     "plus_petit": 2,
+     "part_plus_petit": 0.060606,
+     "inertie": 43.969739,
+     "admissible": false,
+     "rang_moyen": 2.0
+    },
+    {
+     "k": 8,
+     "silhouette": 0.337357,
+     "davies_bouldin": 0.926837,
+     "calinski_harabasz": 15.299064,
+     "stabilite": 0.567504,
+     "plus_petit": 2,
+     "part_plus_petit": 0.060606,
+     "inertie": 37.473472,
+     "admissible": false,
+     "rang_moyen": 4.25
+    }
+   ],
+   "n_confirmes": 33,
+   "forme_sur": "confirmes",
+   "noms": {
+    "0": "Survoleur",
+    "1": "Profil mixte"
+   },
+   "preuves": {
+    "0": "survole 51% des diapositives (moyenne 12%) — vrai pour 100% des apprenants du profil",
+    "1": "aucun comportement ne concerne au moins 60% des apprenants du profil (survoleur, distrait, inactif : survoleur 0%, distrait 36%, inactif devant l'écran 14% ; lecture attentive 36%)"
+   },
+   "statuts": {
+    "confirme": 33,
+    "provisoire": 7
+   },
+   "sources": {
+    "Profil mixte": {
+     "n": 32,
+     "composition": {
+      "demonstration": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    },
+    "Survoleur": {
+     "n": 8,
+     "composition": {
+      "demonstration": 1.0
+     },
+     "artefact_probable": false,
+     "alerte": null
+    }
+   },
+   "sensibilite_ablation": {
+    "k_fixe": 2,
+    "sensibilite": {
+     "plafonds_1_99": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.295
+     },
+     "plafonds_10_90": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.308
+     },
+     "seuils_noms_x0.75": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.304
+     },
+     "seuils_noms_x1.25": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.304
+     },
+     "k_3": {
+      "ari_vs_reference": 0.654,
+      "noms_changes": 0.8,
+      "ari_verite": 0.278,
+      "silhouette": 0.315
+     },
+     "graines_ari_moyen": 1.0
+    },
+    "ablation": {
+     "sans_lecture": {
+      "ari_vs_reference": -0.118,
+      "noms_changes": 1.0,
+      "ari_verite": 0.05,
+      "silhouette": 0.315
+     },
+     "sans_attention": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.435
+     },
+     "sans_engagement": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.351
+     },
+     "sans_regularite": {
+      "ari_vs_reference": 1.0,
+      "noms_changes": 0.0,
+      "ari_verite": 0.17,
+      "silhouette": 0.362
+     }
+    }
+   }
+  }
+ },
+ "transfert_simulation_vers_demonstration": {
+  "ari": 0.678873,
+  "ami": 0.72698,
+  "tableau": {
+   "attentif": {
+    "Distrait (autres onglets)": 0,
+    "Inactif devant l'écran": 1,
+    "Lecteur approfondi": 6,
+    "Profil mixte · progression faible": 0,
+    "Survoleur": 0
+   },
+   "decrocheur": {
+    "Distrait (autres onglets)": 0,
+    "Inactif devant l'écran": 0,
+    "Lecteur approfondi": 0,
+    "Profil mixte · progression faible": 2,
+    "Survoleur": 1
+   },
+   "distrait_onglets": {
+    "Distrait (autres onglets)": 10,
+    "Inactif devant l'écran": 0,
+    "Lecteur approfondi": 0,
+    "Profil mixte · progression faible": 1,
+    "Survoleur": 0
+   },
+   "inactif": {
+    "Distrait (autres onglets)": 0,
+    "Inactif devant l'écran": 5,
+    "Lecteur approfondi": 0,
+    "Profil mixte · progression faible": 1,
+    "Survoleur": 0
+   },
+   "lecteur_lent": {
+    "Distrait (autres onglets)": 0,
+    "Inactif devant l'écran": 0,
+    "Lecteur approfondi": 6,
+    "Profil mixte · progression faible": 0,
+    "Survoleur": 0
+   },
+   "survoleur": {
+    "Distrait (autres onglets)": 0,
+    "Inactif devant l'écran": 0,
+    "Lecteur approfondi": 0,
+    "Profil mixte · progression faible": 0,
+    "Survoleur": 7
+   }
+  }
+ },
+ "reel": "en attente : lancer avec --reel <export CSV> (scripts/export_engagement.py)"
+}

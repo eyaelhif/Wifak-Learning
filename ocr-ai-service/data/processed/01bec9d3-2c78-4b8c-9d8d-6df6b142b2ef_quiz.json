@@ -1,0 +1,510 @@
+{
+  "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+  "source_file": "Chap2_Hadoop.pdf",
+  "report": {
+    "n_generated": 19,
+    "n_valid": 14,
+    "rejections": {
+      "E6": 5
+    },
+    "warnings": {
+      "W3": 2,
+      "W1": 1
+    },
+    "by_template": {
+      "definition_term": 5,
+      "definition_meaning": 4,
+      "cloze_term": 4,
+      "statement_true": 1
+    },
+    "by_difficulty": {
+      "EASY": 13,
+      "MEDIUM": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0017",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Hadoop » du cours) :\n« _____ n’est pas conçu pour des requêtes temps réel ou de faible latence. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0018",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Hadoop » du cours) :\n« _____ est performant dans le traitement des batch hors ligne d’un grand volume de données. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0028",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Au début, _____ a été connu par ses deux principaux composants »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0050",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Distribution Hadoop » du cours) :\n« Packager les produits _____ dans divers format d’installation »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0051",
+        "template": "cloze_term",
+        "question": "Complétez (partie « Distribution Hadoop » du cours) :\n« Les distributions peuvent fournir des scripts additionnels pour exécuter _____ »",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "1f1514954d1e",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« que ce soit au niveau du stockage ou traitement, les noeuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance. »",
+      "options": [
+        "gestion des défaillances",
+        "Stockage des données",
+        "coût réduit",
+        "montée en charge"
+      ],
+      "answer": "gestion des défaillances",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 6, « Atouts de Hadoop ») : « La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les noeuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance. »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0012",
+      "section_id": 7,
+      "section_title": "Atouts de Hadoop",
+      "page": 6,
+      "source_text": "La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance.",
+      "concept": "gestion des défaillances",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "e0dbdbf93e32",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « complexité réduite » ?",
+      "options": [
+        "Que ce soit au niveau du stockage ou traitement, les noeuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance.",
+        "HDFS (Hadoop Distributed File System)",
+        "Capacité d'analyse et de traitement des données à grande échelle.",
+        "Garantie d’une montée en charge maximale."
+      ],
+      "answer": "Capacité d'analyse et de traitement des données à grande échelle.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 6, « Atouts de Hadoop ») : « La complexité réduite : capacité d'analyse et de traitement des données à grande échelle. »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0015",
+      "section_id": 7,
+      "section_title": "Atouts de Hadoop",
+      "page": 6,
+      "source_text": "La complexité réduite : capacité d'analyse et de traitement des données à grande échelle.",
+      "concept": "complexité réduite",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d052790ece23",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût »",
+      "options": [
+        "coût réduit",
+        "gestion des défaillances",
+        "complexité réduite",
+        "Stockage des données"
+      ],
+      "answer": "coût réduit",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 6, « Atouts de Hadoop ») : « Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0016",
+      "section_id": 7,
+      "section_title": "Atouts de Hadoop",
+      "page": 6,
+      "source_text": "Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût",
+      "concept": "coût réduit",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "e89f502dac36",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Stockage des données » ?",
+      "options": [
+        "Garantie d’une montée en charge maximale.",
+        "Data warehouse avec interface SQL.",
+        "HDFS (Hadoop Distributed File System)",
+        "Planificateur et manager du workflow Hadoop"
+      ],
+      "answer": "HDFS (Hadoop Distributed File System)",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 8, « Hadoop ») : « Stockage des données : HDFS (Hadoop Distributed File System) »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0021",
+      "section_id": 9,
+      "section_title": "Hadoop",
+      "page": 8,
+      "source_text": "Stockage des données : HDFS (Hadoop Distributed File System)",
+      "concept": "Stockage des données",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "fff8030abe57",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« framework de traitement des données distribuées »",
+      "options": [
+        "Pig",
+        "HBase",
+        "MapReduce",
+        "Oozie"
+      ],
+      "answer": "MapReduce",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « MapReduce : framework de traitement des données distribuées »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0030",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "MapReduce : framework de traitement des données distribuées",
+      "concept": "MapReduce",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "8dbec0653320",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « HBase » ?",
+      "options": [
+        "Planificateur et manager du workflow Hadoop",
+        "Framework de traitement des données distribuées",
+        "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+        "Langage de traitement de données"
+      ],
+      "answer": "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « HBase: base de données Hadoop orientée colonne; supporte batch et lecture aléatoire. »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0032",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "HBase: base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+      "concept": "HBase",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W1"
+        ]
+      }
+    },
+    {
+      "question_id": "95070b821e83",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Planificateur et manager du workflow Hadoop »",
+      "options": [
+        "Oozie",
+        "Pig",
+        "Hive",
+        "HBase"
+      ],
+      "answer": "Oozie",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « Oozie: Planificateur et manager du workflow Hadoop »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0033",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "Oozie: Planificateur et manager du workflow Hadoop",
+      "concept": "Oozie",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5db08dda73cf",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "D'après le cours, que désigne « Pig » ?",
+      "options": [
+        "Planificateur et manager du workflow Hadoop",
+        "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+        "Framework de traitement des données distribuées",
+        "Langage de traitement de données"
+      ],
+      "answer": "Langage de traitement de données",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « Pig: Langage de traitement de données »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0034",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "Pig: Langage de traitement de données",
+      "concept": "Pig",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0da5333787df",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à la description suivante ?\n« Data warehouse avec interface SQL. »",
+      "options": [
+        "Oozie",
+        "HBase",
+        "Pig",
+        "Hive"
+      ],
+      "answer": "Hive",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « Hive: Data warehouse avec interface SQL. »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0035",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "Hive: Data warehouse avec interface SQL.",
+      "concept": "Hive",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a391b5540d8e",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Connexion du _____ à partir d’outils externes »",
+      "options": [
+        "BD",
+        "HDFS",
+        "SQL",
+        "CDH"
+      ],
+      "answer": "HDFS",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 12, « Ecosystème Hadoop ») : « Connexion du HDFS à partir d’outils externes »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0043",
+      "section_id": 13,
+      "section_title": "Ecosystème Hadoop",
+      "page": 12,
+      "source_text": "Connexion du HDFS à partir d’outils externes",
+      "concept": "Ecosystème Hadoop",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "641b0f5e1d3a",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Prend les données à partir d’une base de données traditionnelle, et les met dans _____, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster »",
+      "options": [
+        "SQL",
+        "CDH",
+        "HDFS",
+        "BD"
+      ],
+      "answer": "HDFS",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 12, « Ecosystème Hadoop ») : « Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0044",
+      "section_id": 13,
+      "section_title": "Ecosystème Hadoop",
+      "page": 12,
+      "source_text": "Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster",
+      "concept": "Ecosystème Hadoop",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "e7dda033e1fe",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le _____ »",
+      "options": [
+        "BD",
+        "HDFS",
+        "CDH",
+        "SQL"
+      ],
+      "answer": "HDFS",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 12, « Ecosystème Hadoop ») : « Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le HDFS »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0045",
+      "section_id": 13,
+      "section_title": "Ecosystème Hadoop",
+      "page": 12,
+      "source_text": "Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le HDFS",
+      "concept": "Ecosystème Hadoop",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2a0746c749d9",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (partie « Ecosystème Hadoop » du cours) :\n« Un navigateur pour HDFS et _____ »",
+      "options": [
+        "Oozie",
+        "Hive",
+        "Hadoop",
+        "HBase"
+      ],
+      "answer": "HBase",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 11, « Ecosystème Hadoop ») : « Un navigateur pour HDFS et HBase »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0038",
+      "section_id": 12,
+      "section_title": "Ecosystème Hadoop",
+      "page": 11,
+      "source_text": "Un navigateur pour HDFS et HBase",
+      "concept": "Ecosystème Hadoop",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a6ec2820cd81",
+      "template": "statement_true",
+      "target": null,
+      "question": "D'après le cours (partie « Ecosystème Hadoop »), laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants",
+        "Aujourd'hui, en plus de HDFS et Hadoop, on trouve plusieurs autres composants",
+        "Aujourd'hui, en plus de HDFS et Pig, on trouve plusieurs autres composants",
+        "Aujourd'hui, en plus de HDFS et HBase, on trouve plusieurs autres composants"
+      ],
+      "answer": "Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 10, « Ecosystème Hadoop ») : « Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants : »",
+      "course_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+      "sentence_id": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef::0031",
+      "section_id": 11,
+      "section_title": "Ecosystème Hadoop",
+      "page": 10,
+      "source_text": "Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants :",
+      "concept": "Ecosystème Hadoop",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "MapReduce",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+{
+  "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+  "source_file": "Three-Lines-Model-Updated-French.pdf",
+  "report": {
+    "n_generated": 10,
+    "n_valid": 10,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "cloze_term": 9,
+      "statement_true": 1
+    },
+    "by_difficulty": {
+      "EASY": 8,
+      "MEDIUM": 2
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "16ee4977bfbb",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Pour autant, la gestion des risques demeure l’apanage des rôles de première ligne et s’inscrit dans le périmètre d’action du _____. »",
+      "options": [
+        "gouvernance",
+        "TROIS",
+        "management",
+        "ERM"
+      ],
+      "answer": "management",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « Principe no 3 : Le Management et les rôles de la première et deuxième lignes La responsabilité du management d’atteindre ») : « Pour autant, la gestion des risques demeure l’apanage des rôles de première ligne et s’inscrit dans le périmètre d’action du management. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0048",
+      "section_id": 8,
+      "section_title": "Principe no 3 : Le Management et les rôles de la première et deuxième lignes La responsabilité du management d’atteindre",
+      "page": 5,
+      "source_text": "Pour autant, la gestion des risques demeure l’apanage des rôles de première ligne et s’inscrit dans le périmètre d’action du management.",
+      "concept": "",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "54a1ff0c5d64",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Instaure les structures et les processus de _____, y compris les comités auxiliaires si nécessaire. »",
+      "options": [
+        "gouvernance",
+        "management",
+        "Structure, rôles",
+        "ERM"
+      ],
+      "answer": "gouvernance",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 7, « L’organe de gouvernance ») : « Instaure les structures et les processus de gouvernance, y compris les comités auxiliaires si nécessaire. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0068",
+      "section_id": 17,
+      "section_title": "L’organe de gouvernance",
+      "page": 7,
+      "source_text": "Instaure les structures et les processus de gouvernance, y compris les comités auxiliaires si nécessaire.",
+      "concept": "L’organe de gouvernance",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "039532976546",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Délègue des responsabilités et alloue des ressources au _____ pour lui permettre de réaliser les objectifs de l’organisation. »",
+      "options": [
+        "management",
+        "gouvernance",
+        "L’audit interne",
+        "ERM"
+      ],
+      "answer": "management",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 7, « L’organe de gouvernance ») : « Délègue des responsabilités et alloue des ressources au management pour lui permettre de réaliser les objectifs de l’organisation. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0069",
+      "section_id": 17,
+      "section_title": "L’organe de gouvernance",
+      "page": 7,
+      "source_text": "Délègue des responsabilités et alloue des ressources au management pour lui permettre de réaliser les objectifs de l’organisation.",
+      "concept": "L’organe de gouvernance",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "cbdcd3d8eb38",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « À mesure que les organisations gagnent en taille et en complexité, le _____ a tendance à se structurer autour de rattachements fonctionnels et hiérarchiques et à se spécialiser. »",
+      "options": [
+        "ERM",
+        "management",
+        "L’audit interne",
+        "gouvernance"
+      ],
+      "answer": "management",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 11, « Structure, rôles et responsabilités ») : « À mesure que les organisations gagnent en taille et en complexité, le management a tendance à se structurer autour de rattachements fonctionnels et hiérarchiques et à se spécialiser. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0128",
+      "section_id": 28,
+      "section_title": "Structure, rôles et responsabilités",
+      "page": 11,
+      "source_text": "À mesure que les organisations gagnent en taille et en complexité, le management a tendance à se structurer autour de rattachements fonctionnels et hiérarchiques et à se spécialiser.",
+      "concept": "Structure, rôles",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "f25a9042078c",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Même dans ce cas de figure, les membres du _____ investis de rôles de première ligne demeurent responsables de la gestion des risques. »",
+      "options": [
+        "management",
+        "gouvernance",
+        "Principe no 3",
+        "ERM"
+      ],
+      "answer": "management",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 11, « Structure, rôles et responsabilités ») : « Même dans ce cas de figure, les membres du management investis de rôles de première ligne demeurent responsables de la gestion des risques. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0133",
+      "section_id": 28,
+      "section_title": "Structure, rôles et responsabilités",
+      "page": 11,
+      "source_text": "Même dans ce cas de figure, les membres du management investis de rôles de première ligne demeurent responsables de la gestion des risques.",
+      "concept": "Structure, rôles",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "435e12c7a857",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« Structure, rôles et responsabilités ») : « L’indépendance vis-à-vis du _____ est l’une des spécificités de la troisième ligne. »",
+      "options": [
+        "gouvernance",
+        "TROIS",
+        "management",
+        "Principe no 5"
+      ],
+      "answer": "management",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 11, « Structure, rôles et responsabilités ») : « L’indépendance vis-à-vis du management est l’une des spécificités de la troisième ligne. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0136",
+      "section_id": 28,
+      "section_title": "Structure, rôles et responsabilités",
+      "page": 11,
+      "source_text": "L’indépendance vis-à-vis du management est l’une des spécificités de la troisième ligne.",
+      "concept": "Structure, rôles",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "16eb9344cd00",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Fondé en 1941, l’_____ compte actuellement quelque 200 000 membres dans plus de 170 pays et territoires. »",
+      "options": [
+        "CEO",
+        "IIA",
+        "TROIS",
+        "ERM"
+      ],
+      "answer": "IIA",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 13, « 10 ») : « Fondé en 1941, l’IIA compte actuellement quelque 200 000 membres dans plus de 170 pays et territoires. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0152",
+      "section_id": 31,
+      "section_title": "10",
+      "page": 13,
+      "source_text": "Fondé en 1941, l’IIA compte actuellement quelque 200 000 membres dans plus de 170 pays et territoires.",
+      "concept": "10",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6ecc8853aa5c",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« 10 ») : « Avertissement L’_____ publie ce document à titre informatif et pédagogique. »",
+      "options": [
+        "TROIS",
+        "ERM",
+        "IIA",
+        "MODELE"
+      ],
+      "answer": "IIA",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 13, « 10 ») : « Avertissement L’IIA publie ce document à titre informatif et pédagogique. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0155",
+      "section_id": 31,
+      "section_title": "10",
+      "page": 13,
+      "source_text": "Avertissement L’IIA publie ce document à titre informatif et pédagogique.",
+      "concept": "10",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ea4580a422b0",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « L’_____ recommande de consulter systématiquement des experts indépendants sur les points concernant les situations spécifiques. »",
+      "options": [
+        "TROIS",
+        "IIA",
+        "RH",
+        "ERM"
+      ],
+      "answer": "IIA",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 13, « 10 ») : « L’IIA recommande de consulter systématiquement des experts indépendants sur les points concernant les situations spécifiques. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0157",
+      "section_id": 31,
+      "section_title": "10",
+      "page": 13,
+      "source_text": "L’IIA recommande de consulter systématiquement des experts indépendants sur les points concernant les situations spécifiques.",
+      "concept": "10",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a4ac390ec61b",
+      "template": "statement_true",
+      "target": null,
+      "question": "Laquelle de ces affirmations est exacte ?",
+      "options": [
+        "L’MODELE décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication.",
+        "L’ERM décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication.",
+        "L’IIA décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication.",
+        "L’TROIS décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication."
+      ],
+      "answer": "L’IIA décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 13, « 10 ») : « L’IIA décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication. »",
+      "course_id": "327a48be-21e5-406a-afa7-3c2ffa98deab",
+      "sentence_id": "327a48be-21e5-406a-afa7-3c2ffa98deab::0158",
+      "section_id": 31,
+      "section_title": "10",
+      "page": 13,
+      "source_text": "L’IIA décline toute responsabilité pour les cas où quiconque s’appuierait exclusivement sur cette publication.",
+      "concept": "10",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "IIA",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

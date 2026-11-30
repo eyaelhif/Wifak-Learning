@@ -3,9 +3,10 @@ import { ActivatedRoute } from '@angular/router';
 
 import { CourseInsights, CourseInsightsLearner, CourseService, PublicationStatus } from '../../../services/course.service';
 import { Course } from '../../../models/course.model';
+import { CourseEngagement, EngagementService, EngagementSession, SessionAttention, SlideAttention, SlideStat } from '../../../services/engagement.service';
 
 type LearnerFilter = 'all' | 'completed' | 'in-progress' | 'rated';
-type DetailsTab = 'learners' | 'reviews' | 'quiz' | 'manual';
+type DetailsTab = 'learners' | 'reviews' | 'quiz' | 'manual' | 'attention';
 type LearnerSort = 'recent' | 'progress' | 'time' | 'name';
 
 /**
@@ -38,19 +39,26 @@ export class CourseDetailsComponent implements OnInit {
   tab: DetailsTab = 'learners';
   sort: LearnerSort = 'recent';
   readonly starValues = [1, 2, 3, 4, 5];
+  readonly Math = Math;
   // Circonférence des anneaux de progression (r = 26).
   readonly ringLength = 2 * Math.PI * 26;
 
-  constructor(private route: ActivatedRoute, private courseService: CourseService) {}
+  constructor(private route: ActivatedRoute, private courseService: CourseService,
+              private engagementService: EngagementService) {}
 
   ngOnInit(): void {
     this.courseId = Number(this.route.snapshot.paramMap.get('id'));
+    const tab = this.route.snapshot.queryParamMap.get('tab');
+    if (tab === 'attention' || tab === 'manual') {
+      this.tab = tab;
+    }
     this.load();
   }
 
   load(): void {
     this.loading = true;
     this.error = '';
+    this.loadAttention();
     this.courseService.getCourse(this.courseId).subscribe({ next: (course) => (this.course = course), error: () => undefined });
     this.loadPublication();
     this.courseService.getCourseInsights(this.courseId).subscribe({
@@ -243,5 +251,140 @@ export class CourseDetailsComponent implements OnInit {
   formatDate(value?: string | null): string {
     if (!value) { return '-'; }
     return new Date(value).toLocaleDateString('fr-FR', { day: '2-digit', month: 'short', year: 'numeric' });
+  }
+
+  // ═════════ Attention diapositive par diapositive (résultats du service d'engagement) ═════════
+
+  attention: CourseEngagement | null = null;
+  attentionLoading = false;
+  /** Le service d'engagement n'a pas (encore) analysé ce cours. */
+  attentionMissing = false;
+  hoveredSlide: SlideStat | null = null;
+
+  private loadAttention(): void {
+    this.attentionLoading = true;
+    this.engagementService.course(this.courseId).subscribe({
+      next: (data) => {
+        this.attention = data;
+        this.attentionMissing = !data?.diapositives?.length;
+        this.attentionLoading = false;
+        this.loadSessions();
+      },
+      error: () => {
+        this.attention = null;
+        this.attentionMissing = true;
+        this.attentionLoading = false;
+      }
+    });
+  }
+
+  get slides(): SlideStat[] {
+    return this.attention?.diapositives || [];
+  }
+
+  /** Diapositives à revoir : au moins la moitié des vues distraites (au moins 2 vues). */
+  get slidesToReview(): SlideStat[] {
+    return this.slides
+      .filter((s) => s.taux_distrait >= 0.5 && s.n_vues >= 2)
+      .sort((a, b) => b.taux_distrait - a.taux_distrait)
+      .slice(0, 5);
+  }
+
+  isToReview(slide: SlideStat): boolean {
+    return slide.taux_distrait >= 0.5 && slide.n_vues >= 2;
+  }
+
+  get averageDistraction(): number {
+    const s = this.slides;
+    return s.length ? s.reduce((a, d) => a + d.taux_distrait, 0) / s.length : 0;
+  }
+
+  /** Couleur de la charte selon la part de distraits : vert, orange, rouge. */
+  slideColor(rate: number): string {
+    if (rate >= 0.5) { return '#CE2A3D'; }
+    if (rate >= 0.3) { return '#E0A030'; }
+    return '#1F9D55';
+  }
+
+  pctRate(v: number | null | undefined): string {
+    return v === null || v === undefined ? '—' : `${Math.round(100 * v)} %`;
+  }
+
+  slideSeconds(v: number): string {
+    if (v < 60) { return `${Math.round(v)} s`; }
+    const m = Math.floor(v / 60);
+    const sec = Math.round(v % 60);
+    return `${m} min ${sec.toString().padStart(2, '0')}`;
+  }
+
+  // Séances du cours et frise d'attention d'une séance (déplacées depuis la page Engagement)
+  sessions: EngagementSession[] = [];
+  sessionsPage = 1;
+  readonly sessionsPageSize = 10;
+  sessionAttention: SessionAttention | null = null;
+  selectedSessionId: string | null = null;
+  hoveredStep: SlideAttention | null = null;
+
+  private loadSessions(): void {
+    this.engagementService.courseSessions(this.courseId).subscribe({
+      next: (rows) => {
+        this.sessions = rows || [];
+        if (this.sessions.length) {
+          this.openSession(this.sessions[0]);
+        }
+      },
+      error: () => (this.sessions = [])
+    });
+  }
+
+  openSession(s: EngagementSession): void {
+    this.selectedSessionId = s.session_id;
+    this.sessionAttention = null;
+    this.engagementService.sessionAttention(s.session_id).subscribe({
+      next: (a) => (this.sessionAttention = a),
+      error: () => (this.sessionAttention = null)
+    });
+  }
+
+  trackSession(_: number, s: EngagementSession): string {
+    return s.session_id;
+  }
+
+  isDemo(sessionId: string): boolean {
+    return sessionId.startsWith('demo-');
+  }
+
+  get averageConcentration(): number | null {
+    const v = this.sessions.map((x) => x.concentration).filter((c): c is number => c !== null && c !== undefined);
+    return v.length ? Math.round(v.reduce((a, b) => a + b, 0) / v.length) : null;
+  }
+
+  concentrationColor(c: number): string {
+    return c >= 75 ? '#1F9D55' : c >= 55 ? '#E0A030' : '#CE2A3D';
+  }
+
+  stepColor(step: SlideAttention): string {
+    if (step.etat === 'A') { return '#1F9D55'; }
+    switch (step.etat_detail) {
+      case 'survol': return '#86AEDD';
+      case 'autre onglet': return '#E0A030';
+      case 'inactif': return '#CE2A3D';
+      case 'lent': return '#3B7AC4';
+      default: return '#E0A030';
+    }
+  }
+
+  /** Répartition des séances de ce cours par profil (K-means). */
+  get profileRows(): { name: string; count: number; pct: number }[] {
+    const p = this.attention?.profils || {};
+    const total = Object.values(p).reduce((a, b) => a + b, 0);
+    return Object.entries(p)
+      .map(([name, count]) => ({ name, count, pct: total ? Math.round((100 * count) / total) : 0 }))
+      .sort((a, b) => b.count - a.count);
+  }
+
+  sessionDate(value?: string | null): string {
+    if (!value) { return '—'; }
+    return new Date(value).toLocaleString('fr-FR', { day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit' });
   }
 }

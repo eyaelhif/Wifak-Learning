@@ -1,65 +1,80 @@
-<div class="header bg-gradient-danger pb-8 pt-5 pt-md-8">
-  <div class="container-fluid">
-    <div class="header-body"></div>
+<!-- Profils — design « Badge épuré » (charte Wifak Learning) -->
+<div class="pf-page">
+
+  <header class="pf-head">
+    <div>
+      <span class="lab">Administration</span>
+      <h1>Les <em>profils</em></h1>
+      <p>Un profil regroupe des permissions et s'attribue aux utilisateurs.</p>
+    </div>
+  </header>
+
+  <div class="pf-alert ok" *ngIf="message">{{ message }}</div>
+  <div class="pf-alert ko" *ngIf="error">{{ error }}</div>
+
+  <!-- Chiffres clés, en une ligne discrète -->
+  <div class="pf-kpi">
+    <div><b>{{ profils.length }}</b><span>Profil{{ profils.length > 1 ? 's' : '' }}</span></div>
+    <div><b>{{ totalPermissions }}</b><span>Permissions au catalogue</span></div>
+    <div *ngIf="usersLoaded"><b>{{ coveredUsers }} / {{ users.length }}</b><span>Comptes avec un profil</span></div>
+    <div *ngIf="usersLoaded"><b>{{ profilsWithoutMembers }}</b><span>Profil{{ profilsWithoutMembers > 1 ? 's' : '' }} sans compte</span></div>
   </div>
-</div>
 
-<div class="container-fluid mt--7">
-  <div class="row">
-    <div class="col">
-      <div class="card shadow">
-        <div class="card-header border-0 d-flex align-items-center justify-content-between">
-          <div>
-            <h3 class="mb-0">Profils</h3>
-            <small class="text-muted">Un profil regroupe des permissions et s'attribue aux utilisateurs.</small>
-          </div>
-          <a class="btn btn-sm btn-primary" routerLink="/admin/profils/new">
-            <i class="ni ni-fat-add"></i>
-            Nouveau profil
-          </a>
+  <div class="pf-empty" *ngIf="loading">Chargement des profils...</div>
+  <div class="pf-empty" *ngIf="!loading && profils.length === 0">Aucun profil trouvé.</div>
+
+  <!-- Un badge par profil -->
+  <div class="pf-grid">
+    <div class="pf-wrap" *ngFor="let profil of profils | paginate:page:pageSize; let i = index; trackBy: trackById"
+         [attr.style]="'--pc:' + colorOf(profil, i) + ';--d:' + (i * 0.06) + 's'">
+      <span class="pf-cord"></span>
+      <article class="pf-badge">
+        <span class="pf-slot"></span>
+        <small class="pf-kind">{{ accessLabel(profil) }}</small>
+        <h3>{{ profil.name }}</h3>
+
+        <div class="pf-count">
+          <em>{{ permissionCount(profil) }}</em>
+          <span>/ {{ totalPermissions }} permission{{ totalPermissions > 1 ? 's' : '' }}</span>
         </div>
 
-        <div class="px-4" *ngIf="message || error">
-          <div class="alert alert-success" *ngIf="message">{{ message }}</div>
-          <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+        <div class="pf-rule" *ngIf="catalog.length">
+          <i *ngFor="let p of catalog" [class.on]="hasPermission(profil, p.name)" [title]="p.name + (p.text ? ' — ' + p.text : '')"></i>
         </div>
 
-        <div class="table-responsive">
-          <table class="table align-items-center table-flush">
-            <thead class="thead-light">
-              <tr>
-                <th scope="col">Nom</th>
-                <th scope="col">Permissions</th>
-                <th scope="col" class="text-right">Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr *ngIf="loading">
-                <td colspan="3" class="text-center py-5">Chargement des profils...</td>
-              </tr>
-              <tr *ngIf="!loading && profils.length === 0">
-                <td colspan="3" class="text-center py-5">Aucun profil trouvé.</td>
-              </tr>
-              <tr *ngFor="let profil of profils | paginate:page">
-                <th scope="row">{{ profil.name }}</th>
-                <td>
-                  <span class="badge badge-primary mr-1 mb-1" *ngFor="let permission of profil.permissions">
-                    {{ permission }}
-                  </span>
-                </td>
-                <td class="text-right">
-                  <a class="btn btn-sm btn-neutral" [routerLink]="['/admin/profils', profil.id, 'edit']">Modifier</a>
-                  <a class="btn btn-sm btn-info" [routerLink]="['/admin/profils', profil.id, 'permissions']">Permissions</a>
-                  <button class="btn btn-sm btn-danger" type="button" (click)="deleteProfil(profil)" [disabled]="loading">
-                    Supprimer
-                  </button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="pf-fam" *ngIf="families.length > 1">
+          <span *ngFor="let f of families" [class.on]="hasFamily(profil, f)" [title]="familyCount(profil, f)">{{ f }}</span>
         </div>
-        <app-pagination [total]="profils.length" [(page)]="page" label="profils"></app-pagination>
-      </div>
+
+        <div class="pf-members" *ngIf="usersLoaded">
+          <ng-container *ngIf="membersOf(profil) as members">
+            <div class="pf-stack" *ngIf="members.length; else noMember">
+              <span class="avt" *ngFor="let u of members.slice(0, 5)" [style.background]="avatarBg(u)" [title]="u.fullName">{{ initials(u.fullName) }}</span>
+              <em *ngIf="members.length > 5">+{{ members.length - 5 }}</em>
+            </div>
+            <span *ngIf="members.length">{{ members.length }} compte{{ members.length > 1 ? 's' : '' }}</span>
+            <ng-template #noMember><span class="pf-none">Aucun compte</span></ng-template>
+          </ng-container>
+        </div>
+
+        <div class="pf-actions">
+          <a [routerLink]="['/admin/profils', profil.id, 'edit']">Modifier</a>
+          <a [routerLink]="['/admin/profils', profil.id, 'permissions']">Permissions</a>
+          <button type="button" class="dg" (click)="deleteProfil(profil)" [disabled]="loading">Supprimer</button>
+        </div>
+      </article>
+    </div>
+
+    <!-- Créer un profil -->
+    <div class="pf-wrap add" *ngIf="!loading">
+      <span class="pf-cord"></span>
+      <a class="pf-add" routerLink="/admin/profils/new">
+        <b><i class="fas fa-plus"></i></b>
+        <span>Nouveau profil</span>
+        <small>Choisissez ensuite ses permissions</small>
+      </a>
     </div>
   </div>
+
+  <app-pagination [total]="profils.length" [(page)]="page" [pageSize]="pageSize" label="profils"></app-pagination>
 </div>

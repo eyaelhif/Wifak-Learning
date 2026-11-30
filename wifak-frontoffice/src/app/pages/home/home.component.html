@@ -1,214 +1,298 @@
-<div class="page-container">
+<div class="home-v3">
+  <div class="bp" aria-hidden="true"></div>
 
-  <!-- Hero -->
-  <section class="hero-section">
-    <div class="hero-bg"></div>
-    <div class="hero-photo" [style.backgroundImage]="'url(' + heroPhoto + ')'"></div>
-    <div class="hero-glow glow-gold"></div>
-    <div class="hero-glow glow-purple"></div>
-
-    <div *ngFor="let p of particles" class="particle"
-      [style.left]="p.left" [style.top]="p.top"
-      [style.animationDelay]="p.delay">
-    </div>
-
-    <div class="hero-content">
-      <div>
-        <div class="hero-date">{{ today }}</div>
-        <h1 class="hero-title">
-          {{ greeting }},<br>
-          <span class="text-gold">{{ firstName }}</span>.
+  <!-- ===== Héros : salutation et système orbital ===== -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-wash" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="h-txt">
+        <div class="h-eyebrow"><i></i>{{ today }}</div>
+        <h1>{{ greeting }}, <span class="nm">{{ firstName }}</span>.<br>
+          <span class="ul2">Reprenons le fil.<svg class="ulw" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M6 13C70 4 200 3 294 9"/></svg></span>
         </h1>
-        <p class="hero-quote">
-          « Une banque se construit sur la confiance, gagnée une décision après l'autre. »
+        <p class="quote" *ngIf="resumeCourse; else firstSteps">
+          Vous en êtes à <b>{{ resumeCourse.progress }} %</b> de « {{ resumeCourse.courseTitle }} ».
+          <ng-container *ngIf="mandatoryLeft"> Il vous reste <b>{{ mandatoryLeft }} cours obligatoire{{ mandatoryLeft > 1 ? 's' : '' }}</b> à terminer.</ng-container>
         </p>
+        <ng-template #firstSteps>
+          <p class="quote">Bienvenue sur Wifak Learning. Choisissez un cours dans votre bibliothèque pour commencer
+            <ng-container *ngIf="mandatoryLeft"> : <b>{{ mandatoryLeft }} cours obligatoire{{ mandatoryLeft > 1 ? 's' : '' }}</b> vous attendent</ng-container>.</p>
+        </ng-template>
+        <div class="h-cta">
+          <a class="btn btn-p" *ngIf="resumeCourse; else browse" [routerLink]="['/frontoffice/courses', resumeCourse.courseId, 'ai']">
+            <i class="fas fa-play"></i> Reprendre « {{ resumeCourse.courseTitle }} »
+          </a>
+          <ng-template #browse>
+            <a class="btn btn-p" routerLink="/frontoffice/courses"><i class="fas fa-play"></i> Découvrir les cours</a>
+          </ng-template>
+          <a class="btn btn-o" routerLink="/frontoffice/progress">Ma progression</a>
+        </div>
+        <div class="h-stats">
+          <div><b>{{ globalProgress }}%</b><span>Progression</span></div>
+          <div><b>{{ points?.total ?? 0 }}</b><span>Points</span></div>
+          <div><b>{{ points?.streakDays ?? 0 }} j</b><span>Série</span></div>
+        </div>
+        <!-- Niveau et badge (anciennement « Mes points ») -->
+        <div class="h-level" *ngIf="points">
+          <span class="lv-badge">Niveau {{ points.level.index + 1 }} · {{ points.level.name }}</span>
+          <span class="lv-medal" *ngIf="points.badge as b" [style.background]="b.color" [title]="b.description"><i class="fas" [ngClass]="b.icon"></i> {{ b.name }}</span>
+          <span class="lv-bar"><i [style.width.%]="animated ? points.level.progressToNext : 0"></i></span>
+          <small *ngIf="pointsToNext !== null">encore <b>{{ pointsToNext }} pts</b> pour « {{ points.level.nextName }} »</small>
+          <small *ngIf="pointsToNext === null">Niveau maximum atteint, bravo !</small>
+        </div>
       </div>
-      <a class="resume-btn" *ngIf="resumeCourse; else browse" [routerLink]="['/frontoffice/courses', resumeCourse.courseId, 'ai']">
-        ▶ Reprendre « {{ resumeCourse.courseTitle }} »
-      </a>
-      <ng-template #browse>
-        <a class="resume-btn" routerLink="/frontoffice/courses">▶ Découvrir les cours</a>
-      </ng-template>
+
+      <div class="orbit-wrap">
+        <div class="orbit">
+          <svg width="0" height="0" aria-hidden="true"><defs><linearGradient id="homeRing" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#1C4E8B"/><stop offset="100%" stop-color="#CE2A3D"/></linearGradient></defs></svg>
+          <ng-container *ngIf="orbitNodes as nodes">
+            <div class="ring s1">
+              <a class="node" *ngIf="nodes[0] as n" [class.c]="n.accent" style="top:-27px;left:calc(50% - 27px)" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+              <a class="node" *ngIf="nodes[1] as n" [class.c]="n.accent" style="bottom:3%;right:1%" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+              <a class="node" *ngIf="nodes[2] as n" [class.c]="n.accent" style="bottom:3%;left:1%" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+            </div>
+            <div class="ring r2 s2">
+              <a class="node" *ngIf="nodes[3] as n" [class.c]="n.accent" style="top:-27px;right:5%" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+              <a class="node" *ngIf="nodes[4] as n" [class.c]="n.accent" style="bottom:-5%;left:13%" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+            </div>
+            <div class="ring r3 s3">
+              <a class="node" *ngIf="nodes[5] as n" [class.c]="n.accent" style="top:-27px;left:calc(50% - 27px)" [routerLink]="n.link"><span class="in"><i class="fas" [ngClass]="n.icon"></i><span class="tip">{{ n.tip }}</span></span></a>
+            </div>
+          </ng-container>
+          <div class="pulse"></div><div class="pulse p2"></div>
+          <svg class="core-ring" viewBox="0 0 340 340" aria-hidden="true">
+            <circle class="tk" cx="170" cy="170" r="162"/>
+            <circle class="pg" cx="170" cy="170" r="162" [attr.stroke-dasharray]="ringLength" [attr.stroke-dashoffset]="ringOffset"/>
+          </svg>
+          <div class="core"><img [src]="mark" alt="Wifak"></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- À la une : nouveautés et informations importantes -->
-  <section class="highlights" *ngIf="highlights as h">
-    <div class="hl-head">
-      <div>
-        <span class="hl-label">À LA UNE</span>
-        <h2>Nouveautés et informations importantes</h2>
-      </div>
-      <div class="hl-counters">
-        <span><strong>{{ h.newCoursesThisMonth }}</strong> nouveau{{ h.newCoursesThisMonth > 1 ? 'x' : '' }} cours ce mois-ci</span>
-        <span><strong>{{ h.publishedCourses }}</strong> cours disponibles</span>
-      </div>
-    </div>
-
-    <div class="news-grid" *ngIf="h.news.length; else noNews">
-      <a class="news-item" *ngFor="let n of h.news" [routerLink]="n.link || null" [ngClass]="'news-' + n.type">
-        <span class="news-icon"><i class="fas" [ngClass]="n.icon"></i></span>
-        <span class="news-text">
-          <strong>{{ n.title }}</strong>
-          <small>{{ n.detail }}</small>
+  <!-- ===== Chiffres : valeur, évolution et mini-graphique (données réelles uniquement) ===== -->
+  <section class="stats">
+    <div class="stat">
+      <div class="st-h"><span class="si"><i class="fas fa-book-open"></i></span><span class="st-l">Cours disponibles</span></div>
+      <b class="st-v">{{ highlights?.publishedCourses ?? published.length }}</b>
+      <div class="st-f">
+        <span class="st-d">+{{ highlights?.newCoursesThisMonth ?? 0 }} ce mois-ci</span>
+        <span class="st-mix" [title]="mandatoryPublished + ' obligatoires, ' + (published.length - mandatoryPublished) + ' facultatifs'">
+          <i class="ob" [style.flexGrow]="mandatoryPublished || 0.0001"></i><i class="no" [style.flexGrow]="(published.length - mandatoryPublished) || 0.0001"></i>
+          <small>{{ mandatoryPublished }} obligatoire{{ mandatoryPublished > 1 ? 's' : '' }}</small>
         </span>
-        <span class="news-date" *ngIf="n.date">{{ relativeDate(n.date) }}</span>
-      </a>
-    </div>
-    <ng-template #noNews><p class="news-empty">Rien de nouveau pour l'instant : revenez bientôt !</p></ng-template>
-  </section>
-
-  <!-- Les 6 meilleurs cours -->
-  <section class="top-courses" *ngIf="highlights?.topCourses?.length">
-    <div class="hl-head">
-      <div>
-        <span class="hl-label">LES MIEUX NOTÉS</span>
-        <h2>Les 6 meilleurs cours</h2>
       </div>
-      <a class="see-all" routerLink="/frontoffice/courses">Tout le catalogue <i class="fas fa-arrow-right"></i></a>
     </div>
-    <div class="course-grid">
-      <a class="top-course" *ngFor="let c of highlights!.topCourses; let i = index" [routerLink]="['/frontoffice/courses', c.id, 'ai']">
-        <div class="tc-cover" [style.backgroundImage]="coverImage(c.category, i, c.image)" [ngClass]="'cover-' + (i % 3)">
-          <span class="tc-rank">#{{ i + 1 }}</span>
-          <span class="tc-new" *ngIf="c.isNew">Nouveau</span>
-        </div>
-        <div class="tc-body">
-          <span class="tc-category">{{ c.category || 'Cours' }}</span>
-          <h3 [title]="c.title">{{ c.title }}</h3>
-          <p *ngIf="c.summary">{{ c.summary }}</p>
-          <div class="tc-meta">
-            <span class="tc-rating" *ngIf="c.averageRating !== null; else newRating">
-              <i class="fas fa-star"></i> {{ c.averageRating | number:'1.1-1' }} <small>({{ c.ratingCount }})</small>
-            </span>
-            <ng-template #newRating><span class="tc-rating muted">Pas encore noté</span></ng-template>
-            <span><i class="fas fa-user-group"></i> {{ c.learners }}</span>
-            <span *ngIf="c.learners"><i class="fas fa-circle-check"></i> {{ c.completionRate }} %</span>
-          </div>
-          <small class="tc-author" *ngIf="c.creatorFullName">par {{ c.creatorFullName }}</small>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!-- Carte des points -->
-  <section class="points-card" *ngIf="points">
-    <div class="points-main">
-      <div class="points-label">MES POINTS</div>
-      <div class="points-total">
-        <span class="points-number">{{ points.total }}</span>
-        <span class="points-unit">pts</span>
+    <div class="stat c">
+      <div class="st-h"><span class="si"><i class="fas fa-star"></i></span><span class="st-l">Points ce mois-ci</span></div>
+      <b class="st-v">{{ points?.thisMonth ?? 0 }}</b>
+      <div class="st-f">
+        <span class="st-d">+{{ points?.today ?? 0 }} aujourd'hui</span>
+        <svg class="spk" viewBox="0 0 100 32" preserveAspectRatio="none" *ngIf="pointsSpark as s" aria-label="Évolution des derniers gains de points">
+          <polygon [attr.points]="'0,32 ' + s + ' 100,32'"/><polyline [attr.points]="s" pathLength="1"/>
+        </svg>
       </div>
-      <div class="points-level">
-        <span class="level-badge">Niveau {{ points.level.index + 1 }} · {{ points.level.name }}</span>
-        <span class="home-badge" *ngIf="points.badge as b" [style.background]="b.color" [title]="b.description">
-          <i class="fas" [ngClass]="b.icon"></i> Badge {{ b.name }}
+    </div>
+    <div class="stat">
+      <div class="st-h"><span class="si"><i class="fas fa-award"></i></span><span class="st-l">Cours terminés</span></div>
+      <b class="st-v">{{ completedCount }}</b>
+      <div class="st-f">
+        <span class="st-d">{{ inProgressCount }} en cours</span>
+        <svg class="spk" viewBox="0 0 100 32" preserveAspectRatio="none" *ngIf="completionSpark as s" aria-label="Cours terminés sur les 8 dernières semaines">
+          <polygon [attr.points]="'0,32 ' + s + ' 100,32'"/><polyline [attr.points]="s" pathLength="1"/>
+        </svg>
+      </div>
+    </div>
+    <div class="stat c">
+      <div class="st-h"><span class="si"><i class="fas fa-clock"></i></span><span class="st-l">Temps d'apprentissage</span></div>
+      <b class="st-v">{{ totalTimeLabel }}</b>
+      <div class="st-f">
+        <span class="st-d">sur {{ progress.length }} cours ouvert{{ progress.length > 1 ? 's' : '' }}</span>
+        <span class="st-bars" *ngIf="timeBars.length" aria-label="Temps passé par cours">
+          <i *ngFor="let t of timeBars" [style.height.%]="t.h" [title]="t.title + ' · ' + t.label"></i>
         </span>
-        <small class="next-badge-hint" *ngIf="points.nextBadge as nb">Prochain badge « {{ nb.name }} » à {{ nb.min }} pts</small>
-      </div>
-      <div class="level-progress">
-        <div class="level-bar"><div class="level-fill" [style.width.%]="animated ? points.level.progressToNext : 0"></div></div>
-        <small *ngIf="pointsToNext !== null">Encore <strong>{{ pointsToNext }} pts</strong> pour atteindre « {{ points.level.nextName }} »</small>
-        <small *ngIf="pointsToNext === null">Niveau maximum atteint, bravo !</small>
-      </div>
-      <div class="points-mini">
-        <div><strong>+{{ points.today }}</strong><span>aujourd'hui</span></div>
-        <div><strong>+{{ points.thisMonth }}</strong><span>ce mois-ci</span></div>
-        <div><strong>{{ points.streakDays }} 🔥</strong><span>jour{{ points.streakDays > 1 ? 's' : '' }} d'affilée</span></div>
-      </div>
-    </div>
-
-    <div class="points-side">
-      <h3>Derniers gains</h3>
-      <ul class="gains" *ngIf="points.recent.length; else noGain">
-        <li *ngFor="let g of points.recent.slice(0, 5)">
-          <span class="gain-points">+{{ g.points }}</span>
-          <span class="gain-reason">{{ g.reason }}</span>
-          <span class="gain-date">{{ relativeDate(g.createdAt) }}</span>
-        </li>
-      </ul>
-      <ng-template #noGain><p class="no-gain">Vos premiers points arrivent dès votre première action.</p></ng-template>
-
-      <h3 class="rules-title">Comment gagner des points</h3>
-      <div class="rules">
-        <span class="rule" *ngFor="let r of points.rules">{{ r.label }} <strong>+{{ r.points }}</strong></span>
       </div>
     </div>
   </section>
 
-  <!-- Stats -->
-  <section class="stats-grid">
-    <div class="stat-card" style="border-top: 3px solid #0F1C3F">
-      <div class="stat-icon">📖</div>
-      <div class="stat-label">Cours terminés</div>
-      <div class="stat-value" style="color: #0F1C3F">{{ completedCount }}</div>
+  <!-- ===== Ma bibliothèque : étagère & fiche ===== -->
+  <section class="sec">
+    <div class="shead">
+      <div><span class="lab">Ma bibliothèque</span><h2>Reprendre où vous en étiez</h2></div>
+      <a class="more" routerLink="/frontoffice/courses">Tous les cours <i class="fas fa-arrow-right"></i></a>
     </div>
-    <div class="stat-card" style="border-top: 3px solid #1C4E8B">
-      <div class="stat-icon">⏳</div>
-      <div class="stat-label">Cours en cours</div>
-      <div class="stat-value" style="color: #1C4E8B">{{ inProgressCount }}</div>
-    </div>
-    <div class="stat-card" style="border-top: 3px solid #CF293E">
-      <div class="stat-icon">✨</div>
-      <div class="stat-label">Points ce mois</div>
-      <div class="stat-value" style="color: #CF293E">{{ points?.thisMonth || 0 }}</div>
-    </div>
-    <div class="stat-card" style="border-top: 3px solid #1C4E8B">
-      <div class="stat-icon">🔥</div>
-      <div class="stat-label">Série (jours)</div>
-      <div class="stat-value" style="color: #1C4E8B">{{ points?.streakDays || 0 }}</div>
-    </div>
-  </section>
-
-  <!-- Continuer + défi du jour -->
-  <section class="bottom-grid">
-
-    <a class="lesson-card" *ngIf="resumeCourse; else noCourse" [routerLink]="['/frontoffice/courses', resumeCourse.courseId, 'ai']">
-      <div class="lesson-bg"></div>
-      <div class="lesson-glow"></div>
-      <div class="lesson-content">
-        <div class="lesson-chapter">CONTINUER · {{ resumeCourse.courseCategory || 'COURS' }}</div>
-        <h2 class="lesson-title">{{ resumeCourse.courseTitle }}</h2>
-        <p class="lesson-desc">
-          Reprenez là où vous vous étiez arrêté : terminer le cours rapporte +50 points.
-        </p>
-        <div class="progress-row">
-          <div class="progress-bar">
-            <div class="progress-fill" [style.width.%]="animated ? resumeCourse.progress : 0"></div>
+    <div class="card shelf-card">
+      <div class="shelf-layout">
+        <div>
+          <div class="stage" *ngIf="shelf.length; else noShelf">
+            <div class="shelf">
+              <button type="button" class="bk3" *ngFor="let b of shelf; let i = index"
+                      [class.ob]="b.mandatory" [class.sel]="selectedBook?.id === b.id"
+                      [style.height.px]="b.height" [style.width.px]="b.width" [style.animationDelay]="(i * 0.05) + 's'"
+                      (click)="selectBook(b)" [attr.aria-label]="b.title + (b.mandatory ? ' (obligatoire)' : '')" [attr.aria-pressed]="selectedBook?.id === b.id">
+                <span class="sp">
+                  <i class="rib" *ngIf="b.progress !== null && !b.completed"></i>
+                  <span class="pc"><i class="ck" *ngIf="b.completed"></i>{{ !b.completed && b.progress !== null ? b.progress + '%' : '' }}</span>
+                  <span class="t">{{ b.title }}</span>
+                  <i class="seal" *ngIf="b.mandatory" title="Obligatoire">!</i>
+                  <span class="pc ab">{{ b.video ? 'VID' : 'DOC' }}</span>
+                </span>
+                <span class="fc">
+                  <span class="tgp">{{ b.mandatory ? 'Obligatoire' : b.category }}</span>
+                  <i class="fas" [ngClass]="categoryIcon(b.category, b.video)"></i>
+                  <strong>{{ b.title }}</strong>
+                  <span class="wbar"><i [style.width.%]="b.progress || 0"></i></span>
+                  <small>{{ b.completed ? 'Terminé' : b.progress !== null ? b.progress + ' %' : (b.video ? 'Vidéo' : 'Document') }}</small>
+                </span>
+              </button>
+            </div>
           </div>
-          <span class="progress-pct">{{ resumeCourse.progress }}%</span>
+          <ng-template #noShelf><p class="empty">Aucun cours publié pour le moment.</p></ng-template>
+          <div class="legend">
+            <span class="hint"><i></i>Cliquez sur un livre : il se tourne et affiche sa couverture</span>
+            <span class="lg"><b class="lo"></b>Obligatoire<em>{{ mandatoryOnShelf }}</em></span>
+            <span class="lg"><b class="ln"></b>Facultatif<em>{{ shelf.length - mandatoryOnShelf }}</em></span>
+          </div>
         </div>
-      </div>
-    </a>
-    <ng-template #noCourse>
-      <a class="lesson-card" routerLink="/frontoffice/courses">
-        <div class="lesson-bg"></div>
-        <div class="lesson-glow"></div>
-        <div class="lesson-content">
-          <div class="lesson-chapter">COMMENCER</div>
-          <h2 class="lesson-title">Choisissez votre premier cours</h2>
-          <p class="lesson-desc">Chaque nouveau cours commencé rapporte +10 points.</p>
-        </div>
-      </a>
-    </ng-template>
 
-    <!-- Daily Challenge -->
-    <div class="challenge-card">
-      <div class="challenge-header">
-        <span class="challenge-label">DÉFI DU JOUR</span>
-        <span class="challenge-timer">⏱ 14:32</span>
+        <div class="fiche" *ngIf="selectedBook as b">
+          <div class="tags">
+            <span class="tg">{{ b.category }} · {{ b.video ? 'Vidéo' : 'Document' }}</span>
+            <span class="tg-ob" *ngIf="b.mandatory">● Obligatoire</span>
+            <span class="tg-no" *ngIf="!b.mandatory">Facultatif</span>
+          </div>
+          <h3>{{ b.title }}</h3>
+          <div class="facts">
+            <div><b>{{ bookStatus(b) }}</b><span>Statut</span></div>
+            <div><b>{{ deadlineLabel(b.deadline) }}</b><span>Date limite</span></div>
+            <div><b>{{ b.video ? 'Vidéo' : 'Document' }}</b><span>Format</span></div>
+          </div>
+          <div class="prog"><span class="pbx" [class.c]="b.mandatory"><i [style.width.%]="b.progress || 0"></i></span><em>{{ b.progress || 0 }} %</em></div>
+          <div class="acts">
+            <a class="btn btn-p" [routerLink]="['/frontoffice/courses', b.id, b.video && b.progress !== null ? 'video' : 'ai']">{{ bookAction(b) }}</a>
+            <a class="btn btn-o" routerLink="/frontoffice/courses">Voir le catalogue</a>
+          </div>
+        </div>
       </div>
-      <p class="challenge-question">
-        Selon Bâle III, quel est le ratio minimum de fonds propres de base
-        de catégorie 1 (CET1) exigé des banques ?
+    </div>
+  </section>
+
+  <!-- ===== À la une + échéances ===== -->
+  <section class="sec grid2">
+    <div class="card news">
+      <span class="lab">À la une</span>
+      <h2 class="h2s">Nouveautés et informations importantes</h2>
+      <div class="chips" *ngIf="highlights as h">
+        <span><b>{{ h.newCoursesThisMonth }}</b> nouveau{{ h.newCoursesThisMonth > 1 ? 'x' : '' }} cours ce mois-ci</span>
+        <span><b>{{ h.publishedCourses }}</b> cours disponibles</span>
+      </div>
+      <div class="mag" *ngIf="featuredNews as f; else noNews">
+        <a class="feat" [routerLink]="f.link || null">
+          <span class="feat-bg"></span>
+          <span class="feat-tag"><i class="fas" [ngClass]="f.icon"></i> À la une</span>
+          <span class="feat-date" *ngIf="f.date"><b>{{ newsDay(f.date) }}</b>{{ newsMonth(f.date) }}</span>
+          <strong>{{ f.title }}</strong>
+          <p>{{ f.detail }}</p>
+          <span class="feat-link" *ngIf="f.link">Découvrir <i class="fas fa-arrow-right"></i></span>
+        </a>
+        <div class="side">
+          <a class="ns" *ngFor="let n of otherNews" [routerLink]="n.link || null" [ngClass]="'news-' + n.type">
+            <span class="ns-ic"><i class="fas" [ngClass]="n.icon"></i></span>
+            <span class="ns-tx"><strong>{{ n.title }}</strong><small>{{ n.detail }}</small></span>
+            <span class="ns-date" *ngIf="n.date">{{ relativeDate(n.date) }}</span>
+          </a>
+          <p class="empty" *ngIf="!otherNews.length">Les prochaines nouveautés apparaîtront ici.</p>
+        </div>
+      </div>
+      <ng-template #noNews><p class="empty">Rien de nouveau pour l'instant : revenez bientôt !</p></ng-template>
+    </div>
+    <app-deadline-calendar></app-deadline-calendar>
+  </section>
+
+  <!-- ===== Défi du jour + dernière vidéo ===== -->
+  <section class="sec grid-2eq">
+    <div class="card qz" [class.win]="challengePick === challenge.answer">
+      <div class="qh"><span class="qi"><i class="fas fa-circle-question"></i></span><span class="qk">Défi du jour</span></div>
+      <h4>{{ challenge.question }}</h4>
+      <div class="qo">
+        <button type="button" *ngFor="let o of challenge.options; let k = index" (click)="answerChallenge(k)"
+                [class.ok]="challengePick !== null && k === challenge.answer"
+                [class.no]="challengePick === k && k !== challenge.answer"
+                [class.dim]="challengePick !== null && k !== challenge.answer && challengePick !== k"
+                [disabled]="challengePick !== null">
+          <i>{{ 'ABCD'[k] }}</i>{{ o }}
+        </button>
+      </div>
+      <p class="qf" *ngIf="challengePick !== null">
+        <b>{{ challengePick === challenge.answer ? 'Bonne réponse !' : 'Pas tout à fait.' }}</b> {{ challenge.explanation }}
       </p>
-      <div class="challenge-options">
-        <button class="option-btn">3,5 %</button>
-        <button class="option-btn">4,5 %</button>
-        <button class="option-btn">6,0 %</button>
-        <button class="option-btn">8,0 %</button>
-      </div>
     </div>
 
+    <div class="card vd" *ngIf="lastVideo as v; else noVideo">
+      <a class="vth" [routerLink]="['/frontoffice/courses', v.courseId, 'video']" [style.backgroundImage]="coverImage(v.courseCategory, 2, v.courseImage)">
+        <span class="vpl">
+          <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" class="tk"/><circle cx="18" cy="18" r="16" class="pg" pathLength="100" [attr.stroke-dashoffset]="100 - (v.completed ? 100 : v.progress)"/></svg>
+          <i class="fas fa-play"></i>
+        </span>
+        <span class="vbar"><i [style.width.%]="v.completed ? 100 : v.progress"></i></span>
+      </a>
+      <div class="vinfo">
+        <span class="qk">Dernière vidéo · {{ categoryLabel(v.courseCategory) }}</span>
+        <h4>{{ v.courseTitle }}</h4>
+        <div class="vfacts">
+          <div><b>{{ v.completed ? 100 : v.progress }} %</b><span>Regardé</span></div>
+          <div><b>{{ timeSpent(v.timeSpentSeconds) }}</b><span>Temps passé</span></div>
+        </div>
+        <a class="more" [routerLink]="['/frontoffice/courses', v.courseId, 'video']">{{ v.completed ? 'Revoir' : 'Reprendre' }} la vidéo <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+    <ng-template #noVideo>
+      <div class="card vd empty-vd">
+        <div class="vinfo">
+          <span class="qk">Vidéos</span>
+          <h4>Vous n'avez pas encore regardé de vidéo</h4>
+          <p class="empty">Les cours vidéo se suivent à votre rythme et votre position est enregistrée.</p>
+          <a class="more" routerLink="/frontoffice/videos">Découvrir les vidéos <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </ng-template>
+  </section>
+
+  <!-- ===== Les 6 meilleurs cours (livres) ===== -->
+  <section class="sec" *ngIf="highlights?.topCourses?.length">
+    <div class="shead">
+      <div><span class="lab">Les mieux notés</span><h2>Les 6 meilleurs cours</h2></div>
+      <a class="more" routerLink="/frontoffice/courses">Tout le catalogue <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="card top-card">
+      <div class="tops">
+        <a class="tb" *ngFor="let c of highlights!.topCourses; let i = index; trackBy: trackTop" [ngClass]="topTone(i)"
+           [routerLink]="['/frontoffice/courses', c.id, 'ai']" [style.animationDelay]="(0.1 + i * 0.08) + 's'">
+          <span class="b3d">
+            <span class="cvx">
+              <span class="rank">#{{ i + 1 }}</span>
+              <span class="tgx" *ngIf="c.isNew">Nouveau</span>
+              <i class="fas" [ngClass]="categoryIcon(c.category)"></i>
+              <strong>{{ c.title }}</strong>
+              <small>{{ categoryLabel(c.category) }}</small>
+            </span>
+            <i class="pgz"></i>
+          </span>
+          <span class="tbt">
+            <strong [title]="c.title">{{ c.title }}</strong>
+            <small *ngIf="c.summary">{{ c.summary }}</small>
+            <span class="meta">
+              <span *ngIf="c.averageRating !== null; else unrated"><i class="fas fa-star"></i> {{ c.averageRating | number:'1.1-1' }} ({{ c.ratingCount }})</span>
+              <ng-template #unrated><span class="muted">Pas encore noté</span></ng-template>
+              <span><i class="fas fa-user-group"></i> {{ c.learners }}</span>
+              <span *ngIf="c.learners"><i class="fas fa-circle-check"></i> {{ c.completionRate }} %</span>
+            </span>
+            <small class="by" *ngIf="c.creatorFullName">par {{ c.creatorFullName }}</small>
+          </span>
+        </a>
+      </div>
+    </div>
   </section>
 </div>

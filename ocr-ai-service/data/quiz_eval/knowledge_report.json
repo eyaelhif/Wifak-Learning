@@ -1,0 +1,1334 @@
+{
+ "cours": 31,
+ "erreurs": [],
+ "secondes_total": 2.14,
+ "secondes_max_par_cours": 0.5176,
+ "moteurs": {
+  "structured_content": 28,
+  "docling": 3
+ },
+ "unites": 4734,
+ "unknown": 2611,
+ "part_unknown": 0.552,
+ "par_categorie": {
+  "UNKNOWN": 2611,
+  "FACT": 1571,
+  "PROCEDURE": 181,
+  "DEFINITION": 151,
+  "EXAMPLE": 122,
+  "DISADVANTAGE": 41,
+  "NUMERIC": 18,
+  "PROPERTY": 15,
+  "ADVANTAGE": 13,
+  "COMPARISON": 11
+ },
+ "unknown_raisons": {
+  "fragment ou titre sans verbe": 666,
+  "élément de liste nominal, sans indice": 641,
+  "partie méta (plan, objectifs, références)": 545,
+  "annonce d'une liste (« … : »)": 313,
+  "code": 101,
+  "bruit : mots déformés par l'OCR": 70,
+  "bruit : adresse web": 63,
+  "question posée par le cours": 38,
+  "formula": 37,
+  "bruit : date": 29,
+  "citation (exemple cité)": 28,
+  "référence bibliographique": 25,
+  "bruit : mise en forme": 19,
+  "table": 18,
+  "bruit : en-tête de diapositive": 10,
+  "indices contradictoires : COMPARISON, DISADVANTAGE": 3,
+  "indices contradictoires : DEFINITION, DISADVANTAGE": 1,
+  "indices contradictoires : ADVANTAGE, PROCEDURE": 1,
+  "légende de figure": 1,
+  "indices contradictoires : CONFLIT": 1,
+  "indices contradictoires : DISADVANTAGE, PROCEDURE": 1
+ },
+ "couverture_blocs": 0.999,
+ "elements_liste_courts_representes": 565,
+ "trace_page": 1.0,
+ "trace_section": 0.982,
+ "trace_texte_exact": 1.0,
+ "trace_phrase_classee": 0.652,
+ "unites_vides": 0,
+ "sans_page_ni_section": 0,
+ "comparaison_humaine_entrainement": {
+  "lignes_humaines": 267,
+  "retrouvees": 182,
+  "non_retrouvees": 85,
+  "unknown": 46,
+  "exactitude_hors_unknown": 0.551,
+  "par_classe": {
+   "DEFINITION": {
+    "precision": 0.93,
+    "rappel": 0.61,
+    "n_humain": 73
+   },
+   "FACT": {
+    "precision": 0.37,
+    "rappel": 0.76,
+    "n_humain": 64
+   },
+   "PROCESS": {
+    "precision": 0.31,
+    "rappel": 0.17,
+    "n_humain": 28
+   },
+   "EVALUATION": {
+    "precision": 0.67,
+    "rappel": 0.33,
+    "n_humain": 17
+   }
+  }
+ },
+ "comparaison_humaine_TEST": {
+  "lignes_humaines": 124,
+  "retrouvees": 102,
+  "non_retrouvees": 22,
+  "unknown": 23,
+  "exactitude_hors_unknown": 0.443,
+  "par_classe": {
+   "DEFINITION": {
+    "precision": 0.64,
+    "rappel": 0.56,
+    "n_humain": 25
+   },
+   "FACT": {
+    "precision": 0.39,
+    "rappel": 0.84,
+    "n_humain": 37
+   },
+   "PROCESS": {
+    "precision": 0.44,
+    "rappel": 0.17,
+    "n_humain": 24
+   },
+   "EVALUATION": {
+    "precision": 0.5,
+    "rappel": 0.07,
+    "n_humain": 16
+   }
+  }
+ },
+ "par_cours": [
+  {
+   "cours": "1.Langage SQL.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 71,
+   "par_categorie": {
+    "UNKNOWN": 49,
+    "FACT": 17,
+    "PROCEDURE": 2,
+    "DEFINITION": 3
+   },
+   "unknown": 49,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 19,
+    "code": 11,
+    "table": 10,
+    "annonce d'une liste (« … : »)": 5,
+    "bruit : date": 3,
+    "bruit : mots déformés par l'OCR": 1
+   },
+   "sections": 10,
+   "listes": 12,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 3,
+    "sibling": 4
+   },
+   "blocs_texte": 67,
+   "blocs_couverts": 67,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5492957746478874,
+   "secondes": 0.5176,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 10,
+   "par_categorie": {
+    "UNKNOWN": 5,
+    "FACT": 1,
+    "DISADVANTAGE": 1,
+    "DEFINITION": 3
+   },
+   "unknown": 5,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 3,
+    "indices contradictoires : DEFINITION, DISADVANTAGE": 1,
+    "annonce d'une liste (« … : »)": 1
+   },
+   "sections": 1,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 3,
+    "sibling": 2
+   },
+   "blocs_texte": 10,
+   "blocs_couverts": 10,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.8,
+   "secondes": 0.008,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "BackToDeepLearning.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 186,
+   "par_categorie": {
+    "UNKNOWN": 103,
+    "PROCEDURE": 13,
+    "FACT": 53,
+    "DEFINITION": 11,
+    "DISADVANTAGE": 1,
+    "EXAMPLE": 4,
+    "NUMERIC": 1
+   },
+   "unknown": 103,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 43,
+    "élément de liste nominal, sans indice": 23,
+    "bruit : adresse web": 9,
+    "annonce d'une liste (« … : »)": 6,
+    "référence bibliographique": 6,
+    "partie méta (plan, objectifs, références)": 5,
+    "question posée par le cours": 3,
+    "citation (exemple cité)": 3,
+    "bruit : mots déformés par l'OCR": 3,
+    "indices contradictoires : ADVANTAGE, PROCEDURE": 1,
+    "code": 1
+   },
+   "sections": 52,
+   "listes": 31,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 11,
+    "sibling": 75,
+    "parent": 2
+   },
+   "blocs_texte": 166,
+   "blocs_couverts": 166,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5860215053763441,
+   "secondes": 0.057,
+   "elements_liste_courts": 21,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Capture d'écran 2026-10-10 204102.png",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 13,
+   "par_categorie": {
+    "UNKNOWN": 11,
+    "FACT": 2
+   },
+   "unknown": 11,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 4,
+    "bruit : mots déformés par l'OCR": 4,
+    "annonce d'une liste (« … : »)": 3
+   },
+   "sections": 1,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {},
+   "blocs_texte": 13,
+   "blocs_couverts": 13,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.8461538461538461,
+   "secondes": 0.0082,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Capture d'écran 2026-10-10 204305.png",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 63,
+   "par_categorie": {
+    "UNKNOWN": 51,
+    "FACT": 12
+   },
+   "unknown": 51,
+   "unknown_raisons": {
+    "bruit : mots déformés par l'OCR": 26,
+    "fragment ou titre sans verbe": 24,
+    "citation (exemple cité)": 1
+   },
+   "sections": 0,
+   "listes": 2,
+   "listes_numerotees": 0,
+   "relations": {},
+   "blocs_texte": 39,
+   "blocs_couverts": 39,
+   "trace_page": 1.0,
+   "trace_section": 0.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.20634920634920634,
+   "secondes": 0.0199,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Capture d'écran 2026-10-21 133124.png",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 25,
+   "par_categorie": {
+    "UNKNOWN": 18,
+    "DEFINITION": 1,
+    "FACT": 6
+   },
+   "unknown": 18,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 15,
+    "annonce d'une liste (« … : »)": 2,
+    "bruit : adresse web": 1
+   },
+   "sections": 9,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 1
+   },
+   "blocs_texte": 21,
+   "blocs_couverts": 21,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.8,
+   "secondes": 0.0114,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Capture d'écran 2026-10-30 000816.png",
+   "moteur": "docling",
+   "raison": "document Docling exploitable (5 titres, 100% des mots)",
+   "unites": 26,
+   "par_categorie": {
+    "UNKNOWN": 26
+   },
+   "unknown": 26,
+   "unknown_raisons": {
+    "partie méta (plan, objectifs, références)": 26
+   },
+   "sections": 5,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {},
+   "blocs_texte": 22,
+   "blocs_couverts": 21,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.7307692307692307,
+   "secondes": 0.0062,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chap1GL-Introduction.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 53,
+   "par_categorie": {
+    "FACT": 10,
+    "UNKNOWN": 36,
+    "EXAMPLE": 4,
+    "DEFINITION": 3
+   },
+   "unknown": 36,
+   "unknown_raisons": {
+    "partie méta (plan, objectifs, références)": 15,
+    "élément de liste nominal, sans indice": 10,
+    "fragment ou titre sans verbe": 6,
+    "annonce d'une liste (« … : »)": 3,
+    "question posée par le cours": 2
+   },
+   "sections": 23,
+   "listes": 11,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 3,
+    "sibling": 16
+   },
+   "blocs_texte": 47,
+   "blocs_couverts": 47,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6792452830188679,
+   "secondes": 0.0202,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chap1_Introduction_Big_Data.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 121,
+   "par_categorie": {
+    "UNKNOWN": 71,
+    "FACT": 25,
+    "ADVANTAGE": 1,
+    "NUMERIC": 5,
+    "DEFINITION": 8,
+    "EXAMPLE": 1,
+    "PROCEDURE": 10
+   },
+   "unknown": 71,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 40,
+    "partie méta (plan, objectifs, références)": 15,
+    "fragment ou titre sans verbe": 8,
+    "annonce d'une liste (« … : »)": 4,
+    "bruit : adresse web": 3,
+    "référence bibliographique": 1
+   },
+   "sections": 44,
+   "listes": 25,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 8,
+    "sibling": 85,
+    "parent": 2
+   },
+   "blocs_texte": 121,
+   "blocs_couverts": 121,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5867768595041323,
+   "secondes": 0.0444,
+   "elements_liste_courts": 39,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chap2_Hadoop.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 68,
+   "par_categorie": {
+    "UNKNOWN": 37,
+    "FACT": 14,
+    "DEFINITION": 10,
+    "PROCEDURE": 7
+   },
+   "unknown": 37,
+   "unknown_raisons": {
+    "partie méta (plan, objectifs, références)": 15,
+    "élément de liste nominal, sans indice": 13,
+    "annonce d'une liste (« … : »)": 9
+   },
+   "sections": 15,
+   "listes": 11,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 10,
+    "sibling": 57
+   },
+   "blocs_texte": 68,
+   "blocs_couverts": 68,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.7058823529411765,
+   "secondes": 0.0254,
+   "elements_liste_courts": 23,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chapitre 2 - CI-Jenkins.pdf",
+   "moteur": "docling",
+   "raison": "document Docling exploitable (17 titres, 107% des mots)",
+   "unites": 104,
+   "par_categorie": {
+    "UNKNOWN": 63,
+    "FACT": 19,
+    "PROCEDURE": 10,
+    "DEFINITION": 11,
+    "NUMERIC": 1
+   },
+   "unknown": 63,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 22,
+    "fragment ou titre sans verbe": 20,
+    "annonce d'une liste (« … : »)": 9,
+    "partie méta (plan, objectifs, références)": 5,
+    "bruit : en-tête de diapositive": 3,
+    "bruit : adresse web": 2,
+    "bruit : mots déformés par l'OCR": 1,
+    "citation (exemple cité)": 1
+   },
+   "sections": 17,
+   "listes": 32,
+   "listes_numerotees": 6,
+   "relations": {
+    "defines": 11,
+    "sibling": 38,
+    "parent": 9
+   },
+   "blocs_texte": 62,
+   "blocs_couverts": 61,
+   "trace_page": 1.0,
+   "trace_section": 0.9903846153846154,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5865384615384616,
+   "secondes": 0.0347,
+   "elements_liste_courts": 8,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chapitre 3.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 252,
+   "par_categorie": {
+    "UNKNOWN": 164,
+    "PROCEDURE": 21,
+    "FACT": 58,
+    "EXAMPLE": 1,
+    "ADVANTAGE": 1,
+    "NUMERIC": 2,
+    "DEFINITION": 4,
+    "COMPARISON": 1
+   },
+   "unknown": 164,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 84,
+    "annonce d'une liste (« … : »)": 46,
+    "fragment ou titre sans verbe": 16,
+    "partie méta (plan, objectifs, références)": 15,
+    "question posée par le cours": 2,
+    "bruit : mots déformés par l'OCR": 1
+   },
+   "sections": 58,
+   "listes": 45,
+   "listes_numerotees": 2,
+   "relations": {
+    "defines": 4,
+    "sibling": 176,
+    "parent": 12
+   },
+   "blocs_texte": 246,
+   "blocs_couverts": 246,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6468253968253969,
+   "secondes": 0.0733,
+   "elements_liste_courts": 61,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 233,
+   "par_categorie": {
+    "UNKNOWN": 142,
+    "PROCEDURE": 21,
+    "FACT": 59,
+    "EXAMPLE": 3,
+    "DEFINITION": 7,
+    "ADVANTAGE": 1
+   },
+   "unknown": 142,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 51,
+    "fragment ou titre sans verbe": 47,
+    "annonce d'une liste (« … : »)": 35,
+    "partie méta (plan, objectifs, références)": 5,
+    "question posée par le cours": 3,
+    "bruit : adresse web": 1
+   },
+   "sections": 65,
+   "listes": 44,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 7,
+    "sibling": 128,
+    "parent": 5
+   },
+   "blocs_texte": 233,
+   "blocs_couverts": 233,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5793991416309013,
+   "secondes": 0.0704,
+   "elements_liste_courts": 43,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 141,
+   "par_categorie": {
+    "UNKNOWN": 98,
+    "DEFINITION": 5,
+    "FACT": 29,
+    "EXAMPLE": 3,
+    "COMPARISON": 1,
+    "ADVANTAGE": 3,
+    "DISADVANTAGE": 2
+   },
+   "unknown": 98,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 41,
+    "élément de liste nominal, sans indice": 33,
+    "partie méta (plan, objectifs, références)": 12,
+    "annonce d'une liste (« … : »)": 7,
+    "question posée par le cours": 4,
+    "bruit : adresse web": 1
+   },
+   "sections": 35,
+   "listes": 15,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 5,
+    "sibling": 39
+   },
+   "blocs_texte": 132,
+   "blocs_couverts": 132,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.46808510638297873,
+   "secondes": 0.0415,
+   "elements_liste_courts": 30,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Clustering.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 76,
+   "par_categorie": {
+    "DEFINITION": 4,
+    "UNKNOWN": 46,
+    "FACT": 15,
+    "EXAMPLE": 2,
+    "PROCEDURE": 9
+   },
+   "unknown": 46,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 25,
+    "annonce d'une liste (« … : »)": 10,
+    "code": 4,
+    "fragment ou titre sans verbe": 3,
+    "bruit : mots déformés par l'OCR": 2,
+    "question posée par le cours": 2
+   },
+   "sections": 19,
+   "listes": 17,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 4,
+    "sibling": 51,
+    "parent": 10
+   },
+   "blocs_texte": 76,
+   "blocs_couverts": 76,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6973684210526315,
+   "secondes": 0.0196,
+   "elements_liste_courts": 19,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Convention de Stage.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 25,
+   "par_categorie": {
+    "UNKNOWN": 17,
+    "DEFINITION": 1,
+    "FACT": 7
+   },
+   "unknown": 17,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 15,
+    "bruit : adresse web": 1,
+    "annonce d'une liste (« … : »)": 1
+   },
+   "sections": 10,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 1
+   },
+   "blocs_texte": 22,
+   "blocs_couverts": 22,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.72,
+   "secondes": 0.0115,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "DeepLearningIntro.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 86,
+   "par_categorie": {
+    "UNKNOWN": 41,
+    "COMPARISON": 2,
+    "FACT": 30,
+    "EXAMPLE": 3,
+    "PROCEDURE": 6,
+    "NUMERIC": 1,
+    "ADVANTAGE": 1,
+    "DEFINITION": 1,
+    "DISADVANTAGE": 1
+   },
+   "unknown": 41,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 22,
+    "élément de liste nominal, sans indice": 10,
+    "annonce d'une liste (« … : »)": 4,
+    "code": 2,
+    "question posée par le cours": 2,
+    "formula": 1
+   },
+   "sections": 15,
+   "listes": 12,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 1,
+    "sibling": 37
+   },
+   "blocs_texte": 72,
+   "blocs_couverts": 72,
+   "trace_page": 1.0,
+   "trace_section": 0.9883720930232558,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6395348837209303,
+   "secondes": 0.024,
+   "elements_liste_courts": 8,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "DeepLearning_WordEmbeddings.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 132,
+   "par_categorie": {
+    "UNKNOWN": 56,
+    "FACT": 52,
+    "PROCEDURE": 12,
+    "DISADVANTAGE": 7,
+    "COMPARISON": 1,
+    "DEFINITION": 4
+   },
+   "unknown": 56,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 22,
+    "élément de liste nominal, sans indice": 14,
+    "annonce d'une liste (« … : »)": 4,
+    "bruit : mots déformés par l'OCR": 4,
+    "citation (exemple cité)": 3,
+    "formula": 3,
+    "code": 2,
+    "bruit : adresse web": 2,
+    "question posée par le cours": 1,
+    "indices contradictoires : COMPARISON, DISADVANTAGE": 1
+   },
+   "sections": 40,
+   "listes": 26,
+   "listes_numerotees": 1,
+   "relations": {
+    "defines": 4,
+    "sibling": 49,
+    "step_order": 2
+   },
+   "blocs_texte": 123,
+   "blocs_couverts": 123,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6060606060606061,
+   "secondes": 0.0379,
+   "elements_liste_courts": 13,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "DevOps 3 - Livraison continue_Docker.pdf",
+   "moteur": "docling",
+   "raison": "document Docling exploitable (16 titres, 109% des mots)",
+   "unites": 89,
+   "par_categorie": {
+    "UNKNOWN": 51,
+    "FACT": 16,
+    "DEFINITION": 15,
+    "PROPERTY": 5,
+    "DISADVANTAGE": 2
+   },
+   "unknown": 51,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 17,
+    "partie méta (plan, objectifs, références)": 9,
+    "annonce d'une liste (« … : »)": 9,
+    "fragment ou titre sans verbe": 6,
+    "bruit : mots déformés par l'OCR": 5,
+    "bruit : adresse web": 2,
+    "légende de figure": 1,
+    "table": 1,
+    "citation (exemple cité)": 1
+   },
+   "sections": 16,
+   "listes": 21,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 15,
+    "sibling": 48,
+    "parent": 10
+   },
+   "blocs_texte": 42,
+   "blocs_couverts": 41,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.4157303370786517,
+   "secondes": 0.0403,
+   "elements_liste_courts": 17,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Evaluation.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 61,
+   "par_categorie": {
+    "UNKNOWN": 43,
+    "EXAMPLE": 1,
+    "FACT": 9,
+    "COMPARISON": 3,
+    "DEFINITION": 5
+   },
+   "unknown": 43,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 14,
+    "élément de liste nominal, sans indice": 14,
+    "annonce d'une liste (« … : »)": 4,
+    "code": 4,
+    "partie méta (plan, objectifs, références)": 2,
+    "bruit : date": 1,
+    "formula": 1,
+    "référence bibliographique": 1,
+    "citation (exemple cité)": 1,
+    "bruit : adresse web": 1
+   },
+   "sections": 17,
+   "listes": 12,
+   "listes_numerotees": 0,
+   "relations": {
+    "compares": 3,
+    "defines": 5,
+    "sibling": 31
+   },
+   "blocs_texte": 60,
+   "blocs_couverts": 60,
+   "trace_page": 1.0,
+   "trace_section": 0.9508196721311475,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.45901639344262296,
+   "secondes": 0.0139,
+   "elements_liste_courts": 15,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 1312,
+   "par_categorie": {
+    "UNKNOWN": 359,
+    "FACT": 839,
+    "PROCEDURE": 26,
+    "DISADVANTAGE": 1,
+    "ADVANTAGE": 5,
+    "EXAMPLE": 65,
+    "DEFINITION": 11,
+    "NUMERIC": 5,
+    "COMPARISON": 1
+   },
+   "unknown": 359,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 176,
+    "annonce d'une liste (« … : »)": 69,
+    "partie méta (plan, objectifs, références)": 49,
+    "élément de liste nominal, sans indice": 34,
+    "bruit : adresse web": 10,
+    "question posée par le cours": 6,
+    "référence bibliographique": 5,
+    "code": 4,
+    "bruit : en-tête de diapositive": 2,
+    "bruit : mots déformés par l'OCR": 2,
+    "indices contradictoires : CONFLIT": 1,
+    "bruit : date": 1
+   },
+   "sections": 57,
+   "listes": 51,
+   "listes_numerotees": 1,
+   "relations": {
+    "defines": 11,
+    "sibling": 158,
+    "parent": 6
+   },
+   "blocs_texte": 817,
+   "blocs_couverts": 817,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.8346036585365854,
+   "secondes": 0.3652,
+   "elements_liste_courts": 13,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 257,
+   "par_categorie": {
+    "UNKNOWN": 155,
+    "DISADVANTAGE": 14,
+    "EXAMPLE": 7,
+    "FACT": 59,
+    "DEFINITION": 11,
+    "PROCEDURE": 11
+   },
+   "unknown": 155,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 38,
+    "fragment ou titre sans verbe": 32,
+    "annonce d'une liste (« … : »)": 26,
+    "citation (exemple cité)": 16,
+    "bruit : date": 13,
+    "référence bibliographique": 8,
+    "bruit : adresse web": 7,
+    "question posée par le cours": 5,
+    "bruit : mots déformés par l'OCR": 5,
+    "indices contradictoires : COMPARISON, DISADVANTAGE": 2,
+    "indices contradictoires : DISADVANTAGE, PROCEDURE": 1,
+    "bruit : en-tête de diapositive": 1,
+    "code": 1
+   },
+   "sections": 58,
+   "listes": 49,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 11,
+    "sibling": 119,
+    "parent": 3
+   },
+   "blocs_texte": 239,
+   "blocs_couverts": 239,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5875486381322957,
+   "secondes": 0.0603,
+   "elements_liste_courts": 45,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "LectureSentimentAnalysis_Intro.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 156,
+   "par_categorie": {
+    "FACT": 40,
+    "UNKNOWN": 99,
+    "PROCEDURE": 2,
+    "DEFINITION": 9,
+    "EXAMPLE": 4,
+    "ADVANTAGE": 1,
+    "DISADVANTAGE": 1
+   },
+   "unknown": 99,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 41,
+    "fragment ou titre sans verbe": 18,
+    "partie méta (plan, objectifs, références)": 13,
+    "annonce d'une liste (« … : »)": 10,
+    "bruit : date": 8,
+    "question posée par le cours": 3,
+    "bruit : adresse web": 2,
+    "citation (exemple cité)": 2,
+    "bruit : en-tête de diapositive": 1,
+    "référence bibliographique": 1
+   },
+   "sections": 29,
+   "listes": 26,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 9,
+    "sibling": 91,
+    "parent": 2
+   },
+   "blocs_texte": 153,
+   "blocs_couverts": 153,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6089743589743589,
+   "secondes": 0.0388,
+   "elements_liste_courts": 32,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "SentimentAnalysis_Data.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 140,
+   "par_categorie": {
+    "UNKNOWN": 93,
+    "FACT": 27,
+    "DEFINITION": 3,
+    "COMPARISON": 1,
+    "PROCEDURE": 6,
+    "EXAMPLE": 8,
+    "NUMERIC": 2
+   },
+   "unknown": 93,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 52,
+    "fragment ou titre sans verbe": 17,
+    "annonce d'une liste (« … : »)": 10,
+    "référence bibliographique": 3,
+    "bruit : date": 3,
+    "bruit : adresse web": 2,
+    "question posée par le cours": 2,
+    "code": 2,
+    "bruit : mots déformés par l'OCR": 1,
+    "bruit : en-tête de diapositive": 1
+   },
+   "sections": 26,
+   "listes": 26,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 3,
+    "compares": 1,
+    "sibling": 83
+   },
+   "blocs_texte": 140,
+   "blocs_couverts": 140,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.4857142857142857,
+   "secondes": 0.0318,
+   "elements_liste_courts": 40,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Sequence_Modeling_Part1.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 371,
+   "par_categorie": {
+    "UNKNOWN": 365,
+    "EXAMPLE": 3,
+    "FACT": 1,
+    "DEFINITION": 2
+   },
+   "unknown": 365,
+   "unknown_raisons": {
+    "partie méta (plan, objectifs, références)": 311,
+    "formula": 32,
+    "fragment ou titre sans verbe": 9,
+    "table": 5,
+    "élément de liste nominal, sans indice": 4,
+    "bruit : mots déformés par l'OCR": 3,
+    "question posée par le cours": 1
+   },
+   "sections": 251,
+   "listes": 20,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 2,
+    "sibling": 4
+   },
+   "blocs_texte": 365,
+   "blocs_couverts": 365,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5336927223719676,
+   "secondes": 0.0558,
+   "elements_liste_courts": 17,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "SonarQube.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 164,
+   "par_categorie": {
+    "UNKNOWN": 130,
+    "FACT": 17,
+    "PROCEDURE": 14,
+    "DEFINITION": 2,
+    "NUMERIC": 1
+   },
+   "unknown": 130,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 38,
+    "code": 37,
+    "fragment ou titre sans verbe": 20,
+    "bruit : mise en forme": 19,
+    "bruit : adresse web": 6,
+    "bruit : mots déformés par l'OCR": 5,
+    "annonce d'une liste (« … : »)": 3,
+    "question posée par le cours": 2
+   },
+   "sections": 17,
+   "listes": 21,
+   "listes_numerotees": 2,
+   "relations": {
+    "defines": 2,
+    "sibling": 105
+   },
+   "blocs_texte": 164,
+   "blocs_couverts": 164,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5609756097560976,
+   "secondes": 0.0344,
+   "elements_liste_courts": 42,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "Three-Lines-Model-Updated-French.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 157,
+   "par_categorie": {
+    "UNKNOWN": 75,
+    "FACT": 76,
+    "COMPARISON": 1,
+    "EXAMPLE": 5
+   },
+   "unknown": 75,
+   "unknown_raisons": {
+    "partie méta (plan, objectifs, références)": 31,
+    "fragment ou titre sans verbe": 26,
+    "élément de liste nominal, sans indice": 10,
+    "annonce d'une liste (« … : »)": 4,
+    "bruit : adresse web": 2,
+    "bruit : en-tête de diapositive": 2
+   },
+   "sections": 31,
+   "listes": 12,
+   "listes_numerotees": 1,
+   "relations": {
+    "sibling": 21
+   },
+   "blocs_texte": 92,
+   "blocs_couverts": 92,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.802547770700637,
+   "secondes": 0.0681,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "chap4_MapReduce.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 92,
+   "par_categorie": {
+    "UNKNOWN": 52,
+    "DEFINITION": 6,
+    "FACT": 24,
+    "PROCEDURE": 1,
+    "PROPERTY": 3,
+    "DISADVANTAGE": 6
+   },
+   "unknown": 52,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 24,
+    "partie méta (plan, objectifs, références)": 17,
+    "fragment ou titre sans verbe": 8,
+    "annonce d'une liste (« … : »)": 3
+   },
+   "sections": 17,
+   "listes": 20,
+   "listes_numerotees": 0,
+   "relations": {
+    "defines": 6,
+    "sibling": 58
+   },
+   "blocs_texte": 91,
+   "blocs_couverts": 91,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.5108695652173914,
+   "secondes": 0.0314,
+   "elements_liste_courts": 29,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "chapitre4.pdf",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 213,
+   "par_categorie": {
+    "DEFINITION": 11,
+    "PROCEDURE": 10,
+    "FACT": 44,
+    "UNKNOWN": 128,
+    "EXAMPLE": 8,
+    "PROPERTY": 7,
+    "DISADVANTAGE": 5
+   },
+   "unknown": 128,
+   "unknown_raisons": {
+    "élément de liste nominal, sans indice": 44,
+    "code": 32,
+    "annonce d'une liste (« … : »)": 26,
+    "fragment ou titre sans verbe": 14,
+    "bruit : adresse web": 11,
+    "table": 1
+   },
+   "sections": 17,
+   "listes": 21,
+   "listes_numerotees": 1,
+   "relations": {
+    "defines": 11,
+    "sibling": 130,
+    "parent": 9
+   },
+   "blocs_texte": 198,
+   "blocs_couverts": 198,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6197183098591549,
+   "secondes": 0.0618,
+   "elements_liste_courts": 49,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "data_scannee.jpg",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 21,
+   "par_categorie": {
+    "UNKNOWN": 19,
+    "FACT": 2
+   },
+   "unknown": 19,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 13,
+    "bruit : mots déformés par l'OCR": 5,
+    "table": 1
+   },
+   "sections": 1,
+   "listes": 0,
+   "listes_numerotees": 0,
+   "relations": {},
+   "blocs_texte": 17,
+   "blocs_couverts": 17,
+   "trace_page": 1.0,
+   "trace_section": 0.19047619047619047,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.14285714285714285,
+   "secondes": 0.0024,
+   "elements_liste_courts": 0,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  },
+  {
+   "cours": "images.jpg",
+   "moteur": "structured_content",
+   "raison": "pas de document Docling",
+   "unites": 16,
+   "par_categorie": {
+    "FACT": 8,
+    "UNKNOWN": 8
+   },
+   "unknown": 8,
+   "unknown_raisons": {
+    "fragment ou titre sans verbe": 5,
+    "bruit : mots déformés par l'OCR": 2,
+    "code": 1
+   },
+   "sections": 3,
+   "listes": 1,
+   "listes_numerotees": 0,
+   "relations": {
+    "sibling": 5
+   },
+   "blocs_texte": 16,
+   "blocs_couverts": 16,
+   "trace_page": 1.0,
+   "trace_section": 1.0,
+   "trace_texte_exact": 1.0,
+   "trace_phrase_classee": 0.6875,
+   "secondes": 0.006,
+   "elements_liste_courts": 1,
+   "unites_vides": 0,
+   "sans_page_ni_section": 0
+  }
+ ]
+}

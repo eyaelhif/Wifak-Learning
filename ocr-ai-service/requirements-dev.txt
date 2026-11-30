@@ -1,0 +1,3 @@
+# Outils de développement (tests).
+#     .venv\Scripts\python -m pytest tests/test_course_document.py tests/test_ocr_headings.py -q
+pytest==9.2.0

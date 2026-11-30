@@ -34,6 +34,83 @@ Retourne uniquement le tableau JSON valide, sans aucune explication.\
 """
 
 
+
+# ── Titre du cours ─────────────────────────────────────────────────────────────
+# Le titre détecté dans le document n'est qu'un REPLI : quand l'analyse est lancée
+# depuis le backoffice, le titre saisi par le créateur du cours est prioritaire
+# (voir choose_course_title). Ces règles écartent les « titres » qui n'en sont pas :
+# intitulés fabriqués par le pipeline, mots génériques (« Outline », « Sommaire »),
+# lignes numérotées d'un document administratif (« 41. L'ÉCOLE… »), code, phrases
+# qui annoncent une suite (« Explication des éléments : ») et texte bruité par l'OCR.
+FABRICATED_TITLES = {"introduction", "contenu principal", "section", "cours", "cours analysé par ia",
+                     "cours analyse par ia"}
+GENERIC_TITLES = {"outline", "plan", "plan du cours", "sommaire", "table of contents", "table des matières",
+                  "agenda", "contents", "disclaimer", "acknowledgments", "acknowledgements", "remerciements",
+                  "objectifs", "objectives", "references", "références", "bibliographie"}
+_CODE_CHARS = re.compile(r"[;{}<>|=\\]|//|\(\)")
+
+
+def clean_title(title: str | None) -> str:
+    t = re.sub(r"\s+", " ", (title or "")).strip()
+    t = re.sub(r"^[#°*•▪►\-–\s]+", "", t)
+    return t.strip()
+
+
+def plausible_title(title: str | None) -> bool:
+    """Vrai si la ligne peut servir de titre de cours."""
+    t = clean_title(title)
+    if not (3 <= len(t) <= 90):
+        return False
+    low = re.sub(r"[\s\-–:]*\d+$", "", t).strip().lower()
+    if low in FABRICATED_TITLES or low in GENERIC_TITLES:
+        return False
+    if t.endswith(":") or _CODE_CHARS.search(t) or re.search(r"[“”\"«»]", t):
+        return False
+    if re.match(r"^\d+\s*[.)\-]", t):              # élément numéroté : « 41. … », « 3) … »
+        return False
+    chars = [c for c in t if not c.isspace()]
+    if sum(c.isalpha() for c in chars) < 0.6 * len(chars):
+        return False
+    tokens = t.split()
+    if sum(1 for w in tokens if len(w) == 1 and w.isalpha()) >= 2:   # lettres isolées : bruit d'OCR
+        return False
+    return True
+
+
+def title_from_filename(filename: str | None) -> str | None:
+    """« AI_Regulation_Standards_…_20260312205325.pdf » -> « AI Regulation Standards … »."""
+    if not filename:
+        return None
+    stem = re.sub(r"\.[A-Za-z0-9]{2,5}$", "", filename.replace("\\", "/").split("/")[-1])
+    low = stem.lower()
+    if low.startswith(("capture d", "screenshot", "img_", "image", "scan", "data_scann", "photo")):
+        return None
+    stem = re.sub(r"[_]+", " ", stem)
+    # « BackToDeepLearning » -> « Back To Deep Learning » (au moins deux majuscules internes : « SonarQube » reste)
+    stem = " ".join(re.sub(r"(?<=[a-z])(?=[A-Z])", " ", w) if len(re.findall(r"[a-z][A-Z]", w)) >= 2 else w
+                    for w in stem.split(" "))
+    stem = re.sub(r"(?<=[A-Za-zÀ-ÿ])(?=\d)", " ", stem)          # « Chapitre4 » -> « Chapitre 4 »
+    stem = re.sub(r"\s*\(\d+\)$", "", stem)                 # « (1) » ajouté par le navigateur
+    stem = re.sub(r"\s*\d{8,}\s*$", "", stem)                 # horodatage final
+    stem = re.sub(r"\s+", " ", stem).strip(" -–")
+    if len(stem) > 90:
+        stem = stem[:90].rsplit(" ", 1)[0]
+    if not plausible_title(stem):
+        return None
+    return stem[:1].upper() + stem[1:]
+
+
+def choose_course_title(course_title: str | None, detected: str | None, filename: str | None) -> str:
+    """Titre retenu : celui du créateur du cours, sinon le titre détecté s'il est plausible,
+    sinon un titre tiré du nom du fichier, sinon « Cours importé » (jamais une ligne bruitée)."""
+    given = clean_title(course_title)
+    if given:
+        return given[:200]
+    if plausible_title(detected):
+        return clean_title(detected)
+    return title_from_filename(filename) or "Cours importé"
+
+
 class CourseStructureAnalyzer:
     HEADING_PATTERNS = [
         re.compile(r"^(chapter|chapitre)\s+\d+[\s:.-]+(.+)$", re.IGNORECASE),
@@ -375,7 +452,7 @@ class CourseStructureAnalyzer:
 
         all_text = "\n\n".join(p.text for p in pages)
         return {
-            "title": self._pick_course_title(chapters),
+            "title": self._cover_title(pages) or self._pick_course_title(chapters),
             "chapters": chapters,
             "definitions": definitions[:100],
             "lists": lists[:200],
@@ -384,6 +461,31 @@ class CourseStructureAnalyzer:
             "structured_content": structured_content[:1000],
             "important_concepts": self._important_concepts(all_text),
         }
+
+    @staticmethod
+    def _cover_title(pages) -> str:
+        """Titre du cours lu sur sa PREMIÈRE page : le titre de plus haut niveau,
+        et à niveau égal le plus haut placé.
+
+        Le premier chapitre ne suffit pas : sur une couverture, le titre du
+        document est souvent repéré comme simple sous-titre (même police que
+        les titres de diapositives), et le cours prenait alors le titre de la
+        diapositive suivante (« Performance and evaluation » au lieu de
+        « Evaluation of opinion detection systems »). Mesuré sur 24 cours.
+        """
+        if not pages:
+            return ""
+        fabriques = {"introduction", "contenu principal", "section", "plan", "sommaire"}
+        heads = [
+            el for el in (getattr(pages[0], "elements", None) or [])
+            if el.get("kind") == "heading" and el.get("level") in (1, 2)
+            and sum(ch.isalpha() for ch in (el.get("text") or "")) >= 3
+            and (el.get("text") or "").strip().lower() not in fabriques
+        ]
+        if not heads:
+            return ""
+        best = min(heads, key=lambda el: (el.get("level", 2), float(el.get("y", 0.0))))
+        return (best.get("text") or "").strip()
 
     @staticmethod
     def _pick_course_title(chapters: list) -> str:

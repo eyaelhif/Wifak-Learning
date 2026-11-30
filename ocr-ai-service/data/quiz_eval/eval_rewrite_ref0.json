@@ -1,0 +1,1226 @@
+{
+ "tag": "ref0",
+ "conditions": {
+  "modele": "llama3.2:latest",
+  "adresse": "http://localhost:11434",
+  "delai_s": 45,
+  "temperature": 0,
+  "active": true,
+  "ollama": {
+   "disponible": true,
+   "modeles": {
+    "all-minilm:latest": "1b226e2802db",
+    "nomic-embed-text:latest": "0a109f422b47",
+    "paraphrase-multilingual:latest": "ba13c2e06707",
+    "llama3.2:latest": "a80c4f17acd5"
+   }
+  },
+  "secondes": 480.8
+ },
+ "resume": {
+  "questions_choisies": 118,
+  "concernees": 38,
+  "statuts": {
+   "non_concernee": 80,
+   "refusee_rewrite_ok": 30,
+   "acceptee": 8
+  },
+  "par_gabarit": {
+   "association_category": {
+    "refusee_rewrite_ok": 6
+   },
+   "cloze_number": {
+    "non_concernee": 5
+   },
+   "cloze_term": {
+    "non_concernee": 16
+   },
+   "definition_meaning": {
+    "refusee_rewrite_ok": 14,
+    "acceptee": 2
+   },
+   "definition_term": {
+    "non_concernee": 52
+   },
+   "evaluation_advantage": {
+    "refusee_rewrite_ok": 3,
+    "acceptee": 1
+   },
+   "evaluation_disadvantage": {
+    "acceptee": 2,
+    "refusee_rewrite_ok": 1
+   },
+   "evaluation_not_advantage": {
+    "acceptee": 3
+   },
+   "evaluation_not_disadvantage": {
+    "refusee_rewrite_ok": 2
+   },
+   "order_steps": {
+    "non_concernee": 4
+   },
+   "statement_true": {
+    "refusee_rewrite_ok": 4
+   },
+   "true_false": {
+    "non_concernee": 3
+   }
+  },
+  "erreurs_revalidation": {},
+  "secondes_moyennes_par_appel": 2.77,
+  "reproductibilite": {
+   "comparees": 38,
+   "identiques": 37
+  },
+  "questions_choisies_identiques_a_la_reference": true,
+  "cours_differents_de_la_reference": []
+ },
+ "questions": [
+  {
+   "course": "1.Langage SQL.pdf",
+   "question_id": "3945c9dc891a",
+   "template": "definition_term",
+   "original": "Quel terme correspond à cette description : « Synonyme d'un nom de table ou de colonne. » ?",
+   "answer": "Alias",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "1.Langage SQL.pdf",
+   "question_id": "e63b0c55a010",
+   "template": "cloze_term",
+   "original": "Complétez (« Projection ») : « Les colonnes sont données après la clause _____. »",
+   "answer": "SELECT",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "1.Langage SQL.pdf",
+   "question_id": "04b58f6b5ab8",
+   "template": "cloze_term",
+   "original": "Complétez : « Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête _____. »",
+   "answer": "SQL",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "1.Langage SQL.pdf",
+   "question_id": "f25ed33951f4",
+   "template": "cloze_term",
+   "original": "Complétez : « Il faut alors utiliser la fonction de conversion de données \"_____\" et l'on peut alors faire des calculs. »",
+   "answer": "CAST",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "question_id": "1e019cf0140f",
+   "template": "evaluation_advantage",
+   "original": "Which of these is a benefit?",
+   "answer": "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork",
+   "language": "en",
+   "secondes": 7.53,
+   "propose": "What is the advantage of \"being able to learn from one's mistakes\"?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "question_id": "b9b70d37686b",
+   "template": "definition_term",
+   "original": "What is the name for: “Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)”?",
+   "answer": "Data Sheets",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "question_id": "829efe72e48a",
+   "template": "definition_term",
+   "original": "What is the name for: “Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)”?",
+   "answer": "Model Cards",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "ec567e5ddb24",
+   "template": "definition_term",
+   "original": "What is the name for: “Optimize the prediction of language model score (probability of the n-gram)”?",
+   "answer": "Syntactic",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "dd0b6b43c9e9",
+   "template": "definition_term",
+   "original": "Which term matches this description: “Learning generalized emotion representation by multitask training.”?",
+   "answer": "Emo2Vec",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "90b7e7efd1e3",
+   "template": "definition_meaning",
+   "original": "What is the role of “Pooling layer”?",
+   "answer": "Gather representations into a global representation",
+   "language": "en",
+   "secondes": 2.56,
+   "propose": "What is the function of a \"Pooling layer\" in a neural network?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "dddeaf35db28",
+   "template": "definition_term",
+   "original": "What is the name for: “result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window”?",
+   "answer": "Convolution Layer",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "5651602a30ef",
+   "template": "definition_term",
+   "original": "Which term matches this description: “matrix representing a sentence”?",
+   "answer": "CNN input for NLP",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "132429d07a22",
+   "template": "definition_term",
+   "original": "What is the name for: “contextualized word embeddings”?",
+   "answer": "Bert representation",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "80329d8bc944",
+   "template": "definition_term",
+   "original": "What is the name for: “analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview”?",
+   "answer": "Method for explainability",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "BackToDeepLearning.pdf",
+   "question_id": "1ebd1571747d",
+   "template": "definition_meaning",
+   "original": "What does “Social cues” mean?",
+   "answer": "Features characterizing the attention slices",
+   "language": "en",
+   "secondes": 2.76,
+   "propose": "What are the subtle signals we give off to others, often unintentionally, that convey our emotions, intentions, and social status?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "686965264734",
+   "template": "cloze_number",
+   "original": "Complétez : « Plus de données créées dans les trois dernières années que dans les _____ qui les ont précédé »",
+   "answer": "100 années",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "b85e5232d47b",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … est une table avec des lignes et des colonnes » ?",
+   "answer": "relation",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "39294cfc739d",
+   "template": "definition_meaning",
+   "original": "Que désigne « Marketing » ?",
+   "answer": "Prédiction basée sur l'intuition et l'irrationnel",
+   "language": "fr",
+   "secondes": 2.89,
+   "propose": "Le marketing est la stratégie et les tactiques utilisées pour promouvoir et vendre un produit ou un service.",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "477302a06ba7",
+   "template": "definition_term",
+   "original": "Quel terme correspond à cette description : « des prévisions basées sur des données et des probabilités. » ?",
+   "answer": "Marketing prédictif",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "028ee742404f",
+   "template": "statement_true",
+   "original": "À propos de « Big Data et crime », laquelle de ces affirmations est exacte ?",
+   "answer": "Le vol de véhicules motorisés a chuté de 55% !",
+   "language": "fr",
+   "secondes": 2.67,
+   "propose": "Quelle est la relation entre l'analyse des données massives et les enquêtes criminelles ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "f4e93edf8651",
+   "template": "definition_meaning",
+   "original": "À quoi sert « Institut national de santé » ?",
+   "answer": "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+   "language": "fr",
+   "secondes": 2.65,
+   "propose": "Quel est l'objectif principal de l'Institut national de santé ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "f1a2e4441137",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « permettre d'obtenir des observations précises des phénomènes atmosphériques. » ?",
+   "answer": "Département d’énergie",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "question_id": "c589ff577881",
+   "template": "definition_meaning",
+   "original": "Quelle est la définition de « L’Open Data Santé » ?",
+   "answer": "Rendre publiques les données de la sécurité sociale",
+   "language": "fr",
+   "secondes": 2.47,
+   "propose": "Qu'est-ce que l'Open Data Santé ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chap1GL-Introduction.pdf",
+   "question_id": "d3c80e898177",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « N’importe quel outil utilisé lors du développement logiciel. » ?",
+   "answer": "Outils de développement",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "e537b904c006",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « capacité d'analyse et de traitement des données à grande échelle. » ?",
+   "answer": "complexité réduite",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "50c8eecb3369",
+   "template": "definition_term",
+   "original": "Quel terme correspond à cette description : « que ce soit au niveau du stockage ou traitement, les noeuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance. » ?",
+   "answer": "gestion des défaillances",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "4b0dabd863ba",
+   "template": "definition_term",
+   "original": "Comment appelle-t-on : « Data warehouse avec interface SQL. » ?",
+   "answer": "Hive",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "651aede1336c",
+   "template": "true_false",
+   "original": "Vrai ou faux (partie « Ecosystème Hadoop » du cours) ?\n« MapReduce : framework de traitement des données distribuées »",
+   "answer": "Vrai",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "de6c77790cba",
+   "template": "definition_meaning",
+   "original": "Quelle est la définition de « HBase » ?",
+   "answer": "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+   "language": "fr",
+   "secondes": 2.54,
+   "propose": "Qu'est-ce que HBase ?",
+   "statut": "acceptee",
+   "reformule": "Qu'est-ce que HBase ?"
+  },
+  {
+   "course": "Chap2_Hadoop.pdf",
+   "question_id": "4974b8a9f673",
+   "template": "cloze_term",
+   "original": "Complétez : « Prend les données à partir d’une base de données traditionnelle, et les met dans _____, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster »",
+   "answer": "HDFS",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chap4_MapReduce.pdf",
+   "question_id": "76175c7b2cdf",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées. » ?",
+   "answer": "Mapping (map tasks)",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chap4_MapReduce.pdf",
+   "question_id": "74e05d8b7c12",
+   "template": "definition_meaning",
+   "original": "Quelle est la définition de « Mélange » ?",
+   "answer": "Sélection des piles de fiches à partir des Mappers",
+   "language": "fr",
+   "secondes": 2.45,
+   "propose": "Qu'est-ce qu'un mélange ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "chap4_MapReduce.pdf",
+   "question_id": "a156892c95c1",
+   "template": "true_false",
+   "original": "Vrai ou faux (partie « MapReduce: Fonctionnement » du cours) ?\n« Mélange: Rangement des piles par ordre au niveau de chaque Reducer »",
+   "answer": "Faux",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chap4_MapReduce.pdf",
+   "question_id": "09ad347e583f",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « Calculer le nombre d’occurrences des mots constituant le texte. » ?",
+   "answer": "But",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chap4_MapReduce.pdf",
+   "question_id": "688cc4816747",
+   "template": "definition_term",
+   "original": "Comment appelle-t-on : « L’application Master essaye de re-exécuter la tache. » ?",
+   "answer": "Task (Container)",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+   "question_id": "866c6ec03397",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible: Logiciel & matériel. » ?",
+   "answer": "Contraintes d’ interface",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+   "question_id": "e2142230cfac",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « le développement, l'exploitation (ops) et d'autres parties prenantes. » ?",
+   "answer": "Entre",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "40a2d32d01d3",
+   "template": "definition_term",
+   "original": "Quel terme correspond à cette description : « Messages courts, faciles à traiter par le navigateur et le serveur. » ?",
+   "answer": "Léger et simple",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "85214472cc76",
+   "template": "definition_meaning",
+   "original": "Qu'est-ce que « Auto-descriptif » ?",
+   "answer": "Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe.",
+   "language": "fr",
+   "secondes": 2.78,
+   "propose": "Qu'est-ce qu'un terme qui désigne un texte ou un ouvrage qui décrit lui-même ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "4840390e9840",
+   "template": "true_false",
+   "original": "Vrai ou faux ?\n« Stateless : Aucune information de session stockée côté serveur, réduisant la consommation de mémoire. »",
+   "answer": "Vrai",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "2aa5c0d7d144",
+   "template": "cloze_term",
+   "original": "Complétez : « Ces annotations sont utilisées pour associer des méthodes Java à des méthodes _____ spécifiques. »",
+   "answer": "HTTP",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "c76c8a8825cc",
+   "template": "definition_meaning",
+   "original": "Quel est le rôle de « PUT » ?",
+   "answer": "Utilisé pour les requêtes de mise à jour de données.",
+   "language": "fr",
+   "secondes": 2.66,
+   "propose": "Qu'est-ce que « PUT » dans le contexte de l'architecture de logiciels ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "9e118bdd0b4a",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « @Path est utilisée pour définir le chemin d'accès relatif de la ressource. » ?",
+   "answer": "Annotation",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "c1bdd0b5cd78",
+   "template": "cloze_term",
+   "original": "Complétez : « Les requêtes _____ sont généralement utilisées pour mettre à jour une ressource existante sur le serveur. »",
+   "answer": "PUT",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "chapitre4.pdf",
+   "question_id": "c582c3beaa9c",
+   "template": "cloze_term",
+   "original": "Complétez (« Paramètres des requêtes ») : « Utilisé pour extraire des valeurs à partir de l'_____ du chemin. »",
+   "answer": "URI",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "a442552b1846",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « Un serveur open source écrit en Java qui automatise l'intégration continue. » ?",
+   "answer": "Jenkins",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "ae02eee59cb5",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … est une combinaison de plugins qui permettent de soutenir l'intégration » ?",
+   "answer": "Pipeline",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "ba0564cc2185",
+   "template": "order_steps",
+   "original": "Remettez dans l'ordre les étapes de « Création d’un projet - Job Jenkins » : (A) Lancement du build ; (B) Création du job ; (C) Configuration du job, notamment la configuration des étapes du build",
+   "answer": "B → C → A",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "9855cf00893f",
+   "template": "order_steps",
+   "original": "Remettez dans l'ordre les étapes de « Configuration d’un projet - Job Jenkins » : (A) Exécution des tests unitaires automatiques (JUnit) ; (B) Récupération du projet ; (C) Exécution des tests de qualité (Sonar) ; (D) Compilation ; (E) Préparation de la version à distribuer",
+   "answer": "B → D → A → C → E",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "1739c954a160",
+   "template": "statement_true",
+   "original": "À propos de « Configuration d’un projet - Freestyle », laquelle de ces affirmations est exacte ?",
+   "answer": "Un build est programmé toutes les 5 minutes",
+   "language": "fr",
+   "secondes": 2.82,
+   "propose": "Quelle est la définition de \"freestyle\" dans le contexte de la configuration d'un projet ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "7232e0dec5ef",
+   "template": "definition_meaning",
+   "original": "À quoi sert « Actions pré-build » ?",
+   "answer": "Permet de configurer les étapes de construction Maven.",
+   "language": "fr",
+   "secondes": 2.49,
+   "propose": "Qu'est-ce que les « Actions pré-build » ?",
+   "statut": "acceptee",
+   "reformule": "Qu'est-ce que les « Actions pré-build » ?"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "228ba0ae6a91",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative. » ?",
+   "answer": "pipeline Jenkins",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "question_id": "a44e39db23aa",
+   "template": "order_steps",
+   "original": "Remettez dans l'ordre les étapes de « Configuration d’un projet - Pipeline » : (A) Définir le script du pipeline ; (B) Créer un \"pipeline\" en tant que type de projet ; (C) Sauvegarder la configuration, puis lancer le build",
+   "answer": "B → A → C",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "5fa70006d13f",
+   "template": "evaluation_disadvantage",
+   "original": "Quel est un inconvénient de Modèle de cycle ?",
+   "answer": "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+   "language": "fr",
+   "secondes": 2.57,
+   "propose": "Quel est un inconvénient du modèle de cycle ?",
+   "statut": "acceptee",
+   "reformule": "Quel est un inconvénient du modèle de cycle ?"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "c2c165185191",
+   "template": "evaluation_not_advantage",
+   "original": "Lequel de ces éléments n'est PAS un avantage de Modèle de cycle ?",
+   "answer": "Détection tardive des erreurs => Augmentation du coût de la correction, etc.",
+   "language": "fr",
+   "secondes": 2.65,
+   "propose": "Quel est l'élément qui n'est pas un avantage du Modèle de cycle ?",
+   "statut": "acceptee",
+   "reformule": "Quel est l'élément qui n'est pas un avantage du Modèle de cycle ?"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "e27f8e5baa56",
+   "template": "evaluation_advantage",
+   "original": "Parmi ces propositions, laquelle est un atout de Modèle de cycle ?",
+   "answer": "N’est pas efficace lorsque les besoins du client ne sont pas stables.",
+   "language": "fr",
+   "secondes": 2.53,
+   "propose": "Quelle est la caractéristique positive du modèle de cycle ?",
+   "statut": "acceptee",
+   "reformule": "Quelle est la caractéristique positive du modèle de cycle ?"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "9c93d3d66903",
+   "template": "evaluation_disadvantage",
+   "original": "Parmi ces propositions, laquelle est une limite de Modèle de cycle ?",
+   "answer": "Le coût du projet peut rapidement s’éclater.",
+   "language": "fr",
+   "secondes": 2.46,
+   "propose": "Quelle est la limite de Modèle de cycle ?",
+   "statut": "acceptee",
+   "reformule": "Quelle est la limite de Modèle de cycle ?"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "aacfa536bd08",
+   "template": "order_steps",
+   "original": "Remettez dans l'ordre les étapes de « Modèle de cycle de vie en Spirale (2/3) » : (A) Vérification, Validation, Planification du cycle suivant ; (B) Analyse des risques, Alternatives, Maquettage ; (C) Analyse des besoins, Spécification ; (D) Conception et Implémentation de la solution retenue",
+   "answer": "C → B → D → A",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "ce2c68459c9f",
+   "template": "cloze_number",
+   "original": "Complétez (« Etude d’opportunité/ Inception/ Pré-Etude ») : « Environ _____ des cas d'utilisation sont connus à l'issue de cette phase. »",
+   "answer": "10 %",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "8f9bd4b1c9cd",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … est une instance / implémentation de UP. » ?",
+   "answer": "RUP",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 3.pdf",
+   "question_id": "2b92deef6284",
+   "template": "cloze_term",
+   "original": "Complétez : « Un projet utilisant _____ est composé d'une suite d'itérations courtes de l'ordre de 3 à 6 semaines appelées sprints. »",
+   "answer": "Scrum",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "c2ff1d596e7a",
+   "template": "cloze_term",
+   "original": "Complétez cette étape : « Réutiliser le code (code source ou _____) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application »",
+   "answer": "API",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "2f7bb3f224f2",
+   "template": "cloze_term",
+   "original": "Complétez cette étape : « L’architecture en 3 couches définit une dépendance bidirectionnelle entre « _____ » et « Métier » »",
+   "answer": "IHM",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "ab5c262e7caf",
+   "template": "evaluation_not_advantage",
+   "original": "Lequel de ces éléments n'est PAS un avantage ?",
+   "answer": "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+   "language": "fr",
+   "secondes": 2.7,
+   "propose": "Quel est l'élément qui n'est pas un avantage ?",
+   "statut": "acceptee",
+   "reformule": "Quel est l'élément qui n'est pas un avantage ?"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "2e6d77f5ddab",
+   "template": "evaluation_disadvantage",
+   "original": "Quel est un inconvénient ?",
+   "answer": "Le modèle peut être modifié à partir de n’importe laquelle de ces vues.",
+   "language": "fr",
+   "secondes": 2.53,
+   "propose": "Qu'est-ce qui peut être considéré comme un inconvénient ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "b551ae462340",
+   "template": "definition_term",
+   "original": "Quel terme correspond à cette description : « le plus connu des patrons d’architecture. » ?",
+   "answer": "MVC",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "9b86833b48a4",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … sont des observateurs » ?",
+   "answer": "contrôleur et la vue",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "776f011b3474",
+   "template": "evaluation_not_disadvantage",
+   "original": "Lequel de ces éléments n'est PAS un inconvénient de MVC ?",
+   "answer": "Il peut y avoir plusieurs vues sur le même modèle.",
+   "language": "fr",
+   "secondes": 2.59,
+   "propose": "Quel est l'inconvénient de l'architecture MVC ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "question_id": "5e6c2ea4b853",
+   "template": "evaluation_advantage",
+   "original": "Parmi ces propositions, laquelle est un atout de MVC ?",
+   "answer": "Plusieurs contrôleurs peuvent modifier le même modèle.",
+   "language": "fr",
+   "secondes": 2.81,
+   "propose": "Quelle est la propriété de la modèle-vue-contrôleur (MVC) qui facilite la gestion des données ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Clustering.pdf",
+   "question_id": "3a164ceae409",
+   "template": "definition_term",
+   "original": "What is the name for: “no labelling based on human expertise”?",
+   "answer": "Unsupervised learning",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Clustering.pdf",
+   "question_id": "1f1056e448c7",
+   "template": "definition_meaning",
+   "original": "What is “Classification”?",
+   "answer": "A form of supervised learning",
+   "language": "en",
+   "secondes": 2.64,
+   "propose": "What is the process of grouping things into categories based on common characteristics or features?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Clustering.pdf",
+   "question_id": "3d1bbd7752c1",
+   "template": "definition_term",
+   "original": "What is the name for: “creates a hierarchy of clusters”?",
+   "answer": "Hierarchical Clustering",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Clustering.pdf",
+   "question_id": "d1cf71713247",
+   "template": "definition_term",
+   "original": "Which term matches this description: “creates a flat set of clusters without any explicit structure that would relate clusters to each other”?",
+   "answer": "Non hierarchical methods/Flat clustering",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "question_id": "ee4c912ffa26",
+   "template": "definition_term",
+   "original": "Which term is defined as: “update W et W 0 in order to minimize the loss”?",
+   "answer": "Learning objective",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "question_id": "2d1d6450b732",
+   "template": "definition_meaning",
+   "original": "Which definition matches “CBOW Model”?",
+   "answer": "How to find W and W’ that minimize the loss",
+   "language": "en",
+   "secondes": 2.76,
+   "propose": "What is the meaning of the term \"CBOW Model\" in the context of natural language processing?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "question_id": "a1bd3a385022",
+   "template": "definition_term",
+   "original": "What is the name for: “represents each document by a dense vector which is trained to predict words in the document”?",
+   "answer": "Doc2vec",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DeepLearningIntro.pdf",
+   "question_id": "45fcdb4a60f0",
+   "template": "definition_term",
+   "original": "Which term matches this description: “representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)”?",
+   "answer": "pre-trained word vectors",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "f43281968c21",
+   "template": "definition_term",
+   "original": "Quel terme désigne : « Chaque VM intègre son propre système » ?",
+   "answer": "OS Intégré",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "7b11625c172b",
+   "template": "evaluation_not_advantage",
+   "original": "Lequel de ces éléments n'est PAS un avantage de VMs ?",
+   "answer": "Portabilité d’application n’est pas garantie",
+   "language": "fr",
+   "secondes": 2.52,
+   "propose": "Quels sont les avantages des machines virtuelles ?",
+   "statut": "acceptee",
+   "reformule": "Quels sont les avantages des machines virtuelles ?"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "13fdb98de317",
+   "template": "definition_meaning",
+   "original": "Qu'est-ce que « conteneurisation » ?",
+   "answer": "Une méthode légère et agile pour gérer la virtualisation.",
+   "language": "fr",
+   "secondes": 2.87,
+   "propose": "Qu'est-ce qu'une conteneurisation, qui consiste à stocker des marchandises dans des conteneurs spéciaux pour les transporter ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "1728c286c244",
+   "template": "definition_meaning",
+   "original": "Quel est le rôle de « Isolation au niveau des conteneurs » ?",
+   "answer": "Isole les applications les unes des autres",
+   "language": "fr",
+   "secondes": 2.79,
+   "propose": "Quel est le rôle de l'isolation au niveau des conteneurs dans la prévention des épidémies ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "528687f4056c",
+   "template": "definition_term",
+   "original": "Quel terme complète cette définition : « … est une instance d’une image exécutée » ?",
+   "answer": "conteneur",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "344d6aa03715",
+   "template": "definition_term",
+   "original": "Comment appelle-t-on : « Dépôt privé d’images Docker » ?",
+   "answer": "Registry",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "f01f4a3da7cf",
+   "template": "statement_true",
+   "original": "À propos de « Docker - Avantages », laquelle de ces affirmations est exacte ?",
+   "answer": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+   "language": "fr",
+   "secondes": 2.55,
+   "propose": "Quels sont les principaux avantages de l'utilisation de Docker ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "question_id": "ea68a6c76586",
+   "template": "statement_true",
+   "original": "Quelle affirmation est vraie ?",
+   "answer": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+   "language": "fr",
+   "secondes": 2.58,
+   "propose": "Quelle est l'affirmation qui est vraie selon les informations disponibles ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Evaluation.pdf",
+   "question_id": "54a60eebcb56",
+   "template": "definition_term",
+   "original": "Which term is defined as: “percentage of correctly predicted”?",
+   "answer": "Accuracy",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Evaluation.pdf",
+   "question_id": "69664bc4a0f5",
+   "template": "definition_meaning",
+   "original": "What is “F-score”?",
+   "answer": "Harmonic mean between recall and precision",
+   "language": "en",
+   "secondes": 2.72,
+   "propose": "What does the term \"F-score\" refer to in a mathematical or technical context?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "Evaluation.pdf",
+   "question_id": "b15b7357e6c8",
+   "template": "definition_term",
+   "original": "Which term is defined as: “a sort of percentage of agreement between the two clustering.”?",
+   "answer": "RandIndex",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "e701d7270655",
+   "template": "cloze_term",
+   "original": "Fill in the blank: “Such systems, whether _____ or otherwise, are deeply integrated in initiating, authorizing, recording, processing and reporting financial transactions.”",
+   "answer": "ERP",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "3a37c15759c9",
+   "template": "definition_term",
+   "original": "Which term completes this definition: “… are required to align IT with business requirements.”?",
+   "answer": "Monitoring and reporting",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "8541ae668dae",
+   "template": "definition_term",
+   "original": "Which term completes this definition: “… refers to the readiness of the organization to embrace change.”?",
+   "answer": "current state",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "6877d55e2b7d",
+   "template": "definition_term",
+   "original": "Which term completes this definition: “… are complicated and the wide variety of opinions on what constitutes the right amount of work suggests that training and education are essential for a successful project.”?",
+   "answer": "requirements of Sarbanes-Oxley",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "e518411b5711",
+   "template": "cloze_term",
+   "original": "Fill in the blank: “The sections that follow provide further insight into _____ and its implications for IT.”",
+   "answer": "COSO",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "ffd867a0fd06",
+   "template": "association_category",
+   "original": "In “2.Assess IT Risk”, which term is associated with “Nature of technology”?",
+   "answer": "complex or simple",
+   "language": "en",
+   "secondes": 2.77,
+   "propose": "What concept is linked to the \"Nature of technology\" in the IT risk assessment process?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "9823a2b338a3",
+   "template": "cloze_number",
+   "original": "Complete this step: “Furthermore, nonaccelerated filers have until 15 December _____ provide an auditors attestation report on internal control, as required by Section 404 (B).”",
+   "answer": "2008 to",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "question_id": "cbc4e17b8815",
+   "template": "cloze_number",
+   "original": "Fill in the blank: “This definition has been applied to the controls in figures _____ 27 to identify those that are commonly required to comply with Sarbanes-Oxley.”",
+   "answer": "15 to",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "eb53954c650c",
+   "template": "definition_term",
+   "original": "Which term matches this description: “words that are interchangeable in some context without changing the truth value of the proposition”?",
+   "answer": "Synonyms",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "734bc5c2e11c",
+   "template": "definition_term",
+   "original": "Which term is defined as: “ex: « would”?",
+   "answer": "Manage the « Irrealis blocking",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "c792756d79a6",
+   "template": "definition_term",
+   "original": "What is the name for: “education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)”?",
+   "answer": "Application context",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "68886617533a",
+   "template": "cloze_term",
+   "original": "Fill in the blank: ““_____” is a transitive verb and the target (Iphone) is its object”",
+   "answer": "love",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "9387220d8c3c",
+   "template": "definition_term",
+   "original": "Which term matches this description: “first-order markov chain (the probability of a particular state depends only on the previous state)”?",
+   "answer": "Markov assumption",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "question_id": "c7c14f962e79",
+   "template": "definition_term",
+   "original": "Which term matches this description: “social or ethical appraisal of other’s behavior”?",
+   "answer": "Judgment",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "4e3d15f869c2",
+   "template": "definition_term",
+   "original": "Which term is defined as: “Art lover robot at Quai Branly discuss the criteria for aesthetic months in space to keep an astronaut company appreciation with visitors”?",
+   "answer": "Berenson",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "860ea2e10a4c",
+   "template": "definition_meaning",
+   "original": "What does “Emotion” mean?",
+   "answer": "Short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+   "language": "en",
+   "secondes": 2.43,
+   "propose": "What is the meaning of \"emotion\"?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "7e140fd8765b",
+   "template": "definition_term",
+   "original": "What is the name for: “enduring, affectively colored beliefs, dispositions towards objects or persons”?",
+   "answer": "Attitudes",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "f5aeb4ec86ee",
+   "template": "association_category",
+   "original": "In “Various types of sentiment categories”, which category does “Condescension” belong to?",
+   "answer": "interpersonal stance",
+   "language": "en",
+   "secondes": 2.69,
+   "propose": "What type of sentiment is often characterized by a patronizing tone, implying the speaker is superior to the listener?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "6de849123dcb",
+   "template": "association_category",
+   "original": "In “Various types of sentiment categories”, which category does “Likes and dislikes” belong to?",
+   "answer": "attitude",
+   "language": "en",
+   "secondes": 2.53,
+   "propose": "What type of sentiment is expressed in the phrase \"Likes and dislikes\"?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "24ac558c43d9",
+   "template": "cloze_term",
+   "original": "Fill in the blank (“Machine/deep learning”): “OTE (Opinion Target Extraction), with _____ annotations”",
+   "answer": "BIO",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "a547044341a5",
+   "template": "evaluation_not_disadvantage",
+   "original": "Which of these is NOT a drawback of ML?",
+   "answer": "few linguistic expertise is required to build the model from the annotated data",
+   "language": "en",
+   "secondes": 2.48,
+   "propose": "What is NOT a common criticism of Machine Learning?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "question_id": "caf73bbd3878",
+   "template": "evaluation_advantage",
+   "original": "What is an advantage of ML?",
+   "answer": "a higher interoperability of the models",
+   "language": "en",
+   "secondes": 2.69,
+   "propose": "Machine learning can automatically improve its performance on a task over time, without needing to be explicitly programmed.",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "SentimentAnalysis_Data.pdf",
+   "question_id": "63ac412b5926",
+   "template": "cloze_number",
+   "original": "Fill in the blank (“Measure the reliability of annotations”): “Ann1 uses positive label _____ of the time”",
+   "answer": "50%",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Sequence_Modeling_Part1.pdf",
+   "question_id": "253ead6da89c",
+   "template": "definition_term",
+   "original": "Which term completes this definition: “… are processed differently depending on their position”?",
+   "answer": "Input words",
+   "language": "en",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "SonarQube.pdf",
+   "question_id": "7ef651e75f82",
+   "template": "association_category",
+   "original": "Dans « Tests Dynamiques vs Tests Statiques », quel terme est associé à « BON CODE » ?",
+   "answer": "recommandé par SonarQube",
+   "language": "fr",
+   "secondes": 2.82,
+   "propose": "Quel terme est associé à « BON CODE » dans le contexte des tests dynamiques vs tests statiques ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "SonarQube.pdf",
+   "question_id": "0310a9c086cd",
+   "template": "association_category",
+   "original": "Dans « Tests Dynamiques vs Tests Statiques », à quelle catégorie appartient « Tests Dynamiques » ?",
+   "answer": "Code en Exécution",
+   "language": "fr",
+   "secondes": 2.5,
+   "propose": "Quelle catégorie appartient les tests dynamiques ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "SonarQube.pdf",
+   "question_id": "ce8bfdbbf524",
+   "template": "association_category",
+   "original": "Dans « Tests Dynamiques vs Tests Statiques », quel terme est associé à « Tests Statiques » ?",
+   "answer": "Code Sans Exécution",
+   "language": "fr",
+   "secondes": 2.72,
+   "propose": "Quel terme est associé aux tests statiques dans le contexte des tests dynamiques et des tests statiques ?",
+   "statut": "refusee_rewrite_ok"
+  },
+  {
+   "course": "SonarQube.pdf",
+   "question_id": "5c6df41b14d9",
+   "template": "definition_term",
+   "original": "Comment appelle-t-on : « Code à vérifier manuellement » ?",
+   "answer": "Security Hotspots",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Three-Lines-Model-Updated-French.pdf",
+   "question_id": "16ee4977bfbb",
+   "template": "cloze_term",
+   "original": "Complétez : « Pour autant, la gestion des risques demeure l’apanage des rôles de première ligne et s’inscrit dans le périmètre d’action du _____. »",
+   "answer": "management",
+   "language": "fr",
+   "statut": "non_concernee"
+  },
+  {
+   "course": "Three-Lines-Model-Updated-French.pdf",
+   "question_id": "54a1ff0c5d64",
+   "template": "cloze_term",
+   "original": "Complétez cette étape : « Instaure les structures et les processus de _____, y compris les comités auxiliaires si nécessaire. »",
+   "answer": "gouvernance",
+   "language": "fr",
+   "statut": "non_concernee"
+  }
+ ]
+}

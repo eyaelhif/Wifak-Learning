@@ -34,6 +34,56 @@ class Settings(BaseSettings):
     # Segmentation de page Tesseract : 3 = automatique (mieux pour diapositives
     # multi-colonnes que 6 qui suppose un bloc de texte uniforme).
     tesseract_psm: int = 3
+    # Moteur de lecture des pages SANS couche texte (scans, photos, captures) :
+    # "tesseract" ou "paddle" (PaddleOCR, à installer : pip install paddlepaddle paddleocr).
+    # La détection des titres, du texte, des figures et des logos est la même pour les deux.
+    ocr_engine: str = "tesseract"
+    # Langue des modèles PaddleOCR ("fr" = alphabet latin avec accents).
+    paddle_lang: str = "fr"
+    # Modèle de détection des lignes de PaddleOCR ("mobile" : ~20 s/page sur ce PC ;
+    # le modèle "server" par défaut de PaddleOCR prend plusieurs minutes par page).
+    paddle_det_model: str = "PP-OCRv5_mobile_det"
+    # Mise en page PaddleOCR (PP-DocLayout) en plus de la lecture : étiquette titres,
+    # texte, images, tableaux, en-têtes. Facultatif (≈6 s/page), voir
+    # models/ocr/comparaison_moteurs.md pour les mesures.
+    ocr_layout: bool = False
+    # Titres des PDF numériques (OCR 4) : un caractère de code seul sur sa ligne
+    # (« } », « ) », « ; ») n'est pas une puce ; un intitulé en ITALIQUE un peu
+    # plus grand que le texte est un sous-titre et n'est plus collé au paragraphe
+    # qui le suit. False = comportement précédent (comparaison avant/après).
+    title_fixes_v2: bool = True
+    # Pages scannées (OCR 5) : page tournée redressée (détection d'orientation
+    # Tesseract, seulement si la lecture est mauvaise) et texte clair sur un
+    # encadré / bandeau foncé relu en négatif.
+    # False = comportement précédent (comparaison avant/après).
+    ocr_scan_fixes: bool = True
+    # Pages scannées (OCR 6, app/services/ocr/template_mask.py) : logo et décors répétés dans les
+    # coins de la majorité des pages (et puce colorée devant le titre) effacés avant la lecture ;
+    # puces « • » repérées dans l'image (ou lues « * », « + », « e ») ; rangée de logos en bas de
+    # page écartée. False = comportement précédent (comparaison avant/après).
+    ocr_template_mask: bool = True
+    # Mauvaises réponses du quiz : proximité de SENS entre la bonne réponse et les termes du cours
+    # (« ollama » = modèle d'embeddings du chatbot via Ollama, « spacy » = vecteurs de mots locaux,
+    # « off » = seulement la ressemblance des lettres, comportement d'origine). Secours automatique
+    # ollama -> spacy -> off si Ollama ne répond pas.
+    # Type de connaissance (app/ml/rules.py) : indices précisés de la grille v2.1 (procédures, deux-points).
+    # False = indices de la version 1 (comparaison avant / après).
+    type_rules_v2: bool = True
+    # Classificateur du type : « rules » (règles ci-dessus, comportement d'origine) ou « hybrid » (règles +
+    # régression logistique, models/knowledge_type_hybrid/model.joblib, entraîné par
+    # app/ml/train_type_hybrid.py). Si le fichier hybride manque : retour automatique aux règles.
+    type_classifier: str = "rules"
+    quiz_distractors_semantic: str = "ollama"
+    quiz_distractors_embed_model: str = "paraphrase-multilingual"
+    # ── Document hiérarchique du lecteur de cours (Docling + PyMuPDF) ──
+    # Docling n'est utilisé que si ses modèles sont déjà dans ce dossier
+    # (préparés une fois par `python -m scripts.prepare_docling`) ; aucun
+    # téléchargement pendant le traitement. Sinon : chaîne actuelle.
+    docling_enabled: bool = True
+    docling_artifacts_path: str = "models/docling"
+    # OCR des zones scannées par Tesseract dans Docling.
+    docling_ocr: bool = False
+    paddle_layout_model: str = "PP-DocLayout_plus-L"
     # Taille minimale (octets) d'une image raster embarquée pour être extraite.
     min_image_bytes: int = 1500
     # ── Filtrage "image importante" vs "image décorative" ──────────────────
@@ -95,7 +145,6 @@ class Settings(BaseSettings):
     extract_grid_tables: bool = True
 
     embedding_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
-    summary_model: str = "sshleifer/distilbart-cnn-12-6"
     qa_model: str = "deepset/xlm-roberta-base-squad2"
     device: str = "cpu"
     enable_transformers: bool = False
@@ -104,7 +153,7 @@ class Settings(BaseSettings):
 
     # ── Ollama (amélioration texte OCR par IA) ──
     ollama_base_url: str = "http://localhost:11434"
-    ollama_model: str = "llama3.1:8b"
+    ollama_model: str = "llama3.2:latest"   # même valeur que le .env (Llama 3.2, 3B)
     ollama_timeout: int = 120
     enable_ocr_improvement: bool = False
     ocr_improve_max_chunk: int = 3000
@@ -125,13 +174,20 @@ class Settings(BaseSettings):
     # passages retrouvés, puis vérifiée (sinon phrases exactes du cours). False = extractif seul.
     chat_use_llm: bool = True
     chat_model: str | None = None      # modèle Ollama du chatbot (défaut : ollama_model)
-    chat_timeout: int = 90             # secondes ; au-delà -> réponse extractive
+    chat_timeout: int = 150            # secondes ; au-delà -> réponse extractive (réponses plus longues, processeur lent)
     # RAG vectoriel LlamaIndex (embeddings Ollama sauvegardés dans vector_dir) : auto = actif si
     # llama-index-core est installé ; off = recherche lexicale seule. Réglage : models/rag/rag_config.json
     chat_rag: str = "auto"
     chat_embed_model: str | None = None   # remplace le modèle d'embeddings choisi par optimize_rag
     chat_cpu: bool = False             # True = Ollama sur le processeur (auto si la carte graphique manque de mémoire)
     chat_top_k: int = 0                # passages donnés au modèle (0 = choisi par optimize_rag, sinon 4)
+    # Quiz : reformulation des énoncés par le modèle local, CONTRÔLÉE (app/quiz/quality.py) ;
+    # false = énoncés des gabarits seulement (analyse plus rapide)
+    quiz_rewrite_llm: bool = True
+    quiz_rewrite_timeout: int = 45     # secondes par énoncé ; au premier échec, Ollama n'est plus appelé
+    # Engagement des apprenants : base MySQL de la plateforme (table learning_events)
+    # ex. ENGAGEMENT_DB_URL=mysql://root:@localhost:3306/nom_de_la_base   (pip install pymysql)
+    engagement_db_url: str | None = None
 
     @property
     def max_upload_size_bytes(self) -> int:

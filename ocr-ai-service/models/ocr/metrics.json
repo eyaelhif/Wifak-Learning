@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-26T19:25:13",
+  "n_pages": 60,
+  "n_documents": 22,
+  "langues": "fra+eng",
+  "dpi": 300,
+  "llm": null,
+  "resultats": {
+    "nette": {
+      "label": "Image nette (300 dpi)",
+      "cer": 0.21437961512697556,
+      "cer_mediane": 0.1277532065457762,
+      "cer_ic": [
+        0.15245250057546955,
+        0.2786003270094461
+      ],
+      "wer": 0.24472652763152594,
+      "wer_mediane": 0.1650943396226415,
+      "wer_ic": [
+        0.1818420663754497,
+        0.30945625282748485
+      ],
+      "rappel_mots": 0.9120946553086056,
+      "rappel_mots_mediane": 0.9699046124124607,
+      "rappel_mots_ic": [
+        0.8676506694264524,
+        0.9513316133247471
+      ],
+      "precision_mots": 0.8926801443092504,
+      "precision_mots_mediane": 0.949266975308642,
+      "precision_mots_ic": [
+        0.8585104099556327,
+        0.9257053232237126
+      ]
+    },
+    "scan": {
+      "label": "Scan simulé",
+      "cer": 0.20144045619751202,
+      "cer_mediane": 0.10344581394292242,
+      "cer_ic": [
+        0.14564641103446818,
+        0.26398448739602426
+      ],
+      "wer": 0.23748467908437687,
+      "wer_mediane": 0.14003133568350962,
+      "wer_ic": [
+        0.17930609186784843,
+        0.300582068778002
+      ],
+      "rappel_mots": 0.9123765834060436,
+      "rappel_mots_mediane": 0.9687413532121291,
+      "rappel_mots_ic": [
+        0.8685692263427904,
+        0.9487202433640335
+      ],
+      "precision_mots": 0.8897175750232472,
+      "precision_mots_mediane": 0.9328320802005012,
+      "precision_mots_ic": [
+        0.8523052321339706,
+        0.9224910550700556
+      ]
+    }
+  },
+  "duree_s": 1087.9,
+  "environnement": {
+    "lieu": "environnement de Claude (pas le PC de l'utilisatrice)",
+    "tesseract": "5.3.4",
+    "tessdata": "fra/eng copiés depuis le PC",
+    "rendu": "poppler (pdftoppm) au lieu de PyMuPDF",
+    "reference": "pdftotext",
+    "documents_ecartes": 3,
+    "llm": "non mesuré (pas d'Ollama)"
+  }
+}

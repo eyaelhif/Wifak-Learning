@@ -1,0 +1,576 @@
+{
+ "version": 1,
+ "course_id": "1804f86d-08e2-41fe-aad7-fe570102837f",
+ "source_file": "images.jpg",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Genou Incidence De Profil",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Genou Incidence De Profil"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "6—Epinestibiales",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Genou Incidence De Profil",
+    "6—Epinestibiales"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "11 -Interligne fémoro-patellaire",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Genou Incidence De Profil",
+    "11 -Interligne fémoro-patellaire"
+   ],
+   "page": 1
+  }
+ ],
+ "lists": [
+  {
+   "id": "s1:l2",
+   "section_id": "s1",
+   "ordered": false,
+   "items": [
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:2",
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:3",
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:4",
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:5",
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:6",
+    "k:1804f86d-08e2-41fe-aad7-fe570102837f:7"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:1",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le sujet est en appuis latéral du coté à explorer",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0001",
+    "text": "Le sujet est en appuis latéral du coté à explorer"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:2",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Lajambe est de profil",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 2,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Lajambe est de profil"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:3",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Le talon est légèrement décollé du plan de la table e Le genou est légèrement fléchi de 15° { la rotule s'engage dan: = la trochiée à 15°) LEZ = À",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 3,
+    "block_type": "list",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0002",
+    "text": "Le talon est légèrement décollé du plan de la table e Le genou est légèrement fléchi de 15° { la rotule s'engage dan: = la trochiée à 15°) LEZ = À"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:4",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L'autre jambe est appuyée en avant de celle qui es.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0003",
+    "text": "L'autre jambe est appuyée en avant de celle qui es."
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:5",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "|lest ascendant de 5 a 10° ( pour pallier l'inégalité de longueur des 2 condyles) o Il est centré ic cm en n arrière du tendon rotulien",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0004",
+    "text": "|lest ascendant de 5 a 10° ( pour pallier l'inégalité de longueur des 2 condyles) o Il est centré ic cm en n arrière du tendon rotulien"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:6",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "On doit avoir une superposition parfaite des 2 See fémoraux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0005",
+    "text": "On doit avoir une superposition parfaite des 2 See fémoraux"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:7",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L'interligne fémoro-tibial et fémoro-patellaire doivent étre",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s1:l2",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0006",
+    "text": "L'interligne fémoro-tibial et fémoro-patellaire doivent étre"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:8",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "On peut réaliser un profil interne chez un sujet en décubitus dorsal, avec un rayon horitontal et la cassette entre las jambes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0007",
+    "text": "On peut réaliser un profil interne chez un sujet en décubitus dorsal, avec un rayon horitontal et la cassette entre las jambes"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:9",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "1 — Tubercule du grand adducteur",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0008",
+    "text": "1 — Tubercule du grand adducteur"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:10",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "2 — Fond de l'échancrure inter-condylienne 3-—Trochlée",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0009",
+    "text": "2 — Fond de l'échancrure inter-condylienne 3-—Trochlée"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:11",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "4 — Crête rotulienne médiane",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0010",
+    "text": "4 — Crête rotulienne médiane"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:12",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "5 — Bord interne et externe de la rotule",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Genou Incidence De Profil"
+    ],
+    "block_index": 12,
+    "block_type": "paragraph",
+    "sentence_id": "1804f86d-08e2-41fe-aad7-fe570102837f::0011",
+    "text": "5 — Bord interne et externe de la rotule"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:13",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "7 —Condyles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Genou Incidence De Profil",
+     "6—Epinestibiales"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "7 —Condyles"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:14",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "8 — Plateaux tibiaux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Genou Incidence De Profil",
+     "6—Epinestibiales"
+    ],
+    "block_index": 15,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "8 — Plateaux tibiaux"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:15",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "9- Tubérositétibiale antérieure",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Genou Incidence De Profil",
+     "6—Epinestibiales"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "9- Tubérositétibiale antérieure"
+   }
+  },
+  {
+   "id": "k:1804f86d-08e2-41fe-aad7-fe570102837f:16",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "10 —Interligne fémoro-tibial",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Genou Incidence De Profil",
+     "6—Epinestibiales"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "10 —Interligne fémoro-tibial"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "sibling",
+   "a": "k:1804f86d-08e2-41fe-aad7-fe570102837f:2",
+   "b": "k:1804f86d-08e2-41fe-aad7-fe570102837f:3",
+   "evidence": "s1:l2"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1804f86d-08e2-41fe-aad7-fe570102837f:3",
+   "b": "k:1804f86d-08e2-41fe-aad7-fe570102837f:4",
+   "evidence": "s1:l2"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1804f86d-08e2-41fe-aad7-fe570102837f:4",
+   "b": "k:1804f86d-08e2-41fe-aad7-fe570102837f:5",
+   "evidence": "s1:l2"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1804f86d-08e2-41fe-aad7-fe570102837f:5",
+   "b": "k:1804f86d-08e2-41fe-aad7-fe570102837f:6",
+   "evidence": "s1:l2"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1804f86d-08e2-41fe-aad7-fe570102837f:6",
+   "b": "k:1804f86d-08e2-41fe-aad7-fe570102837f:7",
+   "evidence": "s1:l2"
+  }
+ ],
+ "stats": {
+  "unites": 16,
+  "par_categorie": {
+   "FACT": 8,
+   "UNKNOWN": 8
+  },
+  "unknown": 8,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 5,
+   "bruit : mots déformés par l'OCR": 2,
+   "code": 1
+  },
+  "sections": 3,
+  "listes": 1,
+  "listes_numerotees": 0,
+  "relations": {
+   "sibling": 5
+  },
+  "blocs_texte": 16,
+  "blocs_couverts": 16,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.6875,
+  "secondes": 0.006
+ }
+}

@@ -8,6 +8,10 @@ export interface Course {
   customCategory?: string | null;
   /** Libellé français de la catégorie (calculé par le backend). */
   categoryLabel?: string | null;
+  /** Cours obligatoire pour les collaborateurs. */
+  mandatory?: boolean;
+  /** Date limite pour terminer le cours (AAAA-MM-JJ), facultative. */
+  deadline?: string | null;
   createdAt?: string;
   stars?: number;
   creatorId?: number;

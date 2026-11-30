@@ -1,3 +1,78 @@
-.badge {
-  white-space: normal;
+// Profils — design « Badge épuré » (charte Wifak Learning)
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:host {
+  --navy: #1C4E8B; --navy-deep: #14355E; --ink: #0A1A2F; --crimson: #CE2A3D; --steel: #808C8C;
+  --paper: #F3F6FA; --line: rgba(28, 78, 139, 0.1); --mut: #64748B;
+  display: block;
 }
+$f: 'Plus Jakarta Sans', 'Source Sans 3', system-ui, sans-serif;
+
+@keyframes up { from { opacity: 0; transform: translateY(14px); } }
+@keyframes sway { 25% { transform: rotate(1.2deg); } 60% { transform: rotate(-0.8deg); } }
+
+.pf-page { font-family: $f; color: var(--ink); padding: 24px 28px 40px; min-height: 100%;
+  background-image: linear-gradient(rgba(28, 78, 139, 0.035) 1px, transparent 1px), linear-gradient(90deg, rgba(28, 78, 139, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px; }
+
+.pf-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap;
+  h1 { margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); em { font-style: normal; color: var(--navy); } }
+  p { margin: 6px 0 0; color: var(--mut); font-size: 14px; } }
+.lab { display: block; font-size: 10.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--crimson); margin-bottom: 4px; }
+.pf-btn { display: inline-flex; align-items: center; gap: 8px; font: 700 13px $f; padding: 11px 18px; border-radius: 12px; color: #fff; text-decoration: none;
+  background: linear-gradient(135deg, #CE2A3D, #E0455A); box-shadow: 0 10px 20px -10px rgba(206, 42, 61, 0.8); transition: 0.25s;
+  &:hover { transform: translateY(-2px); color: #fff; } }
+.pf-alert { margin-top: 14px; padding: 10px 14px; border-radius: 12px; font-size: 13px; font-weight: 600;
+  &.ok { background: #EAF7EF; color: #17703D; } &.ko { background: #FFF0F2; color: var(--crimson); } }
+
+// Chiffres clés
+.pf-kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: 22px;
+  border-top: 1px solid rgba(28, 78, 139, 0.15); border-bottom: 1px solid rgba(28, 78, 139, 0.15);
+  div { padding: 14px 18px; }
+  div + div { border-left: 1px solid rgba(28, 78, 139, 0.12); }
+  b { display: block; font-size: 24px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+  span { font-size: 11.5px; color: var(--mut); font-weight: 600; } }
+.pf-empty { text-align: center; padding: 30px; color: var(--mut); font-size: 13px; }
+
+// Grille de badges
+.pf-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 30px 22px; margin-top: 28px; }
+.pf-wrap { display: flex; flex-direction: column; align-items: center; transform-origin: 50% 0; animation: up 0.6s var(--d, 0s) backwards;
+  &:not(.add):hover { animation: sway 1.6s ease-in-out; } }
+.pf-cord { width: 2px; height: 34px; background: linear-gradient(#C3CCD8, #8C99AA); position: relative;
+  &::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 14px; height: 10px; margin-left: -7px; border-radius: 3px; border: 2px solid #8C99AA; background: #fff; } }
+.pf-badge { position: relative; width: 100%; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--pc); border-radius: 16px;
+  box-shadow: 0 14px 30px -22px rgba(10, 26, 47, 0.45); padding: 28px 22px 18px; display: flex; flex-direction: column; gap: 12px;
+  h3 { margin: -8px 0 0; font-size: 20px; font-weight: 800; color: var(--ink); letter-spacing: 0.01em; word-break: break-word; } }
+.pf-slot { position: absolute; top: 10px; left: 50%; width: 34px; height: 5px; margin-left: -17px; border-radius: 9px; background: #E3E8EF; }
+.pf-kind { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--pc); }
+.pf-count { display: flex; align-items: baseline; gap: 6px;
+  em { font-style: normal; font-size: 30px; font-weight: 800; color: var(--ink); line-height: 1; }
+  span { font-size: 12px; color: var(--mut); font-weight: 600; } }
+.pf-rule { display: flex; gap: 3px;
+  i { flex: 1; height: 5px; border-radius: 2px; background: rgba(28, 78, 139, 0.1); }
+  i.on { background: var(--pc); } }
+.pf-fam { display: flex; flex-wrap: wrap; gap: 4px 10px;
+  span { font-size: 11px; font-weight: 700; color: #B5BEC9; }
+  span.on { color: var(--ink); &::before { content: "● "; color: var(--pc); font-size: 8px; } } }
+.pf-members { display: flex; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 11.5px; font-weight: 600; color: var(--mut); min-height: 41px; }
+.pf-stack { display: flex; align-items: center; padding-left: 7px;
+  .avt { margin-left: -7px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 9.5px; font-weight: 800; color: #fff; box-shadow: 0 0 0 2px #fff; }
+  em { font-style: normal; font-size: 11px; font-weight: 800; color: var(--navy); margin-left: 6px; } }
+.pf-none { font-style: italic; }
+.pf-actions { display: flex; gap: 16px; font-size: 12px; font-weight: 700;
+  a, button { color: var(--navy); background: none; border: 0; padding: 0; font: inherit; cursor: pointer; text-decoration: none; border-bottom: 1px solid transparent; }
+  a:hover, button:hover { border-color: currentColor; color: var(--navy); }
+  .dg { color: var(--crimson); margin-left: auto; &:hover { color: var(--crimson); } }
+  button:disabled { opacity: 0.5; cursor: default; } }
+
+// Carte « Nouveau badge »
+.pf-wrap.add .pf-cord { opacity: 0.4; }
+.pf-add { width: 100%; flex: 1; min-height: 260px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  border: 1.5px dashed rgba(28, 78, 139, 0.25); border-radius: 16px; color: var(--mut); text-decoration: none; transition: 0.25s;
+  &:hover { border-color: var(--navy); color: var(--navy); background: rgba(28, 78, 139, 0.03); }
+  b { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; font-size: 16px; border: 1.5px solid currentColor; }
+  span { font-weight: 800; color: var(--ink); }
+  small { font-size: 11px; } }
+
+@media (max-width: 1199px) { .pf-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 767px) { .pf-page { padding: 16px; } .pf-grid { grid-template-columns: 1fr; } .pf-kpi div + div { border-left: 0; } }

@@ -70,9 +70,12 @@ def _quiz_for(path: Path, limit: int = 8) -> tuple[list[dict], dict]:
     from app.services.quiz_service import QuizGenerator
     d = json.loads(path.read_text(encoding="utf-8"))
     d["course_id"] = d.get("course_id") or path.stem      # anciennes analyses : identifiant = nom du fichier
+    from app.quiz import quality as qa
     classified = CoursePredictor.load().classify(d)
     generated = generate_questions(classified, d.get("structured_content"))
-    valid, report = validate_quiz(generated)
+    sentences = classified.get("sentences", [])
+    valid, report = validate_quiz(generated, course_words=qa.course_word_counts([x.get("text") or "" for x in sentences]),
+                                  n_sentences=len(sentences))
     chosen = QuizGenerator._pick_spread(valid, limit)
     auto = {"n_sentences": classified["summary"]["n_sentences"], "generated": len(generated), "valid": len(valid),
             "chosen": len(chosen), "pages": len({q.get("page") for q in chosen}),

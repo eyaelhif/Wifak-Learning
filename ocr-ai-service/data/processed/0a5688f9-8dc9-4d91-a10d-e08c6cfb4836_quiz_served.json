@@ -1,0 +1,18 @@
+[
+  {
+    "question_id": "380a9d9b8193",
+    "template": "definition_term",
+    "question": "Quel terme complète cette définition : « … est une classe dont les instances peuvent être persistantes. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "@Entity (Obligatoire)",
+      "entité",
+      "Spring Web",
+      "Lombok"
+    ],
+    "answer": "entité",
+    "sentence_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0022",
+    "page": 21
+  }
+]

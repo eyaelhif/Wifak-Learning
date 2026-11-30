@@ -1,0 +1,5735 @@
+{
+ "version": 1,
+ "course_id": "1f513327-38d4-462e-96a7-c3d4fa81131a",
+ "source_file": "SonarQube.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Introduction"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Tests Dynamiques vs Tests Statiques",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Tests Dynamiques vs Tests Statiques"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "Caractéristiques de SonarQube 1. Multi-Langages",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Caractéristiques de SonarQube 1. Multi-Langages"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "2. Détection des Défauts Exemples réels de défauts détectés :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "2. Détection des Défauts Exemples réels de défauts détectés :"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s5",
+   "title": "Commande Maven pour l'Analyse",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Commande Maven pour l'Analyse"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s6",
+   "title": "1. Bugs",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "1. Bugs"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s7",
+   "title": "Exemple réel :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple réel :"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s8",
+   "title": "2. Vulnerabilities",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "2. Vulnerabilities"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s9",
+   "title": "Exemple réel :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple réel :"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s10",
+   "title": "Exemple :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple :"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s11",
+   "title": "4. Code Smells",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "4. Code Smells"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s12",
+   "title": "Exemples réels : a) Fonction trop longue",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemples réels : a) Fonction trop longue"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s13",
+   "title": "b) Trop de paramètres",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "b) Trop de paramètres"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s14",
+   "title": "Exemple :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple :"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s15",
+   "title": "Exemple :",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple :"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s16",
+   "title": "Exemple Réel Complet",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exemple Réel Complet"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s17",
+   "title": "Exercice Pratique",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Exercice Pratique"
+   ],
+   "page": 8
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l7",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:6",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:7",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:8",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:9",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:10",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:11"
+   ]
+  },
+  {
+   "id": "s2:l15",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:14",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:15",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:16",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:17",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:18",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:19",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:20",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:21"
+   ]
+  },
+  {
+   "id": "s4:l30",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:27",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:28"
+   ]
+  },
+  {
+   "id": "s4:l33",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:30",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:31",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:32",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:33",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:34",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:35",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:36",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:37",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:38",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:39",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:40",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:41",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:42",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:43",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:44",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:45",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:46",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:47",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:48",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:49",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:50",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:51",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:52",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:53"
+   ]
+  },
+  {
+   "id": "s4:l58",
+   "section_id": "s4",
+   "ordered": true,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:55",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:56",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:57",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:58",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:59",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:60",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:61"
+   ]
+  },
+  {
+   "id": "s5:l67",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:63",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:64",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:65",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:66",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:67",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:68"
+   ]
+  },
+  {
+   "id": "s5:l74",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:70",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:71",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:72",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:73",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:74"
+   ]
+  },
+  {
+   "id": "s7:l83",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:77",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:78",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:79",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:80",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:81",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:82",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:83"
+   ]
+  },
+  {
+   "id": "s9:l94",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:86",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:87",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:88"
+   ]
+  },
+  {
+   "id": "s10:l99",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:90",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:91"
+   ]
+  },
+  {
+   "id": "s12:l105",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:94",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:95",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:96"
+   ]
+  },
+  {
+   "id": "s13:l110",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:98",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:99",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:100",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:101"
+   ]
+  },
+  {
+   "id": "s13:l115",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:103",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:104"
+   ]
+  },
+  {
+   "id": "s14:l119",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:106",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:107",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:108",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:109",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:110",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:111",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:112",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:114"
+   ]
+  },
+  {
+   "id": "s15:l130",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:116",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:117",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:118",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:119",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:120",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:121"
+   ]
+  },
+  {
+   "id": "s16:l139",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:124",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:125",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:126",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:127",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:128",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:129"
+   ]
+  },
+  {
+   "id": "s16:l147",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:132",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:133",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:134",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:135",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:136",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:137",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:138"
+   ]
+  },
+  {
+   "id": "s16:l157",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:142"
+   ]
+  },
+  {
+   "id": "s16:l159",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:144",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:145",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:146",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:147",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:148",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:149",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:150",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:151",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:152",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:153",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:154",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:155",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:156"
+   ]
+  },
+  {
+   "id": "s16:l174",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:159"
+   ]
+  },
+  {
+   "id": "s17:l177",
+   "section_id": "s17",
+   "ordered": true,
+   "items": [
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:161",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:162",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:163",
+    "k:1f513327-38d4-462e-96a7-c3d4fa81131a:164"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:1",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "C'est Quoi SonarQube ?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Introduction"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "C'est Quoi SonarQube ?"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "SonarQube = Le professeur qui corrige ton code avant que tu ne le déploies !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Introduction"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0000",
+    "text": "SonarQube = Le professeur qui corrige ton code avant que tu ne le déploies !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:3",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analogie : C'est comme un correcteur orthographique pour ton code Word souligne les fautes d'orthographe ❌ SonarQube souligne les fautes de code ❌",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Introduction"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0001",
+    "text": "Analogie : C'est comme un correcteur orthographique pour ton code Word souligne les fautes d'orthographe ❌ SonarQube souligne les fautes de code ❌"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:4",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Tests Dynamiques (Code en Exécution)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0003",
+    "text": "Tests Dynamiques (Code en Exécution)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:5",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Définition : Tester l'application pendant qu'elle tourne(ex: JUnit)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0004",
+    "text": "Définition : Tester l'application pendant qu'elle tourne(ex: JUnit)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:6",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "/ Test JUnit (Test Dynamique)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0005",
+    "text": "/ Test JUnit (Test Dynamique)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:7",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Test public void testAddition() { Calculator calc = new Calculator(); int result = calc.add(2, 3); // ← On EXÉCUTE le code assertEquals(5, result); // ← On vérifie le résultat",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0006",
+    "text": "Test public void testAddition() { Calculator calc = new Calculator(); int result = calc.add(2, 3); // ← On EXÉCUTE le code assertEquals(5, result); // ← On vérifie le résultat"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:8",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Ce qu'on teste :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ce qu'on teste :"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:9",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La fonction marche-t-elle ? (2+3 = 5 ?)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "La fonction marche-t-elle ? (2+3 = 5 ?)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:10",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "La base de données est-elle accessible ?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0008",
+    "text": "La base de données est-elle accessible ?"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:11",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "L'API répond-elle correctement ? Comme : Tester une voiture en la conduisant",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l7",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "L'API répond-elle correctement ? Comme : Tester une voiture en la conduisant"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:12",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Tests Statiques (Code Sans Exécution)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0011",
+    "text": "Tests Statiques (Code Sans Exécution)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:13",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Définition : Analyser le code SOURCE sans le lancer",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0012",
+    "text": "Définition : Analyser le code SOURCE sans le lancer"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:14",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ MAUVAIS CODE (détecté par SonarQube) public void saveUser(User user) { user.save(); // Pas de gestion d'erreur !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0013",
+    "text": "/ ❌ MAUVAIS CODE (détecté par SonarQube) public void saveUser(User user) { user.save(); // Pas de gestion d'erreur !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:15",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ✅ BON CODE (recommandé par SonarQube) public void saveUser(User user) { try { user.save(); logger.info(\"User saved successfully\");",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0014",
+    "text": "/ ✅ BON CODE (recommandé par SonarQube) public void saveUser(User user) { try { user.save(); logger.info(\"User saved successfully\");"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:16",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "catch (Exception e) { logger.error(\"Failed to save user\", e); throw new RuntimeException(\"Save failed\", e);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0015",
+    "text": "catch (Exception e) { logger.error(\"Failed to save user\", e); throw new RuntimeException(\"Save failed\", e);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:17",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Ce que SonarQube détecte :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0016",
+    "text": "Ce que SonarQube détecte :"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Absence de gestion d'exceptions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0017",
+    "text": "Absence de gestion d'exceptions"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Absence de logs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Absence de logs"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:20",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Code non sécurisé",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Code non sécurisé"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:21",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Code dupliqué Comme : Un inspecteur qui vérifie les plans d'une maison avant construction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l15",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Tests Dynamiques vs Tests Statiques"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0018",
+    "text": "Code dupliqué Comme : Un inspecteur qui vérifie les plans d'une maison avant construction"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:22",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Supporte 20+ langages :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Caractéristiques de SonarQube 1. Multi-Langages"
+    ],
+    "block_index": 24,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Supporte 20+ langages :"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Java, Python, JavaScript, PHP, C#, Go, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Caractéristiques de SonarQube 1. Multi-Langages"
+    ],
+    "block_index": 25,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0020",
+    "text": "Java, Python, JavaScript, PHP, C#, Go, etc."
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:24",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "a) Code Jamais Utilisé (Dead Code)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 27,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0022",
+    "text": "a) Code Jamais Utilisé (Dead Code)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:25",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "java public class UserService { private String oldMethod() { // Jamais appelé !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0023",
+    "text": "java public class UserService { private String oldMethod() { // Jamais appelé !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:26",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "return \"old\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 29,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "return \"old\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:27",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "public String newMethod() { // ✅ Utilisé return \"new\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l30",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 30,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0024",
+    "text": "public String newMethod() { // ✅ Utilisé return \"new\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:28",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "SonarQube dit : \"Supprime oldMethod(), personne ne l'utilise !\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l30",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0025",
+    "text": "SonarQube dit : \"Supprime oldMethod(), personne ne l'utilise !\""
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:29",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "b) Code Dupliqué java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "b) Code Dupliqué java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:30",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "/ ❌ MAUVAIS : Code répété 3 fois public void sendEmailToAdmin() { Email email = new Email(); email.setFrom(\"app@example.com\"); email.setTo(\"admin@example.com\"); email.send();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0026",
+    "text": "/ ❌ MAUVAIS : Code répété 3 fois public void sendEmailToAdmin() { Email email = new Email(); email.setFrom(\"app@example.com\"); email.setTo(\"admin@example.com\"); email.send();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:31",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "public void sendEmailToUser() { Email email = new Email(); email.setFrom(\"app@example.com\"); // Répétition ! email.setTo(\"user@example.com\"); email.send();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 34,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "public void sendEmailToUser() { Email email = new Email(); email.setFrom(\"app@example.com\"); // Répétition ! email.setTo(\"user@example.com\"); email.send();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:32",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "/ ✅ BON : Code factorisé public void sendEmail(String to) { Email email = new Email(); email.setFrom(\"app@example.com\"); email.setTo(to); email.send();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0028",
+    "text": "/ ✅ BON : Code factorisé public void sendEmail(String to) { Email email = new Email(); email.setFrom(\"app@example.com\"); email.setTo(to); email.send();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "c) Absence de Commentaires java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0029",
+    "text": "c) Absence de Commentaires java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:34",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ MAUVAIS public double calc(double a, double b, int t) { return t == 1 ? a + b : a - b;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ❌ MAUVAIS public double calc(double a, double b, int t) { return t == 1 ? a + b : a - b;"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ ✅ BON",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ✅ BON"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:36",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:37",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Calcule la somme ou la différence de deux nombres",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0031",
+    "text": "Calcule la somme ou la différence de deux nombres"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:38",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "@param a Premier nombre",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "@param a Premier nombre"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "@param b Deuxième nombre",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "@param b Deuxième nombre"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:40",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "@param type 1 pour addition, 2 pour soustraction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0032",
+    "text": "@param type 1 pour addition, 2 pour soustraction"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:41",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "@return Résultat du calcul",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0033",
+    "text": "@return Résultat du calcul"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:42",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "public double calculate(double a, double b, int type) { return type == 1 ? a + b : a - b;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "public double calculate(double a, double b, int type) { return type == 1 ? a + b : a - b;"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:43",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "d) Code Non Sécurisé java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0035",
+    "text": "d) Code Non Sécurisé java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:44",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ MAUVAIS : Faille de sécurité SQL Injection public User getUser(String username) { String query = \"SELECT * FROM users WHERE name = '\" + username + \"'\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0036",
+    "text": "/ ❌ MAUVAIS : Faille de sécurité SQL Injection public User getUser(String username) { String query = \"SELECT * FROM users WHERE name = '\" + username + \"'\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:45",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ Si username = \"admin' OR '1'='1\" → Tous les users !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0037",
+    "text": "/ Si username = \"admin' OR '1'='1\" → Tous les users !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:46",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "/ ✅ BON : Requête préparée public User getUser(String username) { String query = \"SELECT * FROM users WHERE name = ?\"; PreparedStatement ps = connection.prepareStatement(query); ps.setString(1, username);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0038",
+    "text": "/ ✅ BON : Requête préparée public User getUser(String username) { String query = \"SELECT * FROM users WHERE name = ?\"; PreparedStatement ps = connection.prepareStatement(query); ps.setString(1, username);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:47",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Installation avec Docker Étape 1 : Lancer SonarQube bash",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0039",
+    "text": "Installation avec Docker Étape 1 : Lancer SonarQube bash"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:48",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Lancer le conteneur docker run -d -p 9000:9000 --name sonarqube sonarqube",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0040",
+    "text": "Lancer le conteneur docker run -d -p 9000:9000 --name sonarqube sonarqube"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:49",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Vérifier qu'il tourne docker ps",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0041",
+    "text": "Vérifier qu'il tourne docker ps"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:50",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Ce qui se passe :** Téléchargement de l'image SonarQube Démarrage d'Elasticsearch (base de données) Lancement du serveur web sur le port 9000 Attendre 2-3 minutes... Étape 2 : Se Connecter Ouvrir : http://localhost:9000 Login : admin Password : admin",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Ce qui se passe :** Téléchargement de l'image SonarQube Démarrage d'Elasticsearch (base de données) Lancement du serveur web sur le port 9000 Attendre 2-3 minutes... Étape 2 : Se Connecter Ouvrir : http://localhost:9000 Login : admin Password : admin"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:51",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Première connexion :** SonarQube te demande de changer le mot de passe → Nouveau password : sonar (par exemple) Important : Redémarrer le Conteneur bash",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0044",
+    "text": "*Première connexion :** SonarQube te demande de changer le mot de passe → Nouveau password : sonar (par exemple) Important : Redémarrer le Conteneur bash"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:52",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "❌ NE PAS FAIRE (crée un nouveau conteneur) docker run -p 9000:9000 sonarqube",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0045",
+    "text": "❌ NE PAS FAIRE (crée un nouveau conteneur) docker run -p 9000:9000 sonarqube"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:53",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "FAIRE (redémarre le conteneur existant)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 56,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0046",
+    "text": "FAIRE (redémarre le conteneur existant)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:54",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "docker start sonarqube docker ps # Vérifier qu'il tourne",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 57,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0047",
+    "text": "docker start sonarqube docker ps # Vérifier qu'il tourne"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:55",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Analyser un Projet**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Analyser un Projet**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:56",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Workflow Complet avec Jenkins + SonarQube**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 2,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0048",
+    "text": "*Workflow Complet avec Jenkins + SonarQube**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:57",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "1. Git → Code source",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 3,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "1. Git → Code source"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:58",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "2. Jenkins → Récupère le code",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 4,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0049",
+    "text": "2. Jenkins → Récupère le code"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:59",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "3. Maven → Compile le code",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 5,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "3. Maven → Compile le code"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:60",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "4. SonarQube → Analyse la qualité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 6,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0050",
+    "text": "4. SonarQube → Analyse la qualité"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:61",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "5. Rapport → Affiche les résultats",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l58",
+   "position": 7,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "2. Détection des Défauts Exemples réels de défauts détectés :"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0051",
+    "text": "5. Rapport → Affiche les résultats"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:62",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "groovy",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 66,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "groovy"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:63",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ Dans le Jenkinsfile stage('SonarQube Analysis') { steps { sh ''' mvn clean verify sonar:sonar \\",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0053",
+    "text": "/ Dans le Jenkinsfile stage('SonarQube Analysis') { steps { sh ''' mvn clean verify sonar:sonar \\"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:64",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Dsonar.host.url=http://localhost:9000 \\",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Dsonar.host.url=http://localhost:9000 \\"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:65",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Dsonar.login=admin \\",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Dsonar.login=admin \\"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Dsonar.password=sonar",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Dsonar.password=sonar"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:67",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Comprendre les Résultats**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Comprendre les Résultats**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:68",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Interface SonarQube**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Interface SonarQube**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:69",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Projet : MonApplication",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Projet : MonApplication"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:70",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "── Bugs : 3",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "── Bugs : 3"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:71",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "── Vulnerabilities : 1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "── Vulnerabilities : 1"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:72",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "── Code Smells : 47",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "── Code Smells : 47"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:73",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "── Coverage : 0%",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "0",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "── Coverage : 0%"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:74",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "── Duplications : 5.2%",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "5.2",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Commande Maven pour l'Analyse"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "── Duplications : 5.2%"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:75",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Définition : Code qui peut provoquer un crash",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s6",
+    "section_path": [
+     "1. Bugs"
+    ],
+    "block_index": 80,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0055",
+    "text": "Définition : Code qui peut provoquer un crash"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:76",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 82,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:77",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ BUG : NullPointerException public String getUserName(User user) { return user.getName(); // Si user = null → CRASH !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0057",
+    "text": "/ ❌ BUG : NullPointerException public String getUserName(User user) { return user.getName(); // Si user = null → CRASH !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:78",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ✅ CORRIGÉ public String getUserName(User user) { if (user == null) { return \"Anonymous\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 84,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0058",
+    "text": "/ ✅ CORRIGÉ public String getUserName(User user) { if (user == null) { return \"Anonymous\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:79",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "return user.getName();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "return user.getName();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:80",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Dans SonarQube :** 3 Bugs détectés",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0059",
+    "text": "*Dans SonarQube :** 3 Bugs détectés"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:81",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "─ NullPointerException possible (ligne 45)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0060",
+    "text": "─ NullPointerException possible (ligne 45)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:82",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "─ ArrayIndexOutOfBoundsException (ligne 78)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0061",
+    "text": "─ ArrayIndexOutOfBoundsException (ligne 78)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:83",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "─ Resource not closed (ligne 92)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s7",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0062",
+    "text": "─ Resource not closed (ligne 92)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:84",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Définition : Failles de sécurité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s8",
+    "section_path": [
+     "2. Vulnerabilities"
+    ],
+    "block_index": 91,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0064",
+    "text": "Définition : Failles de sécurité"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:85",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s9",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 93,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:86",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ VULNERABILITY : Mot de passe en clair public void saveUser(User user) { String password = \"admin123\"; // En dur dans le code ! user.setPassword(password);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s9",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ❌ VULNERABILITY : Mot de passe en clair public void saveUser(User user) { String password = \"admin123\"; // En dur dans le code ! user.setPassword(password);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:87",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "/ ✅ CORRIGÉ public void saveUser(User user) { String password = System.getenv(\"DB_PASSWORD\"); String hashed = BCrypt.hashpw(password, BCrypt.gensalt()); user.setPassword(hashed);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s9",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 95,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0067",
+    "text": "/ ✅ CORRIGÉ public void saveUser(User user) { String password = System.getenv(\"DB_PASSWORD\"); String hashed = BCrypt.hashpw(password, BCrypt.gensalt()); user.setPassword(hashed);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:88",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "3. Security Hotspots Définition : Code à vérifier manuellement",
+   "subject": "Security Hotspots",
+   "content": "Code à vérifier manuellement",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l94",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s9",
+    "section_path": [
+     "Exemple réel :"
+    ],
+    "block_index": 96,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0068",
+    "text": "3. Security Hotspots Définition : Code à vérifier manuellement"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:89",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s10",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 98,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:90",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ HOTSPOT : Utilisation de Random() pour sécurité Random random = new Random(); // Pas assez sécurisé ! int token = random.nextInt();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s10",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 99,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ HOTSPOT : Utilisation de Random() pour sécurité Random random = new Random(); // Pas assez sécurisé ! int token = random.nextInt();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:91",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ✅ RECOMMANDÉ SecureRandom random = new SecureRandom(); int token = random.nextInt();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s10",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 100,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0072",
+    "text": "/ ✅ RECOMMANDÉ SecureRandom random = new SecureRandom(); int token = random.nextInt();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:92",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Définition : Pas un bug, mais rend le code difficile à maintenir",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s11",
+    "section_path": [
+     "4. Code Smells"
+    ],
+    "block_index": 102,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0074",
+    "text": "Définition : Pas un bug, mais rend le code difficile à maintenir"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:93",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s12",
+    "section_path": [
+     "Exemples réels : a) Fonction trop longue"
+    ],
+    "block_index": 104,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:94",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ CODE SMELL : 200 lignes dans une fonction public void processOrder() {",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l105",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s12",
+    "section_path": [
+     "Exemples réels : a) Fonction trop longue"
+    ],
+    "block_index": 105,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0076",
+    "text": "/ ❌ CODE SMELL : 200 lignes dans une fonction public void processOrder() {"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:95",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ ... 200 lignes de code ...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l105",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s12",
+    "section_path": [
+     "Exemples réels : a) Fonction trop longue"
+    ],
+    "block_index": 106,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ... 200 lignes de code ..."
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:96",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "/ ✅ MIEUX : Découper en petites fonctions public void processOrder() { validateOrder(); calculateTotal(); applyDiscount(); sendConfirmation();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l105",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s12",
+    "section_path": [
+     "Exemples réels : a) Fonction trop longue"
+    ],
+    "block_index": 107,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0077",
+    "text": "/ ✅ MIEUX : Découper en petites fonctions public void processOrder() { validateOrder(); calculateTotal(); applyDiscount(); sendConfirmation();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:97",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 109,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:98",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ CODE SMELL : 7 paramètres ! public void createUser(String name, String email, String phone, String address, int age, String country, boolean active) {",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l110",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 110,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ❌ CODE SMELL : 7 paramètres ! public void createUser(String name, String email, String phone, String address, int age, String country, boolean active) {"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:99",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ✅ MIEUX : Utiliser un objet public void createUser(UserData userData) {",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l110",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 111,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0081",
+    "text": "/ ✅ MIEUX : Utiliser un objet public void createUser(UserData userData) {"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:100",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "c) Imports non utilisés java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l110",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 112,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0082",
+    "text": "c) Imports non utilisés java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:101",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ❌ CODE SMELL import java.util.ArrayList; // ← Jamais utilisé ! import java.util.HashMap; // ← Jamais utilisé !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l110",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 113,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ❌ CODE SMELL import java.util.ArrayList; // ← Jamais utilisé ! import java.util.HashMap; // ← Jamais utilisé !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:102",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "public class User { private String name;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 114,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0085",
+    "text": "public class User { private String name;"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:103",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ ✅ NETTOYÉ public class User { private String name;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l115",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 115,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0086",
+    "text": "/ ✅ NETTOYÉ public class User { private String name;"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:104",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "5. Coverage (Couverture de Tests) Définition : % de code testé par JUnit",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l115",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s13",
+    "section_path": [
+     "b) Trop de paramètres"
+    ],
+    "block_index": 116,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0087",
+    "text": "5. Coverage (Couverture de Tests) Définition : % de code testé par JUnit"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:105",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "java public class Calculator { public int add(int a, int b) { // Ligne 1 return a + b; // Ligne 2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 118,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0089",
+    "text": "java public class Calculator { public int add(int a, int b) { // Ligne 1 return a + b; // Ligne 2"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:106",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "public int subtract(int a, int b) { // Ligne 3 return a - b; // Ligne 4 ← JAMAIS TESTÉE",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 119,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0090",
+    "text": "public int subtract(int a, int b) { // Ligne 3 return a - b; // Ligne 4 ← JAMAIS TESTÉE"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:107",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "/ Test JUnit",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 120,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ Test JUnit"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:108",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Test public void testAdd() { assertEquals(5, calculator.add(2, 3)); // Teste lignes 1-2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 121,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0091",
+    "text": "Test public void testAdd() { assertEquals(5, calculator.add(2, 3)); // Teste lignes 1-2"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:109",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ Pas de test pour subtract() !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 122,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0092",
+    "text": "/ Pas de test pour subtract() !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:110",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Résultat SonarQube :**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 123,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Résultat SonarQube :**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:111",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "`` Coverage : 50%",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "50",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 124,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "`` Coverage : 50%"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:112",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "─ add() : ✅ Testé",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 125,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "─ add() : ✅ Testé"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "─ subtract() : ❌ Non testé",
+   "subject": "─ subtract()",
+   "content": "❌ Non testé",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 126,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0093",
+    "text": "─ subtract() : ❌ Non testé"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:114",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "6. Duplications (Code Dupliqué)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s14",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 127,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "6. Duplications (Code Dupliqué)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:115",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 129,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:116",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ Fichier 1 public void loginAdmin() { String query = \"SELECT * FROM users WHERE role='admin'\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 130,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0095",
+    "text": "/ Fichier 1 public void loginAdmin() { String query = \"SELECT * FROM users WHERE role='admin'\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:117",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ ... 20 lignes identiques ...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 131,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ... 20 lignes identiques ..."
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:118",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ Fichier 2 public void loginUser() { String query = \"SELECT * FROM users WHERE role='user'\";",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 132,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0096",
+    "text": "/ Fichier 2 public void loginUser() { String query = \"SELECT * FROM users WHERE role='user'\";"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:119",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ ... 20 lignes identiques ... ← 95% identique !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 133,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ ... 20 lignes identiques ... ← 95% identique !"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:120",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "`` Duplications : 5.2%",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "5.2",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 134,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "`` Duplications : 5.2%"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:121",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "─ UserService.java (lignes 45-65) dupliqué dans AdminService.java",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s15",
+    "section_path": [
+     "Exemple :"
+    ],
+    "block_index": 135,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0097",
+    "text": "─ UserService.java (lignes 45-65) dupliqué dans AdminService.java"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:122",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Projet Initial (Mauvaise Qualité)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 137,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0099",
+    "text": "Projet Initial (Mauvaise Qualité)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:123",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "java public class OrderService { public void process(String id, String user, double amount) {",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 138,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0100",
+    "text": "java public class OrderService { public void process(String id, String user, double amount) {"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:124",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "/ Pas de logs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 139,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ Pas de logs"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:125",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "/ Pas de gestion d'erreur Order order = db.find(id); // Peut être null ! order.setAmount(amount); order.save();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 140,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "/ Pas de gestion d'erreur Order order = db.find(id); // Peut être null ! order.setAmount(amount); order.save();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:126",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "3 Bugs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 141,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "3 Bugs"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:127",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "1 Vulnerability",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 142,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "1 Vulnerability"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:128",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "8 Code Smells",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 143,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "8 Code Smells"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:129",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "0% Coverage",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "0",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "0% Coverage"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:130",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Projet Corrigé (Bonne Qualité)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 145,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0102",
+    "text": "Projet Corrigé (Bonne Qualité)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:131",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "java public class OrderService { private static final Logger logger = LoggerFactory.getLogger(OrderService.class);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 146,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0103",
+    "text": "java public class OrderService { private static final Logger logger = LoggerFactory.getLogger(OrderService.class);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:132",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 147,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:133",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Traite une commande",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 148,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Traite une commande"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:134",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "@param orderId ID de la commande",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 149,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0104",
+    "text": "@param orderId ID de la commande"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:135",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "@param userId ID de l'utilisateur",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0105",
+    "text": "@param userId ID de l'utilisateur"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:136",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "@param amount Montant",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 151,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "@param amount Montant"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:137",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "@throws OrderNotFoundException Si commande introuvable",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 152,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0106",
+    "text": "@throws OrderNotFoundException Si commande introuvable"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:138",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "public void processOrder(String orderId, String userId, double amount) { logger.info(\"Processing order {} for user {}\", orderId, userId);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l147",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 153,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0107",
+    "text": "public void processOrder(String orderId, String userId, double amount) { logger.info(\"Processing order {} for user {}\", orderId, userId);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:139",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "try {",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 154,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "try {"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:140",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Order order = findOrder(orderId);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 155,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0108",
+    "text": "Order order = findOrder(orderId);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:141",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "if (order == null) { throw new OrderNotFoundException(\"Order not found: \" + orderId);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 156,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0109",
+    "text": "if (order == null) { throw new OrderNotFoundException(\"Order not found: \" + orderId);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:142",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "validateAmount(amount); order.setAmount(amount); order.save();",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 157,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "validateAmount(amount); order.setAmount(amount); order.save();"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:143",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "logger.info(\"Order {} processed successfully\", orderId);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 158,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0110",
+    "text": "logger.info(\"Order {} processed successfully\", orderId);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:144",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "catch (Exception e) { logger.error(\"Failed to process order {}\", orderId, e); throw new OrderProcessingException(\"Processing failed\", e);",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 159,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0111",
+    "text": "catch (Exception e) { logger.error(\"Failed to process order {}\", orderId, e); throw new OrderProcessingException(\"Processing failed\", e);"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:145",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "private void validateAmount(double amount) { if (amount <= 0) { throw new IllegalArgumentException(\"Amount must be positive\");",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0112",
+    "text": "private void validateAmount(double amount) { if (amount <= 0) { throw new IllegalArgumentException(\"Amount must be positive\");"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:146",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "``",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 161,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "``"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:147",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "0 Bugs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 162,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "0 Bugs"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:148",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "0 Vulnerabilities",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 163,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "0 Vulnerabilities"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:149",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "2 Code Smells (mineurs)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 164,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "2 Code Smells (mineurs)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:150",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "85% Coverage",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "85",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 165,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "85% Coverage"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:151",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*Points Clés à Retenir**",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 166,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "*Points Clés à Retenir**"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:152",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*1. Règle des 30%** 30% du temps de développement = Tests",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "30",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 167,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0113",
+    "text": "*1. Règle des 30%** 30% du temps de développement = Tests"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:153",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "`` 1 semaine de dev = 5 jours",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "1",
+   "unit": "semaine",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 168,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0114",
+    "text": "`` 1 semaine de dev = 5 jours"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:154",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "─ 3.5 jours : Coder",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "3.5",
+   "unit": "jours",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 169,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "─ 3.5 jours : Coder"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:155",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "─ 1.5 jours : Tester",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "1.5",
+   "unit": "jours",
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 170,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "─ 1.5 jours : Tester"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:156",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*2. Code Review Automatique** SonarQube remplace (en partie) la relecture humaine :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 171,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0115",
+    "text": "*2. Code Review Automatique** SonarQube remplace (en partie) la relecture humaine :"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:157",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Avant : Chef de projet relit ton code manuellement (2h)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "2",
+   "unit": "h",
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 172,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0116",
+    "text": "Avant : Chef de projet relit ton code manuellement (2h)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:158",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Avec SonarQube : Analyse automatique (2 min)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "2",
+   "unit": "min",
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 173,
+    "block_type": "paragraph",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0117",
+    "text": "Avec SonarQube : Analyse automatique (2 min)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:159",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mise en forme",
+   "text": "*3. Intégration Continue** Git Push → Jenkins → Compile → SonarQube → Rapport ↓ ↓ ↓ ↓ ↓ Code Build Test Analyse Feedback",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l174",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s16",
+    "section_path": [
+     "Exemple Réel Complet"
+    ],
+    "block_index": 174,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0118",
+    "text": "*3. Intégration Continue** Git Push → Jenkins → Compile → SonarQube → Rapport ↓ ↓ ↓ ↓ ↓ Code Build Test Analyse Feedback"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:160",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "bash",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s17",
+    "section_path": [
+     "Exercice Pratique"
+    ],
+    "block_index": 176,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "bash"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:161",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "1. Lancer SonarQube docker run -d -p 9000:9000 --name sonar sonarqube",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l177",
+   "position": 1,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s17",
+    "section_path": [
+     "Exercice Pratique"
+    ],
+    "block_index": 177,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0120",
+    "text": "1. Lancer SonarQube docker run -d -p 9000:9000 --name sonar sonarqube"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:162",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "2. Se connecter http://localhost:9000 (admin/admin)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l177",
+   "position": 2,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s17",
+    "section_path": [
+     "Exercice Pratique"
+    ],
+    "block_index": 178,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0121",
+    "text": "2. Se connecter http://localhost:9000 (admin/admin)"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:163",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "3. Analyser un projet Maven mvn clean verify sonar:sonar \\",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l177",
+   "position": 3,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s17",
+    "section_path": [
+     "Exercice Pratique"
+    ],
+    "block_index": 179,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0122",
+    "text": "3. Analyser un projet Maven mvn clean verify sonar:sonar \\"
+   }
+  },
+  {
+   "id": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:164",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "4. Voir les résultats http://localhost:9000/projects",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l177",
+   "position": 4,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s17",
+    "section_path": [
+     "Exercice Pratique"
+    ],
+    "block_index": 180,
+    "block_type": "list",
+    "sentence_id": "1f513327-38d4-462e-96a7-c3d4fa81131a::0123",
+    "text": "4. Voir les résultats http://localhost:9000/projects"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Security Hotspots",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:88",
+   "evidence": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:88"
+  },
+  {
+   "kind": "defines",
+   "a": "─ subtract()",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113",
+   "evidence": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:6",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:7",
+   "evidence": "s2:l7"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:7",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:8",
+   "evidence": "s2:l7"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:8",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:9",
+   "evidence": "s2:l7"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:9",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:10",
+   "evidence": "s2:l7"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:10",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:11",
+   "evidence": "s2:l7"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:14",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:15",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:15",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:16",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:16",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:17",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:17",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:18",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:18",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:19",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:19",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:20",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:20",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:21",
+   "evidence": "s2:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:27",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:28",
+   "evidence": "s4:l30"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:30",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:31",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:31",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:32",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:32",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:33",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:33",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:34",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:34",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:35",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:35",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:36",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:36",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:37",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:37",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:38",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:38",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:39",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:39",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:40",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:40",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:41",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:41",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:42",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:42",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:43",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:43",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:44",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:44",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:45",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:45",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:46",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:46",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:47",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:47",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:48",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:48",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:49",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:49",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:50",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:50",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:51",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:51",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:52",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:52",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:53",
+   "evidence": "s4:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:55",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:56",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:56",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:57",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:57",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:58",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:58",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:59",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:59",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:60",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:60",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:61",
+   "evidence": "s4:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:63",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:64",
+   "evidence": "s5:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:64",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:65",
+   "evidence": "s5:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:65",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:66",
+   "evidence": "s5:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:66",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:67",
+   "evidence": "s5:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:67",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:68",
+   "evidence": "s5:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:70",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:71",
+   "evidence": "s5:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:71",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:72",
+   "evidence": "s5:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:72",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:73",
+   "evidence": "s5:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:73",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:74",
+   "evidence": "s5:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:77",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:78",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:78",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:79",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:79",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:80",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:80",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:81",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:81",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:82",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:82",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:83",
+   "evidence": "s7:l83"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:86",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:87",
+   "evidence": "s9:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:87",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:88",
+   "evidence": "s9:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:90",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:91",
+   "evidence": "s10:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:94",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:95",
+   "evidence": "s12:l105"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:95",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:96",
+   "evidence": "s12:l105"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:98",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:99",
+   "evidence": "s13:l110"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:99",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:100",
+   "evidence": "s13:l110"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:100",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:101",
+   "evidence": "s13:l110"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:103",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:104",
+   "evidence": "s13:l115"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:106",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:107",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:107",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:108",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:108",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:109",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:109",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:110",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:110",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:111",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:111",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:112",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:112",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:113",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:114",
+   "evidence": "s14:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:116",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:117",
+   "evidence": "s15:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:117",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:118",
+   "evidence": "s15:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:118",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:119",
+   "evidence": "s15:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:119",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:120",
+   "evidence": "s15:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:120",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:121",
+   "evidence": "s15:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:124",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:125",
+   "evidence": "s16:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:125",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:126",
+   "evidence": "s16:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:126",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:127",
+   "evidence": "s16:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:127",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:128",
+   "evidence": "s16:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:128",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:129",
+   "evidence": "s16:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:132",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:133",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:133",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:134",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:134",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:135",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:135",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:136",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:136",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:137",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:137",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:138",
+   "evidence": "s16:l147"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:144",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:145",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:145",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:146",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:146",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:147",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:147",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:148",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:148",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:149",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:149",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:150",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:150",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:151",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:151",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:152",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:152",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:153",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:153",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:154",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:154",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:155",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:155",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:156",
+   "evidence": "s16:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:161",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:162",
+   "evidence": "s17:l177"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:162",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:163",
+   "evidence": "s17:l177"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:163",
+   "b": "k:1f513327-38d4-462e-96a7-c3d4fa81131a:164",
+   "evidence": "s17:l177"
+  }
+ ],
+ "stats": {
+  "unites": 164,
+  "par_categorie": {
+   "UNKNOWN": 130,
+   "FACT": 17,
+   "PROCEDURE": 14,
+   "DEFINITION": 2,
+   "NUMERIC": 1
+  },
+  "unknown": 130,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 38,
+   "code": 37,
+   "fragment ou titre sans verbe": 20,
+   "bruit : mise en forme": 19,
+   "bruit : adresse web": 6,
+   "bruit : mots déformés par l'OCR": 5,
+   "annonce d'une liste (« … : »)": 3,
+   "question posée par le cours": 2
+  },
+  "sections": 17,
+  "listes": 21,
+  "listes_numerotees": 2,
+  "relations": {
+   "defines": 2,
+   "sibling": 105
+  },
+  "blocs_texte": 164,
+  "blocs_couverts": 164,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5609756097560976,
+  "secondes": 0.0344
+ }
+}

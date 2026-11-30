@@ -1,0 +1,2735 @@
+{
+ "version": 1,
+ "course_id": "e736aa68-4fee-428d-89e5-ef3460d226c6",
+ "source_file": "Chap2_Hadoop.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Chapitre2 – Ecosystème Hadoop",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Plan module",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Plan module"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Plan",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Plan"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Histoire de Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Histoire de Hadoop"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Hadoop"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "Diviser les données en plusieurs parties pour les stocker sur plusieurs machines.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Diviser les données en plusieurs parties pour les stocker sur plusieurs machines."
+   ],
+   "page": 5
+  },
+  {
+   "id": "s7",
+   "title": "Atouts de Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Atouts de Hadoop"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s8",
+   "title": "Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Hadoop"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s9",
+   "title": "Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Hadoop"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s10",
+   "title": "Ecosystème Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Ecosystème Hadoop"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s11",
+   "title": "Ecosystème Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Ecosystème Hadoop"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s12",
+   "title": "Ecosystème Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Ecosystème Hadoop"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s13",
+   "title": "Ecosystème Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Ecosystème Hadoop"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s14",
+   "title": "Distribution Hadoop",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Distribution Hadoop"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s15",
+   "title": "Vendeurs de distribution",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre2 – Ecosystème Hadoop",
+    "Vendeurs de distribution"
+   ],
+   "page": 14
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l5",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:1",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:2",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:3",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:4",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:5",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:6",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:7",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:8",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:9"
+   ]
+  },
+  {
+   "id": "s3:l15",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:10",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:11",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:12",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:13",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:14",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:15"
+   ]
+  },
+  {
+   "id": "s5:l24",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:16",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:17",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:18"
+   ]
+  },
+  {
+   "id": "s7:l29",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:19",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:20",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:23"
+   ]
+  },
+  {
+   "id": "s8:l35",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:24",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:25",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:26"
+   ]
+  },
+  {
+   "id": "s9:l39",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:27",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:29",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:30",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:31",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:32",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:33",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:34"
+   ]
+  },
+  {
+   "id": "s11:l50",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:35",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:38",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:40",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:42"
+   ]
+  },
+  {
+   "id": "s12:l59",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:43",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:44",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:45",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:46",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:47",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:48",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:49",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:50",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:51",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:52",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:53"
+   ]
+  },
+  {
+   "id": "s13:l71",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:54",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:55",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:56",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:57",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:58"
+   ]
+  },
+  {
+   "id": "s14:l77",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:59",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:60",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:61",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:62",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:63",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:64"
+   ]
+  },
+  {
+   "id": "s15:l84",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:65",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:66",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:67",
+    "k:e736aa68-4fee-428d-89e5-ef3460d226c6:68"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:1",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Introduction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Introduction"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Écosystème Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0026",
+    "text": "Écosystème Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "HDFS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "HDFS"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "MapReduce"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Langages de requête Hadoop :Pig, Hive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0002",
+    "text": "Langages de requête Hadoop :Pig, Hive"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "SGBDNR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "SGBDNR"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Différences entre une BDNR et une BD relationnelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0003",
+    "text": "Différences entre une BDNR et une BD relationnelle"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Typologies des BD non relationnelles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0004",
+    "text": "Typologies des BD non relationnelles"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Etude d’un SGBDNR : HBase",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan module"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0005",
+    "text": "Etude d’un SGBDNR : HBase"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Historique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Historique"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Ecosystème Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0026",
+    "text": "Ecosystème Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Architecture",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Architecture"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:13",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Distributions Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0046",
+    "text": "Distributions Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:14",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Atout Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Atout Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:15",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Inconvénients de Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Plan"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Inconvénients de Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:16",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Stockage et traitement de données volumineuses",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0007",
+    "text": "Stockage et traitement de données volumineuses"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:17",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Bien qu'il peut aussi bien fonctionner sur une seule machine, sa vraie puissance n'est visible qu'à partir d'un environnement composé de plusieurs ordinateurs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0008",
+    "text": "Bien qu'il peut aussi bien fonctionner sur une seule machine, sa vraie puissance n'est visible qu'à partir d'un environnement composé de plusieurs ordinateurs."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:18",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La multiplication de l'espace disque ne va pas avec l'accélération de la lecture des données.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0009",
+    "text": "La multiplication de l'espace disque ne va pas avec l'accélération de la lecture des données."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:19",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance.",
+   "subject": "gestion des défaillances",
+   "content": "que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Atouts de Hadoop"
+    ],
+    "block_index": 29,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0012",
+    "text": "La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La sécurité et persistance des données : il n’y a plus de soucis de perte de données.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Atouts de Hadoop"
+    ],
+    "block_index": 30,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0013",
+    "text": "La sécurité et persistance des données : il n’y a plus de soucis de perte de données."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "La montée en charge : garantie d’une montée en charge maximale.",
+   "subject": "montée en charge",
+   "content": "garantie d’une montée en charge maximale.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Atouts de Hadoop"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0014",
+    "text": "La montée en charge : garantie d’une montée en charge maximale."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "La complexité réduite : capacité d'analyse et de traitement des données à grande échelle.",
+   "subject": "complexité réduite",
+   "content": "capacité d'analyse et de traitement des données à grande échelle.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Atouts de Hadoop"
+    ],
+    "block_index": 32,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0015",
+    "text": "La complexité réduite : capacité d'analyse et de traitement des données à grande échelle."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:23",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût",
+   "subject": "coût réduit",
+   "content": "Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Atouts de Hadoop"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0016",
+    "text": "Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:24",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Hadoop n’est pas conçu pour des requêtes temps réel ou de faible latence.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l35",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0017",
+    "text": "Hadoop n’est pas conçu pour des requêtes temps réel ou de faible latence."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l35",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0018",
+    "text": "Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:26",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l35",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0019",
+    "text": "Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:27",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Le projet Hadoop consiste essentiellement en deux grandes parties:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0020",
+    "text": "Le projet Hadoop consiste essentiellement en deux grandes parties:"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Stockage des données : HDFS (Hadoop Distributed File System)",
+   "subject": "Stockage des données",
+   "content": "HDFS (Hadoop Distributed File System)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0021",
+    "text": "Stockage des données : HDFS (Hadoop Distributed File System)"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Traitement des données : MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0022",
+    "text": "Traitement des données : MapReduce"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:30",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Principe :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Principe :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:31",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Diviser les données",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Diviser les données"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Les sauvegarder sur une collection de machines, appelées cluster",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0023",
+    "text": "Les sauvegarder sur une collection de machines, appelées cluster"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:33",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Traiter les données directement là où elles sont stockées, plutôt que de les copier à partir d’un serveur distribué",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0024",
+    "text": "Traiter les données directement là où elles sont stockées, plutôt que de les copier à partir d’un serveur distribué"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:34",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il est possible d’ajouter des machines au cluster, au fur et à mesure que les données augmentent",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Hadoop"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0025",
+    "text": "Il est possible d’ajouter des machines au cluster, au fur et à mesure que les données augmentent"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:35",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Au début, Hadoop a été connu par ses deux principaux composants",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0028",
+    "text": "Au début, Hadoop a été connu par ses deux principaux composants"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "HDFS : Hadoop Distributed FileSystem",
+   "subject": "HDFS",
+   "content": "Hadoop Distributed FileSystem",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0029",
+    "text": "HDFS : Hadoop Distributed FileSystem"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "MapReduce : framework de traitement des données distribuées",
+   "subject": "MapReduce",
+   "content": "framework de traitement des données distribuées",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0030",
+    "text": "MapReduce : framework de traitement des données distribuées"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:38",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0031",
+    "text": "Aujourd'hui, en plus de HDFS et MapReduce, on trouve plusieurs autres composants :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "HBase: base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+   "subject": "HBase",
+   "content": "base de données Hadoop orientée colonne; supporte batch et lecture aléatoire.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0032",
+    "text": "HBase: base de données Hadoop orientée colonne; supporte batch et lecture aléatoire."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:40",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Oozie: Planificateur et manager du workflow Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0033",
+    "text": "Oozie: Planificateur et manager du workflow Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Pig: Langage de traitement de données",
+   "subject": "Pig",
+   "content": "Langage de traitement de données",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 56,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0034",
+    "text": "Pig: Langage de traitement de données"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:42",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Hive: Data warehouse avec interface SQL.",
+   "subject": "Hive",
+   "content": "Data warehouse avec interface SQL.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l50",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0035",
+    "text": "Hive: Data warehouse avec interface SQL."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:43",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Hue :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Hue :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Front-end graphique pour le cluster",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0037",
+    "text": "Front-end graphique pour le cluster"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:45",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Fournit",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Fournit"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:46",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Un navigateur pour HDFS et HBase",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0038",
+    "text": "Un navigateur pour HDFS et HBase"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:47",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Des éditeurs pour Hive, Pig, Impala et Sqoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0039",
+    "text": "Des éditeurs pour Hive, Pig, Impala et Sqoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:48",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Mahout :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Mahout :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:49",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Bibliothèque d’apprentissage automatique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Bibliothèque d’apprentissage automatique"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:50",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Permet de :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 66,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Permet de :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:51",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Déterminer des éléments qu’un utilisateur pourra apprécier selon son comportement",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0040",
+    "text": "Déterminer des éléments qu’un utilisateur pourra apprécier selon son comportement"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:52",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Grouper des documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Grouper des documents"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:53",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Affecter automatiquement des catégories aux documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0041",
+    "text": "Affecter automatiquement des catégories aux documents"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:54",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Connexion du HDFS à partir d’outils externes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l71",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0043",
+    "text": "Connexion du HDFS à partir d’outils externes"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:55",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Sqoop :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l71",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sqoop :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l71",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 73,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0044",
+    "text": "Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:57",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Flume:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l71",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Flume:"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:58",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le HDFS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l71",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Ecosystème Hadoop"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0045",
+    "text": "Système distribué permettant de collecter, regrouper et déplacer efficacement un ensemble de données (des logs) à partir de plusieurs sources vers le HDFS"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:59",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les Distributions Hadoop vise a résoudre les problèmes d’incompatibilité des versions.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0047",
+    "text": "Les Distributions Hadoop vise a résoudre les problèmes d’incompatibilité des versions."
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:60",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Les vendeurs des distributions vont :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0048",
+    "text": "Les vendeurs des distributions vont :"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:61",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Intégrer un jeu de test du produit Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 79,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0049",
+    "text": "Intégrer un jeu de test du produit Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:62",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Packager les produits Hadoop dans divers format d’installation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0050",
+    "text": "Packager les produits Hadoop dans divers format d’installation"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:63",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les distributions peuvent fournir des scripts additionnels pour exécuter Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0051",
+    "text": "Les distributions peuvent fournir des scripts additionnels pour exécuter Hadoop"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:64",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Quelques vendeurs peuvent choisir de reporter les fonctionnalités et les bugs corrigés faites par Apache",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l77",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Distribution Hadoop"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0052",
+    "text": "Quelques vendeurs peuvent choisir de reporter les fonctionnalités et les bugs corrigés faites par Apache"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Cloudera Distribution for Hadoop (CDH)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l84",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Vendeurs de distribution"
+    ],
+    "block_index": 84,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0054",
+    "text": "Cloudera Distribution for Hadoop (CDH)"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "MapR Distribution",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l84",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Vendeurs de distribution"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "MapR Distribution"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Hortonworks Data Platform (HDP)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l84",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Vendeurs de distribution"
+    ],
+    "block_index": 92,
+    "block_type": "list",
+    "sentence_id": "e736aa68-4fee-428d-89e5-ef3460d226c6::0055",
+    "text": "Hortonworks Data Platform (HDP)"
+   }
+  },
+  {
+   "id": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:68",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "IBM InfoSphere BigInsights",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l84",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre2 – Ecosystème Hadoop",
+     "Vendeurs de distribution"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "IBM InfoSphere BigInsights"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "gestion des défaillances",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:19",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:19"
+  },
+  {
+   "kind": "defines",
+   "a": "montée en charge",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21"
+  },
+  {
+   "kind": "defines",
+   "a": "complexité réduite",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22"
+  },
+  {
+   "kind": "defines",
+   "a": "coût réduit",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:23",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:23"
+  },
+  {
+   "kind": "defines",
+   "a": "Stockage des données",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28"
+  },
+  {
+   "kind": "defines",
+   "a": "HDFS",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36"
+  },
+  {
+   "kind": "defines",
+   "a": "MapReduce",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37"
+  },
+  {
+   "kind": "defines",
+   "a": "HBase",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39"
+  },
+  {
+   "kind": "defines",
+   "a": "Pig",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41"
+  },
+  {
+   "kind": "defines",
+   "a": "Hive",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:42",
+   "evidence": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:42"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:1",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:2",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:2",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:3",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:3",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:4",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:4",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:5",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:5",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:6",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:6",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:7",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:7",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:8",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:8",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:9",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:10",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:11",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:11",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:12",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:12",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:13",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:13",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:14",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:14",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:15",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:16",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:17",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:17",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:18",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:19",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:20",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:20",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:21",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:22",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:23",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:24",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:25",
+   "evidence": "s8:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:25",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:26",
+   "evidence": "s8:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:27",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:28",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:29",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:29",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:30",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:30",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:31",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:31",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:32",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:32",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:33",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:33",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:34",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:35",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:36",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:37",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:38",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:38",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:39",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:40",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:40",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:41",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:42",
+   "evidence": "s11:l50"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:43",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:44",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:44",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:45",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:45",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:46",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:46",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:47",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:47",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:48",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:48",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:49",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:49",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:50",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:50",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:51",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:51",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:52",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:52",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:53",
+   "evidence": "s12:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:54",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:55",
+   "evidence": "s13:l71"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:55",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:56",
+   "evidence": "s13:l71"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:56",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:57",
+   "evidence": "s13:l71"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:57",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:58",
+   "evidence": "s13:l71"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:59",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:60",
+   "evidence": "s14:l77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:60",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:61",
+   "evidence": "s14:l77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:61",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:62",
+   "evidence": "s14:l77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:62",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:63",
+   "evidence": "s14:l77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:63",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:64",
+   "evidence": "s14:l77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:65",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:66",
+   "evidence": "s15:l84"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:66",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:67",
+   "evidence": "s15:l84"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:67",
+   "b": "k:e736aa68-4fee-428d-89e5-ef3460d226c6:68",
+   "evidence": "s15:l84"
+  }
+ ],
+ "stats": {
+  "unites": 68,
+  "par_categorie": {
+   "UNKNOWN": 37,
+   "FACT": 14,
+   "DEFINITION": 10,
+   "PROCEDURE": 7
+  },
+  "unknown": 37,
+  "unknown_raisons": {
+   "partie méta (plan, objectifs, références)": 15,
+   "élément de liste nominal, sans indice": 13,
+   "annonce d'une liste (« … : »)": 9
+  },
+  "sections": 15,
+  "listes": 11,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 10,
+   "sibling": 57
+  },
+  "blocs_texte": 68,
+  "blocs_couverts": 68,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.7058823529411765,
+  "secondes": 0.0254
+ }
+}

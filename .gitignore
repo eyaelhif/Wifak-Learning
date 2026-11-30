@@ -51,6 +51,13 @@ ocr-ai-service/models/qg-*/
 *.ckpt
 **/data_qg/
 
+# (nouveau) Modèles Docling téléchargés (fichiers de 139 à 203 Mo, dont un .onnx)
+ocr-ai-service/models/docling/
+*.onnx
+
+# (nouveau) Gros jeu de données public (61 Mo)
+ocr-ai-service/data/assistments/
+
 # Journaux d'entraînement
 ocr-ai-service/ml/quiz_qg/*_out.txt
 ocr-ai-service/*_out.txt
@@ -58,6 +65,14 @@ ocr-ai-service/*_out.txt
 # Dossiers de travail
 ocr-ai-service/Claude outputs/
 ocr-ai-service/_nettoyage/
+
+#################################################
+# (nouveau) Sauvegardes et dossiers temporaires
+#################################################
+_sauvegarde_*/
+**/_sauvegarde_*/
+**/_a_supprimer/
+_transfert_verification/
 
 #################################################
 # Secrets
@@ -79,6 +94,8 @@ ocr-ai-service/_nettoyage/
 .DS_Store
 Thumbs.db
 desktop.ini
+# (nouveau) rapports de plantage Windows
+*.dmp
 
 #################################################
 # Logs et fichiers temporaires

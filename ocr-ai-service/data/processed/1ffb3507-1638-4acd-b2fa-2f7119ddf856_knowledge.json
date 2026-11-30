@@ -1,0 +1,419 @@
+{
+ "version": 1,
+ "course_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856",
+ "source_file": "Capture d'écran 2026-10-10 204102.png",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+   ],
+   "page": 1
+  }
+ ],
+ "lists": [],
+ "units": [
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Principe n° 1 : La gouvernance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0001",
+    "text": "Principe n° 1 : La gouvernance"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:2",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La gouvernance d'une organisation doil reposer sur des Définitions structures et des processus appropriés permettant :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0002",
+    "text": "La gouvernance d'une organisation doil reposer sur des Définitions structures et des processus appropriés permettant :"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:3",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Prise do décision fondée sur los = à l'organe de gouvernance d'assumer son risques - Processus réfléchi co devoir de rendre compte vis-a-vis des parties décomposant on plusiours phases prenantes quant à la surveillance de potentiols de l'incertitudo sur les objectifs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0003",
+    "text": "Prise do décision fondée sur los = à l'organe de gouvernance d'assumer son risques - Processus réfléchi co devoir de rendre compte vis-a-vis des parties décomposant on plusiours phases prenantes quant à la surveillance de potentiols de l'incertitudo sur les objectifs."
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:4",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "= au management de mener les actions Assurance -nécessaires (y compris en malière de gestion d'un degré do A des risques) pour réaliser les objectifs de Indépondantes.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0004",
+    "text": "= au management de mener les actions Assurance -nécessaires (y compris en malière de gestion d'un degré do A des risques) pour réaliser les objectifs de Indépondantes."
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:5",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "l'organisabon, grace à une prise de décision fondée sur les risques el aux ressources &",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0005",
+    "text": "l'organisabon, grace à une prise de décision fondée sur les risques el aux ressources &"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:6",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "= à une fonction d'audit inteme indépendante de fournir une assurance et des conseils sant à apporter clarté et confiance et à promouvoir et favoriser l'amélioration continue, via une démarche d'invesbgalion rigoureuss et une communication constructive.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0006",
+    "text": "= à une fonction d'audit inteme indépendante de fournir une assurance et des conseils sant à apporter clarté et confiance et à promouvoir et favoriser l'amélioration continue, via une démarche d'invesbgalion rigoureuss et une communication constructive."
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:7",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Principe n° 2 : Les rôles de l'organe de gouvernance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0007",
+    "text": "Principe n° 2 : Les rôles de l'organe de gouvernance"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:8",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "L'organe de gouvemance est chargé de s'assurer que :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0008",
+    "text": "L'organe de gouvemance est chargé de s'assurer que :"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:9",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "= les structures el processus adéquats sont en place pour garanbr l'efficacité de la gouvemance ; = les objectifs et les activités de l'organisation sont en phase avec les intéréts pricritaires des parties prenantes.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0009",
+    "text": "= les structures el processus adéquats sont en place pour garanbr l'efficacité de la gouvemance ; = les objectifs et les activités de l'organisation sont en phase avec les intéréts pricritaires des parties prenantes."
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:10",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "L'organe de gouvemance :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "L'organe de gouvemance :"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:11",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "= délégue des responsabilités et alloue des ressources au management pour lui permettre de réaliser les objectifs de l'organisation tout en velllant au respect des exigences d'ordre juridique, réglementaire el éthique ;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0010",
+    "text": "= délégue des responsabilités et alloue des ressources au management pour lui permettre de réaliser les objectifs de l'organisation tout en velllant au respect des exigences d'ordre juridique, réglementaire el éthique ;"
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:12",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "= institue et supervise une fonction d'audit inteme indépendante, objective et compétente chargée d'apporter darté et confiance quant aux progrès accomplis en malière d'atteinte des objectifs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 12,
+    "block_type": "paragraph",
+    "sentence_id": "1ffb3507-1638-4acd-b2fa-2f7119ddf856::0011",
+    "text": "= institue et supervise une fonction d'audit inteme indépendante, objective et compétente chargée d'apporter darté et confiance quant aux progrès accomplis en malière d'atteinte des objectifs."
+   }
+  },
+  {
+   "id": "k:1ffb3507-1638-4acd-b2fa-2f7119ddf856:13",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "LES GRANDS PRINCIPES DU MODELE DES TROIS LIGNES"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2"
+   }
+  }
+ ],
+ "relations": [],
+ "stats": {
+  "unites": 13,
+  "par_categorie": {
+   "UNKNOWN": 11,
+   "FACT": 2
+  },
+  "unknown": 11,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 4,
+   "bruit : mots déformés par l'OCR": 4,
+   "annonce d'une liste (« … : »)": 3
+  },
+  "sections": 1,
+  "listes": 0,
+  "listes_numerotees": 0,
+  "relations": {},
+  "blocs_texte": 13,
+  "blocs_couverts": 13,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.8461538461538461,
+  "secondes": 0.0082
+ }
+}

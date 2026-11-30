@@ -45,7 +45,7 @@ const CHART_H = 200;
 @Component({
   selector: 'app-tables',
   templateUrl: './tables.component.html',
-  styleUrls: ['./tables.component.scss', './tables-dashboard.component.scss']
+  styleUrls: ['./tables-mosaic.component.scss']
 })
 export class TablesComponent implements OnInit {
   stats: StatsOverview | null = null;
@@ -107,6 +107,17 @@ export class TablesComponent implements OnInit {
   private eventsByDay: { [day: string]: CalendarEvent[] } = {};
   private loginsByDay: { [day: string]: number } = {};
   private loginLevels: number[] = [];
+
+  // ── Mosaïque géante ──
+  /** Tâches cochées dans le bloc-notes « À faire » (simple aide-mémoire visuel). */
+  todoDone: { [key: string]: boolean } = {};
+  readonly flowOrder = ['DRAFT', 'PENDING_REVIEW', 'CHANGES_REQUESTED', 'PUBLISHED'];
+  private readonly flowInfo: { [status: string]: { icon: string; hint: string; action: string; link: string } } = {
+    DRAFT: { icon: 'fa-pen', hint: 'En rédaction par les formateurs', action: 'Voir les brouillons', link: '/admin/courses' },
+    PENDING_REVIEW: { icon: 'fa-hourglass-half', hint: 'Attendent votre décision', action: 'Valider maintenant', link: '/admin/publications' },
+    CHANGES_REQUESTED: { icon: 'fa-undo', hint: 'Renvoyés aux formateurs', action: 'Relancer', link: '/admin/publications' },
+    PUBLISHED: { icon: 'fa-check', hint: 'Visibles par les apprenants', action: 'Voir les cours', link: '/admin/courses' }
+  };
 
   constructor(private statisticsService: StatisticsService, private authService: AuthService) {}
 
@@ -486,6 +497,145 @@ export class TablesComponent implements OnInit {
       parts.push(`${day.events.length} événement${day.events.length > 1 ? 's' : ''}`);
     }
     return parts.join(' · ');
+  }
+
+  // ═════════════════════ Mosaïque géante ═════════════════════
+  get firstName(): string {
+    return (this.me?.fullName || '').trim().split(/\s+/)[0] || '';
+  }
+
+  get todayLong(): string {
+    const label = new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+    return label.charAt(0).toUpperCase() + label.slice(1);
+  }
+
+  /** Les n dernières valeurs d'une série journalière. */
+  lastValues(key: string, n: number): number[] {
+    return (this.stats?.daily?.[key] || []).slice(-n).map((d) => d.value || 0);
+  }
+
+  /** Total des 7 derniers jours d'une série. */
+  weekSum(key: string): number {
+    return this.lastValues(key, 7).reduce((a, b) => a + b, 0);
+  }
+
+  /** Hauteurs (en %) de mini-barres pour les n derniers jours. */
+  miniBars(key: string, n: number): number[] {
+    const values = this.lastValues(key, n);
+    const max = Math.max(1, ...values);
+    return values.map((v) => Math.max(10, Math.round((v / max) * 100)));
+  }
+
+  readonly weekRows: { key: string; label: string }[] = [
+    { key: 'logins', label: 'Connexions' },
+    { key: 'activeLearners', label: 'Apprenants actifs' },
+    { key: 'enrollments', label: 'Cours commencés' },
+    { key: 'completions', label: 'Cours terminés' },
+    { key: 'points', label: 'Points gagnés' }
+  ];
+
+  /** Courbe lissée (aire + ligne) d'une série, dans une boîte w × h. */
+  sparkPath(key: string, n: number, w: number, h: number): { line: string; area: string; endX: number; endY: number } {
+    const values = this.lastValues(key, n);
+    if (values.length < 2) {
+      return { line: '', area: '', endX: 0, endY: h };
+    }
+    const max = Math.max(1, ...values) * 1.12;
+    const pts = values.map((v, i) => ({ x: (i / (values.length - 1)) * w, y: h - (v / max) * (h - 4), value: v, date: '' }));
+    const line = this.smoothPathIn(pts, h);
+    const last = pts[pts.length - 1];
+    return { line, area: `${line} L ${w} ${h} L 0 ${h} Z`, endX: (last.x / w) * 100, endY: (last.y / h) * 100 };
+  }
+
+  private smoothPathIn(points: ChartPoint[], h: number): string {
+    const clamp = (y: number) => Math.max(0, Math.min(h, y));
+    let d = `M ${points[0].x} ${points[0].y}`;
+    for (let i = 0; i < points.length - 1; i++) {
+      const p0 = points[i - 1] || points[i];
+      const p1 = points[i];
+      const p2 = points[i + 1];
+      const p3 = points[i + 2] || p2;
+      d += ` C ${(p1.x + (p2.x - p0.x) / 6).toFixed(1)} ${clamp(p1.y + (p2.y - p0.y) / 6).toFixed(1)}`
+        + ` ${(p2.x - (p3.x - p1.x) / 6).toFixed(1)} ${clamp(p2.y - (p3.y - p1.y) / 6).toFixed(1)}`
+        + ` ${p2.x.toFixed(1)} ${p2.y.toFixed(1)}`;
+    }
+    return d;
+  }
+
+  /** Apprenants récemment actifs (pour les pastilles de la tuile Utilisateurs). */
+  get recentUsers(): StatsUserRow[] {
+    const t = (v?: string | null) => (v ? new Date(v).getTime() : 0);
+    return [...(this.stats?.users || [])]
+      .filter((u) => u.lastActivityAt || u.lastLoginAt)
+      .sort((a, b) => Math.max(t(b.lastActivityAt), t(b.lastLoginAt)) - Math.max(t(a.lastActivityAt), t(a.lastLoginAt)))
+      .slice(0, 5);
+  }
+
+  get inactiveLearners(): number {
+    const limit = Date.now() - 14 * 86400000;
+    return (this.stats?.users || []).filter((u) => u.coursesStarted > u.coursesCompleted
+      && (!u.lastActivityAt || new Date(u.lastActivityAt).getTime() < limit)).length;
+  }
+
+  get neverConnected(): number {
+    return (this.stats?.users || []).filter((u) => u.active && !u.lastLoginAt && !u.loginCount).length;
+  }
+
+  /** Liste « À faire » du bloc-notes. */
+  get todoItems(): { key: string; label: string; count: number; hot: boolean; link: string }[] {
+    return [
+      { key: 'pending', label: 'Cours à valider', count: this.publicationCount('PENDING_REVIEW'), hot: true, link: '/admin/publications' },
+      { key: 'changes', label: 'Modifications demandées', count: this.publicationCount('CHANGES_REQUESTED'), hot: false, link: '/admin/publications' },
+      { key: 'drafts', label: 'Brouillons', count: this.publicationCount('DRAFT'), hot: false, link: '/admin/courses' },
+      { key: 'inactive', label: 'Apprenants à relancer', count: this.inactiveLearners, hot: false, link: '/admin/users' },
+      { key: 'never', label: 'Comptes jamais connectés', count: this.neverConnected, hot: false, link: '/admin/users' }
+    ];
+  }
+
+  toggleTodo(key: string): void {
+    this.todoDone[key] = !this.todoDone[key];
+  }
+
+  get todoDoneCount(): number {
+    return this.todoItems.filter((t) => this.todoDone[t.key]).length;
+  }
+
+  /** Étapes du cycle de vie des cours, avec les premiers titres concernés. */
+  get flowStages(): { status: string; label: string; count: number; percent: number; color: string; icon: string;
+                      hint: string; action: string; link: string; titles: string[]; more: number }[] {
+    const total = Math.max(1, this.stats?.kpis.totalCourses || 0);
+    return this.flowOrder.map((status) => {
+      const courses = (this.stats?.courses || []).filter((c) => c.status === status);
+      const count = this.publicationCount(status);
+      const info = this.flowInfo[status];
+      return {
+        status, label: PUBLICATION_LABELS[status] || status, count, percent: Math.round((count / total) * 100),
+        color: this.publicationColors[status], icon: info.icon, hint: info.hint, action: info.action, link: info.link,
+        titles: courses.slice(0, 2).map((c) => c.title), more: Math.max(0, count - 2)
+      };
+    });
+  }
+
+  /** Segments de la barre de statut (tuile « Cours publiés »). */
+  get publicationSegments(): { label: string; count: number; color: string }[] {
+    return this.publicationOrder
+      .map((status) => ({ label: PUBLICATION_LABELS[status] || status, count: this.publicationCount(status), color: this.publicationColors[status] }))
+      .filter((s) => s.count > 0);
+  }
+
+  /** Jauges demi-cercle des objectifs (pathLength = 100). */
+  gaugeDash(percent: number): string {
+    const p = Math.max(0, Math.min(100, percent || 0));
+    return `${p} 100`;
+  }
+
+  goalColor(tone: string): string {
+    return ({ navy: '#1C4E8B', blue: '#3B7AC4', red: '#CE2A3D', grey: '#808C8C' } as { [t: string]: string })[tone] || '#1C4E8B';
+  }
+
+  /** Anneau du taux de réussite (degrés). */
+  get completionDeg(): number {
+    return Math.round((this.stats?.kpis.completionRate || 0) * 3.6);
   }
 
   // ═════════════════════ Rappels ═════════════════════

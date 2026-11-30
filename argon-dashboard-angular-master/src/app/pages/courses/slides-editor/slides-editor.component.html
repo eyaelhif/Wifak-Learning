@@ -1,0 +1,171 @@
+<div class="header bg-gradient-primary pb-8 pt-5 pt-md-7">
+  <div class="container-fluid">
+    <div class="header-body se-hero">
+      <div>
+        <span class="se-eyebrow">Relecture du cours</span>
+        <h1 class="text-white mb-1">{{ courseTitle || 'Diapositives du cours' }}</h1>
+        <p class="text-white-50 mb-0">Vérifiez ce que l'apprenant verra, en le comparant au support d'origine.</p>
+      </div>
+      <div class="se-stats" *ngIf="!loading && !error">
+        <div><strong>{{ chapterCount }}</strong><span>chapitres</span></div>
+        <div><strong>{{ slides.length }}</strong><span>diapositives</span></div>
+        <div *ngIf="pageCount"><strong>{{ pageCount }}</strong><span>pages PDF</span></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid mt--7 se-page">
+  <!-- Aide en 3 étapes, masquable -->
+  <div class="se-help" *ngIf="showHelp && !loading && !error">
+    <div class="se-step"><span>1</span>Cliquez sur une diapositive</div>
+    <i class="fas fa-chevron-right se-help-arrow"></i>
+    <div class="se-step"><span>2</span>Comparez avec la page du PDF à droite</div>
+    <i class="fas fa-chevron-right se-help-arrow"></i>
+    <div class="se-step"><span>3</span>Corrigez, puis enregistrez</div>
+    <button type="button" class="se-help-close" (click)="hideHelp()" title="Ne plus afficher">&times;</button>
+  </div>
+
+  <div class="row">
+    <!-- ═══ Colonne gauche : diapositives ═══ -->
+    <div class="col-lg-6 mb-4">
+      <div class="card shadow se-card">
+        <div class="se-toolbar">
+          <button type="button" class="se-link" (click)="back()"><i class="fas fa-arrow-left"></i> Studio</button>
+          <div class="se-toolbar-right">
+            <button type="button" class="se-pill" (click)="expandAll()"><i class="fas fa-expand-alt"></i> Tout ouvrir</button>
+            <button type="button" class="se-pill" (click)="collapseAll()"><i class="fas fa-compress-alt"></i> Tout fermer</button>
+          </div>
+        </div>
+
+        <div class="card-body se-list">
+          <div class="se-skeleton" *ngIf="loading"><div></div><div></div><div></div></div>
+          <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
+          <div class="alert alert-success se-flash" *ngIf="success"><i class="fas fa-check-circle"></i> {{ success }}</div>
+
+          <section class="se-slide" *ngFor="let slide of slides; let s = index"
+                   [class.se-active]="s === activeSlide" [class.d-none]="isHidden(s)"
+                   [class.se-chapter]="isChapter(slide)" [class.se-sub]="slide.title?.type === 'subchapter_title'"
+                   (focusin)="focusSlide(s)" (click)="focusSlide(s)">
+            <div class="se-slide-head">
+              <button type="button" class="se-toggle" *ngIf="isChapter(slide)" (click)="toggleChapter(slide, $event)"
+                      [title]="isCollapsed(slide) ? 'Ouvrir le chapitre' : 'Fermer le chapitre'">
+                <i class="fas fa-chevron-down" [class.se-rot]="isCollapsed(slide)"></i>
+              </button>
+              <span class="se-num">{{ s + 1 }}</span>
+              <div class="se-titlebox">
+                <span class="se-kind">
+                  {{ slide.title ? (isChapter(slide) ? 'Chapitre' : 'Sous-chapitre') : 'Introduction' }}
+                  <span class="se-page" *ngIf="slidePage(slide) as p"><i class="far fa-file"></i> p. {{ p }}</span>
+                </span>
+                <input *ngIf="slide.title" class="se-title" [(ngModel)]="slide.title.content" placeholder="Titre de la diapositive"
+                       [ngModelOptions]="{ standalone: true }" (ngModelChange)="changed(slide.title)">
+              </div>
+              <div class="se-tools">
+                <button type="button" title="Monter la diapositive" (click)="moveSlide(s, -1, $event)" [disabled]="s === 0"><i class="fas fa-arrow-up"></i></button>
+                <button type="button" title="Descendre la diapositive" (click)="moveSlide(s, 1, $event)" [disabled]="s === slides.length - 1"><i class="fas fa-arrow-down"></i></button>
+                <button type="button" class="danger" title="Supprimer la diapositive" (click)="removeSlide(s, $event)"><i class="fas fa-trash-alt"></i></button>
+              </div>
+            </div>
+
+            <button type="button" class="se-folded" *ngIf="isCollapsed(slide)" (click)="toggleChapter(slide, $event)">
+              <span>{{ slide.blocks.length }} bloc{{ slide.blocks.length > 1 ? 's' : '' }}</span>
+              <span *ngIf="childCount(s)">{{ childCount(s) }} sous-chapitre{{ childCount(s) > 1 ? 's' : '' }}</span>
+              <em>Ouvrir pour modifier</em>
+            </button>
+
+            <div class="se-blocks" *ngIf="!isCollapsed(slide)">
+              <p class="se-empty" *ngIf="!slide.blocks.length">Diapositive sans contenu.</p>
+
+              <div class="se-block" *ngFor="let block of slide.blocks; let i = index">
+                <span class="se-type" [attr.data-type]="block.type">{{ label(block) }}</span>
+                <div class="se-body">
+                  <textarea *ngIf="isText(block)" [rows]="rowsFor(block)" [(ngModel)]="block.content"
+                            [ngModelOptions]="{ standalone: true }" (ngModelChange)="changed(block)"
+                            placeholder="Écrivez le texte de ce bloc..."></textarea>
+                  <ng-container *ngIf="!isText(block)">
+                    <img *ngIf="imageOf(block) as src" [src]="src" [alt]="label(block)">
+                    <p *ngIf="!imageOf(block)" class="se-readonly">{{ block.content }}</p>
+                  </ng-container>
+                </div>
+                <div class="se-tools se-tools-block">
+                  <button type="button" title="Monter" (click)="moveBlock(slide, i, -1, $event)" [disabled]="i === 0"><i class="fas fa-arrow-up"></i></button>
+                  <button type="button" title="Descendre" (click)="moveBlock(slide, i, 1, $event)" [disabled]="i === slide.blocks.length - 1"><i class="fas fa-arrow-down"></i></button>
+                  <button type="button" title="Supprimer ce bloc" class="danger" (click)="removeBlock(slide, i, $event)"><i class="fas fa-times"></i></button>
+                </div>
+                <button type="button" class="se-insert" title="Ajouter un paragraphe ici" (click)="addParagraph(slide, i, $event)">
+                  <i class="fas fa-plus"></i> Paragraphe
+                </button>
+              </div>
+
+              <button type="button" class="se-add" *ngIf="!slide.blocks.length" (click)="addParagraph(slide, -1, $event)">
+                <i class="fas fa-plus"></i> Ajouter un paragraphe
+              </button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ═══ Colonne droite : support d'origine ═══ -->
+    <div class="col-lg-6 mb-4">
+      <div class="card shadow se-card se-source">
+        <div class="se-toolbar">
+          <div class="se-source-title">
+            <i class="far fa-file-pdf"></i> Support d'origine
+            <span class="se-sync" *ngIf="activeSlide >= 0 && pdfAvailable" [class.off]="!inSync">
+              <i class="fas" [class.fa-link]="inSync" [class.fa-unlink]="!inSync"></i>
+              {{ inSync ? 'Diapositive ' + (activeSlide + 1) : 'Page libre' }}
+            </span>
+          </div>
+          <a *ngIf="pdfAvailable" class="se-link" [href]="pdfFile" target="_blank" rel="noopener" title="Ouvrir le PDF complet">
+            <i class="fas fa-external-link-alt"></i>
+          </a>
+        </div>
+
+        <div class="se-scroll" *ngIf="pdfAvailable" #pdfScroll (scroll)="onPdfScroll()">
+          <div class="se-paper" *ngFor="let p of pages" [attr.data-page]="p" [class.se-target]="p === targetPage"
+               (click)="enlarged = p" title="Cliquer pour agrandir">
+            <img [src]="pageImage(p)" loading="lazy" [alt]="'Page ' + p + ' du PDF d\'origine'">
+            <span class="se-pnum">{{ p }}</span>
+            <span class="se-zoom-hint"><i class="fas fa-search-plus"></i></span>
+          </div>
+        </div>
+
+        <div class="se-pager" *ngIf="pdfAvailable">
+          <button type="button" (click)="prevPage()" [disabled]="currentPage <= 1" title="Page précédente"><i class="fas fa-chevron-up"></i></button>
+          <span>Page <strong>{{ currentPage }}</strong> / {{ pageCount }}</span>
+          <button type="button" (click)="nextPage()" [disabled]="currentPage >= pageCount" title="Page suivante"><i class="fas fa-chevron-down"></i></button>
+          <div class="se-dots">
+            <i [style.width.%]="pageCount ? (currentPage / pageCount) * 100 : 0"></i>
+          </div>
+          <button type="button" class="se-back" *ngIf="targetPage && !inSync" (click)="showPage(targetPage)">
+            <i class="fas fa-crosshairs"></i> Revenir à la page {{ targetPage }}
+          </button>
+        </div>
+
+        <div class="se-nosource" *ngIf="!pdfAvailable && !loading">
+          <i class="far fa-file-excel"></i>
+          <p>Le PDF d'origine n'est pas affiché<br><small>{{ sourceHint || 'Vérification en cours...' }}</small></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Barre d'enregistrement : apparaît dès qu'une modification est faite -->
+<div class="se-savebar" [class.show]="dirty || saving">
+  <span><i class="fas fa-pen"></i> Modifications non enregistrées. Après l'enregistrement, le cours repasse en brouillon.</span>
+  <div>
+    <button type="button" class="btn btn-sm btn-link text-white" (click)="discard()" [disabled]="saving">Annuler</button>
+    <button type="button" class="btn btn-sm btn-white" (click)="save()" [disabled]="saving">
+      {{ saving ? 'Enregistrement…' : 'Enregistrer' }}
+    </button>
+  </div>
+</div>
+
+<!-- Page agrandie -->
+<div class="se-lightbox" *ngIf="enlarged && pdfAvailable" (click)="enlarged = 0">
+  <img [src]="pageImage(enlarged)" [alt]="'Page ' + enlarged">
+  <span class="se-lightbox-hint">Page {{ enlarged }} · cliquez ou appuyez sur Échap pour fermer</span>
+</div>

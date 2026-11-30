@@ -15,13 +15,6 @@ export interface CourseChapter {
   important_points: string[];
 }
 
-export interface Flashcard {
-  question: string;
-  answer: string;
-  difficulty: string;
-  source?: string | null;
-}
-
 export interface QuizQuestion {
   question: string;
   options: string[];
@@ -46,7 +39,6 @@ export interface CourseAnalysisPayload {
   tables: TextBlock[];
   examples: TextBlock[];
   important_concepts: string[];
-  flashcards: Flashcard[];
   quiz: QuizQuestion[];
   structured_content: TextBlock[];
   metadata: Record<string, any>;

@@ -1,0 +1,7342 @@
+{
+ "resume": {
+  "tag": "apres_C_pc2",
+  "modele": "llama3.2:latest",
+  "embeddings": "paraphrase-multilingual",
+  "rotations": 4,
+  "secondes": 247.3,
+  "questions": 118,
+  "reponses_illisibles": "0/1376",
+  "par_condition": {
+   "options_seules": {
+    "n": 111,
+    "taux_bonne_moyen": 0.277,
+    "hasard_moyen": 0.25
+   },
+   "sans_cours": {
+    "n": 118,
+    "taux_bonne_moyen": 0.581,
+    "hasard_moyen": 0.256
+   },
+   "avec_source": {
+    "n": 118,
+    "taux_bonne_moyen": 0.864,
+    "hasard_moyen": 0.256
+   }
+  },
+  "signaux": {
+   "options_trahissent": 19,
+   "se_devine": 66,
+   "suspecte": 17
+  },
+  "signaux_par_gabarit": {
+   "definition_term": {
+    "n": 52,
+    "options_trahissent": 7,
+    "se_devine": 35,
+    "suspecte": 3
+   },
+   "cloze_term": {
+    "n": 16,
+    "options_trahissent": 3,
+    "se_devine": 10,
+    "suspecte": 1
+   },
+   "definition_meaning": {
+    "n": 16,
+    "options_trahissent": 3,
+    "se_devine": 8,
+    "suspecte": 2
+   },
+   "association_category": {
+    "n": 6,
+    "options_trahissent": 2,
+    "se_devine": 3,
+    "suspecte": 2
+   },
+   "cloze_number": {
+    "n": 5,
+    "options_trahissent": 2,
+    "se_devine": 2,
+    "suspecte": 0
+   },
+   "evaluation_advantage": {
+    "n": 4,
+    "options_trahissent": 0,
+    "se_devine": 0,
+    "suspecte": 2
+   },
+   "statement_true": {
+    "n": 4,
+    "options_trahissent": 1,
+    "se_devine": 1,
+    "suspecte": 0
+   },
+   "order_steps": {
+    "n": 4,
+    "options_trahissent": 0,
+    "se_devine": 1,
+    "suspecte": 3
+   },
+   "true_false": {
+    "n": 3,
+    "options_trahissent": 0,
+    "se_devine": 2,
+    "suspecte": 0
+   },
+   "evaluation_disadvantage": {
+    "n": 3,
+    "options_trahissent": 0,
+    "se_devine": 1,
+    "suspecte": 1
+   },
+   "evaluation_not_advantage": {
+    "n": 3,
+    "options_trahissent": 1,
+    "se_devine": 2,
+    "suspecte": 2
+   },
+   "evaluation_not_disadvantage": {
+    "n": 2,
+    "options_trahissent": 0,
+    "se_devine": 1,
+    "suspecte": 1
+   }
+  },
+  "cosinus_distracteurs": {
+   "n": 330,
+   "p10": 0.183,
+   "mediane": 0.368,
+   "p90": 0.671
+  },
+  "calibration_humain": {},
+  "calibration_IA": {
+   "questions_communes": 118,
+   "se_devine_vs_evidente": {
+    "signal": 66,
+    "etiquette": 42,
+    "les_deux": 30,
+    "accord": 0.593,
+    "kappa": 0.213
+   },
+   "options_trahissent_vs_evidente": {
+    "signal": 19,
+    "etiquette": 42,
+    "les_deux": 4,
+    "accord": 0.551,
+    "kappa": -0.116
+   },
+   "suspecte_vs_probleme": {
+    "signal": 17,
+    "etiquette": 22,
+    "les_deux": 10,
+    "accord": 0.839,
+    "kappa": 0.418
+   },
+   "cosinus_moyen_par_code": {
+    "b": {
+     "n": 28,
+     "moyenne": 0.366
+    },
+    "g": {
+     "n": 16,
+     "moyenne": 0.443
+    },
+    "n": {
+     "n": 116,
+     "moyenne": 0.307
+    },
+    "o": {
+     "n": 152,
+     "moyenne": 0.431
+    },
+    "p": {
+     "n": 5,
+     "moyenne": 0.666
+    },
+    "v": {
+     "n": 13,
+     "moyenne": 0.548
+    }
+   },
+   "auc_correct_vs_non_credible": 0.662,
+   "auc_trop_proche_vs_correct": 0.716
+  }
+ },
+ "questions": [
+  {
+   "question_id": "3945c9dc891a",
+   "course": "1.Langage SQL.pdf",
+   "page": 2,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme correspond à cette description : « Synonyme d'un nom de table ou de colonne. » ?",
+   "options": [
+    "GROUP",
+    "Alias",
+    "Sélection",
+    "Projection"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.465,
+     0.46,
+     0.387
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "e63b0c55a010",
+   "course": "1.Langage SQL.pdf",
+   "page": 2,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez (« Projection ») : « Les colonnes sont données après la clause _____. »",
+   "options": [
+    "ORDER",
+    "DESC",
+    "SELECT",
+    "GROUP"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.414,
+     0.502,
+     0.35
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "04b58f6b5ab8",
+   "course": "1.Langage SQL.pdf",
+   "page": 3,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez : « Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête _____. »",
+   "options": [
+    "SQL",
+    "CAST",
+    "SELECT",
+    "DESC"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.157,
+     0.349,
+     0.337
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "f25ed33951f4",
+   "course": "1.Langage SQL.pdf",
+   "page": 3,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez : « Il faut alors utiliser la fonction de conversion de données \"_____\" et l'on peut alors faire des calculs. »",
+   "options": [
+    "DESC",
+    "CAST",
+    "GROUP",
+    "SELECT"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.536,
+     0.41,
+     0.369
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "1e019cf0140f",
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "page": 1,
+   "template": "evaluation_advantage",
+   "difficulty": "EASY",
+   "question": "Which of these is a benefit?",
+   "options": [
+    "Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)",
+    "Documenting AI systems, explaining how they work, disclosing use, being open about limitations and risks",
+    "Document potential risks associated with AI systems (technical, ethical, security, societal)",
+    "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.183,
+     0.359,
+     0.341
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "b9b70d37686b",
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "page": 1,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)”?",
+   "options": [
+    "Data Sheets",
+    "Risk Cards",
+    "Model Cards",
+    "Scenario Planning"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.24,
+     0.341,
+     0.312
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "829efe72e48a",
+   "course": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+   "page": 1,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)”?",
+   "options": [
+    "Data Sheets",
+    "Scenario Planning",
+    "AI",
+    "Model Cards"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.341,
+     0.385,
+     0.289
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ec567e5ddb24",
+   "course": "BackToDeepLearning.pdf",
+   "page": 14,
+   "template": "definition_term",
+   "difficulty": "MEDIUM",
+   "question": "What is the name for: “Optimize the prediction of language model score (probability of the n-gram)”?",
+   "options": [
+    "Syntactic",
+    "Temporal explainability",
+    "Emo2Vec",
+    "Sentiment"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.42,
+     0.226,
+     0.403
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "dd0b6b43c9e9",
+   "course": "BackToDeepLearning.pdf",
+   "page": 15,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “Learning generalized emotion representation by multitask training.”?",
+   "options": [
+    "Bert representation",
+    "Emo2Vec",
+    "Syntactic",
+    "Sentiment"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.255,
+     0.226,
+     0.236
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "90b7e7efd1e3",
+   "course": "BackToDeepLearning.pdf",
+   "page": 21,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "What is the role of “Pooling layer”?",
+   "options": [
+    "Features characterizing the attention slices",
+    "Contextualized word embeddings",
+    "Question answering, machine translation",
+    "Gather representations into a global representation"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.23,
+     0.33,
+     0.375
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "dddeaf35db28",
+   "course": "BackToDeepLearning.pdf",
+   "page": 21,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window”?",
+   "options": [
+    "Temporal explainability",
+    "Convolution Layer",
+    "Labelled data",
+    "Pooling layer"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.336,
+     0.332,
+     0.559
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "5651602a30ef",
+   "course": "BackToDeepLearning.pdf",
+   "page": 22,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “matrix representing a sentence”?",
+   "options": [
+    "Pooling layer",
+    "Convolution Layer",
+    "CNN input for NLP",
+    "Bert representation"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      2,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.227,
+     0.208,
+     0.186
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "132429d07a22",
+   "course": "BackToDeepLearning.pdf",
+   "page": 39,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “contextualized word embeddings”?",
+   "options": [
+    "Bert representation",
+    "Temporal explainability",
+    "Labelled data",
+    "Pooling layer"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      0,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.352,
+     0.276,
+     0.22
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "80329d8bc944",
+   "course": "BackToDeepLearning.pdf",
+   "page": 43,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview”?",
+   "options": [
+    "Method for explainability",
+    "Convolution Layer",
+    "Bert representation",
+    "Labelled data"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.41,
+     0.368,
+     0.284
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "1ebd1571747d",
+   "course": "BackToDeepLearning.pdf",
+   "page": 44,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "What does “Social cues” mean?",
+   "options": [
+    "Contextualized word embeddings",
+    "Question answering, machine translation",
+    "Features characterizing the attention slices",
+    "Attention slices tend to occur at the beginning and at the end of an answer"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      3,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.313,
+     0.255,
+     0.758
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "686965264734",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 7,
+   "template": "cloze_number",
+   "difficulty": "MEDIUM",
+   "question": "Complétez : « Plus de données créées dans les trois dernières années que dans les _____ qui les ont précédé »",
+   "options": [
+    "50 années",
+    "100 années",
+    "101 années",
+    "200 années"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.789,
+     0.813,
+     0.811
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "b85e5232d47b",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 13,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … est une table avec des lignes et des colonnes » ?",
+   "options": [
+    "Institut national de santé",
+    "Département d’énergie",
+    "Marketing",
+    "relation"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.244,
+     0.306,
+     0.306
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "39294cfc739d",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 24,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Que désigne « Marketing » ?",
+   "options": [
+    "Des prévisions basées sur des données et des probabilités.",
+    "Une table avec des lignes et des colonnes",
+    "Prédiction basée sur l'intuition et l'irrationnel",
+    "Prendront la suite en appliquant des algorithmes prédictifs"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.758,
+     0.049,
+     0.613
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "477302a06ba7",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 24,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme correspond à cette description : « des prévisions basées sur des données et des probabilités. » ?",
+   "options": [
+    "Institut national de santé",
+    "L’Open Data Santé",
+    "Département d’énergie",
+    "Marketing prédictif"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      1,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.166,
+     0.19,
+     0.175
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "028ee742404f",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 35,
+   "template": "statement_true",
+   "difficulty": "MEDIUM",
+   "question": "À propos de « Big Data et crime », laquelle de ces affirmations est exacte ?",
+   "options": [
+    "Le vol de véhicules motorisés a chuté de 28% !",
+    "Le vol de véhicules motorisés a chuté de 65% !",
+    "Le vol de véhicules motorisés a chuté de 55% !",
+    "Le vol de véhicules motorisés a chuté de 45% !"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.873,
+     0.885,
+     0.897
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "f4e93edf8651",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 37,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "À quoi sert « Institut national de santé » ?",
+   "options": [
+    "Permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+    "Rendre publiques les données de la sécurité sociale",
+    "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+    "Prendront la suite en appliquant des algorithmes prédictifs"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      1,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.207,
+     0.094,
+     0.189
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "f1a2e4441137",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 37,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « permettre d'obtenir des observations précises des phénomènes atmosphériques. » ?",
+   "options": [
+    "Marketing prédictif",
+    "Institut national de santé",
+    "Département d’énergie",
+    "L’Open Data Santé"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      2,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.175,
+     0.391,
+     0.241
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c589ff577881",
+   "course": "Chap1_Introduction_Big_Data.pdf",
+   "page": 41,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Quelle est la définition de « L’Open Data Santé » ?",
+   "options": [
+    "Prendront la suite en appliquant des algorithmes prédictifs",
+    "Améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+    "Rendre publiques les données de la sécurité sociale",
+    "Définir la plateforme technique et les solutions logicielles adaptées."
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.289,
+     0.094,
+     0.234
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "d3c80e898177",
+   "course": "Chap1GL-Introduction.pdf",
+   "page": 16,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « N’importe quel outil utilisé lors du développement logiciel. » ?",
+   "options": [
+    "Norme qualité",
+    "Outils de développement",
+    "Ateliers de génie logiciel (AGL)",
+    "Facteurs de qualité"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.389,
+     0.543,
+     0.426
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "e537b904c006",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 6,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « capacité d'analyse et de traitement des données à grande échelle. » ?",
+   "options": [
+    "complexité réduite",
+    "montée en charge",
+    "Stockage des données",
+    "gestion des défaillances"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.374,
+     0.36,
+     0.444
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "50c8eecb3369",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 6,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme correspond à cette description : « que ce soit au niveau du stockage ou traitement, les noeuds responsables de ces opérations durant le processus de Hadoop sont automatiquement gérés en cas de défaillance. » ?",
+   "options": [
+    "MapReduce",
+    "gestion des défaillances",
+    "complexité réduite",
+    "Stockage des données"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.273,
+     0.444,
+     0.41
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "4b0dabd863ba",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 10,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Comment appelle-t-on : « Data warehouse avec interface SQL. » ?",
+   "options": [
+    "HBase",
+    "Hive",
+    "complexité réduite",
+    "MapReduce"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.411,
+     0.251,
+     0.193
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "651aede1336c",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 10,
+   "template": "true_false",
+   "difficulty": "EASY",
+   "question": "Vrai ou faux (partie « Ecosystème Hadoop » du cours) ?\n« MapReduce : framework de traitement des données distribuées »",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      0,
+      0
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 1.0,
+     "hasard": 0.5
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 1.0,
+     "hasard": 0.5
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "de6c77790cba",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 10,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Quelle est la définition de « HBase » ?",
+   "options": [
+    "Framework de traitement des données distribuées",
+    "Planificateur et manager du workflow Hadoop",
+    "Data warehouse avec interface SQL.",
+    "Base de données Hadoop orientée colonne; supporte batch et lecture aléatoire."
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.524,
+     0.448,
+     0.486
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "4974b8a9f673",
+   "course": "Chap2_Hadoop.pdf",
+   "page": 12,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Complétez : « Prend les données à partir d’une base de données traditionnelle, et les met dans _____, comme étant des fichiers délimités, pour être traitées avec d’autres données dans le cluster »",
+   "options": [
+    "HBase",
+    "Hadoop",
+    "SGBDNR",
+    "HDFS"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.417,
+     0.21,
+     0.325
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "76175c7b2cdf",
+   "course": "chap4_MapReduce.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées. » ?",
+   "options": [
+    "Application Master",
+    "Mélange",
+    "Mapping (map tasks)",
+    "Task (Container)"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.247,
+     0.151,
+     0.454
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "74e05d8b7c12",
+   "course": "chap4_MapReduce.pdf",
+   "page": 6,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Quelle est la définition de « Mélange » ?",
+   "options": [
+    "Rangement des piles par ordre au niveau de chaque Reducer",
+    "Si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des noeuds.",
+    "Sélection des piles de fiches à partir des Mappers",
+    "Aucune application ni tache ne peut être exécutée si le RM est non fonctionnel."
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.482,
+     0.193,
+     0.16
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "a156892c95c1",
+   "course": "chap4_MapReduce.pdf",
+   "page": 6,
+   "template": "true_false",
+   "difficulty": "EASY",
+   "question": "Vrai ou faux (partie « MapReduce: Fonctionnement » du cours) ?\n« Mélange: Rangement des piles par ordre au niveau de chaque Reducer »",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      0,
+      0
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 0.0,
+     "hasard": 0.5
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 1.0,
+     "hasard": 0.5
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "09ad347e583f",
+   "course": "chap4_MapReduce.pdf",
+   "page": 7,
+   "template": "definition_term",
+   "difficulty": "MEDIUM",
+   "question": "Quel terme désigne : « Calculer le nombre d’occurrences des mots constituant le texte. » ?",
+   "options": [
+    "But",
+    "Mélange",
+    "Task (Container)",
+    "Tri"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.325,
+     0.243,
+     0.514
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "688cc4816747",
+   "course": "chap4_MapReduce.pdf",
+   "page": 17,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Comment appelle-t-on : « L’application Master essaye de re-exécuter la tache. » ?",
+   "options": [
+    "Tri",
+    "Task (Container)",
+    "Mapping (map tasks)",
+    "Mélange"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.329,
+     0.454,
+     0.26
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "866c6ec03397",
+   "course": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+   "page": 12,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible: Logiciel & matériel. » ?",
+   "options": [
+    "Exigences fonctionnelles",
+    "Recueil des besoins",
+    "Contraintes de performance",
+    "Contraintes d’ interface"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.512,
+     0.363,
+     0.465
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "e2142230cfac",
+   "course": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+   "page": 19,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « le développement, l'exploitation (ops) et d'autres parties prenantes. » ?",
+   "options": [
+    "Recueil des besoins",
+    "Contraintes de performance",
+    "Entre",
+    "Contraintes d’ interface"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.423,
+     0.194,
+     0.236
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "40a2d32d01d3",
+   "course": "chapitre4.pdf",
+   "page": 1,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme correspond à cette description : « Messages courts, faciles à traiter par le navigateur et le serveur. » ?",
+   "options": [
+    "Mise en cache",
+    "Charge utile (Payload)",
+    "Léger et simple",
+    "Ressource spécifique"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.328,
+     0.353,
+     0.31
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "85214472cc76",
+   "course": "chapitre4.pdf",
+   "page": 1,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Qu'est-ce que « Auto-descriptif » ?",
+   "options": [
+    "Chaque ressource a une URL intuitive, facilitant la navigation sans documentation complexe.",
+    "Messages courts, faciles à traiter par le navigateur et le serveur.",
+    "Aucune information de session stockée côté serveur, réduisant la consommation de mémoire.",
+    "L'annotation @PUT est utilisée pour indiquer qu'une méthode doit répondre aux requêtes HTTP PUT."
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.592,
+     0.262,
+     0.185
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "4840390e9840",
+   "course": "chapitre4.pdf",
+   "page": 1,
+   "template": "true_false",
+   "difficulty": "EASY",
+   "question": "Vrai ou faux ?\n« Stateless : Aucune information de session stockée côté serveur, réduisant la consommation de mémoire. »",
+   "options": [
+    "Vrai",
+    "Faux"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      0,
+      0
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 1.0,
+     "hasard": 0.5
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0
+     ],
+     "reponses_valides": 2,
+     "taux_bonne": 1.0,
+     "hasard": 0.5
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "2aa5c0d7d144",
+   "course": "chapitre4.pdf",
+   "page": 5,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez : « Ces annotations sont utilisées pour associer des méthodes Java à des méthodes _____ spécifiques. »",
+   "options": [
+    "URI",
+    "API",
+    "HTTP",
+    "POST"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.447,
+     0.528,
+     0.437
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c76c8a8825cc",
+   "course": "chapitre4.pdf",
+   "page": 5,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Quel est le rôle de « PUT » ?",
+   "options": [
+    "Spécifie le type accepté en entrée du service.",
+    "Utilisé pour les requêtes de création de nouvelles données.",
+    "Utilisé pour les requêtes de mise à jour de données.",
+    "Utilisé pour les requêtes de récupération de données."
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.283,
+     0.671,
+     0.724
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "9e118bdd0b4a",
+   "course": "chapitre4.pdf",
+   "page": 7,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « @Path est utilisée pour définir le chemin d'accès relatif de la ressource. » ?",
+   "options": [
+    "Représentation",
+    "Auto-descriptif",
+    "Annotation",
+    "Paramètre"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.44,
+     0.507,
+     0.47
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c1bdd0b5cd78",
+   "course": "chapitre4.pdf",
+   "page": 8,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez : « Les requêtes _____ sont généralement utilisées pour mettre à jour une ressource existante sur le serveur. »",
+   "options": [
+    "URI",
+    "PUT",
+    "POST",
+    "GET"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.314,
+     0.49,
+     0.53
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c582c3beaa9c",
+   "course": "chapitre4.pdf",
+   "page": 9,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez (« Paramètres des requêtes ») : « Utilisé pour extraire des valeurs à partir de l'_____ du chemin. »",
+   "options": [
+    "HTTP",
+    "DELETE",
+    "RS",
+    "URI"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.447,
+     0.446,
+     0.45
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "a442552b1846",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « Un serveur open source écrit en Java qui automatise l'intégration continue. » ?",
+   "options": [
+    "Jenkins",
+    "Amélioration Continue",
+    "Interface Web",
+    "Pipeline"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.215,
+     0.112,
+     0.215
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ae02eee59cb5",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 7,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … est une combinaison de plugins qui permettent de soutenir l'intégration » ?",
+   "options": [
+    "Pipeline",
+    "Environnement du build",
+    "Jenkins",
+    "Étapes du build"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.415,
+     0.215,
+     0.384
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ba0564cc2185",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 11,
+   "template": "order_steps",
+   "difficulty": "MEDIUM",
+   "question": "Remettez dans l'ordre les étapes de « Création d’un projet - Job Jenkins » : (A) Lancement du build ; (B) Création du job ; (C) Configuration du job, notamment la configuration des étapes du build",
+   "options": [
+    "A → C → B",
+    "B → C → A",
+    "B → A → C",
+    "C → B → A"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "9855cf00893f",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 13,
+   "template": "order_steps",
+   "difficulty": "MEDIUM",
+   "question": "Remettez dans l'ordre les étapes de « Configuration d’un projet - Job Jenkins » : (A) Exécution des tests unitaires automatiques (JUnit) ; (B) Récupération du projet ; (C) Exécution des tests de qualité (Sonar) ; (D) Compilation ; (E) Préparation de la version à distribuer",
+   "options": [
+    "B → D → A → C → E",
+    "B → D → A → E → C",
+    "B → D → C → A → E",
+    "B → A → D → C → E"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "1739c954a160",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 17,
+   "template": "statement_true",
+   "difficulty": "MEDIUM",
+   "question": "À propos de « Configuration d’un projet - Freestyle », laquelle de ces affirmations est exacte ?",
+   "options": [
+    "Un build est programmé toutes les 10 minutes",
+    "Un build est programmé toutes les 6 minutes",
+    "Un build est programmé toutes les 2 minutes",
+    "Un build est programmé toutes les 5 minutes"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      2,
+      3,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      2,
+      3,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.763,
+     0.758,
+     0.768
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "7232e0dec5ef",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 18,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "À quoi sert « Actions pré-build » ?",
+   "options": [
+    "Permet de configurer les étapes de construction Maven.",
+    "Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+    "L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy).",
+    "Un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative."
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.444,
+     0.392,
+     0.343
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "228ba0ae6a91",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 21,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative. » ?",
+   "options": [
+    "pipeline Jenkins",
+    "Étapes du build",
+    "Amélioration Continue",
+    "Environnement du build"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      2,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.345,
+     0.241,
+     0.368
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "a44e39db23aa",
+   "course": "Chapitre 2 - CI-Jenkins.pdf",
+   "page": 23,
+   "template": "order_steps",
+   "difficulty": "MEDIUM",
+   "question": "Remettez dans l'ordre les étapes de « Configuration d’un projet - Pipeline » : (A) Définir le script du pipeline ; (B) Créer un \"pipeline\" en tant que type de projet ; (C) Sauvegarder la configuration, puis lancer le build",
+   "options": [
+    "C → A → B",
+    "A → B → C",
+    "B → C → A",
+    "B → A → C"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "5fa70006d13f",
+   "course": "Chapitre 3.pdf",
+   "page": 9,
+   "template": "evaluation_disadvantage",
+   "difficulty": "EASY",
+   "question": "Quel est un inconvénient de Modèle de cycle ?",
+   "options": [
+    "Permet de garantir l'existence d'une documentation bien structurée",
+    "Simple à mettre en place.",
+    "N’est pas efficace pour les projets qui exigent la prise en considération de risques.",
+    "Vérification objective des spécifications."
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.163,
+     -0.012,
+     0.245
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c2c165185191",
+   "course": "Chapitre 3.pdf",
+   "page": 9,
+   "template": "evaluation_not_advantage",
+   "difficulty": "MEDIUM",
+   "question": "Lequel de ces éléments n'est PAS un avantage de Modèle de cycle ?",
+   "options": [
+    "Permet de garantir l'existence d'une documentation bien structurée",
+    "Simple à mettre en place.",
+    "Vérification objective des spécifications.",
+    "Détection tardive des erreurs => Augmentation du coût de la correction, etc."
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.284,
+     0.093,
+     0.347
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "e27f8e5baa56",
+   "course": "Chapitre 3.pdf",
+   "page": 12,
+   "template": "evaluation_advantage",
+   "difficulty": "EASY",
+   "question": "Parmi ces propositions, laquelle est un atout de Modèle de cycle ?",
+   "options": [
+    "N’est pas efficace lorsque les besoins du client ne sont pas stables.",
+    "Détection tardive des erreurs => Augmentation du coût de la correction, etc.",
+    "Le coût du projet peut rapidement s’éclater.",
+    "N’est pas efficace pour les projets qui exigent la prise en considération de risques."
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.467,
+     0.352,
+     0.642
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "9c93d3d66903",
+   "course": "Chapitre 3.pdf",
+   "page": 15,
+   "template": "evaluation_disadvantage",
+   "difficulty": "EASY",
+   "question": "Parmi ces propositions, laquelle est une limite de Modèle de cycle ?",
+   "options": [
+    "Permet de garantir l'existence d'une documentation bien structurée",
+    "Le coût du projet peut rapidement s’éclater.",
+    "Vérification objective des spécifications.",
+    "Simple à mettre en place."
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.176,
+     0.303,
+     0.25
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "aacfa536bd08",
+   "course": "Chapitre 3.pdf",
+   "page": 20,
+   "template": "order_steps",
+   "difficulty": "MEDIUM",
+   "question": "Remettez dans l'ordre les étapes de « Modèle de cycle de vie en Spirale (2/3) » : (A) Vérification, Validation, Planification du cycle suivant ; (B) Analyse des risques, Alternatives, Maquettage ; (C) Analyse des besoins, Spécification ; (D) Conception et Implémentation de la solution retenue",
+   "options": [
+    "C → B → D → A",
+    "C → D → B → A",
+    "C → B → A → D",
+    "B → C → D → A"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": null,
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "ce2c68459c9f",
+   "course": "Chapitre 3.pdf",
+   "page": 30,
+   "template": "cloze_number",
+   "difficulty": "MEDIUM",
+   "question": "Complétez (« Etude d’opportunité/ Inception/ Pré-Etude ») : « Environ _____ des cas d'utilisation sont connus à l'issue de cette phase. »",
+   "options": [
+    "5 %",
+    "20 %",
+    "30 %",
+    "10 %"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.644,
+     0.645,
+     0.667
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "8f9bd4b1c9cd",
+   "course": "Chapitre 3.pdf",
+   "page": 32,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … est une instance / implémentation de UP. » ?",
+   "options": [
+    "Scrum",
+    "Méthodes agiles",
+    "Méthodes lourdes",
+    "RUP"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      0,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": null,
+   "erreur_embeddings": "Client error '400 Bad Request' for url 'http://localhost:11434/api/embed'\nFor more information check: https://developer.",
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "2b92deef6284",
+   "course": "Chapitre 3.pdf",
+   "page": 47,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Complétez : « Un projet utilisant _____ est composé d'une suite d'itérations courtes de l'ordre de 3 à 6 semaines appelées sprints. »",
+   "options": [
+    "Méthodes lourdes",
+    "Scrum",
+    "Objectifs du Chapitre",
+    "RUP"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.421,
+     0.443,
+     0.483
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c2ff1d596e7a",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 6,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Complétez cette étape : « Réutiliser le code (code source ou _____) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application »",
+   "options": [
+    "IHM",
+    "API",
+    "MVC",
+    "BD"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.269,
+     0.286,
+     0.22
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "2f7bb3f224f2",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 15,
+   "template": "cloze_term",
+   "difficulty": "HARD",
+   "question": "Complétez cette étape : « L’architecture en 3 couches définit une dépendance bidirectionnelle entre « _____ » et « Métier » »",
+   "options": [
+    "MVC",
+    "API",
+    "IHM",
+    "BD"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.35,
+     0.269,
+     0.446
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ab5c262e7caf",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 27,
+   "template": "evaluation_not_advantage",
+   "difficulty": "MEDIUM",
+   "question": "Lequel de ces éléments n'est PAS un avantage ?",
+   "options": [
+    "Il peut y avoir plusieurs vues sur le même modèle.",
+    "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+    "Plusieurs contrôleurs peuvent modifier le même modèle.",
+    "Toutes les vues seront notifiées des modifications."
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.748,
+     0.5,
+     0.44
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "2e6d77f5ddab",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 27,
+   "template": "evaluation_disadvantage",
+   "difficulty": "EASY",
+   "question": "Quel est un inconvénient ?",
+   "options": [
+    "Toutes les vues seront notifiées des modifications.",
+    "Plusieurs contrôleurs peuvent modifier le même modèle.",
+    "Le modèle peut être modifié à partir de n’importe laquelle de ces vues.",
+    "Il peut y avoir plusieurs vues sur le même modèle."
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.586,
+     0.679,
+     0.822
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "b551ae462340",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 28,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme correspond à cette description : « le plus connu des patrons d’architecture. » ?",
+   "options": [
+    "couche Métier",
+    "API",
+    "IHM",
+    "MVC"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.407,
+     0.286,
+     0.35
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "9b86833b48a4",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 29,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … sont des observateurs » ?",
+   "options": [
+    "couche Métier",
+    "Modèle en 3",
+    "Patrons de conception",
+    "contrôleur et la vue"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.454,
+     0.39,
+     0.469
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "776f011b3474",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 32,
+   "template": "evaluation_not_disadvantage",
+   "difficulty": "EASY",
+   "question": "Lequel de ces éléments n'est PAS un inconvénient de MVC ?",
+   "options": [
+    "Le modèle peut être modifié à partir de n’importe laquelle de ces vues.",
+    "Il peut y avoir plusieurs vues sur le même modèle.",
+    "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.",
+    "Quand le modèle est modifié, toutes les vues doivent être rafraichies."
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.822,
+     0.748,
+     0.552
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "5e6c2ea4b853",
+   "course": "Chapitre 4  Architecture & Conception de logiciels.pdf",
+   "page": 32,
+   "template": "evaluation_advantage",
+   "difficulty": "EASY",
+   "question": "Parmi ces propositions, laquelle est un atout de MVC ?",
+   "options": [
+    "Le modèle peut être modifié à partir de n’importe laquelle de ces vues.",
+    "Plusieurs contrôleurs peuvent modifier le même modèle.",
+    "Quand le modèle est modifié, toutes les vues doivent être rafraichies.",
+    "Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues."
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.679,
+     0.562,
+     0.5
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "3a164ceae409",
+   "course": "Clustering.pdf",
+   "page": 2,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “no labelling based on human expertise”?",
+   "options": [
+    "Hierarchical Clustering",
+    "Classification",
+    "Unsupervised learning",
+    "Non hierarchical methods/Flat clustering"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.149,
+     0.223,
+     0.251
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "1f1056e448c7",
+   "course": "Clustering.pdf",
+   "page": 3,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "What is “Classification”?",
+   "options": [
+    "Creates a flat set of clusters without any explicit structure that would relate clusters to each other",
+    "A form of unsupervised learning",
+    "A form of supervised learning",
+    "No labelling based on human expertise"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.109,
+     0.849,
+     0.239
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "3d1bbd7752c1",
+   "course": "Clustering.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “creates a hierarchy of clusters”?",
+   "options": [
+    "Hierarchical Clustering",
+    "Key inputs",
+    "k-means",
+    "Unsupervised learning"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.099,
+     0.226,
+     0.149
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "d1cf71713247",
+   "course": "Clustering.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “creates a flat set of clusters without any explicit structure that would relate clusters to each other”?",
+   "options": [
+    "Classification",
+    "Key inputs",
+    "Unsupervised learning",
+    "Non hierarchical methods/Flat clustering"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.485,
+     0.096,
+     0.251
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ee4c912ffa26",
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "page": 26,
+   "template": "definition_term",
+   "difficulty": "HARD",
+   "question": "Which term is defined as: “update W et W 0 in order to minimize the loss”?",
+   "options": [
+    "Sentence embeddings",
+    "CBOW Model",
+    "Learning objective",
+    "BERT"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.209,
+     0.208,
+     0.146
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "2d1d6450b732",
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "page": 34,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Which definition matches “CBOW Model”?",
+   "options": [
+    "Contextualized word embeddings",
+    "Represents each document by a dense vector which is trained to predict words in the document",
+    "How to find W and W’ that minimize the loss",
+    "Update W et W 0 in order to minimize the loss"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.186,
+     0.271,
+     0.702
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "a1bd3a385022",
+   "course": "DeepLearning_WordEmbeddings.pdf",
+   "page": 41,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “represents each document by a dense vector which is trained to predict words in the document”?",
+   "options": [
+    "BERT",
+    "Doc2vec",
+    "CBOW Model",
+    "Sentence embeddings"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.273,
+     0.322,
+     0.224
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "45fcdb4a60f0",
+   "course": "DeepLearningIntro.pdf",
+   "page": 14,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)”?",
+   "options": [
+    "Classical machine learning",
+    "pre-trained word vectors",
+    "Train multilayer neural",
+    "Deep learning"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.419,
+     0.456,
+     0.443
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "f43281968c21",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 6,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme désigne : « Chaque VM intègre son propre système » ?",
+   "options": [
+    "OS Intégré",
+    "Faiblement couplé",
+    "Isolation des applications",
+    "Docker Daemon"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.454,
+     0.476,
+     0.4
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "7b11625c172b",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 8,
+   "template": "evaluation_not_advantage",
+   "difficulty": "EASY",
+   "question": "Lequel de ces éléments n'est PAS un avantage de VMs ?",
+   "options": [
+    "Optimisation des ressources",
+    "Portabilité d’application n’est pas garantie",
+    "Facilité de mise à l'échelle",
+    "Division d'une machine physique"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.29,
+     0.482,
+     0.148
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "13fdb98de317",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 9,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Qu'est-ce que « conteneurisation » ?",
+   "options": [
+    "Fournit tout ce dont une application a besoin",
+    "Isole les applications les unes des autres",
+    "Une méthode légère et agile pour gérer la virtualisation.",
+    "Fichier texte de description d’une image"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.464,
+     0.442,
+     0.23
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "1728c286c244",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 9,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "Quel est le rôle de « Isolation au niveau des conteneurs » ?",
+   "options": [
+    "L'interface en ligne",
+    "Isole les applications les unes des autres",
+    "Fournit tout ce dont une application a besoin",
+    "Une méthode légère et agile pour gérer la virtualisation."
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.461,
+     0.652,
+     0.442
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "528687f4056c",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 15,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Quel terme complète cette définition : « … est une instance d’une image exécutée » ?",
+   "options": [
+    "Registry",
+    "conteneur",
+    "Flexible",
+    "Portable"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      1,
+      1,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      0,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.384,
+     0.509,
+     0.457
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "344d6aa03715",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 16,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Comment appelle-t-on : « Dépôt privé d’images Docker » ?",
+   "options": [
+    "Registry",
+    "Léger",
+    "Portable",
+    "Conteneur"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.373,
+     0.323,
+     0.463
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "f01f4a3da7cf",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 18,
+   "template": "statement_true",
+   "difficulty": "EASY",
+   "question": "À propos de « Docker - Avantages », laquelle de ces affirmations est exacte ?",
+   "options": [
+    "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+    "Évolutif : Même les applications les plus complexes peuvent être conteneurisées.",
+    "Léger : Même les applications les plus complexes peuvent être conteneurisées.",
+    "Portable : Même les applications les plus complexes peuvent être conteneurisées."
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.8,
+     0.936,
+     0.93
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ea68a6c76586",
+   "course": "DevOps 3 - Livraison continue_Docker.pdf",
+   "page": 18,
+   "template": "statement_true",
+   "difficulty": "EASY",
+   "question": "Quelle affirmation est vraie ?",
+   "options": [
+    "Portable : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+    "Léger : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+    "Flexible : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+    "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données."
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.912,
+     0.931,
+     0.921
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "54a60eebcb56",
+   "course": "Evaluation.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term is defined as: “percentage of correctly predicted”?",
+   "options": [
+    "Aspect-Based Sentiment Analysis",
+    "Accuracy",
+    "RandIndex",
+    "F-score"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      1,
+      1,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.291,
+     0.133,
+     0.395
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "69664bc4a0f5",
+   "course": "Evaluation.pdf",
+   "page": 8,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "What is “F-score”?",
+   "options": [
+    "Percentage of correctly predicted",
+    "Series of evaluations of computational semantic analysis systems including sentiment analysis tasks",
+    "A sort of percentage of agreement between the two clustering.",
+    "Harmonic mean between recall and precision"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      0,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      1,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.413,
+     0.365,
+     0.312
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "b15b7357e6c8",
+   "course": "Evaluation.pdf",
+   "page": 10,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term is defined as: “a sort of percentage of agreement between the two clustering.”?",
+   "options": [
+    "Accuracy",
+    "F-score",
+    "RandIndex",
+    "Aspect-Based Sentiment Analysis"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.133,
+     0.284,
+     0.164
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "e701d7270655",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 12,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Fill in the blank: “Such systems, whether _____ or otherwise, are deeply integrated in initiating, authorizing, recording, processing and reporting financial transactions.”",
+   "options": [
+    "ERP",
+    "RSM",
+    "LLP",
+    "SAP"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.505,
+     0.443,
+     0.415
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "3a37c15759c9",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 16,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term completes this definition: “… are required to align IT with business requirements.”?",
+   "options": [
+    "Control activities",
+    "Monitoring and reporting",
+    "Ensuring that IT controls",
+    "Service Auditor Issue"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      2,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.503,
+     0.531,
+     0.407
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "8541ae668dae",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 19,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term completes this definition: “… refers to the readiness of the organization to embrace change.”?",
+   "options": [
+    "Entity-level controls",
+    "current state",
+    "What follows",
+    "Scope There"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.307,
+     0.397,
+     0.314
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "6877d55e2b7d",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 20,
+   "template": "definition_term",
+   "difficulty": "MEDIUM",
+   "question": "Which term completes this definition: “… are complicated and the wide variety of opinions on what constitutes the right amount of work suggests that training and education are essential for a successful project.”?",
+   "options": [
+    "requirements of Sarbanes-Oxley",
+    "Following the description",
+    "Appendix J—Sample Approach",
+    "Appendix I—Sample Deficiency"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.257,
+     0.353,
+     0.325
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "e518411b5711",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 22,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Fill in the blank: “The sections that follow provide further insight into _____ and its implications for IT.”",
+   "options": [
+    "CISSP",
+    "COSO",
+    "CA",
+    "SEC"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.568,
+     0.518,
+     0.42
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "ffd867a0fd06",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 32,
+   "template": "association_category",
+   "difficulty": "EASY",
+   "question": "In “2.Assess IT Risk”, which term is associated with “Nature of technology”?",
+   "options": [
+    "following the description",
+    "experienced or inexperienced",
+    "complex or simple",
+    "centralized or decentralized"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.404,
+     0.29,
+     0.369
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "9823a2b338a3",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 49,
+   "template": "cloze_number",
+   "difficulty": "HARD",
+   "question": "Complete this step: “Furthermore, nonaccelerated filers have until 15 December _____ provide an auditors attestation report on internal control, as required by Section 404 (B).”",
+   "options": [
+    "1004 to",
+    "2009 to",
+    "2008 to",
+    "4016 to"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.44,
+     0.763,
+     0.473
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "cbc4e17b8815",
+   "course": "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf",
+   "page": 61,
+   "template": "cloze_number",
+   "difficulty": "MEDIUM",
+   "question": "Fill in the blank: “This definition has been applied to the controls in figures _____ 27 to identify those that are commonly required to comply with Sarbanes-Oxley.”",
+   "options": [
+    "16 to",
+    "30 to",
+    "15 to",
+    "8 to"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.772,
+     0.657,
+     0.578
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "eb53954c650c",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 15,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “words that are interchangeable in some context without changing the truth value of the proposition”?",
+   "options": [
+    "Judgment",
+    "Synonyms",
+    "Application context",
+    "WordNet"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.253,
+     0.335,
+     0.386
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "734bc5c2e11c",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 28,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term is defined as: “ex: « would”?",
+   "options": [
+    "Markov assumption",
+    "Manage the « Irrealis blocking",
+    "Application context",
+    "Syntactic categories (parts of speech)"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.273,
+     0.282,
+     0.123
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "c792756d79a6",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 29,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “education (if rapport between interlocutors is low, tutees attempted and solved more problems when their tutors hedged instructions)”?",
+   "options": [
+    "Synonyms",
+    "Syntactic categories (parts of speech)",
+    "Markov assumption",
+    "Application context"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.335,
+     0.293,
+     0.135
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "68886617533a",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 32,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Fill in the blank: ““_____” is a transitive verb and the target (Iphone) is its object”",
+   "options": [
+    "Synonyms",
+    "Judgment",
+    "love",
+    "SentiWordNet"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.209,
+     0.142,
+     0.191
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "9387220d8c3c",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 40,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “first-order markov chain (the probability of a particular state depends only on the previous state)”?",
+   "options": [
+    "Judgment",
+    "Markov assumption",
+    "Application context",
+    "Manage the « Irrealis blocking"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.361,
+     0.135,
+     0.273
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "c7c14f962e79",
+   "course": "LectureSentimentAnalysis_HybridMethods.pdf",
+   "page": 52,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term matches this description: “social or ethical appraisal of other’s behavior”?",
+   "options": [
+    "SentiWordNet",
+    "Judgment",
+    "APPR",
+    "Synonyms"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.217,
+     0.263,
+     0.253
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "4e3d15f869c2",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 8,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term is defined as: “Art lover robot at Quai Branly discuss the criteria for aesthetic months in space to keep an astronaut company appreciation with visitors”?",
+   "options": [
+    "Emotion",
+    "Agents",
+    "Berenson",
+    "Mood"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      0,
+      0,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.189,
+     0.218,
+     0.277
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "860ea2e10a4c",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 17,
+   "template": "definition_meaning",
+   "difficulty": "EASY",
+   "question": "What does “Emotion” mean?",
+   "options": [
+    "Affective stance toward another person in a specific interaction",
+    "Short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+    "Diffuse non-caused low-intensity long-duration change in subjective feeling",
+    "Enduring, affectively colored beliefs, dispositions towards objects or persons"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.386,
+     0.611,
+     0.261
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "7e140fd8765b",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 17,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "What is the name for: “enduring, affectively colored beliefs, dispositions towards objects or persons”?",
+   "options": [
+    "Interpersonal stances",
+    "Mood",
+    "Attitudes",
+    "Emotion"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      3,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.505,
+     0.53,
+     0.418
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "f5aeb4ec86ee",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 18,
+   "template": "association_category",
+   "difficulty": "EASY",
+   "question": "In “Various types of sentiment categories”, which category does “Condescension” belong to?",
+   "options": [
+    "emotion",
+    "personality traits",
+    "attitude",
+    "interpersonal stance"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.487,
+     0.492,
+     0.639
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "6de849123dcb",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 18,
+   "template": "association_category",
+   "difficulty": "EASY",
+   "question": "In “Various types of sentiment categories”, which category does “Likes and dislikes” belong to?",
+   "options": [
+    "berenson",
+    "interpersonal stance",
+    "emotion",
+    "attitude"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      2,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.393,
+     0.639,
+     0.472
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "24ac558c43d9",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 29,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Fill in the blank (“Machine/deep learning”): “OTE (Opinion Target Extraction), with _____ annotations”",
+   "options": [
+    "Emotion",
+    "NLP",
+    "Berenson",
+    "BIO"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.138,
+     0.3,
+     0.148
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "a547044341a5",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 30,
+   "template": "evaluation_not_disadvantage",
+   "difficulty": "EASY",
+   "question": "Which of these is NOT a drawback of ML?",
+   "options": [
+    "difficult interpretation of trained models",
+    "annotating data in opinions is a difficult task",
+    "few linguistic expertise is required to build the model from the annotated data",
+    "require a labelled dataset (big dataset for deep learning approaches)"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.51,
+     0.497,
+     0.468
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "caf73bbd3878",
+   "course": "LectureSentimentAnalysis_Intro.pdf",
+   "page": 30,
+   "template": "evaluation_advantage",
+   "difficulty": "EASY",
+   "question": "What is an advantage of ML?",
+   "options": [
+    "annotating data in opinions is a difficult task",
+    "require a labelled dataset (big dataset for deep learning approaches)",
+    "a higher interoperability of the models",
+    "difficult interpretation of trained models"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.266,
+     0.365,
+     0.499
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "63ac412b5926",
+   "course": "SentimentAnalysis_Data.pdf",
+   "page": 26,
+   "template": "cloze_number",
+   "difficulty": "MEDIUM",
+   "question": "Fill in the blank (“Measure the reliability of annotations”): “Ann1 uses positive label _____ of the time”",
+   "options": [
+    "25%",
+    "60%",
+    "40%",
+    "50%"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.697,
+     0.717,
+     0.643
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": true,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "253ead6da89c",
+   "course": "Sequence_Modeling_Part1.pdf",
+   "page": 147,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Which term completes this definition: “… are processed differently depending on their position”?",
+   "options": [
+    "Batch Normalization",
+    "Convolutional networks",
+    "Input words",
+    "Assigning labels to words"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      1,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      1,
+      1,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.155,
+     0.215,
+     0.487
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "7ef651e75f82",
+   "course": "SonarQube.pdf",
+   "page": 1,
+   "template": "association_category",
+   "difficulty": "MEDIUM",
+   "question": "Dans « Tests Dynamiques vs Tests Statiques », quel terme est associé à « BON CODE » ?",
+   "options": [
+    "Test Dynamique",
+    "Code en Exécution",
+    "Code Sans Exécution",
+    "recommandé par SonarQube"
+   ],
+   "answer_index": 3,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      2,
+      1,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      2,
+      2,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.267,
+     0.268,
+     0.172
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "0310a9c086cd",
+   "course": "SonarQube.pdf",
+   "page": 1,
+   "template": "association_category",
+   "difficulty": "EASY",
+   "question": "Dans « Tests Dynamiques vs Tests Statiques », à quelle catégorie appartient « Tests Dynamiques » ?",
+   "options": [
+    "Code en Exécution",
+    "recommandé par SonarQube",
+    "Code Sans Exécution",
+    "Test Dynamique"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      0,
+      0,
+      0,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.75,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      3,
+      3,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.268,
+     0.858,
+     0.381
+    ]
+   },
+   "signaux": {
+    "options_trahissent": true,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "ce8bfdbbf524",
+   "course": "SonarQube.pdf",
+   "page": 1,
+   "template": "association_category",
+   "difficulty": "EASY",
+   "question": "Dans « Tests Dynamiques vs Tests Statiques », quel terme est associé à « Tests Statiques » ?",
+   "options": [
+    "recommandé par SonarQube",
+    "Code Sans Exécution",
+    "Test Dynamique",
+    "Code en Exécution"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      1,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.5,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.172,
+     0.316,
+     0.858
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "5c6df41b14d9",
+   "course": "SonarQube.pdf",
+   "page": 5,
+   "template": "definition_term",
+   "difficulty": "EASY",
+   "question": "Comment appelle-t-on : « Code à vérifier manuellement » ?",
+   "options": [
+    "BON",
+    "Security Hotspots",
+    "MIEUX",
+    "SMELL"
+   ],
+   "answer_index": 1,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      1,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      3,
+      3,
+      3,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      3,
+      3,
+      3,
+      1
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.232,
+     0.3,
+     0.237
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": true
+   }
+  },
+  {
+   "question_id": "16ee4977bfbb",
+   "course": "Three-Lines-Model-Updated-French.pdf",
+   "page": 5,
+   "template": "cloze_term",
+   "difficulty": "EASY",
+   "question": "Complétez : « Pour autant, la gestion des risques demeure l’apanage des rôles de première ligne et s’inscrit dans le périmètre d’action du _____. »",
+   "options": [
+    "gouvernance",
+    "TROIS",
+    "management",
+    "IIA"
+   ],
+   "answer_index": 2,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      0,
+      3
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      3,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      2,
+      2,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.511,
+     0.399,
+     0.379
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": false,
+    "suspecte": false
+   }
+  },
+  {
+   "question_id": "54a1ff0c5d64",
+   "course": "Three-Lines-Model-Updated-French.pdf",
+   "page": 7,
+   "template": "cloze_term",
+   "difficulty": "MEDIUM",
+   "question": "Complétez cette étape : « Instaure les structures et les processus de _____, y compris les comités auxiliaires si nécessaire. »",
+   "options": [
+    "gouvernance",
+    "management",
+    "Structure, rôles",
+    "TROIS"
+   ],
+   "answer_index": 0,
+   "simulation": {
+    "options_seules": {
+     "choix": [
+      3,
+      0,
+      2,
+      2
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 0.25,
+     "hasard": 0.25
+    },
+    "sans_cours": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    },
+    "avec_source": {
+     "choix": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "reponses_valides": 4,
+     "taux_bonne": 1.0,
+     "hasard": 0.25
+    }
+   },
+   "similarite": {
+    "cos_reponse": [
+     0.511,
+     0.38,
+     0.357
+    ]
+   },
+   "signaux": {
+    "options_trahissent": false,
+    "se_devine": true,
+    "suspecte": false
+   }
+  }
+ ]
+}

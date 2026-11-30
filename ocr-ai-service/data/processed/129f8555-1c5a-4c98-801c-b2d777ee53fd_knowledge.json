@@ -1,0 +1,4906 @@
+{
+ "version": 1,
+ "course_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd",
+ "source_file": "Chap1_Introduction_Big_Data.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Chapitre1 – Introduction au Big Data",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Chapitre1 – Introduction au Big Data"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Plan module",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Plan module"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Plan",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Plan"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Introduction"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Introduction"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "« que pouvons-nous faire avec ces données ? »",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "« que pouvons-nous faire avec ces données ? »"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s7",
+   "title": "Les sources du big data",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Les sources du big data"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s8",
+   "title": "Expansion volume de données",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Expansion volume de données"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s9",
+   "title": "Expansion volume de données",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Expansion volume de données"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s10",
+   "title": "Sources des données : RFID tags",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Sources des données : RFID tags"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s11",
+   "title": "Source de données : Réseaux sociaux",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Source de données : Réseaux sociaux"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s12",
+   "title": "Les réseaux de données",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Les réseaux de données"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s13",
+   "title": "Modèles de données",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Modèles de données"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s14",
+   "title": "Données structurées : Relation",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Données structurées : Relation"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s15",
+   "title": "Données semi-structurées : Fichier log",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Données semi-structurées : Fichier log"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s16",
+   "title": "Données semi-structurées : Documents PDF",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Données semi-structurées : Documents PDF"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s17",
+   "title": "Données non-structurées",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Données non-structurées"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s18",
+   "title": "Définition",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Définition"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s19",
+   "title": "Caractéristiques",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Caractéristiques"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s20",
+   "title": "Caractéristiques",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Caractéristiques"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s21",
+   "title": "Processus Big data",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Processus Big data"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s22",
+   "title": "La science de données",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "La science de données"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s23",
+   "title": "Data Scientist :",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Data Scientist :"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s24",
+   "title": "Un nouveau métier : le Data Scientist",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Un nouveau métier : le Data Scientist"
+   ],
+   "page": 22
+  },
+  {
+   "id": "s25",
+   "title": "Domaines d’application",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Domaines d’application"
+   ],
+   "page": 23
+  },
+  {
+   "id": "s26",
+   "title": "Big Data & Marketing prédictif",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big Data & Marketing prédictif"
+   ],
+   "page": 24
+  },
+  {
+   "id": "s27",
+   "title": "CE QUE LES ENTREPRISES Y GAGNENT",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "CE QUE LES ENTREPRISES Y GAGNENT"
+   ],
+   "page": 25
+  },
+  {
+   "id": "s28",
+   "title": "CE QUE LES CONSOMMATEURS APPRÉCIENT",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "CE QUE LES CONSOMMATEURS APPRÉCIENT"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s29",
+   "title": "Big Data & Marketing prédictif",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big Data & Marketing prédictif"
+   ],
+   "page": 27
+  },
+  {
+   "id": "s30",
+   "title": "Comment ?",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Comment ?"
+   ],
+   "page": 28
+  },
+  {
+   "id": "s31",
+   "title": "Exemple : shoes bar",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Exemple : shoes bar"
+   ],
+   "page": 29
+  },
+  {
+   "id": "s32",
+   "title": "MEILLEURE CONNAISSANCE CLIENT",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "MEILLEURE CONNAISSANCE CLIENT"
+   ],
+   "page": 30
+  },
+  {
+   "id": "s33",
+   "title": "Big Data & politique : Election présidentielle",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big Data & politique : Election présidentielle"
+   ],
+   "page": 31
+  },
+  {
+   "id": "s34",
+   "title": "Big Data & politique : Autres exemples",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big Data & politique : Autres exemples"
+   ],
+   "page": 32
+  },
+  {
+   "id": "s35",
+   "title": "Big data et administration publique",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big data et administration publique"
+   ],
+   "page": 33
+  },
+  {
+   "id": "s36",
+   "title": "Big data et sport",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big data et sport"
+   ],
+   "page": 34
+  },
+  {
+   "id": "s37",
+   "title": "Big Data et crime",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Big Data et crime"
+   ],
+   "page": 35
+  },
+  {
+   "id": "s38",
+   "title": "Détection des fraudes",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Détection des fraudes"
+   ],
+   "page": 36
+  },
+  {
+   "id": "s39",
+   "title": "Autres exemples :",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Autres exemples :"
+   ],
+   "page": 37
+  },
+  {
+   "id": "s40",
+   "title": "Challenges : Entreprise",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Challenges : Entreprise"
+   ],
+   "page": 38
+  },
+  {
+   "id": "s41",
+   "title": "Challenges : Sécurité",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Challenges : Sécurité"
+   ],
+   "page": 39
+  },
+  {
+   "id": "s42",
+   "title": "Challenges : Sécurité",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Challenges : Sécurité"
+   ],
+   "page": 40
+  },
+  {
+   "id": "s43",
+   "title": "Challenges : Sécurité",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Challenges : Sécurité"
+   ],
+   "page": 41
+  },
+  {
+   "id": "s44",
+   "title": "Respect de la liberté civile.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre1 – Introduction au Big Data",
+    "Respect de la liberté civile."
+   ],
+   "page": 41
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l4",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:1",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:2",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:3",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:4",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:5",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:6",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:7",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:8",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:9"
+   ]
+  },
+  {
+   "id": "s3:l14",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:10",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:11",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:12",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:13",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:14",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:15"
+   ]
+  },
+  {
+   "id": "s4:l21",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:16",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:17",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:18",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:19",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:20",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:21"
+   ]
+  },
+  {
+   "id": "s5:l28",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:22"
+   ]
+  },
+  {
+   "id": "s6:l30",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:23"
+   ]
+  },
+  {
+   "id": "s8:l34",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:24",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:25",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:26"
+   ]
+  },
+  {
+   "id": "s9:l39",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:27",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:28",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:29",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:30",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:31",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:32",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:33",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:34"
+   ]
+  },
+  {
+   "id": "s10:l49",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:35",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:36",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:37",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:38"
+   ]
+  },
+  {
+   "id": "s12:l57",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:39",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:40",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:41",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:42",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:43",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:44"
+   ]
+  },
+  {
+   "id": "s14:l72",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:49",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:51",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:52"
+   ]
+  },
+  {
+   "id": "s17:l81",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:53",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:54",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:55",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:56",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:57",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:58",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:59",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:60"
+   ]
+  },
+  {
+   "id": "s18:l90",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:61",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:62",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:63",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:64"
+   ]
+  },
+  {
+   "id": "s22:l101",
+   "section_id": "s22",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:65",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:66"
+   ]
+  },
+  {
+   "id": "s23:l104",
+   "section_id": "s23",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:67",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:68"
+   ]
+  },
+  {
+   "id": "s24:l107",
+   "section_id": "s24",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:69",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:70",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:71",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:72",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:73",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:75"
+   ]
+  },
+  {
+   "id": "s26:l118",
+   "section_id": "s26",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:77",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:79"
+   ]
+  },
+  {
+   "id": "s31:l139",
+   "section_id": "s31",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:87",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:88",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:89",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:90",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:91",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:92",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:93",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:94",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:95",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:96",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:97",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:98"
+   ]
+  },
+  {
+   "id": "s34:l158",
+   "section_id": "s34",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:99",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:100",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:101"
+   ]
+  },
+  {
+   "id": "s35:l162",
+   "section_id": "s35",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:102",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:103",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:104",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:105"
+   ]
+  },
+  {
+   "id": "s36:l167",
+   "section_id": "s36",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:106"
+   ]
+  },
+  {
+   "id": "s37:l171",
+   "section_id": "s37",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:107",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:108",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:109",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:110",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:111"
+   ]
+  },
+  {
+   "id": "s39:l179",
+   "section_id": "s39",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:112",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:114"
+   ]
+  },
+  {
+   "id": "s40:l183",
+   "section_id": "s40",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:115",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:116",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:117"
+   ]
+  },
+  {
+   "id": "s42:l189",
+   "section_id": "s42",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:118"
+   ]
+  },
+  {
+   "id": "s43:l192",
+   "section_id": "s43",
+   "ordered": false,
+   "items": [
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:119",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:120",
+    "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:121"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:1",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Introduction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Introduction"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Écosystème Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Écosystème Hadoop"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "HDFS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "HDFS"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "MapReduce"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Langages de requête Hadoop :Pig, Hive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0002",
+    "text": "Langages de requête Hadoop :Pig, Hive"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "SGBDNR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "SGBDNR"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Différences entre une BDNR et une BD relationnelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0003",
+    "text": "Différences entre une BDNR et une BD relationnelle"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Typologies des BD non relationnelles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0004",
+    "text": "Typologies des BD non relationnelles"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Etude d’un SGBDNR : HBase",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan module"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0005",
+    "text": "Etude d’un SGBDNR : HBase"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Introduction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 14,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Introduction"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Les caractéristiques du big data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0006",
+    "text": "Les caractéristiques du big data"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Le processus Big data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Le processus Big data"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:13",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Les data scientists",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Les data scientists"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:14",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Domaines d’application du Big data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0007",
+    "text": "Domaines d’application du Big data"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:15",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Challenges",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l14",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Plan"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Challenges"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:16",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Vieux paradigme",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Vieux paradigme"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:17",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Déploiement de technologie pour améliorer la productivité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0008",
+    "text": "Déploiement de technologie pour améliorer la productivité"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:18",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Des données sont créées",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 23,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Des données sont créées"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Nouveau paradigme",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Nouveau paradigme"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les données sont les matières premières du monde des affaires",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0009",
+    "text": "Les données sont les matières premières du monde des affaires"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les valeurs des données et l’analyse de celles-ci ne sont plus remises en question.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l21",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0010",
+    "text": "Les valeurs des données et l’analyse de celles-ci ne sont plus remises en question."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:22",
+   "kind": "ADVANTAGE",
+   "signal": "mot évaluatif positif",
+   "text": "Les données sont de plus en plus précieuses. Les entreprises cherchent à libérer toute la valeur potentielle de leurs données afin d’en tirer des avantages concurrentiels.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s5:l28",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Introduction"
+    ],
+    "block_index": 28,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Les données sont de plus en plus précieuses. Les entreprises cherchent à libérer toute la valeur potentielle de leurs données afin d’en tirer des avantages concurrentiels."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:23",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le traitement en temps réel contribue à l’analyse prédictive. L’analyse prédictive permet aux entreprises d’avoir une idée beaucoup plus claire de l’avenir et peut ouvrir d’excellentes opportunités de génération de valeur à partir des données.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l30",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "« que pouvons-nous faire avec ces données ? »"
+    ],
+    "block_index": 30,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Le traitement en temps réel contribue à l’analyse prédictive. L’analyse prédictive permet aux entreprises d’avoir une idée beaucoup plus claire de l’avenir et peut ouvrir d’excellentes opportunités de génération de valeur à partir des données."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:24",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "100",
+   "unit": "années",
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l34",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 34,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0018",
+    "text": "Plus de données créées dans les trois dernières années que dans les 100 années qui les ont précédé"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le total des données existantes a quadruplé dans les trois dernières années",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l34",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0019",
+    "text": "Le total des données existantes a quadruplé dans les trois dernières années"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:26",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "90% des données dans le monde ont été créées au cours des deux dernières années.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "90",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l34",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0020",
+    "text": "90% des données dans le monde ont été créées au cours des deux dernières années."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:27",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Source:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Source:"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:28",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Capteurs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Capteurs"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Messages sur les réseaux sociaux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0022",
+    "text": "Messages sur les réseaux sociaux"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:30",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Images numériques et vidéos publiées en ligne",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0023",
+    "text": "Images numériques et vidéos publiées en ligne"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:31",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Enregistrements transactionnels d’achat en ligne",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0024",
+    "text": "Enregistrements transactionnels d’achat en ligne"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Signaux GPS de téléphones mobiles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0025",
+    "text": "Signaux GPS de téléphones mobiles"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Cliques web",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Cliques web"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Requêtes serveur",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Expansion volume de données"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Requêtes serveur"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Agriculture",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Sources des données : RFID tags"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Agriculture"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:36",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sport",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Sources des données : RFID tags"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sport"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:37",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Informations climatiques",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Sources des données : RFID tags"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Informations climatiques"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:38",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Traffic routier http://www.511.org/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Sources des données : RFID tags"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Traffic routier http://www.511.org/"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La plupart des données sont structurées sous format graph",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0029",
+    "text": "La plupart des données sont structurées sous format graph"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:40",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Réseaux sociaux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Réseaux sociaux"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:41",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Réseaux de télécommunication",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Réseaux de télécommunication"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Réseaux informatiques",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Réseaux informatiques"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:43",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Réseaux du traffic",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Réseaux du traffic"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Les réseaux de données"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "…"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:45",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[Définition]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Modèles de données"
+    ],
+    "block_index": 66,
+    "block_type": "definition",
+    "sentence_id": null,
+    "text": "[Définition]"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:46",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "BDR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Modèles de données"
+    ],
+    "block_index": 68,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "BDR"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:47",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "xml",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Modèles de données"
+    ],
+    "block_index": 69,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "xml"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:48",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "texte media",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Modèles de données"
+    ],
+    "block_index": 70,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "texte media"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:49",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Modèle relationnel de données",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l72",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données structurées : Relation"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0032",
+    "text": "Modèle relationnel de données"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Une relation est une table avec des lignes et des colonnes",
+   "subject": "relation",
+   "content": "est une table avec des lignes et des colonnes",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l72",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données structurées : Relation"
+    ],
+    "block_index": 73,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0033",
+    "text": "Une relation est une table avec des lignes et des colonnes"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:51",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Chaque relation a un schéma définissant les types de ses colonnes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l72",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données structurées : Relation"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0034",
+    "text": "Chaque relation a un schéma définissant les types de ses colonnes"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:52",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le schéma prédéfini est statique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l72",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données structurées : Relation"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0035",
+    "text": "Le schéma prédéfini est statique"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:53",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Une seule colonne de type binaire ou chaine de caractère",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0039",
+    "text": "Une seule colonne de type binaire ou chaine de caractère"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:54",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemples:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Exemples:"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:55",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Post Facebook",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Post Facebook"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:56",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "image Instagram",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 84,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "image Instagram"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:57",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "vidéo",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "vidéo"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:58",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Blog",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Blog"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:59",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Article journal",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Article journal"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:60",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Données non-structurées"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "…"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:61",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le Big Data est devenu un centre d’intérêt majeur pour le monde IT.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Définition"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0040",
+    "text": "Le Big Data est devenu un centre d’intérêt majeur pour le monde IT."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:62",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "En général, ce terme renvoie à des types de données relativement nouveaux (vidéo, images, son, etc.) qui génèrent des fichiers volumineux.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Définition"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0041",
+    "text": "En général, ce terme renvoie à des types de données relativement nouveaux (vidéo, images, son, etc.) qui génèrent des fichiers volumineux."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:63",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il désigne aussi de grands ensembles de petits volumes de données (commentaires sur les sites Web des réseaux sociaux, photos du fonds marin, images des caméras de surveillance du trafic) qui prennent leur sens lorsqu’ils sont combinés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Définition"
+    ],
+    "block_index": 92,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0042",
+    "text": "Il désigne aussi de grands ensembles de petits volumes de données (commentaires sur les sites Web des réseaux sociaux, photos du fonds marin, images des caméras de surveillance du trafic) qui prennent leur sens lorsqu’ils sont combinés."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:64",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le plus souvent, ces Big Data connaissent une croissance rapide et certains ensembles de données modestes seront amenés à se développer pour devenir des Big Data.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Définition"
+    ],
+    "block_index": 93,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0043",
+    "text": "Le plus souvent, ces Big Data connaissent une croissance rapide et certains ensembles de données modestes seront amenés à se développer pour devenir des Big Data."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Science de données :extraction intelligentes et efficace des connaissances à partir des big data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s22:l101",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "La science de données"
+    ],
+    "block_index": 101,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0046",
+    "text": "Science de données :extraction intelligentes et efficace des connaissances à partir des big data"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:66",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La Science de données englobe les activités, outils et méthodes qui permettent d’exploiter les données dans tous les domaines (science, médecine, marketing …)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l101",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "La science de données"
+    ],
+    "block_index": 102,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0047",
+    "text": "La Science de données englobe les activités, outils et méthodes qui permettent d’exploiter les données dans tous les domaines (science, médecine, marketing …)"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "un nouveau métier caractéristique du Big Data,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l104",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s23",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Data Scientist :"
+    ],
+    "block_index": 104,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0049",
+    "text": "un nouveau métier caractéristique du Big Data,"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:68",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "On le retrouve en tête du classement des « jobs les plus sexy du 21e siècle », publié par la Harvard Business Review.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l104",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s23",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Data Scientist :"
+    ],
+    "block_index": 105,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0050",
+    "text": "On le retrouve en tête du classement des « jobs les plus sexy du 21e siècle », publié par la Harvard Business Review."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:69",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "On associe trois compétences fortes chez un data scientist :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 107,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0052",
+    "text": "On associe trois compétences fortes chez un data scientist :"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:70",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "les méthodes mathématiques et statistiques,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 108,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0053",
+    "text": "les méthodes mathématiques et statistiques,"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:71",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "la programmation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 109,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "la programmation"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:72",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "la compréhension des enjeux métier.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 111,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0054",
+    "text": "la compréhension des enjeux métier."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:73",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "On distingue deux catégories de data scientists :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 112,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0055",
+    "text": "On distingue deux catégories de data scientists :"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Les data architects : définir la plateforme technique et les solutions logicielles adaptées.",
+   "subject": "data architects",
+   "content": "définir la plateforme technique et les solutions logicielles adaptées.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 113,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0056",
+    "text": "Les data architects : définir la plateforme technique et les solutions logicielles adaptées."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:75",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Les data analysts : prendront la suite en appliquant des algorithmes prédictifs",
+   "subject": "data analysts",
+   "content": "prendront la suite en appliquant des algorithmes prédictifs",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l107",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Un nouveau métier : le Data Scientist"
+    ],
+    "block_index": 114,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0057",
+    "text": "Les data analysts : prendront la suite en appliquant des algorithmes prédictifs"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Marketing : Prédiction basée sur l'intuition et l'irrationnel",
+   "subject": "Marketing",
+   "content": "Prédiction basée sur l'intuition et l'irrationnel",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l118",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & Marketing prédictif"
+    ],
+    "block_index": 118,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0060",
+    "text": "Marketing : Prédiction basée sur l'intuition et l'irrationnel"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:77",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "sélection arbitraire de quelques facteurs, qui doivent, permettre de créer des segments ou des scoring pertinents : l'âge, le sexe…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l118",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & Marketing prédictif"
+    ],
+    "block_index": 119,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0061",
+    "text": "sélection arbitraire de quelques facteurs, qui doivent, permettre de créer des segments ou des scoring pertinents : l'âge, le sexe…"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Marketing prédictif : des prévisions basées sur des données et des probabilités.",
+   "subject": "Marketing prédictif",
+   "content": "des prévisions basées sur des données et des probabilités.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l118",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & Marketing prédictif"
+    ],
+    "block_index": 121,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0062",
+    "text": "Marketing prédictif : des prévisions basées sur des données et des probabilités."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:79",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "traitement en temps réel d’un grand volume de données : connaissance et définition des besoins et des attentes des clients",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l118",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & Marketing prédictif"
+    ],
+    "block_index": 122,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0063",
+    "text": "traitement en temps réel d’un grand volume de données : connaissance et définition des besoins et des attentes des clients"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:80",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "AMÉLIORATION DE L'EXPÉRIENCE CONSOMMATEUR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s27",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES ENTREPRISES Y GAGNENT"
+    ],
+    "block_index": 124,
+    "block_type": "paragraph",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0065",
+    "text": "AMÉLIORATION DE L'EXPÉRIENCE CONSOMMATEUR"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:81",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "MEILLEURE CAPACITÉ OPÉRATIONNELLE",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s27",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES ENTREPRISES Y GAGNENT"
+    ],
+    "block_index": 125,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "MEILLEURE CAPACITÉ OPÉRATIONNELLE"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:82",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "MONÉTISATION DES DONNÉES",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s27",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES ENTREPRISES Y GAGNENT"
+    ],
+    "block_index": 127,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "MONÉTISATION DES DONNÉES"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:83",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "OFFRES TRANSACTIONNELLES (cadeaux, bons de réduction..)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s28",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES CONSOMMATEURS APPRÉCIENT"
+    ],
+    "block_index": 129,
+    "block_type": "paragraph",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0067",
+    "text": "OFFRES TRANSACTIONNELLES (cadeaux, bons de réduction..)"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:84",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "OFFRE PERSONNALISÉE",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s28",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES CONSOMMATEURS APPRÉCIENT"
+    ],
+    "block_index": 130,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "OFFRE PERSONNALISÉE"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:85",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "(sélection de produits sur mesure, Choix moyen de comm)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s28",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES CONSOMMATEURS APPRÉCIENT"
+    ],
+    "block_index": 131,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(sélection de produits sur mesure, Choix moyen de comm)"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:86",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "SERVICES INNOVANTS (applications smart phones…)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s28",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "CE QUE LES CONSOMMATEURS APPRÉCIENT"
+    ],
+    "block_index": 133,
+    "block_type": "paragraph",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0069",
+    "text": "SERVICES INNOVANTS (applications smart phones…)"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:87",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Avant la visite",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 139,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Avant la visite"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:88",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Interpeller la clientèle Cibler et recruter de nouveaux clients",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 140,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0073",
+    "text": "Interpeller la clientèle Cibler et recruter de nouveaux clients"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:89",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Inciter à la visite avec des actualités et des incentives (couponing, jeux)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 141,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0074",
+    "text": "Inciter à la visite avec des actualités et des incentives (couponing, jeux)"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:90",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Pendant le shopping",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 142,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Pendant le shopping"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:91",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Guider le visiteur dans la boutique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 143,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0075",
+    "text": "Guider le visiteur dans la boutique"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:92",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Offrir des informations supplémentaires",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0076",
+    "text": "Offrir des informations supplémentaires"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:93",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Permettre l’achat ou la commande sans contact",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 145,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0077",
+    "text": "Permettre l’achat ou la commande sans contact"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:94",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Proposer des expériences d’achat interactives et inédites via des écrans digitaux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 146,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0078",
+    "text": "Proposer des expériences d’achat interactives et inédites via des écrans digitaux"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:95",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Aprés la visite",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 147,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Aprés la visite"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:96",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Prolonger l’expérience d’achat",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 148,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Prolonger l’expérience d’achat"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:97",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Retargeter en vue d’une visite future",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 149,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0079",
+    "text": "Retargeter en vue d’une visite future"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:98",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Proposer des contenus additionnels pour favoriser la préférence de marque",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l139",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Exemple : shoes bar"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0080",
+    "text": "Proposer des contenus additionnels pour favoriser la préférence de marque"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:99",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Élection présidentielle française de 2012 : François Hollande",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l158",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 32,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & politique : Autres exemples"
+    ],
+    "block_index": 158,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0084",
+    "text": "Élection présidentielle française de 2012 : François Hollande"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:100",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "La Tunisie : élection présidentielle 2014 http://tn.webradar.me/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l158",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 32,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & politique : Autres exemples"
+    ],
+    "block_index": 159,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0085",
+    "text": "La Tunisie : élection présidentielle 2014 http://tn.webradar.me/"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:101",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l158",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 32,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data & politique : Autres exemples"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "…"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:102",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Dans l’administration publique, des quantités extraordinaires de données sont accumulées au cours de l'exécution des services publics :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l162",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s35",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big data et administration publique"
+    ],
+    "block_index": 162,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0087",
+    "text": "Dans l’administration publique, des quantités extraordinaires de données sont accumulées au cours de l'exécution des services publics :"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:103",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "La gestion des prestations d'aide sociale et de la santé publique,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l162",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s35",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big data et administration publique"
+    ],
+    "block_index": 163,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0088",
+    "text": "La gestion des prestations d'aide sociale et de la santé publique,"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:104",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "La délivrance des passeports et permis de conduire.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l162",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s35",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big data et administration publique"
+    ],
+    "block_index": 164,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0089",
+    "text": "La délivrance des passeports et permis de conduire."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:105",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "La gestion des taxes et recettes …",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l162",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s35",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big data et administration publique"
+    ],
+    "block_index": 165,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0090",
+    "text": "La gestion des taxes et recettes …"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:106",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "le Big Data: arme secrète de l'Allemagne au Mondial de football http://www.01net.com/editorial/623742/le-big-data-le- douzieme-homme-de-lequipe-allemande-de-foot/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l167",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s36",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big data et sport"
+    ],
+    "block_index": 167,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0092",
+    "text": "le Big Data: arme secrète de l'Allemagne au Mondial de football http://www.01net.com/editorial/623742/le-big-data-le- douzieme-homme-de-lequipe-allemande-de-foot/"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:107",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Blue C.R.U.S.H. (Crime Reduction Utilizing Statistical History) est un logiciel qui prélève et rassemble avec l’aide de caméras et des forces de police un maximum de données sur les délits qui surviennent dans un territoire.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l171",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 35,
+    "section_id": "s37",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data et crime"
+    ],
+    "block_index": 171,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Blue C.R.U.S.H. (Crime Reduction Utilizing Statistical History) est un logiciel qui prélève et rassemble avec l’aide de caméras et des forces de police un maximum de données sur les délits qui surviennent dans un territoire."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:108",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il s’agit d’envoyer les policiers dans les « hot spots »; là où la probabilité qu’un crime survienne est la plus élevée, et ainsi arrêter un délit avant qu’il ne se produise.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l171",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s37",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data et crime"
+    ],
+    "block_index": 172,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0095",
+    "text": "Il s’agit d’envoyer les policiers dans les « hot spots »; là où la probabilité qu’un crime survienne est la plus élevée, et ainsi arrêter un délit avant qu’il ne se produise."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:109",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Depuis son lancement il y a 7 ans,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "7",
+   "unit": "ans",
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l171",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s37",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data et crime"
+    ],
+    "block_index": 173,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0096",
+    "text": "Depuis son lancement il y a 7 ans,"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:110",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "le nombre de meurtres et de cambriolages a diminué de 36% à Memphis.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "36",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l171",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s37",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data et crime"
+    ],
+    "block_index": 174,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0097",
+    "text": "le nombre de meurtres et de cambriolages a diminué de 36% à Memphis."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:111",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Le vol de véhicules motorisés a chuté de 55% !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "55",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l171",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s37",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Big Data et crime"
+    ],
+    "block_index": 175,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0098",
+    "text": "Le vol de véhicules motorisés a chuté de 55% !"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:112",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Department de la santé et services de l’humanité.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l179",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s39",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Autres exemples :"
+    ],
+    "block_index": 179,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0101",
+    "text": "Department de la santé et services de l’humanité."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+   "subject": "Institut national de santé",
+   "content": "améliorer l'utilisation de l'imagerie dans les recherche sur le cancer",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l179",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s39",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Autres exemples :"
+    ],
+    "block_index": 180,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0102",
+    "text": "Institut national de santé: améliorer l'utilisation de l'imagerie dans les recherche sur le cancer"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:114",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Département d’énergie : permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+   "subject": "Département d’énergie",
+   "content": "permettre d'obtenir des observations précises des phénomènes atmosphériques.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l179",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s39",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Autres exemples :"
+    ],
+    "block_index": 181,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0103",
+    "text": "Département d’énergie : permettre d'obtenir des observations précises des phénomènes atmosphériques."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:115",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La croissance des données entraîne en particulier une hausse des coûts du matériel, du logiciel, de la maintenance associée, de l’administration et des services.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l183",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s40",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Entreprise"
+    ],
+    "block_index": 183,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0105",
+    "text": "La croissance des données entraîne en particulier une hausse des coûts du matériel, du logiciel, de la maintenance associée, de l’administration et des services."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:116",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le Big Data exige un nouvel ensemble de compétences au sein de l’entreprise.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l183",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s40",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Entreprise"
+    ],
+    "block_index": 184,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0106",
+    "text": "Le Big Data exige un nouvel ensemble de compétences au sein de l’entreprise."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:117",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les projets d’analyse Big Data nécessitent des équipes multidisciplinaires, et une collaboration active doit être engagée entre le service informatique et les data scientists.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l183",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s40",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Entreprise"
+    ],
+    "block_index": 185,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0107",
+    "text": "Les projets d’analyse Big Data nécessitent des équipes multidisciplinaires, et une collaboration active doit être engagée entre le service informatique et les data scientists."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:118",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il y a des sites qui nous suivent discrètement lorsqu'on navigue sur le web.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s42:l189",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s42",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Sécurité"
+    ],
+    "block_index": 189,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0110",
+    "text": "Il y a des sites qui nous suivent discrètement lorsqu'on navigue sur le web."
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:119",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "L’Open Data Santé : rendre publiques les données de la sécurité sociale",
+   "subject": "L’Open Data Santé",
+   "content": "rendre publiques les données de la sécurité sociale",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s43:l192",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s43",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Sécurité"
+    ],
+    "block_index": 192,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0112",
+    "text": "L’Open Data Santé : rendre publiques les données de la sécurité sociale"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:120",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Détection localisation et recherche web",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s43:l192",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s43",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Sécurité"
+    ],
+    "block_index": 193,
+    "block_type": "list",
+    "sentence_id": "129f8555-1c5a-4c98-801c-b2d777ee53fd::0113",
+    "text": "Détection localisation et recherche web"
+   }
+  },
+  {
+   "id": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:121",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Détection transaction bancaire",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s43:l192",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 41,
+    "section_id": "s43",
+    "section_path": [
+     "Chapitre1 – Introduction au Big Data",
+     "Challenges : Sécurité"
+    ],
+    "block_index": 194,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Détection transaction bancaire"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "relation",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50"
+  },
+  {
+   "kind": "defines",
+   "a": "data architects",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74"
+  },
+  {
+   "kind": "defines",
+   "a": "data analysts",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:75",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:75"
+  },
+  {
+   "kind": "defines",
+   "a": "Marketing",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76"
+  },
+  {
+   "kind": "defines",
+   "a": "Marketing prédictif",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78"
+  },
+  {
+   "kind": "defines",
+   "a": "Institut national de santé",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113"
+  },
+  {
+   "kind": "defines",
+   "a": "Département d’énergie",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:114",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:114"
+  },
+  {
+   "kind": "defines",
+   "a": "L’Open Data Santé",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:119",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:1",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:2",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:2",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:3",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:3",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:4",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:4",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:5",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:5",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:6",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:6",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:7",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:7",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:8",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:8",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:9",
+   "evidence": "s2:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:10",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:11",
+   "evidence": "s3:l14"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:11",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:12",
+   "evidence": "s3:l14"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:12",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:13",
+   "evidence": "s3:l14"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:13",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:14",
+   "evidence": "s3:l14"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:14",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:15",
+   "evidence": "s3:l14"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:16",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:17",
+   "evidence": "s4:l21"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:17",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:18",
+   "evidence": "s4:l21"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:18",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:19",
+   "evidence": "s4:l21"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:19",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:20",
+   "evidence": "s4:l21"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:20",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:21",
+   "evidence": "s4:l21"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:24",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:25",
+   "evidence": "s8:l34"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:25",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:26",
+   "evidence": "s8:l34"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:27",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:28",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:28",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:29",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:29",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:30",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:30",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:31",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:31",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:32",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:32",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:33",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:33",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:34",
+   "evidence": "s9:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:35",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:36",
+   "evidence": "s10:l49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:36",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:37",
+   "evidence": "s10:l49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:37",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:38",
+   "evidence": "s10:l49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:39",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:40",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:40",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:41",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:41",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:42",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:42",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:43",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:43",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:44",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:49",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50",
+   "evidence": "s14:l72"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:50",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:51",
+   "evidence": "s14:l72"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:51",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:52",
+   "evidence": "s14:l72"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:53",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:54",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:54",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:55",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:55",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:56",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:56",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:57",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:57",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:58",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:58",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:59",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:59",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:60",
+   "evidence": "s17:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:61",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:62",
+   "evidence": "s18:l90"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:62",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:63",
+   "evidence": "s18:l90"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:63",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:64",
+   "evidence": "s18:l90"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:65",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:66",
+   "evidence": "s22:l101"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:67",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:68",
+   "evidence": "s23:l104"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:69",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:70",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:70",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:71",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:71",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:72",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:72",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:73",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:73",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:74",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:75",
+   "evidence": "s24:l107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:77",
+   "evidence": "s26:l118"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:77",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78",
+   "evidence": "s26:l118"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:79",
+   "evidence": "s26:l118"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:87",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:88",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:88",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:89",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:89",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:90",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:90",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:91",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:91",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:92",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:92",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:93",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:93",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:94",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:94",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:95",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:95",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:96",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:96",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:97",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:97",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:98",
+   "evidence": "s31:l139"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:99",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:100",
+   "evidence": "s34:l158"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:100",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:101",
+   "evidence": "s34:l158"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:102",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:103",
+   "evidence": "s35:l162"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:103",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:104",
+   "evidence": "s35:l162"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:104",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:105",
+   "evidence": "s35:l162"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:107",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:108",
+   "evidence": "s37:l171"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:108",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:109",
+   "evidence": "s37:l171"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:109",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:110",
+   "evidence": "s37:l171"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:110",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:111",
+   "evidence": "s37:l171"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:112",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113",
+   "evidence": "s39:l179"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:113",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:114",
+   "evidence": "s39:l179"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:115",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:116",
+   "evidence": "s40:l183"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:116",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:117",
+   "evidence": "s40:l183"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:119",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:120",
+   "evidence": "s43:l192"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:120",
+   "b": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:121",
+   "evidence": "s43:l192"
+  },
+  {
+   "kind": "parent",
+   "a": "Marketing",
+   "b": "s29",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:76"
+  },
+  {
+   "kind": "parent",
+   "a": "Marketing prédictif",
+   "b": "s29",
+   "evidence": "k:129f8555-1c5a-4c98-801c-b2d777ee53fd:78"
+  }
+ ],
+ "stats": {
+  "unites": 121,
+  "par_categorie": {
+   "UNKNOWN": 71,
+   "FACT": 25,
+   "ADVANTAGE": 1,
+   "NUMERIC": 5,
+   "DEFINITION": 8,
+   "EXAMPLE": 1,
+   "PROCEDURE": 10
+  },
+  "unknown": 71,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 40,
+   "partie méta (plan, objectifs, références)": 15,
+   "fragment ou titre sans verbe": 8,
+   "annonce d'une liste (« … : »)": 4,
+   "bruit : adresse web": 3,
+   "référence bibliographique": 1
+  },
+  "sections": 44,
+  "listes": 25,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 8,
+   "sibling": 85,
+   "parent": 2
+  },
+  "blocs_texte": 121,
+  "blocs_couverts": 121,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5867768595041323,
+  "secondes": 0.0444
+ }
+}

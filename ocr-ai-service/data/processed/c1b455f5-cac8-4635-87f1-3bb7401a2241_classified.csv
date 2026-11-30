@@ -1,0 +1,218 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0000,1,Chapitre 4 : Architecture & Conception de logiciels,NON_IMPORTANT,0.024,,,,Chapitre 4,Chapitre 4 : Architecture & Conception de logiciels
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0001,1,UP GL-BD,NON_IMPORTANT,0.001,,,,UP GL-BD,UP GL-BD
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0002,2,Objectifs Chapitre 4,NON_IMPORTANT,0.001,,,,Objectifs Chapitre 4,Objectifs Chapitre 4
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0003,2,Objectifs Chapitre 4,NON_IMPORTANT,0.315,,,,Objectifs Chapitre 4,Distinguer entre architecture logique et architecture physique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0004,2,Objectifs Chapitre 4,NON_IMPORTANT,0.315,,,,Objectifs Chapitre 4,Distinguer entre architecture globale et architecture détaillée
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0005,2,Objectifs Chapitre 4,NON_IMPORTANT,0.239,,,,Objectifs Chapitre 4,Comprendre et exploiter les critères de qualité.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0006,2,Objectifs Chapitre 4,NON_IMPORTANT,0.266,,,,Objectifs Chapitre 4,Expliquer et distinguer entre les différents patrons architecturaux
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0007,2,Objectifs Chapitre 4,NON_IMPORTANT,0.219,,,,Objectifs Chapitre 4,Démontrer l'intérêt de l’application des patrons de conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0008,3,Conception logicielle - Définition,NON_IMPORTANT,0.002,,,,Conception logicielle,Conception logicielle - Définition
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0009,3,Conception logicielle - Définition,NON_IMPORTANT,0.136,,,,Conception logicielle,Comment organiser le logiciel pour qu’il fasse ce qu’il doit faire?
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0010,3,Conception logicielle - Définition,NON_IMPORTANT,0.136,,,,Conception logicielle,Quelles choix techniques faut-il faire pour que le logiciel fasse ce qu’il doit faire?
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0011,3,Conception logicielle - Définition,NON_IMPORTANT,0.151,,,,Conception logicielle,Comment s’assurer que le logiciel est organisé et construit de manière à faire ce qu’il doit faire?
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0012,4,Conception logicielle - Définition,NON_IMPORTANT,0.002,,,,Conception logicielle,Conception logicielle - Définition
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0013,5,Conception logicielle - Définition,NON_IMPORTANT,0.002,,,,Conception logicielle,Conception logicielle - Définition
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0014,6,Objectifs de la conception,NON_IMPORTANT,0.001,,,,Objectifs,Objectifs de la conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0015,6,La réutilisabilité*,NON_IMPORTANT,0.001,,,,réutilisabilité,La réutilisabilité*
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0016,6,La réutilisabilité*,IMPORTANT,0.675,FACT,APPLICATION,EASY,réutilisabilité,Réutiliser le code (code source ou API) produit par d'autres afin de réduire le temps de développement et minimiser la complexité de l’application
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0017,6,La réutilisabilité*,NON_IMPORTANT,0.007,,,,réutilisabilité,Pourquoi réinventer la roue ?
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0018,6,La réutilisabilité*,IMPORTANT,0.711,FACT,FACT,EASY,réutilisabilité,"Autant réutiliser du code produit par d'autre, dans le respect du droit d'auteur et des licences d'utilisation de ce code."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0019,6,La réutilisabilité*,NON_IMPORTANT,0.194,,,,Source,Source: Le dictionnaire des développeurs
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0020,7,Objectifs de la conception,NON_IMPORTANT,0.001,,,,Objectifs,Objectifs de la conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0021,7,La maintenabilité,NON_IMPORTANT,0.001,,,,maintenabilité,La maintenabilité
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0022,7,La maintenabilité,NON_IMPORTANT,0.341,,,,maintenabilité,Est une caractéristique du logiciel.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0023,7,La maintenabilité,NON_IMPORTANT,0.272,,,,maintenabilité,Est la facilité avec laquelle un logiciel peut être maintenu.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0024,7,=> La maintenabilité est un des facteurs qui influencent les coûts de maintenance,NON_IMPORTANT,0.05,,,,maintenabilité,=> La maintenabilité est un des facteurs qui influencent les coûts de maintenance
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0025,8,Niveaux conceptuels,NON_IMPORTANT,0.001,,,,Niveaux conceptuels,Niveaux conceptuels
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0026,8,Conception architecturale globale,NON_IMPORTANT,0.001,,,,Conception architecturale globale,Conception architecturale globale
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0027,8,Conception architecturale globale,NON_IMPORTANT,0.106,,,,Conception architecturale globale,Architecture de haut niveau.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0028,8,Conception architecturale globale,NON_IMPORTANT,0.3,,,,Conception architecturale globale,Structure et organisation générale du système à concevoir.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0029,8,Conception architecturale globale,IMPORTANT,0.583,FACT,FACT,MEDIUM,Conception architecturale globale,"en composants (sous- systèmes) plus simples, définis par leurs interfaces (intéractions) et leurs fonctions (les services qu’ils rendent) ainsi que leur déploiement sur les différents nœuds physiques."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0030,8,Conception architecturale détaillée,NON_IMPORTANT,0.001,,,,Conception architecturale détaillée,Conception architecturale détaillée
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0031,8,Conception architecturale détaillée,NON_IMPORTANT,0.116,,,,Conception architecturale détaillée,Détailler la conception générale.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0032,8,Conception architecturale détaillée,IMPORTANT,0.916,DEFINITION,DEFINITION,EASY,Conception architecturale détaillée,"Fournir pour chaque composant une description de la manière dont les fonctions ou les services sont réalisés : structures de données, algorithmes, etc."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0033,9,Types d’architectures Architecture physique,NON_IMPORTANT,0.004,,,,d’architectures Architecture physique,Types d’architectures Architecture physique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0034,9,L’architecture logique est répartie sur l’architecture physique.,NON_IMPORTANT,0.016,,,,L’architecture logique est,L’architecture logique est répartie sur l’architecture physique.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0035,9,Architecture logique,NON_IMPORTANT,0.001,,,,Architecture logique,Architecture logique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0036,9,Architecture logique,NON_IMPORTANT,0.136,,,,Architecture logique,Structure logique de l’application.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0037,9,Architecture logique,NON_IMPORTANT,0.136,,,,Architecture logique,Décomposition en éléments logiques.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0038,9,Architecture logique,NON_IMPORTANT,0.336,,,,Exemples,Exemples : découpage en composants.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0039,9,Architecture logique,NON_IMPORTANT,0.107,,,,Architecture logique,Structure physique de l’application.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0040,9,Architecture logique,NON_IMPORTANT,0.109,,,,Architecture logique,Décomposition en éléments physiques.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0041,9,Architecture logique,IMPORTANT,0.535,FACT,APPLICATION,EASY,Architecture logique,"Ensemble de ressources physiques (serveurs, ordinateurs, etc.) nécessaires à l’exécution de l’application."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0042,9,Architecture logique,NON_IMPORTANT,0.338,,,,Architecture logique,Exemple : Découpage en nœuds physiques.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0043,10,Types d’architectures,NON_IMPORTANT,0.001,,,,d’architectures,Types d’architectures
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0044,10,Types d’architectures,NON_IMPORTANT,0.007,,,,d’architectures,Architecture logique – Quelques concepts :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0045,10,Types d’architectures,NON_IMPORTANT,0.34,,,,d’architectures,Décomposition / Structuration du logiciel en composants.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0046,10,Types d’architectures,IMPORTANT,0.925,DEFINITION,DEFINITION,EASY,composant,Un composant est une unité autonome faisant partie d’un système ou d’un sous-système qui encapsule un comportement et qui offre une ou plusieurs interfaces publiques.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0047,10,Types d’architectures,IMPORTANT,0.875,FACT,FACT,EASY,d’architectures,Un composant a une vocation bien déterminée et est censé fournir un service bien précis : les fonctionnalités qu’il encapsule doivent être cohérentes.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0048,10,Types d’architectures,IMPORTANT,0.642,FACT,FACT,EASY,d’architectures,Les fonctionnalités d’un composant peuvent être appelées depuis une entité externe.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0049,10,Types d’architectures,IMPORTANT,0.842,FACT,FACT,EASY,d’architectures,"Pour pouvoir être utilisé, le composant fournit une interface : l’ensemble de fonctions lui permettant de communiquer avec l’entité cliente."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0050,10,Types d’architectures,NON_IMPORTANT,0.254,,,,d’architectures,Un composant peut être sujet lui-même à composition.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0051,10,Types d’architectures,IMPORTANT,0.746,FACT,FACT,EASY,d’architectures,Un composant peut être isolé et remplacé par un autre composant ayant des fonctionnalités équivalentes.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0052,10,Types d’architectures,NON_IMPORTANT,0.339,,,,d’architectures,La plupart des composants devraient être réutilisables.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0053,11,Types d’architectures,NON_IMPORTANT,0.001,,,,d’architectures,Types d’architectures
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0054,11,Types d’architectures,IMPORTANT,0.505,FACT,FACT,EASY,d’architectures,o Une approche de bas en haut est utile afin de s’assurer que des composantes réutilisables soient concevable et réalisables.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0055,12,Patrons d’architecture,NON_IMPORTANT,0.001,,,,Patrons d’architecture,Patrons d’architecture
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0056,12,Patrons d’architecture,IMPORTANT,0.511,FACT,APPLICATION,EASY,Patrons d’architecture,Modèles standards de structuration qui couvrent les types classiques d’application.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0057,12,Exemples :,NON_IMPORTANT,0.0,,,,Exemples,Exemples :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0058,12,Exemples :,IMPORTANT,0.702,FACT,APPLICATION,EASY,,S’applique aux applications munies d’une interface graphique manipulant des données persistantes.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0059,12,Exemples :,NON_IMPORTANT,0.106,,,,,Architecture logique en 3 couches.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0060,12,Exemples :,NON_IMPORTANT,0.097,,,,,Architecture logique en 5 couches.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0061,12,Exemples :,NON_IMPORTANT,0.417,,,,Modèle,Modèle : contient les données à afficher
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0062,12,Exemples :,NON_IMPORTANT,0.167,,,,Contrôleur,Contrôleur : coordonne les deux
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0063,13,Patrons d’architecture– Modèle en 3 couches,NON_IMPORTANT,0.013,,,,Patrons d’architecture– Modèle,Patrons d’architecture– Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0064,13,3 couches de bases :,NON_IMPORTANT,0.0,,,,3 couches,3 couches de bases :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0065,14,Patrons d’architecture– Modèle en 3 couches,NON_IMPORTANT,0.013,,,,Patrons d’architecture– Modèle,Patrons d’architecture– Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0066,15,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.011,,,,Modèle en 3,Découpage en couches – Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0067,15,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.987,DEFINITION,DEFINITION,EASY,Modèle en 3,Principe : Ce type d'architecture permet de faire évoluer distinctement l'IHM (couche présentation) et/ou le métier (couche applicative) et/ou l’image base de donnée(les entités) (couche infrastructure) sans remettre en question les autres niveaux.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0068,15,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.553,FACT,FACT,MEDIUM,Modèle en 3,L’architecture en 3 couches définit une dépendance bidirectionnelle entre « IHM » et « Métier »
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0069,15,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.846,FACT,FACT,MEDIUM,Modèle en 3,La couche infrastructure n'a aucune dépendance sur la couche « Métier » donc les modifications que nous apporterons la couche « Métier » n'auront pas d'impact sur la couche infrastructure.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0070,15,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.494,,,,Modèle en 3,En revanche le package « infrastructure » devra répondre aux besoins de « Métier ».
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0071,16,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.011,,,,Modèle en 3,Découpage en couches – Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0072,16,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.335,,,,Modèle en 3,o Prend en charge les interactions entre l’utilisateur et le logiciel.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0073,16,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.356,,,,Modèle en 3,o Permet de visualiser les informations.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0074,16,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.587,DEFINITION,DEFINITION,EASY,Modèle en 3,o Permet de traduire les commandes de l’utilisateur en actions sur les autres couches.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0075,17,Découpage en couches – Modèle,NON_IMPORTANT,0.002,,,,Modèle,Découpage en couches – Modèle
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0076,17,Exemple : Plusieurs présentations d’une application,NON_IMPORTANT,0.031,,,,Plusieurs,Exemple : Plusieurs présentations d’une application
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0077,18,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.011,,,,Modèle en 3,Découpage en couches – Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0078,18,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.376,,,,Modèle en 3,Correspond à la partie fonctionnelle de l’application.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0079,18,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.834,FACT,APPLICATION,EASY,Modèle en 3,"Décrit les opérations que l'application opère sur les données en fonction des requêtes des utilisateurs, effectuées au travers de la couche présentation."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0080,18,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.022,,,,Modèle en 3,Offre des services applicatifs et métiers à la couche présentation :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0081,18,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.244,,,,Modèle en 3,S'appuie sur les données de la couche inférieure.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0082,18,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.425,,,,Modèle en 3,Renvoie à la couche présentation les résultats qu'elle a calculés.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0083,19,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.011,,,,Modèle en 3,Découpage en couches – Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0084,19,Couche infrastructure :,NON_IMPORTANT,0.0,,,,Couche infrastructure,Couche infrastructure :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0085,19,Couche infrastructure :,IMPORTANT,0.918,FACT,APPLICATION,MEDIUM,Couche infrastructure,Est la partie du code responsable de l'accès aux données dans une application multiniveau doit être encapsulée dans une couche dédiée aux interactions avec la base de données de l'architecture.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0086,19,Couche infrastructure :,NON_IMPORTANT,0.006,,,,Celle-ci permet notamment,Celle-ci permet notamment :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0087,19,Couche infrastructure :,NON_IMPORTANT,0.362,,,,Couche infrastructure,d'ajouter un niveau d'abstraction entre la base de données et l'utilisation qui en est faite.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0088,19,Couche infrastructure :,NON_IMPORTANT,0.271,,,,Couche infrastructure,de simplifier la couche métier qui utilise les traitements de cette couche
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0089,19,Couche infrastructure :,NON_IMPORTANT,0.284,,,,Couche infrastructure,de masquer les traitements réalisés pour mapper les objets dans la base de données et vice versa
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0090,19,Couche infrastructure :,NON_IMPORTANT,0.13,,,,Couche infrastructure,de faciliter le remplacement de la base de données utilisée
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0091,19,Couche infrastructure :,IMPORTANT,0.803,FACT,FACT,EASY,Couche infrastructure,La couche métier qui va utiliser la couche infrastructure reste indépendante du code dédié à l'accès à la base de données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0092,19,Couche infrastructure :,IMPORTANT,0.768,FACT,FACT,EASY,Couche infrastructure,"Ainsi la couche métier ne contient aucune requête SQL, ni code de connexion ou d'accès à la base de données."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0093,19,Couche infrastructure :,IMPORTANT,0.631,FACT,FACT,EASY,Couche infrastructure,La couche métier utilise les classes de la couche persistance qui encapsulent ces traitements.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0094,19,Couche infrastructure :,IMPORTANT,0.633,FACT,FACT,EASY,Couche infrastructure,Ainsi la couche métier manipule uniquement des objets pour les accès à la base de données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0095,20,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.012,,,,Modèle en 3,Découpage en couches – Modèle en 3 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0096,20,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.644,FACT,FACT,EASY,Modèle en 3,Découpage conforme à une démarche structurée par les cas d’utilisation.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0097,20,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.689,FACT,FACT,EASY,Modèle en 3,On peut s’occuper d’une couche sans savoir à connaitre le détail des autres couches.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0098,20,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.174,,,,Modèle en 3,Minimise les dépendances entre couches.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0099,20,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.136,,,,Modèle en 3,Favorise la standardisation (framework).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0100,20,Découpage en couches – Modèle en 3 couches,IMPORTANT,0.537,FACT,FACT,EASY,Modèle en 3,Facilite la réutilisation et la substitution (couplage plus faible et mieux contrôlé).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0101,20,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.094,,,,Modèle en 3,La sécurité peut être renforcée.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0102,20,Découpage en couches – Modèle en 3 couches,NON_IMPORTANT,0.167,,,,Modèle en 3,Problèmes au niveau des performances.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0103,21,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.012,,,,Modèle en 5,Découpage en couches – Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0104,21,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.685,DEFINITION,DEFINITION,EASY,Autre découpage en,Autre découpage en couches : Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0105,21,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.437,,,,Modèle en 5,Modèle en 3 couches + couches intermédiaires : logique applicative + accès données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0106,22,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.012,,,,Modèle en 5,Découpage en couches – Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0107,22,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.147,,,,couche IHM Présentation,La couche IHM (Présentation) : Gérer le dialogue Humain- machine :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0108,22,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.586,FACT,FACT,EASY,Modèle en 5,"Capter, sous forme d’évènements, les requêtes provenant de l’utilisateur (clavier, souris, voix, etc.)"
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0109,22,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.622,FACT,FACT,EASY,Modèle en 5,Retranscrire ces évènements sous forme d’envoi de message à destination de la couche applicative.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0110,23,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.012,,,,Modèle en 5,Découpage en couches – Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0111,23,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.189,,,,couche Applicative,La couche Applicative : Implémenter les services (cas d’utilisation) demandés par l’utilisateur :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0112,23,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.519,FACT,APPLICATION,EASY,Modèle en 5,"Utilise les services métier (propres au domaine de l’application, couche inférieure)."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0113,23,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.354,,,,Modèle en 5,"Utilise les services techniques (authentification, autorisation, etc.)."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0114,23,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.195,,,,Modèle en 5,Sollicitée la plupart du temps par l’IHM.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0115,24,Découpage en couches – Modèle,NON_IMPORTANT,0.002,,,,Modèle,Découpage en couches – Modèle
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0116,24,Découpage en couches – Modèle,IMPORTANT,0.926,DEFINITION,DEFINITION,EASY,couche Métier,La couche Métier : Implémenter les services atomiques métiers propres au domaine et réutilisables par les
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0117,24,Découpage en couches – Modèle,IMPORTANT,0.857,DEFINITION,DEFINITION,EASY,Modèle,"Permet de capitaliser le savoir faire de la structure en matière de règles métiers, de règles de gestion et de contrôle de cohérence."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0118,24,Découpage en couches – Modèle,NON_IMPORTANT,0.003,,,,en 5 couches,en 5 couches applications :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0119,24,Découpage en couches – Modèle,NON_IMPORTANT,0.128,,,,Modèle,Sollicitée par la couche applicative.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0120,25,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.011,,,,Modèle en 5,Découpage en couches – Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0121,25,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.937,DEFINITION,DEFINITION,EASY,couche d’accès,"La couche d’accès aux données : Elle gère le stockage des données, logiquement nommée couche de données."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0122,25,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.134,,,,Modèle en 5,"Il s'agit là des opérations classiques de stockage : la création, la lecture, la modification et la suppression."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0123,25,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.016,,,,Modèle en 5,Ces quatre tâches basiques sont
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0124,26,Découpage en couches – Modèle en 5 couches,NON_IMPORTANT,0.011,,,,Modèle en 5,Découpage en couches – Modèle en 5 couches
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0125,26,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.883,DEFINITION,DEFINITION,EASY,Modèle en 5,La couche de gestion des données : Elle sert de communicateur avec la base de données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0126,26,Découpage en couches – Modèle en 5 couches,IMPORTANT,0.69,EVALUATION,ADVANTAGE,EASY,Modèle en 5,Son avantage est le rôle de sas de sécurité entre l'application et la base de données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0127,27,Patron d’architecture : MVC,NON_IMPORTANT,0.003,,,,Patron d’architecture,Patron d’architecture : MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0128,27,Patron d’architecture : MVC,NON_IMPORTANT,0.41,,,,MVC,Un modèle (=un ensemble de données) peut être visualisé à l’aide de différentes vues.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0129,27,Patron d’architecture : MVC,IMPORTANT,0.527,FACT,FACT,EASY,MVC,Le modèle peut être modifié à partir de n’importe laquelle de ces vues.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0130,27,Patron d’architecture : MVC,NON_IMPORTANT,0.473,,,,MVC,"Quand le modèle est modifié, toutes les vues doivent être rafraichies."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0131,28,Patron d’architecture : MVC,NON_IMPORTANT,0.003,,,,Patron d’architecture,Patron d’architecture : MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0132,28,Patron d’architecture : MVC,IMPORTANT,0.681,DEFINITION,DEFINITION,EASY,MVC,MVC : le plus connu des patrons d’architecture.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0133,28,Patron d’architecture : MVC,NON_IMPORTANT,0.313,,,,MVC,Utilise le patron de conception observateur-observé.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0134,28,Patron d’architecture : MVC,NON_IMPORTANT,0.411,,,,Modèle,Modèle: contient les données à afficher
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0135,28,Patron d’architecture : MVC,NON_IMPORTANT,0.155,,,,Contrôleur,Contrôleur: coordonne les deux
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0136,29,Exemple de patron d’architecture,NON_IMPORTANT,0.002,,,,,Exemple de patron d’architecture
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0137,29,Exemple de patron d’architecture,NON_IMPORTANT,0.377,,,,,Contient les données à afficher et à modifier.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0138,29,Exemple de patron d’architecture,NON_IMPORTANT,0.371,,,,,Définit la logique de manipulation de ces données.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0139,29,Exemple de patron d’architecture,IMPORTANT,0.656,DEFINITION,DEFINITION,EASY,,Envoie des événements quand les données sont modifiées.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0140,29,Exemple de patron d’architecture,NON_IMPORTANT,0.015,,,,API,Ne connait ni la vue ni l’API du contrôleur :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0141,29,Exemple de patron d’architecture,IMPORTANT,0.53,DEFINITION,DEFINITION,EASY,contrôleur,"Le contrôleur et la vue sont des observateurs,"
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0142,30,Patron d’architecture : MVC,NON_IMPORTANT,0.003,,,,Patron d’architecture,Patron d’architecture : MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0143,30,Patron d’architecture : MVC,NON_IMPORTANT,0.245,,,,MVC,Est chargée de l’affichage à l’écran.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0144,30,Patron d’architecture : MVC,IMPORTANT,0.546,FACT,FACT,EASY,MVC,"Envoie des événements correspondants aux actions de l’utilisateur (click, survol, sélection, etc.)."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0145,30,Patron d’architecture : MVC,NON_IMPORTANT,0.24,,,,MVC,"Ne connait ni l’API du contrôleur, ni le modèle."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0146,31,Patron d’architecture : MVC,NON_IMPORTANT,0.003,,,,Patron d’architecture,Patron d’architecture : MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0147,31,Patron d’architecture : MVC,NON_IMPORTANT,0.312,,,,MVC,Assure l’interaction entre données et vue.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0148,31,Patron d’architecture : MVC,NON_IMPORTANT,0.123,,,,MVC,Connait la vue et le modèle.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0149,31,Patron d’architecture : MVC,NON_IMPORTANT,0.286,,,,MVC,"Observe le modèle, modifie la vue en conséquence."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0150,31,Patron d’architecture : MVC,NON_IMPORTANT,0.266,,,,MVC,"Observe la vue, modifie le modèle en conséquence."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0151,32,Patron d’architecture : MVC,NON_IMPORTANT,0.003,,,,Patron d’architecture,Patron d’architecture : MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0152,32,Patron d’architecture : MVC,NON_IMPORTANT,0.062,,,,MVC,Il peut y avoir plusieurs vues sur le même modèle.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0153,32,Patron d’architecture : MVC,NON_IMPORTANT,0.302,,,,MVC,Plusieurs contrôleurs peuvent modifier le même modèle.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0154,32,Patron d’architecture : MVC,NON_IMPORTANT,0.246,,,,MVC,Toutes les vues seront notifiées des modifications.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0155,33,Architecture 3 couches vs MVC,NON_IMPORTANT,0.001,,,,Architecture 3 couches,Architecture 3 couches vs MVC
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0156,34,L’architecture physique,NON_IMPORTANT,0.001,,,,L’architecture physique,L’architecture physique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0157,34,L’architecture physique,IMPORTANT,0.967,DEFINITION,DEFINITION,EASY,L’architecture physique,Les architecture physique 1-niveau (1-tiers) : Toutes les couches logiques sont situées sur la même machine (Exemple : un mainfarme avec des postes passifs).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0158,34,L’architecture physique,NON_IMPORTANT,0.315,,,,architecture 2-niveaux 2-tiers,Les architecture 2-niveaux (2-tiers) : Les couches logiques sont séparés sur deux sites :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0159,34,L’architecture physique,NON_IMPORTANT,0.403,,,,L’architecture physique,"Les dispositifs du serveur (BD, service de messagerie, etc.) sur un site"
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0160,34,L’architecture physique,NON_IMPORTANT,0.282,,,,L’architecture physique,Le reste de l’architecture sur les postes client.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0161,34,L’architecture physique,IMPORTANT,0.605,FACT,FACT,EASY,L’architecture physique,"Permet le partage d’information entre utilisateurs : Accès simultanés, Synchronisation des données."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0162,34,L’architecture physique,IMPORTANT,0.505,FACT,FACT,EASY,L’architecture physique,Des variantes existent pour alléger le poste client (Plus d’applicatifs sur le site serveur).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0163,35,L’architecture physique,NON_IMPORTANT,0.001,,,,L’architecture physique,L’architecture physique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0164,36,Qualité de la conception architecturale,NON_IMPORTANT,0.005,,,,Qualité,Qualité de la conception architecturale
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0165,36,Qualité de la conception architecturale,NON_IMPORTANT,0.015,,,,Application de critères,Application de critères de qualité :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0166,36,Qualité de la conception architecturale,NON_IMPORTANT,0.021,,,,Utilisation de patrons,Utilisation de patrons de conception :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0167,36,Qualité de la conception architecturale,NON_IMPORTANT,0.047,,,,Qualité,Patrons GoF (Gang of Four).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0168,36,Qualité de la conception architecturale,NON_IMPORTANT,0.004,,,,3 catégories,3 catégories de patrons GoF :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0169,37,Exemple du fort couplage,NON_IMPORTANT,0.002,,,,,Exemple du fort couplage
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0170,38,Critères de qualité de la conception architecturale,NON_IMPORTANT,0.015,,,,Critères de qualité,Critères de qualité de la conception architecturale
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0171,39,Critères de qualité de la conception architecturale,NON_IMPORTANT,0.015,,,,Critères de qualité,Critères de qualité de la conception architecturale
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0172,39,Critères de qualité de la conception architecturale,NON_IMPORTANT,0.01,,,,Critères de qualité,Un système a une cohésion si:
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0173,39,Critères de qualité de la conception architecturale,IMPORTANT,0.635,DEFINITION,DEFINITION,EASY,Critères de qualité,Les éléments inter reliés sont groupés ensemble.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0174,39,Critères de qualité de la conception architecturale,IMPORTANT,0.61,DEFINITION,DEFINITION,EASY,Critères de qualité,Les éléments indépendants sont dans des groupes distincts.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0175,40,Patrons de conception,NON_IMPORTANT,0.001,,,,Patrons de conception,Patrons de conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0176,40,Patrons de conception,IMPORTANT,0.645,FACT,FACT,EASY,Patrons de conception,La normalisation des architectures est grandement facilitée par l’utilisation de Framework et de Patrons (Patterns).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0177,41,Patrons de conception,NON_IMPORTANT,0.001,,,,Patrons de conception,Patrons de conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0178,41,Patrons de conception,NON_IMPORTANT,0.287,,,,Patrons de conception,Solution générique à un problème (générique).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0179,41,Patrons de conception,IMPORTANT,0.669,DEFINITION,DEFINITION,EASY,Patrons de conception,Permet de capitaliser sa propre expérience et celle des autres.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0180,41,Patrons de conception,NON_IMPORTANT,0.377,,,,Patrons de conception,L’utilisation de patrons renforce l’abstraction.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0181,41,Patrons de conception,IMPORTANT,0.587,EVALUATION,DISADVANTAGE,EASY,Patrons de conception,Le patron fournit une solution à un problème (abstrait) indépendant du domaine.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0182,41,Patrons de conception,NON_IMPORTANT,0.004,,,,Patrons de conception,Il existe différents types de patrons :
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0183,41,Patrons de conception,NON_IMPORTANT,0.344,,,,Patrons de conception,Fournissent des solutions réutilisables pour les étapes d’analyse.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0184,41,Patrons de conception,NON_IMPORTANT,0.036,,,,Patrons de conception,: MVC (Model View Controller).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0185,41,Patrons de conception,NON_IMPORTANT,0.194,,,,Patrons de conception,Les patrons de conception (Design Pattern).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0186,41,Patrons de conception,NON_IMPORTANT,0.09,,,,Patrons de conception,": Singleton, Observer, Factory, etc."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0187,42,Patrons de conception,NON_IMPORTANT,0.001,,,,Patrons de conception,Patrons de conception
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0188,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.014,,,,Catégorie des patrons,Patrons de conception – Catégorie des patrons GoF
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0189,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.411,,,,Catégorie des patrons,Objectifs Solutions aux problèmes liés à
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0190,43,Patrons de conception – Catégorie des patrons GoF,IMPORTANT,0.751,EVALUATION,DISADVANTAGE,EASY,Catégorie des patrons,"Solutions aux problèmes de structuration l'instanciation des classes des classes, d'abstraction, de réutilisation"
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0191,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.179,,,,Catégorie des patrons,Abstraction du processus d’instanciation
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0192,43,Patrons de conception – Catégorie des patrons GoF,IMPORTANT,0.55,FACT,FACT,EASY,Catégorie des patrons,Composition de classes et d’objets pour obtenir des structures plus complexes
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0193,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.41,,,,Catégorie des patrons,Créer des objets sans avoir à connaître la logique de création
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0194,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.342,,,,Catégorie des patrons,Intérêt Plus de flexibilité aux programmes
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0195,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.418,,,,Catégorie des patrons,Définir des moyens de composer des objets pour obtenir de nouvelles
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0196,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.364,,,,Catégorie des patrons,Décider quel objet créer pour un cas fonctionnalités d’utilisation donné
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0197,43,Patrons de conception – Catégorie des patrons GoF,NON_IMPORTANT,0.383,,,,Catégorie des patrons,Solutions aux problèmes de communication entre objets et d'algorithmique
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0198,43,Patrons de conception – Catégorie des patrons GoF,IMPORTANT,0.576,FACT,FACT,EASY,Catégorie des patrons,Chain of Responsability Command Interpreter Iterator Mediator Memento Observer State Strategy Template Method
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0199,44,Exemple de patron de conception de création,NON_IMPORTANT,0.016,,,,,Exemple de patron de conception de création
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0200,44,Exemple de patron de conception de création,IMPORTANT,0.547,FACT,FACT,EASY,,Spécifie les types d’objets à créer en utilisant un prototype.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0201,44,Exemple de patron de conception de création,NON_IMPORTANT,0.29,,,,,Créer de nouveaux objets en copiant le prototype (clonage).
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0202,44,Exemple de patron de conception de création,IMPORTANT,0.809,FACT,FACT,EASY,,Fournir de nouveaux objets par la copie d’un exemple plutôt que de produire de nouvelles instances non initialisées d’une classe.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0203,45,Exemple de patron de conception de création,NON_IMPORTANT,0.015,,,,,Exemple de patron de conception de création
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0204,46,Exemple de patron de conception de création,NON_IMPORTANT,0.015,,,,,Exemple de patron de conception de création
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0205,47,Exemple de patron de conception de structure,NON_IMPORTANT,0.013,,,,,Exemple de patron de conception de structure
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0206,47,Exemple de patron de conception de structure,NON_IMPORTANT,0.162,,,,,Cacher la complexité d’un système.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0207,47,Exemple de patron de conception de structure,NON_IMPORTANT,0.439,,,,,Minimiser les communications et les dépendances entre sous-systèmes.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0208,47,Exemple de patron de conception de structure,IMPORTANT,0.552,FACT,FACT,EASY,,Fournir une interface au client à travers laquelle il pourra accéder au système.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0209,47,Exemple de patron de conception de structure,NON_IMPORTANT,0.457,,,,,Fournir au client des méthodes simples à travers une classe unique.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0210,47,Exemple de patron de conception de structure,NON_IMPORTANT,0.264,,,,,Déléguer les appels aux méthodes des classes du système.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0211,48,Exemple de patron de conception de structure,NON_IMPORTANT,0.012,,,,,Exemple de patron de conception de structure
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0212,49,Exemple de patron de conception de structure,NON_IMPORTANT,0.012,,,,,Exemple de patron de conception de structure
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0213,50,Exemple de patron de conception de comportement,NON_IMPORTANT,0.012,,,,,Exemple de patron de conception de comportement
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0214,50,Exemple de patron de conception de comportement,IMPORTANT,0.893,DEFINITION,DEFINITION,EASY,,"Définit une dépendance « one-to-many » (un à plusieurs) entre objets de sorte que lorsque l’état d’un objet change, tous ses objets dépendants sont notifiés et mis à jours automatiquement."
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0215,50,Exemple de patron de conception de comportement,IMPORTANT,0.839,FACT,FACT,MEDIUM,Observable,L'objet observé (Observable) gère une liste d'observateurs (Observer) dotés d'une méthode de mise à jour (update) et notifie les changements aux observateurs en appelant leurs méthodes de mise à jour.
+c1b455f5-cac8-4635-87f1-3bb7401a2241::0216,51,Exemple de patron de conception de comportement,NON_IMPORTANT,0.012,,,,,Exemple de patron de conception de comportement

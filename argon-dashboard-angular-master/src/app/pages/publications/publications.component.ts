@@ -48,6 +48,10 @@ export class PublicationsComponent implements OnInit {
       next: (items) => {
         this.submissions = items;
         this.loading = false;
+        if (this.openId === null || !items.some((i) => i.courseId === this.openId)) {
+          const first = this.visible[0];
+          this.openId = first ? first.courseId : null;
+        }
       },
       error: (err) => {
         this.error = err?.error?.message || 'Impossible de charger les demandes de publication.';
@@ -113,5 +117,61 @@ export class PublicationsComponent implements OnInit {
   formatDate(value?: string | null): string {
     if (!value) { return '—'; }
     return new Date(value).toLocaleString('fr-FR', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+  }
+
+  // ═════════ Affichage « Icônes rondes + lignes dépliables » ═════════
+
+  /** Ligne dépliée. */
+  openId: number | null = null;
+  readonly pageSize = 10;
+
+  toggle(s: PublicationSubmission): void {
+    this.openId = this.openId === s.courseId ? null : s.courseId;
+  }
+
+  selectTab(t: Tab): void {
+    this.tab = t;
+    this.page = 1;
+    const first = this.visible[0];
+    this.openId = first ? first.courseId : null;
+  }
+
+  /** Jours d'attente depuis la demande (pour les cours en attente). */
+  waitingDays(s: PublicationSubmission): number | null {
+    if (s.status !== 'PENDING_REVIEW' || !s.submittedAt) { return null; }
+    const day = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    return Math.max(0, Math.round((day(new Date()) - day(new Date(s.submittedAt))) / 86400000));
+  }
+
+  shortDate(value?: string | null): string {
+    if (!value) { return '—'; }
+    return new Date(value).toLocaleDateString('fr-FR', { day: '2-digit', month: '2-digit', year: 'numeric' });
+  }
+
+  initials(name?: string | null): string {
+    return (name || '?').split(' ').filter(Boolean).map((w) => w[0]).slice(0, 2).join('').toUpperCase();
+  }
+
+  avatarBg(name?: string | null): string {
+    const colors = ['#14355E', '#1C4E8B', '#2A62A6', '#7A1E2B'];
+    return `linear-gradient(135deg, ${colors[(name || '').length % colors.length]}, #0A1A2F)`;
+  }
+
+  statusColor(status: string): string {
+    switch (status) {
+      case 'PENDING_REVIEW': return '#E0A030';
+      case 'PUBLISHED': return '#1F9D55';
+      case 'CHANGES_REQUESTED': return '#CE2A3D';
+      case 'REJECTED': return '#7A1E2B';
+      default: return '#808C8C';
+    }
+  }
+
+  shortStatus(status: string): string {
+    return status === 'PENDING_REVIEW' ? 'En attente' : this.statusLabel(status);
+  }
+
+  hasValue(v: number | null | undefined): boolean {
+    return v !== null && v !== undefined;
   }
 }

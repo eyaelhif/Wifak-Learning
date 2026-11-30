@@ -1,7 +1,7 @@
 """
 Service d'amélioration du texte OCR via Ollama (LLM local).
 
-Utilise le modèle llama3.1:8b pour corriger les erreurs typiques de l'OCR :
+Utilise le modèle Ollama configuré (OLLAMA_MODEL, Llama 3.2) pour corriger les erreurs typiques de l'OCR :
 - Caractères confondus (l→1, O→0, rn→m)
 - Mots cassés ou collés
 - Structure du document perdue

@@ -1,0 +1,15 @@
+pydantic==2.9.2
+opencv-python-headless==4.10.0.84
+opencv-contrib-python==4.10.0.84
+opencv-python==4.10.0.84
+fastapi==0.111.0
+starlette==0.37.2
+llama-index-core==0.12.3
+numpy==2.3.5
+paddlepaddle==3.3.1
+paddleocr==3.7.0
+paddlex==3.7.2
+PyMuPDF==1.28.0
+scikit-learn==1.6.1
+langgraph==0.2.76
+langchain-core==0.3.86

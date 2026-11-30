@@ -44,7 +44,7 @@ public class AuthorizationDataInitializer implements ApplicationRunner {
         DEFAULT_PERMISSIONS.put("EDIT_COURSE", "Cours : modifier un cours, ses chapitres et ses leçons");
         DEFAULT_PERMISSIONS.put("DELETE_COURSE", "Cours : supprimer un cours");
         // Contenu IA
-        DEFAULT_PERMISSIONS.put("GENERATE_AI_CONTENT", "IA : importer un PDF et lancer l'analyse IA (slides, flashcards, quiz)");
+        DEFAULT_PERMISSIONS.put("GENERATE_AI_CONTENT", "IA : importer un PDF et lancer l'analyse IA (slides, quiz)");
         DEFAULT_PERMISSIONS.put("VALIDATE_CONTENT", "IA : valider et publier le contenu généré dans le frontoffice");
         // Quiz
         DEFAULT_PERMISSIONS.put("CREATE_QUIZ", "Quiz : créer des quiz");

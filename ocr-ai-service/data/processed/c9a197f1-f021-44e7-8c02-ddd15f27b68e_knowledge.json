@@ -1,0 +1,2330 @@
+{
+ "version": 1,
+ "course_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e",
+ "source_file": "Evaluation.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Performance and evaluation",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Performance and evaluation"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s2",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Performance and evaluation",
+    "Introduction"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Performance and evaluation",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Performance and evaluation"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s3",
+   "path": [
+    "Performance and evaluation",
+    "Introduction"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s5",
+   "title": "Evaluation metrics for classification systems",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evaluation metrics for classification systems"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s6",
+   "title": "Accuracy",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Accuracy"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s7",
+   "title": "Evaluation metrics for classification systems",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evaluation metrics for classification systems"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s8",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s7",
+   "path": [
+    "Evaluation metrics for classification systems",
+    "Introduction"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s9",
+   "title": "Evaluation metrics for classification systems",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evaluation metrics for classification systems"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s10",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s9",
+   "path": [
+    "Evaluation metrics for classification systems",
+    "Introduction"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s11",
+   "title": "Evaluation metrics for classification systems",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evaluation metrics for classification systems"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s12",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s11",
+   "path": [
+    "Evaluation metrics for classification systems",
+    "Introduction"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s13",
+   "title": "Evaluation metrics for classification",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evaluation metrics for classification"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s14",
+   "title": "Introduction",
+   "level": 2,
+   "parent": "s13",
+   "path": [
+    "Evaluation metrics for classification",
+    "Introduction"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s15",
+   "title": "Comparing two clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Comparing two clustering"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s16",
+   "title": "Example of performance for ABSA",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Example of performance for ABSA"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s17",
+   "title": "To go further",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "To go further"
+   ],
+   "page": 12
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l5",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:4",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:5",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:6",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:7",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:8",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:9",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:10",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:11"
+   ]
+  },
+  {
+   "id": "s4:l15",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:12",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:13",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:14"
+   ]
+  },
+  {
+   "id": "s5:l19",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:15",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:16",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:17",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:18",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:19"
+   ]
+  },
+  {
+   "id": "s6:l25",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:20",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:21"
+   ]
+  },
+  {
+   "id": "s6:l38",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:33"
+   ]
+  },
+  {
+   "id": "s8:l41",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:34",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:35",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:36",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:37",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:38"
+   ]
+  },
+  {
+   "id": "s10:l48",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:39",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:40",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:41",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:42"
+   ]
+  },
+  {
+   "id": "s12:l54",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:43",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:44"
+   ]
+  },
+  {
+   "id": "s12:l57",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:46",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:49"
+   ]
+  },
+  {
+   "id": "s14:l65",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:50",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:51",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:52"
+   ]
+  },
+  {
+   "id": "s15:l70",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:53",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:54",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:55"
+   ]
+  },
+  {
+   "id": "s17:l80",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:59",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:60",
+    "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:61"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Evaluation of opinion detection",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s0",
+    "section_path": [],
+    "block_index": 0,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Evaluation of opinion detection"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "systems",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s0",
+    "section_path": [],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "systems"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:3",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019 A Modèle de présentation Télécom ParisTech",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s0",
+    "section_path": [],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0001",
+    "text": "15/02/2019 A Modèle de présentation Télécom ParisTech"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:4",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Performance depends on :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Performance depends on :"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:5",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "the type of task :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "the type of task :"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:6",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex: target identification, polarity classification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0003",
+    "text": "Ex: target identification, polarity classification"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:7",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the number and type of classes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0004",
+    "text": "the number and type of classes"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:8",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "positive vs. negative",
+   "subject": "positive",
+   "content": "negative",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "positive vs. negative"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:9",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "multi-class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "multi-class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:10",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "fear vs. anger more subtle than fear vs. joy",
+   "subject": "fear",
+   "content": "anger more subtle than fear vs. joy",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "fear vs. anger more subtle than fear vs. joy"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:11",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the train/test corpus (diversity of data)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0006",
+    "text": "the train/test corpus (diversity of data)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:12",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "Provide comparison of Human vs. system performance",
+   "subject": "Provide comparison of Human",
+   "content": "system performance",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Provide comparison of Human vs. system performance"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:13",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "See evaluation campaings :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0009",
+    "text": "See evaluation campaings :"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:14",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Semeval : series of evaluations of computational semantic analysis systems including sentiment analysis tasks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l15",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Performance and evaluation",
+     "Introduction"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0010",
+    "text": "Semeval : series of evaluations of computational semantic analysis systems including sentiment analysis tasks"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:15",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Accuracy",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Evaluation metrics for classification systems"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Accuracy"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:16",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Recall",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Evaluation metrics for classification systems"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Recall"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:17",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Precision",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Evaluation metrics for classification systems"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Precision"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "F1-score",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Evaluation metrics for classification systems"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "F1-score"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Mean Square Error",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Evaluation metrics for classification systems"
+    ],
+    "block_index": 23,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Mean Square Error"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:20",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Confusion Matrix in case of pos/neg classification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l25",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0012",
+    "text": "Confusion Matrix in case of pos/neg classification"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:21",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Accuracy : percentage of correctly predicted",
+   "subject": "Accuracy",
+   "content": "percentage of correctly predicted",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l25",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0013",
+    "text": "Accuracy : percentage of correctly predicted"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:22",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Predicted class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 27,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Predicted class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Actual class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Actual class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:24",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Positif",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 29,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Positif"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:25",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Négatif",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Négatif"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:26",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "instances",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 31,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "instances"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:27",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Positif",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Positif"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:28",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Négatif",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 33,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Négatif"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:29",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "TP",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "TP"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:30",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "FN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 35,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "FN"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:31",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "FP",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "FP"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:32",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "TN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 37,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "TN"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:33",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "> Not appropriate for imbalanced data sets",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s6:l38",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Accuracy"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0014",
+    "text": "> Not appropriate for imbalanced data sets"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Recall for class c",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s8",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Recall for class c"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:35",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "R = (number of system’s correct assignments to class c)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s8",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0016",
+    "text": "R = (number of system’s correct assignments to class c)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:36",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "(number of documents labelled c)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s8",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0017",
+    "text": "(number of documents labelled c)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:37",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "R = TP/ (TP+FN)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s8",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "R = TP/ (TP+FN)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:38",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "A system that tends to infrequently assign class c (high system silence for class c) will have a low recall",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l41",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s8",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0018",
+    "text": "A system that tends to infrequently assign class c (high system silence for class c) will have a low recall"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:39",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Precision for each class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s10",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Precision for each class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:40",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "P = (number of system’s correct assignments to class c) / (number of system’s assignments to class c)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s10",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0020",
+    "text": "P = (number of system’s correct assignments to class c) / (number of system’s assignments to class c)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:41",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "P = TP/(TP+FP)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s10",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "P = TP/(TP+FP)"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:42",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "A system that tends to allocate class c too frequently (system noise is high for class c) will have a low precision",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s10",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0021",
+    "text": "A system that tends to allocate class c too frequently (system noise is high for class c) will have a low precision"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:43",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "F-score for each class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "F-score for each class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:44",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "F-score : harmonic mean between recall and precision",
+   "subject": "F-score",
+   "content": "harmonic mean between recall and precision",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l54",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0023",
+    "text": "F-score : harmonic mean between recall and precision"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:45",
+   "kind": "UNKNOWN",
+   "signal": "formula",
+   "text": "[Formule]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 56,
+    "block_type": "formula",
+    "sentence_id": null,
+    "text": "[Formule]"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:46",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Multiclass : average over the classes",
+   "subject": "Multiclass",
+   "content": "average over the classes",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0024",
+    "text": "Multiclass : average over the classes"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "> macro-F1 : harmonic mean between average precision and average recall obtained on each class",
+   "subject": "macro-F1",
+   "content": "harmonic mean between average precision and average recall obtained on each class",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0025",
+    "text": "> macro-F1 : harmonic mean between average precision and average recall obtained on each class"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "> micro-F1: harmonic mean between micro-recall and micro-precision",
+   "subject": "micro-F1",
+   "content": "harmonic mean between micro-recall and micro-precision",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0026",
+    "text": "> micro-F1: harmonic mean between micro-recall and micro-precision"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Micro-precision and micro-recall use all the correctly predicted instances in a multiclass case",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Evaluation metrics for classification systems",
+     "Introduction"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0027",
+    "text": "Micro-precision and micro-recall use all the correctly predicted instances in a multiclass case"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:50",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Mean square error:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s14",
+    "section_path": [
+     "Evaluation metrics for classification",
+     "Introduction"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Mean square error:"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:51",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Can be used to measure the divergence between the predicted sentiment labels and actual sentiment labels",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l65",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s14",
+    "section_path": [
+     "Evaluation metrics for classification",
+     "Introduction"
+    ],
+    "block_index": 66,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0029",
+    "text": "Can be used to measure the divergence between the predicted sentiment labels and actual sentiment labels"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:52",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Can be used as a loss for the training",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s14",
+    "section_path": [
+     "Evaluation metrics for classification",
+     "Introduction"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0030",
+    "text": "Can be used as a loss for the training"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:53",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "RandIndex: a sort of percentage of agreement between the two clustering.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l70",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s15",
+    "section_path": [
+     "Comparing two clustering"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0032",
+    "text": "RandIndex: a sort of percentage of agreement between the two clustering."
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:54",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "If one clustering is the ground truth partition",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l70",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s15",
+    "section_path": [
+     "Comparing two clustering"
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0033",
+    "text": "If one clustering is the ground truth partition"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:55",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "RandIndex is the accuracy",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l70",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s15",
+    "section_path": [
+     "Comparing two clustering"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0034",
+    "text": "RandIndex is the accuracy"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:56",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[Attention]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s15",
+    "section_path": [
+     "Comparing two clustering"
+    ],
+    "block_index": 74,
+    "block_type": "box",
+    "sentence_id": null,
+    "text": "[Attention]"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:57",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Liu, Haoyue, et al.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s16",
+    "section_path": [
+     "Example of performance for ABSA"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Liu, Haoyue, et al."
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:58",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "\"Aspect-Based Sentiment Analysis: A Survey of Deep Learning Methods.\" IEEE Transactions on Computational Social Systems 7.6 (2020): 1358-1375.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s16",
+    "section_path": [
+     "Example of performance for ABSA"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0036",
+    "text": "\"Aspect-Based Sentiment Analysis: A Survey of Deep Learning Methods.\" IEEE Transactions on Computational Social Systems 7.6 (2020): 1358-1375."
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:59",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "The Curse of Performance Instability in Analysis Datasets: Consequences, Source, and Suggestions Xiang Zhou, Yixin Nie, Hao Tan, Mohit Bansal",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s17",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0038",
+    "text": "The Curse of Performance Instability in Analysis Datasets: Consequences, Source, and Suggestions Xiang Zhou, Yixin Nie, Hao Tan, Mohit Bansal"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:60",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Reliable characterizations of NLP systems as a social responsibility, talk by Christopher Potts at ACL 2021 http://web.stanford.edu/~cgpotts/talks/potts-acl2021- slides-handout.pdf",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s17",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0039",
+    "text": "Reliable characterizations of NLP systems as a social responsibility, talk by Christopher Potts at ACL 2021 http://web.stanford.edu/~cgpotts/talks/potts-acl2021- slides-handout.pdf"
+   }
+  },
+  {
+   "id": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:61",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Important question: \"is there anything about the composition of the dataset that might impact future uses\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s17",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "c9a197f1-f021-44e7-8c02-ddd15f27b68e::0040",
+    "text": "Important question: \"is there anything about the composition of the dataset that might impact future uses\""
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "compares",
+   "a": "positive",
+   "b": "negative",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:8"
+  },
+  {
+   "kind": "compares",
+   "a": "fear",
+   "b": "anger more subtle than fear vs. joy",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:10"
+  },
+  {
+   "kind": "compares",
+   "a": "Provide comparison of Human",
+   "b": "system performance",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:12"
+  },
+  {
+   "kind": "defines",
+   "a": "Accuracy",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:21",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:21"
+  },
+  {
+   "kind": "defines",
+   "a": "F-score",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:44",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:44"
+  },
+  {
+   "kind": "defines",
+   "a": "Multiclass",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:46",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:46"
+  },
+  {
+   "kind": "defines",
+   "a": "macro-F1",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47"
+  },
+  {
+   "kind": "defines",
+   "a": "micro-F1",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48",
+   "evidence": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:4",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:5",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:5",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:6",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:6",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:7",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:7",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:8",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:8",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:9",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:9",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:10",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:10",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:11",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:12",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:13",
+   "evidence": "s4:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:13",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:14",
+   "evidence": "s4:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:15",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:16",
+   "evidence": "s5:l19"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:16",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:17",
+   "evidence": "s5:l19"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:17",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:18",
+   "evidence": "s5:l19"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:18",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:19",
+   "evidence": "s5:l19"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:20",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:21",
+   "evidence": "s6:l25"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:34",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:35",
+   "evidence": "s8:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:35",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:36",
+   "evidence": "s8:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:36",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:37",
+   "evidence": "s8:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:37",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:38",
+   "evidence": "s8:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:39",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:40",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:40",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:41",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:41",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:42",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:43",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:44",
+   "evidence": "s12:l54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:46",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:47",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:48",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:49",
+   "evidence": "s12:l57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:50",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:51",
+   "evidence": "s14:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:51",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:52",
+   "evidence": "s14:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:53",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:54",
+   "evidence": "s15:l70"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:54",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:55",
+   "evidence": "s15:l70"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:59",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:60",
+   "evidence": "s17:l80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:60",
+   "b": "k:c9a197f1-f021-44e7-8c02-ddd15f27b68e:61",
+   "evidence": "s17:l80"
+  }
+ ],
+ "stats": {
+  "unites": 61,
+  "par_categorie": {
+   "UNKNOWN": 43,
+   "EXAMPLE": 1,
+   "FACT": 9,
+   "COMPARISON": 3,
+   "DEFINITION": 5
+  },
+  "unknown": 43,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 14,
+   "élément de liste nominal, sans indice": 14,
+   "annonce d'une liste (« … : »)": 4,
+   "code": 4,
+   "partie méta (plan, objectifs, références)": 2,
+   "bruit : date": 1,
+   "formula": 1,
+   "référence bibliographique": 1,
+   "citation (exemple cité)": 1,
+   "bruit : adresse web": 1
+  },
+  "sections": 17,
+  "listes": 12,
+  "listes_numerotees": 0,
+  "relations": {
+   "compares": 3,
+   "defines": 5,
+   "sibling": 31
+  },
+  "blocs_texte": 60,
+  "blocs_couverts": 60,
+  "trace_page": 1.0,
+  "trace_section": 0.9508196721311475,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.45901639344262296,
+  "secondes": 0.0139
+ }
+}

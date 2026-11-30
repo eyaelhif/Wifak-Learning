@@ -1,0 +1,69 @@
+{
+  "course_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836",
+  "source_file": "spring1.pdf",
+  "report": {
+    "n_generated": 3,
+    "n_valid": 1,
+    "rejections": {
+      "E13": 2
+    },
+    "warnings": {},
+    "by_template": {
+      "definition_term": 1
+    },
+    "by_difficulty": {
+      "EASY": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0025",
+        "template": "definition_term",
+        "question": "Comment appelle-t-on : « Déclare la classe comme persistante et associée à une table » ?",
+        "errors": [
+          "E13"
+        ]
+      },
+      {
+        "sentence_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0026",
+        "template": "definition_term",
+        "question": "Comment appelle-t-on : « Permet de redéfinir le nom de la table. » ?",
+        "errors": [
+          "E13"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "380a9d9b8193",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est une classe dont les instances peuvent être persistantes. » ?",
+      "options": [
+        "@Entity (Obligatoire)",
+        "entité",
+        "Spring Web",
+        "Lombok"
+      ],
+      "answer": "entité",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 21, « e€spr ” > Entité JPA & Annotations ») : « Une entité est une classe dont les instances peuvent être persistantes. »",
+      "course_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836",
+      "sentence_id": "0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0022",
+      "section_id": 2,
+      "section_title": "e€spr ” > Entité JPA & Annotations",
+      "page": 21,
+      "source_text": "Une entité est une classe dont les instances peuvent être persistantes.",
+      "concept": "entité",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

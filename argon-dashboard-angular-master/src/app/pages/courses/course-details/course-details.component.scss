@@ -829,3 +829,62 @@ $shadow: 0 10px 30px rgba(20, 38, 61, 0.06), 0 1px 3px rgba(20, 38, 61, 0.04);
   padding: 1rem 0 0;
   margin-top: .5rem;
 }
+
+// ── Attention diapositive par diapositive (charte : vert / orange / rouge, bleu nuit) ──
+.cd-att-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap;
+  p { max-width: 640px; margin: 0; } }
+.cd-att-legend { display: flex; gap: 0.9rem; flex-wrap: wrap; font-size: 0.72rem; font-weight: 700; color: $ink-2;
+  span { display: inline-flex; align-items: center; gap: 0.35rem; }
+  i { width: 10px; height: 10px; border-radius: 3px; display: inline-block; } }
+.cd-att-empty { padding: 1.5rem 0 0.5rem; }
+.cd-att-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 1.1rem 0 0.6rem; border-top: 1px solid $line; border-bottom: 1px solid $line;
+  div { padding: 0.8rem 1rem; } div + div { border-left: 1px solid $line; }
+  b { display: block; font-size: 1.45rem; font-weight: 800; color: $ink; line-height: 1.1; &.red { color: $red; } }
+  span { font-size: 0.74rem; font-weight: 600; color: $muted; } }
+.cd-att-chart { position: relative; margin-top: 0.8rem; overflow-x: auto; padding-bottom: 0.4rem;
+  scrollbar-width: thin; scrollbar-color: #86AEDD #EEF3FA;
+  &::-webkit-scrollbar { height: 6px; } &::-webkit-scrollbar-thumb { background: #86AEDD; border-radius: 9px; } &::-webkit-scrollbar-track { background: #EEF3FA; border-radius: 9px; } }
+.cd-att-grid { position: absolute; left: 0; right: 0; top: 22px; height: 180px; display: flex; flex-direction: column; justify-content: space-between; pointer-events: none;
+  i { border-top: 1px dashed $line; } }
+.cd-att-bars { position: relative; display: flex; gap: 5px; align-items: flex-end; min-width: 100%; }
+.cd-att-col { flex: 1 0 22px; display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: pointer; outline: none; position: relative; padding-top: 22px;
+  &:hover .cd-att-bar, &:focus .cd-att-bar { filter: brightness(1.12); transform: scaleX(1.15); } }
+.cd-att-track { width: 100%; height: 180px; display: flex; align-items: flex-end; border-radius: 6px; background: linear-gradient(rgba(28, 78, 139, 0.03), rgba(28, 78, 139, 0.06)); }
+.cd-att-bar { width: 100%; border-radius: 6px 6px 2px 2px; transition: transform 0.2s, filter 0.2s; transform-origin: bottom; animation: cdRise 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.1) backwards; }
+@keyframes cdRise { from { transform: scaleY(0); } }
+.cd-att-num { font-size: 0.66rem; font-weight: 700; color: $muted; }
+.cd-att-col.review .cd-att-num { color: $red; font-weight: 800; }
+.cd-att-flag { position: absolute; top: 0; width: 18px; height: 18px; border-radius: 50%; background: #DCE9F8; color: $red; font-size: 0.65rem; font-weight: 800;
+  display: grid; place-items: center; box-shadow: 0 0 0 2px #fff; }
+.cd-att-tip { display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; align-items: center; margin-top: 0.7rem; padding: 0.65rem 0.9rem; border-radius: 12px;
+  background: linear-gradient(180deg, #0A1A2F, #14355E); color: #fff; font-size: 0.78rem;
+  span { color: rgba(255, 255, 255, 0.8); } span:nth-child(2) { font-weight: 800; filter: brightness(1.35); } }
+.cd-att-hint { margin-top: 0.7rem; }
+.cd-att-review { margin-top: 1.2rem;
+  h4 { font-size: 0.9rem; font-weight: 800; color: $ink; margin: 0 0 0.5rem; } }
+.cd-att-item { display: grid; grid-template-columns: 40px 1fr 190px; gap: 0.9rem; align-items: center; padding: 0.65rem 0; border-bottom: 1px solid $line;
+  strong { display: block; font-size: 0.85rem; color: $ink; } small { font-size: 0.74rem; color: $muted; } }
+.cd-att-book { position: relative; width: 34px; height: 42px; border-radius: 3px 8px 8px 3px; display: grid; place-items: center;
+  background: linear-gradient(135deg, $blue, $navy-dark); box-shadow: inset 4px 0 0 rgba(0, 0, 0, 0.18);
+  &::after { content: ""; position: absolute; right: -3px; top: 4px; bottom: 4px; width: 3px; border-radius: 0 2px 2px 0; background: #E3E8EF; }
+  em { font-style: normal; color: #fff; font-size: 0.78rem; font-weight: 800; margin-left: 3px; } }
+.cd-att-pct { display: flex; align-items: center; gap: 0.6rem;
+  s { flex: 1; display: block; height: 8px; border-radius: 9px; background: #F3E6E8; overflow: hidden; text-decoration: none; }
+  i { display: block; height: 100%; border-radius: 9px; background: $red; }
+  b { font-size: 0.85rem; color: $red; min-width: 42px; text-align: right; } }
+@media (max-width: 767px) { .cd-att-item { grid-template-columns: 40px 1fr; .cd-att-pct { grid-column: 1 / -1; } } .cd-att-kpis { grid-template-columns: 1fr; div + div { border-left: 0; } } }
+.cd-att-sec { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 1px solid $line;
+  h4 { font-size: 0.9rem; font-weight: 800; color: $ink; margin: 0 0 0.6rem; small { font-weight: 600; color: $muted; font-size: 0.75rem; } } }
+.cd-ses-h, .cd-ses { display: grid; grid-template-columns: 1.4fr 1fr 0.8fr 0.5fr 1.2fr 0.9fr 1fr 0.5fr; gap: 0.7rem; align-items: center; }
+.cd-ses-h { padding: 0.4rem 0.5rem; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: $muted; border-bottom: 2px solid $ink; }
+.cd-ses { padding: 0.6rem 0.5rem; border-bottom: 1px solid $line; font-size: 0.78rem; font-weight: 600; color: $ink-2; cursor: pointer; outline: none;
+  > b { color: $ink; } &:hover { background: #F7FAFD; } &.on { background: #EEF3FA; box-shadow: inset 3px 0 0 $blue; } }
+.cd-demo { font-size: 0.6rem; font-weight: 800; background: #FFF6E6; color: #A86A12; padding: 1px 6px; border-radius: 99px; }
+.cd-con { display: flex; align-items: center; gap: 0.45rem; s { display: block; width: 60px; height: 7px; border-radius: 9px; background: #E8EDF3; overflow: hidden; text-decoration: none; flex: none; }
+  i { display: block; height: 100%; border-radius: 9px; } b { color: $ink; font-size: 0.78rem; } }
+.cd-steps { display: flex; gap: 3px; flex-wrap: wrap; margin-bottom: 0.6rem;
+  span { flex: 1 0 26px; height: 30px; border-radius: 6px; display: grid; place-items: center; color: #fff; font-size: 0.66rem; font-weight: 800; cursor: pointer; outline: none; transition: transform 0.15s; }
+  span:hover, span:focus { transform: translateY(-2px); } }
+.cd-prof { display: grid; grid-template-columns: 180px 1fr 90px; gap: 0.8rem; align-items: center; padding: 0.35rem 0; font-size: 0.8rem; font-weight: 600; color: $ink;
+  s { display: block; height: 8px; border-radius: 9px; background: #EEF3FA; overflow: hidden; text-decoration: none; }
+  i { display: block; height: 100%; border-radius: 9px; background: $blue; } b { text-align: right; small { color: $muted; font-weight: 600; } } }

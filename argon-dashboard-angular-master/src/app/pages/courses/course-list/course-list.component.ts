@@ -91,10 +91,11 @@ export class CourseListComponent implements OnInit {
 
   get filteredCourses(): Course[] {
     const value = this.search.toLowerCase().trim();
+    const byStatus = this.courses.filter((course) => this.matchesStatusFilter(course));
     if (!value) {
-      return this.courses;
+      return byStatus;
     }
-    return this.courses.filter((course) =>
+    return byStatus.filter((course) =>
       [course.title, course.description, this.categoryOf(course), course.creatorFullName]
         .join(' ')
         .toLowerCase()
@@ -208,4 +209,117 @@ export class CourseListComponent implements OnInit {
       }
     });
   }
+
+  // ═════════ Affichage « Icônes rondes » (aides d'affichage uniquement) ═════════
+
+  /** Filtre par statut : all, PUBLISHED, PENDING_REVIEW, CHANGES_REQUESTED, DRAFT, MANDATORY. */
+  statusFilter = 'all';
+
+  readonly statusFilters = [
+    { key: 'all', label: 'Tous' },
+    { key: 'PUBLISHED', label: 'Publiés' },
+    { key: 'PENDING_REVIEW', label: 'En attente' },
+    { key: 'CHANGES_REQUESTED', label: 'À modifier' },
+    { key: 'DRAFT', label: 'Brouillons' },
+    { key: 'MANDATORY', label: 'Obligatoires' }
+  ];
+
+  setStatusFilter(key: string): void {
+    this.statusFilter = key;
+    this.page = 1;
+  }
+
+  private matchesStatusFilter(course: Course): boolean {
+    if (this.statusFilter === 'all') { return true; }
+    if (this.statusFilter === 'MANDATORY') { return !!course.mandatory; }
+    return this.statusOf(course) === this.statusFilter;
+  }
+
+  filterCount(key: string): number {
+    if (key === 'all') { return this.courses.length; }
+    if (key === 'MANDATORY') { return this.mandatoryCount; }
+    return this.courses.filter((c) => this.statusOf(c) === key).length;
+  }
+
+  isVideo(course: Course): boolean {
+    return course.contentType === 'VIDEO' || !!course.hasVideo;
+  }
+
+  get videoCount(): number {
+    return this.courses.filter((c) => this.isVideo(c)).length;
+  }
+
+  get textCount(): number {
+    return this.courses.length - this.videoCount;
+  }
+
+  get categoryStats(): { label: string; count: number }[] {
+    const map: { [label: string]: number } = {};
+    this.courses.forEach((c) => {
+      const label = this.categoryOf(c) || 'Autre';
+      map[label] = (map[label] || 0) + 1;
+    });
+    return Object.keys(map).map((label) => ({ label, count: map[label] })).sort((a, b) => b.count - a.count);
+  }
+
+  private readonly palette = ['#14355E', '#CE2A3D', '#7A1E2B', '#1C4E8B', '#3B7AC4', '#0A1A2F', '#808C8C', '#2A62A6'];
+
+  dotColor(index: number): string {
+    return this.palette[index % this.palette.length];
+  }
+
+  get mandatoryCount(): number {
+    return this.courses.filter((c) => c.mandatory).length;
+  }
+
+  /** Cours obligatoire dont l'échéance (à venir) est la plus proche. */
+  get nextDeadlineCourse(): Course | null {
+    const upcoming = this.courses
+      .filter((c) => c.mandatory && c.deadline && this.daysUntil(c.deadline) >= 0)
+      .sort((a, b) => (a.deadline || '').localeCompare(b.deadline || ''));
+    return upcoming[0] || null;
+  }
+
+  private startOfDay(d: Date): number {
+    return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  }
+
+  daysUntil(value?: string | null): number {
+    if (!value) { return 0; }
+    return Math.round((this.startOfDay(new Date(value)) - this.startOfDay(new Date())) / 86400000);
+  }
+
+  private daysSince(value?: string): number | null {
+    if (!value) { return null; }
+    return Math.round((this.startOfDay(new Date()) - this.startOfDay(new Date(value))) / 86400000);
+  }
+
+  get addedToday(): Course[] {
+    return this.courses.filter((c) => this.daysSince(c.createdAt) === 0);
+  }
+
+  get addedThisWeek(): number {
+    return this.courses.filter((c) => {
+      const d = this.daysSince(c.createdAt);
+      return d !== null && d < 7;
+    }).length;
+  }
+
+  /** Étape de la frise : 0 brouillon, 1 en attente / à modifier / refusé, 2 publié. */
+  stepOf(course: Course): number {
+    const s = this.statusOf(course);
+    return s === 'PUBLISHED' ? 2 : s === 'DRAFT' ? 0 : 1;
+  }
+
+  statusColor(status: string): string {
+    switch (status) {
+      case 'PUBLISHED': return '#1F9D55';
+      case 'PENDING_REVIEW': return '#E0A030';
+      case 'CHANGES_REQUESTED': return '#CE2A3D';
+      case 'REJECTED': return '#7A1E2B';
+      default: return '#808C8C';
+    }
+  }
+
+  readonly steps = [0, 1, 2];
 }

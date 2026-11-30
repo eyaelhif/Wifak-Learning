@@ -62,6 +62,11 @@ public class CourseController {
         c.setImage(dto.image);
         c.setCategory(dto.category);
         c.setCustomCategory(customCategoryOf(dto));
+        c.setMandatory(Boolean.TRUE.equals(dto.mandatory));
+        if (dto.deadline != null && dto.deadline.isBefore(java.time.LocalDate.now())) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "La date limite est déjà passée.");
+        }
+        c.setDeadline(dto.deadline);
         c.setContentType(contentTypeOf(dto));
         // La note n'est plus saisie dans le backoffice : elle est calculée
         // à partir des avis des apprenants (voir CourseReviewService).
@@ -84,6 +89,8 @@ public class CourseController {
         c.setImage(dto.image);
         c.setCategory(dto.category);
         c.setCustomCategory(customCategoryOf(dto));
+        c.setMandatory(Boolean.TRUE.equals(dto.mandatory));
+        c.setDeadline(dto.deadline);
         // La note n'est plus saisie dans le backoffice : elle est calculée
         // à partir des avis des apprenants (voir CourseReviewService).
 
@@ -139,6 +146,12 @@ public class CourseController {
 
         /** Type de cours : EMPTY (vide), DOCUMENT (PDF + IA) ou VIDEO. */
         public String contentType;
+
+        /** Cours obligatoire pour les collaborateurs (faux si absent). */
+        public Boolean mandatory;
+
+        /** Date limite pour terminer le cours (facultative), au format AAAA-MM-JJ. */
+        public java.time.LocalDate deadline;
     }
 
     private static String contentTypeOf(CourseForm dto) {

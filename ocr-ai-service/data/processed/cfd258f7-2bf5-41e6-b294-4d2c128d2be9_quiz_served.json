@@ -1,0 +1,18 @@
+[
+  {
+    "question_id": "cb7757d6a167",
+    "template": "order_steps",
+    "question": "Remettez dans l'ordre les étapes de « Configuration d'un projet - Pipeline » : (A) Définir le script du pipeline ; (B) Sauvegarder la configuration, puis lancer le build. Definition ; (C) Créer un \"pipeline’ en tant que type de projet",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "C → B → A",
+      "A → C → B",
+      "B → A → C",
+      "C → A → B"
+    ],
+    "answer": "C → A → B",
+    "sentence_id": "cfd258f7-2bf5-41e6-b294-4d2c128d2be9::blk0027",
+    "page": 5
+  }
+]

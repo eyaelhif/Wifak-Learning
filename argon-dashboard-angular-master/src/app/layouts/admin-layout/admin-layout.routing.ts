@@ -1,21 +1,20 @@
 import { Routes } from '@angular/router';
 
 import { DashboardComponent } from '../../pages/dashboard/dashboard.component';
-import { IconsComponent } from '../../pages/icons/icons.component';
 import { UserProfileComponent } from '../../pages/user-profile/user-profile.component';
 import { TablesComponent } from '../../pages/tables/tables.component';
 import { UserListComponent } from '../../pages/users/user-list/user-list.component';
 import { UserFormComponent } from '../../pages/users/user-form/user-form.component';
 import { UserPermissionsComponent } from '../../pages/users/user-permissions/user-permissions.component';
-import { ProfilListComponent } from '../../pages/profils/profil-list/profil-list.component';
-import { ProfilFormComponent } from '../../pages/profils/profil-form/profil-form.component';
-import { ProfilPermissionsComponent } from '../../pages/profils/profil-permissions/profil-permissions.component';
 import { CourseListComponent } from '../../pages/courses/course-list/course-list.component';
 import { CourseFormComponent } from '../../pages/courses/course-form/course-form.component';
 import { CourseStudioComponent } from '../../pages/courses/course-studio/course-studio.component';
 import { CourseDetailsComponent } from '../../pages/courses/course-details/course-details.component';
 import { PublicationsComponent } from '../../pages/publications/publications.component';
 import { UserStatisticsComponent } from '../../pages/statistics/user-statistics/user-statistics.component';
+import { EngagementComponent } from '../../pages/engagement/engagement.component';
+import { SlidesEditorComponent } from '../../pages/courses/slides-editor/slides-editor.component';
+import { QuizFormComponent } from '../../pages/quizzes/quiz-form/quiz-form.component';
 import { PermissionGuard } from '../../guards/permission.guard';
 import { HomeGuard } from '../../guards/home.guard';
 import { COURSE_PERMISSIONS } from '../../components/sidebar/sidebar.component';
@@ -30,12 +29,6 @@ export const AdminLayoutRoutes: Routes = [
         component: TablesComponent,
         canActivate: [PermissionGuard],
         data: { permissions: ['VIEW_STATISTICS', 'MANAGE_USERS'] }
-    },
-    {
-        path: 'icons',
-        component: IconsComponent,
-        canActivate: [PermissionGuard],
-        data: { permissions: ['GENERATE_AI_CONTENT'] }
     },
     {
         path: 'users',
@@ -75,30 +68,6 @@ export const AdminLayoutRoutes: Routes = [
         data: { permissions: ['MANAGE_USERS'] }
     },
     {
-        path: 'profils',
-        component: ProfilListComponent,
-        canActivate: [PermissionGuard],
-        data: { permissions: ['MANAGE_USERS', 'MANAGE_PROFILS'] }
-    },
-    {
-        path: 'profils/new',
-        component: ProfilFormComponent,
-        canActivate: [PermissionGuard],
-        data: { permissions: ['MANAGE_USERS', 'MANAGE_PROFILS'] }
-    },
-    {
-        path: 'profils/:id/edit',
-        component: ProfilFormComponent,
-        canActivate: [PermissionGuard],
-        data: { permissions: ['MANAGE_USERS', 'MANAGE_PROFILS'] }
-    },
-    {
-        path: 'profils/:id/permissions',
-        component: ProfilPermissionsComponent,
-        canActivate: [PermissionGuard],
-        data: { permissions: ['MANAGE_USERS', 'MANAGE_PROFILS'] }
-    },
-    {
         path: 'courses',
         component: CourseListComponent,
         canActivate: [PermissionGuard],
@@ -123,6 +92,13 @@ export const AdminLayoutRoutes: Routes = [
         data: { permissions: COURSE_PERMISSIONS }
     },
     {
+        // Aperçu et correction des diapositives générées par l'analyse IA.
+        path: 'courses/:id/slides',
+        component: SlidesEditorComponent,
+        canActivate: [PermissionGuard],
+        data: { permissions: COURSE_PERMISSIONS }
+    },
+    {
         // Détails d'un cours : apprenants, progression, notes, quiz
         path: 'courses/:id/details',
         component: CourseDetailsComponent,
@@ -130,11 +106,24 @@ export const AdminLayoutRoutes: Routes = [
         data: { permissions: COURSE_PERMISSIONS }
     },
     {
+        // Engagement des apprenants : attention (HMM), profils (K-means), authenticité des formations
+        path: 'engagement',
+        component: EngagementComponent,
+        canActivate: [PermissionGuard],
+        data: { permissions: ['VIEW_STATISTICS', 'MANAGE_USERS'] }
+    },
+    {
         // Validation des demandes de publication des cours
         path: 'publications',
         component: PublicationsComponent,
         canActivate: [PermissionGuard],
         data: { permissions: ['VALIDATE_CONTENT', 'MANAGE_USERS'] }
+    },
+    {
+        // Quiz manuel : saisi par le formateur, en plus du quiz généré par l'IA.
+        path: 'quizzes/new',
+        component: QuizFormComponent,
+        canActivate: [PermissionGuard],
+        data: { permissions: ['CREATE_QUIZ', 'MANAGE_USERS'] }
     }
-    // Page « Quiz » supprimée : les quiz sont générés par l'IA avec chaque cours.
 ];

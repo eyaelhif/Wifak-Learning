@@ -33,13 +33,19 @@ public class LearningProgressService {
                                  Integer totalSlides, long timeSpentSeconds, LocalDateTime enrolledAt,
                                  LocalDateTime lastAccessedAt, LocalDateTime completedAt, Integer myRating,
                                  Integer quizTotal, Integer quizAnswered, Integer quizCorrect,
-                                 Map<String, String> quizAnswers, int pointsEarned) {}
+                                 Map<String, String> quizAnswers, int pointsEarned,
+                                 LocalDateTime quizStartedAt, LocalDateTime quizFinishedAt, String quizEndReason) {}
 
     /** Corps de la requête PUT envoyée par le frontoffice. */
     public record ProgressUpdate(Integer slideIndex, Integer totalSlides, Integer secondsSpent) {}
 
     /** Réponses au quiz IA : {"indexQuestion": "option choisie"}. */
     public record QuizUpdate(Map<String, String> answers) {}
+
+    /** Fin du quiz : raison (TERMINE, QUITTE, ONGLET) et dernières réponses pas encore envoyées. */
+    public record QuizFinish(String reason, Map<String, String> answers) {}
+
+    private static final java.util.Set<String> END_REASONS = java.util.Set.of("TERMINE", "QUITTE", "ONGLET");
 
     // Un envoi ne peut pas compter plus de 10 minutes : évite qu'un onglet
     // oublié ouvert gonfle le temps d'étude.
@@ -87,6 +93,14 @@ public class LearningProgressService {
                     created.setCourse(course);
                     return created;
                 });
+
+        // Quiz déjà terminé (fini, page quittée ou onglet changé) : plus aucune réponse acceptée.
+        if (e.getQuizFinishedAt() != null) {
+            return toView(e, courseReviewService.getMyRatings().get(courseId), 0);
+        }
+        if (e.getQuizStartedAt() == null) {
+            e.setQuizStartedAt(LocalDateTime.now());
+        }
 
         // Une réponse donnée est DÉFINITIVE : on part des réponses déjà
         // enregistrées et on n'accepte que les questions encore sans réponse.
@@ -145,6 +159,64 @@ public class LearningProgressService {
                     "Quiz réussi à 100 % : « " + course.getTitle() + " »", courseId, "QUIZ_PERFECT:" + courseId);
         }
         return toView(e, courseReviewService.getMyRatings().get(courseId), earned);
+    }
+
+    /**
+     * Début du quiz : l'apprenant a confirmé dans la fenêtre « Commencer le quiz ».
+     * Sans effet si le quiz est déjà commencé ou terminé.
+     */
+    public CourseProgress startMyQuiz(Long courseId) {
+        User me = currentUserService.getCurrentUser();
+        Course course = courseRepository.findById(courseId)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Cours introuvable."));
+        Enrollment e = enrollmentRepository.findByUserIdAndCourseId(me.getId(), courseId)
+                .orElseGet(() -> {
+                    Enrollment created = new Enrollment();
+                    created.setUser(me);
+                    created.setCourse(course);
+                    return created;
+                });
+        if (e.getQuizStartedAt() == null && e.getQuizFinishedAt() == null) {
+            e.setQuizStartedAt(LocalDateTime.now());
+            List<AiQuizReader.AiQuizQuestion> questions = aiQuizReader.questions(courseId);
+            e.setQuizTotal(questions.size());
+            e.setLastAccessedAt(LocalDateTime.now());
+            enrollmentRepository.save(e);
+        }
+        return toView(e, courseReviewService.getMyRatings().get(courseId), 0);
+    }
+
+    /**
+     * Fin du quiz (définitive). La note est celle obtenue à ce moment-là :
+     * les questions sans réponse comptent comme fausses (score = bonnes réponses / total).
+     */
+    public CourseProgress finishMyQuiz(Long courseId, QuizFinish finish) {
+        if (finish != null && finish.answers() != null && !finish.answers().isEmpty()) {
+            updateMyQuiz(courseId, new QuizUpdate(finish.answers()));
+        }
+        User me = currentUserService.getCurrentUser();
+        Enrollment e = enrollmentRepository.findByUserIdAndCourseId(me.getId(), courseId)
+                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Quiz jamais commencé."));
+        if (e.getQuizFinishedAt() == null) {
+            String reason = finish == null || finish.reason() == null ? "TERMINE" : finish.reason().toUpperCase();
+            e.setQuizEndReason(END_REASONS.contains(reason) ? reason : "TERMINE");
+            if (e.getQuizStartedAt() == null) {
+                e.setQuizStartedAt(LocalDateTime.now());
+            }
+            if (e.getQuizTotal() == null) {
+                e.setQuizTotal(aiQuizReader.questions(courseId).size());
+            }
+            if (e.getQuizCorrect() == null) {
+                e.setQuizCorrect(0);
+            }
+            if (e.getQuizAnswered() == null) {
+                e.setQuizAnswered(0);
+            }
+            e.setQuizFinishedAt(LocalDateTime.now());
+            e.setLastAccessedAt(LocalDateTime.now());
+            enrollmentRepository.save(e);
+        }
+        return toView(e, courseReviewService.getMyRatings().get(courseId), 0);
     }
 
     @Transactional(readOnly = true)
@@ -236,6 +308,7 @@ public class LearningProgressService {
                         : (e.getTimeSpentMinutes() == null ? 0L : e.getTimeSpentMinutes() * 60L),
                 e.getEnrolledAt(), e.getLastAccessedAt(), e.getCompletedAt(), myRating,
                 e.getQuizTotal(), e.getQuizAnswered(), e.getQuizCorrect(),
-                aiQuizReader.readAnswers(e.getQuizAnswersJson()), pointsEarned);
+                aiQuizReader.readAnswers(e.getQuizAnswersJson()), pointsEarned,
+                e.getQuizStartedAt(), e.getQuizFinishedAt(), e.getQuizEndReason());
     }
 }

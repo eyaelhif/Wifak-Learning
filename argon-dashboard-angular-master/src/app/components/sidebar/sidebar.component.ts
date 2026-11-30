@@ -3,6 +3,7 @@ import { Router } from '@angular/router';
 import { AuthService } from '../../services/auth.service';
 import { API_BASE_URL } from '../../services/api.config';
 import { User } from '../../models/user.model';
+import { NotificationService } from '../../services/notification.service';
 
 declare interface RouteInfo {
     path: string;
@@ -20,12 +21,9 @@ export const COURSE_PERMISSIONS = [
 export const ROUTES: RouteInfo[] = [
     { path: '/admin/tables', title: 'Tableau de bord',  icon:'ni-tv-2 text-primary', class: '', permissions: ['VIEW_STATISTICS', 'MANAGE_USERS'] },
     { path: '/admin/users', title: 'Utilisateurs',  icon:'ni-single-02 text-blue', class: '', permissions: ['MANAGE_USERS'] },
-    // Pas d'entrée « Permissions » : le catalogue est fixe, on attribue les
-    // permissions aux profils depuis la page Profils.
-    { path: '/admin/profils', title: 'Profils',  icon:'ni-badge text-info', class: '', permissions: ['MANAGE_USERS', 'MANAGE_PROFILS'] },
+    { path: '/admin/engagement', title: 'Engagement',  icon:'ni-sound-wave text-danger', class: '', permissions: ['VIEW_STATISTICS', 'MANAGE_USERS'] },
     { path: '/admin/courses', title: 'Cours',  icon:'ni-books text-primary', class: '', permissions: COURSE_PERMISSIONS },
     { path: '/admin/publications', title: 'Validations',  icon:'ni-check-bold text-success', class: '', permissions: ['VALIDATE_CONTENT', 'MANAGE_USERS'] },
-    { path: '/admin/icons', title: 'Génération IA',  icon:'ni-atom text-info', class: '', permissions: ['GENERATE_AI_CONTENT'] },
     { path: '/admin/user-profile', title: 'Mon profil',  icon:'ni-single-02 text-gray', class: '' },
 ];
 
@@ -39,8 +37,21 @@ export class SidebarComponent implements OnInit {
   public isCollapsed = true;
   currentUser: User | null = null;
   avatarFailed = false;
+  /** Demandes de validation non lues (notifications « cours soumis »). */
+  pendingValidations = 0;
 
-  constructor(private router: Router, private authService: AuthService) { }
+  /** Icônes Font Awesome du menu (même charte que le frontoffice). */
+  private readonly faIcons: { [path: string]: string } = {
+    '/admin/tables': 'fa-th-large', '/admin/users': 'fa-users',
+    '/admin/engagement': 'fa-chart-line', '/admin/courses': 'fa-book', '/admin/publications': 'fa-clipboard-check',
+    '/admin/user-profile': 'fa-user'
+  };
+
+  constructor(private router: Router, private authService: AuthService, private notificationService: NotificationService) { }
+
+  faIcon(path: string): string {
+    return this.faIcons[path] || 'fa-circle';
+  }
 
   ngOnInit() {
     // « Mon profil » est affiché dans la section Compte, pas dans Workspace.
@@ -49,6 +60,9 @@ export class SidebarComponent implements OnInit {
     this.authService.currentUser$.subscribe((user) => {
       this.currentUser = user;
       this.avatarFailed = false;
+    });
+    this.notificationService.list$.subscribe((list) => {
+      this.pendingValidations = (list?.items || []).filter((n) => !n.read && n.type === 'COURSE_SUBMITTED').length;
     });
     this.router.events.subscribe((event) => {
       this.isCollapsed = true;

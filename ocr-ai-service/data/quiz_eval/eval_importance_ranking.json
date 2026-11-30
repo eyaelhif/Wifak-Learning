@@ -1,0 +1,328 @@
+{
+ "B": {
+  "par_cours": {
+   "1.Langage SQL.pdf": {
+    "phrases": 80,
+    "candidates": 33,
+    "important": 33,
+    "parties": 9,
+    "part_max_une_partie": 0.273,
+    "candidates_parties_exemples": 0
+   },
+   "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf": {
+    "phrases": 9,
+    "candidates": 8,
+    "important": 6,
+    "parties": 1,
+    "part_max_une_partie": 1.0,
+    "candidates_parties_exemples": 0
+   },
+   "BackToDeepLearning.pdf": {
+    "phrases": 194,
+    "candidates": 48,
+    "important": 48,
+    "parties": 18,
+    "part_max_une_partie": 0.146,
+    "candidates_parties_exemples": 5
+   },
+   "Capture d'écran 2026-10-10 204102.png": {
+    "phrases": 12,
+    "candidates": 8,
+    "important": 5,
+    "parties": 1,
+    "part_max_une_partie": 1.0,
+    "candidates_parties_exemples": 0
+   },
+   "Capture d'écran 2026-10-10 204305.png": {
+    "phrases": 32,
+    "candidates": 15,
+    "important": 15,
+    "parties": 1,
+    "part_max_une_partie": 1.0,
+    "candidates_parties_exemples": 0
+   },
+   "Capture d'écran 2026-10-21 133124.png": {
+    "phrases": 29,
+    "candidates": 9,
+    "important": 9,
+    "parties": 8,
+    "part_max_une_partie": 0.222,
+    "candidates_parties_exemples": 0
+   },
+   "Capture d'écran 2026-10-30 000816.png": {
+    "phrases": 23,
+    "candidates": 8,
+    "important": 5,
+    "parties": 3,
+    "part_max_une_partie": 0.625,
+    "candidates_parties_exemples": 0
+   },
+   "Chap1_Introduction_Big_Data.pdf": {
+    "phrases": 115,
+    "candidates": 26,
+    "important": 26,
+    "parties": 15,
+    "part_max_une_partie": 0.154,
+    "candidates_parties_exemples": 3
+   },
+   "Chap1GL-Introduction.pdf": {
+    "phrases": 63,
+    "candidates": 13,
+    "important": 13,
+    "parties": 8,
+    "part_max_une_partie": 0.308,
+    "candidates_parties_exemples": 0
+   },
+   "Chap2_Hadoop.pdf": {
+    "phrases": 56,
+    "candidates": 21,
+    "important": 21,
+    "parties": 4,
+    "part_max_une_partie": 0.333,
+    "candidates_parties_exemples": 0
+   },
+   "chap4_MapReduce.pdf": {
+    "phrases": 71,
+    "candidates": 31,
+    "important": 31,
+    "parties": 8,
+    "part_max_une_partie": 0.226,
+    "candidates_parties_exemples": 1
+   },
+   "Chapitre-2-Ingénierie-des-Exigences.pdf": {
+    "phrases": 102,
+    "candidates": 28,
+    "important": 28,
+    "parties": 7,
+    "part_max_une_partie": 0.321,
+    "candidates_parties_exemples": 0
+   },
+   "chapitre4.pdf": {
+    "phrases": 171,
+    "candidates": 60,
+    "important": 60,
+    "parties": 12,
+    "part_max_une_partie": 0.183,
+    "candidates_parties_exemples": 0
+   },
+   "Chapitre 2 - CI-Jenkins.pdf": {
+    "phrases": 120,
+    "candidates": 29,
+    "important": 29,
+    "parties": 9,
+    "part_max_une_partie": 0.207,
+    "candidates_parties_exemples": 0
+   },
+   "Chapitre 3.pdf": {
+    "phrases": 230,
+    "candidates": 58,
+    "important": 58,
+    "parties": 23,
+    "part_max_une_partie": 0.155,
+    "candidates_parties_exemples": 5
+   },
+   "Chapitre 4  Architecture & Conception de logiciels.pdf": {
+    "phrases": 217,
+    "candidates": 56,
+    "important": 56,
+    "parties": 20,
+    "part_max_une_partie": 0.143,
+    "candidates_parties_exemples": 8
+   },
+   "Clustering.pdf": {
+    "phrases": 71,
+    "candidates": 12,
+    "important": 12,
+    "parties": 4,
+    "part_max_une_partie": 0.5,
+    "candidates_parties_exemples": 0
+   },
+   "Convention de Stage.pdf": {
+    "phrases": 29,
+    "candidates": 9,
+    "important": 9,
+    "parties": 8,
+    "part_max_une_partie": 0.222,
+    "candidates_parties_exemples": 0
+   },
+   "data_scannee.jpg": {
+    "phrases": 6,
+    "candidates": 5,
+    "important": 0,
+    "parties": 2,
+    "part_max_une_partie": 0.8,
+    "candidates_parties_exemples": 0
+   },
+   "DeepLearning_WordEmbeddings.pdf": {
+    "phrases": 122,
+    "candidates": 27,
+    "important": 27,
+    "parties": 15,
+    "part_max_une_partie": 0.111,
+    "candidates_parties_exemples": 0
+   },
+   "DeepLearningIntro.pdf": {
+    "phrases": 76,
+    "candidates": 16,
+    "important": 16,
+    "parties": 6,
+    "part_max_une_partie": 0.25,
+    "candidates_parties_exemples": 0
+   },
+   "DevOps 3 - Livraison continue_Docker.pdf": {
+    "phrases": 111,
+    "candidates": 36,
+    "important": 36,
+    "parties": 10,
+    "part_max_une_partie": 0.194,
+    "candidates_parties_exemples": 0
+   },
+   "Evaluation.pdf": {
+    "phrases": 41,
+    "candidates": 10,
+    "important": 10,
+    "parties": 4,
+    "part_max_une_partie": 0.6,
+    "candidates_parties_exemples": 1
+   },
+   "images.jpg": {
+    "phrases": 13,
+    "candidates": 8,
+    "important": 3,
+    "parties": 1,
+    "part_max_une_partie": 1.0,
+    "candidates_parties_exemples": 0
+   },
+   "IT_Control_Objectives_for_Sarbanes-Oxley_2nd_research.pdf": {
+    "phrases": 1290,
+    "candidates": 776,
+    "important": 776,
+    "parties": 42,
+    "part_max_une_partie": 0.093,
+    "candidates_parties_exemples": 57
+   },
+   "LectureSentimentAnalysis_HybridMethods.pdf": {
+    "phrases": 218,
+    "candidates": 31,
+    "important": 31,
+    "parties": 16,
+    "part_max_une_partie": 0.161,
+    "candidates_parties_exemples": 2
+   },
+   "LectureSentimentAnalysis_Intro.pdf": {
+    "phrases": 123,
+    "candidates": 13,
+    "important": 13,
+    "parties": 7,
+    "part_max_une_partie": 0.462,
+    "candidates_parties_exemples": 0
+   },
+   "SentimentAnalysis_Data.pdf": {
+    "phrases": 100,
+    "candidates": 13,
+    "important": 13,
+    "parties": 7,
+    "part_max_une_partie": 0.308,
+    "candidates_parties_exemples": 0
+   },
+   "Sequence_Modeling_Part1.pdf": {
+    "phrases": 447,
+    "candidates": 55,
+    "important": 55,
+    "parties": 24,
+    "part_max_une_partie": 0.145,
+    "candidates_parties_exemples": 0
+   },
+   "SonarQube.pdf": {
+    "phrases": 124,
+    "candidates": 13,
+    "important": 13,
+    "parties": 8,
+    "part_max_une_partie": 0.308,
+    "candidates_parties_exemples": 5
+   },
+   "Three-Lines-Model-Updated-French.pdf": {
+    "phrases": 161,
+    "candidates": 83,
+    "important": 83,
+    "parties": 18,
+    "part_max_une_partie": 0.181,
+    "candidates_parties_exemples": 0
+   }
+  },
+  "global": {
+   "cours": 31,
+   "candidates": 1558,
+   "dans_parties_exemples": 87,
+   "part_max_une_partie_moyenne": 0.375
+  }
+ },
+ "A": {
+  "phrases": 203,
+  "par_cours": {
+   "1.Langage SQL.pdf": {
+    "n": 79,
+    "important": 26,
+    "hasard": 0.329,
+    "p@5": 0.8,
+    "p@8": 0.625,
+    "p@10": 0.6,
+    "r@8": 0.192,
+    "ndcg@8": 0.738,
+    "ap": 0.613,
+    "candidates": 33,
+    "candidates_precision": 0.576,
+    "candidates_rappel": 0.731,
+    "top8_parties_exemples": 0,
+    "top8_parties_distinctes": 5
+   },
+   "Chap2_Hadoop.pdf": {
+    "n": 56,
+    "important": 23,
+    "hasard": 0.411,
+    "p@5": 0.8,
+    "p@8": 0.875,
+    "p@10": 0.8,
+    "r@8": 0.304,
+    "ndcg@8": 0.874,
+    "ap": 0.781,
+    "candidates": 21,
+    "candidates_precision": 0.762,
+    "candidates_rappel": 0.696,
+    "top8_parties_exemples": 0,
+    "top8_parties_distinctes": 3
+   },
+   "DeepLearningIntro.pdf": {
+    "n": 68,
+    "important": 7,
+    "hasard": 0.103,
+    "p@5": 0.4,
+    "p@8": 0.25,
+    "p@10": 0.3,
+    "r@8": 0.286,
+    "ndcg@8": 0.412,
+    "ap": 0.46,
+    "candidates": 16,
+    "candidates_precision": 0.312,
+    "candidates_rappel": 0.714,
+    "top8_parties_exemples": 0,
+    "top8_parties_distinctes": 4
+   }
+  },
+  "moyenne_cours": {
+   "p@5": 0.667,
+   "p@8": 0.583,
+   "p@10": 0.567,
+   "r@8": 0.261,
+   "ndcg@8": 0.675,
+   "ap": 0.618,
+   "hasard": 0.281
+  },
+  "candidates_global": {
+   "precision": 0.571,
+   "rappel": 0.714,
+   "n": 70
+  },
+  "note": "3 cours seulement : pas d'intervalle de confiance fiable ; à lire cours par cours."
+ }
+}

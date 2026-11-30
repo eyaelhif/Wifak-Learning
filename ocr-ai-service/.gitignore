@@ -6,3 +6,7 @@ storage/uploads/
 storage/results/
 storage/vectorstores/
 .pytest_cache/
+data/oulad/
+models/engagement/results/
+data/engagement/
+models/engagement/demo_evaluation.md

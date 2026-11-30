@@ -70,6 +70,14 @@ public class Enrollment {
     private Integer quizCorrect;
     private LocalDateTime quizUpdatedAt;
 
+    // ── Passage du quiz (session surveillée) ──
+    // début et fin du quiz ; une fois terminé, plus aucune réponse n'est acceptée
+    private LocalDateTime quizStartedAt;
+    private LocalDateTime quizFinishedAt;
+    // raison de la fin : TERMINE (toutes les réponses ou bouton), QUITTE (page quittée), ONGLET (autre onglet)
+    @Column(length = 20)
+    private String quizEndReason;
+
     public Enrollment() {
         this.enrolledAt = LocalDateTime.now();
         this.progress = 0;
@@ -158,4 +166,13 @@ public class Enrollment {
 
     public LocalDateTime getQuizUpdatedAt() { return quizUpdatedAt; }
     public void setQuizUpdatedAt(LocalDateTime quizUpdatedAt) { this.quizUpdatedAt = quizUpdatedAt; }
+
+    public LocalDateTime getQuizStartedAt() { return quizStartedAt; }
+    public void setQuizStartedAt(LocalDateTime quizStartedAt) { this.quizStartedAt = quizStartedAt; }
+
+    public LocalDateTime getQuizFinishedAt() { return quizFinishedAt; }
+    public void setQuizFinishedAt(LocalDateTime quizFinishedAt) { this.quizFinishedAt = quizFinishedAt; }
+
+    public String getQuizEndReason() { return quizEndReason; }
+    public void setQuizEndReason(String quizEndReason) { this.quizEndReason = quizEndReason; }
 }

@@ -1,138 +1,254 @@
-<div class="page-container">
+<!-- Ma progression — design « Tableau dépliable » (charte de l'accueil) -->
+<div class="prog-v3">
+  <div class="bp" aria-hidden="true"></div>
 
-  <!-- Header -->
-  <div class="page-header">
-    <div class="section-label">TON PARCOURS</div>
-    <h1 class="page-title">
-      Ma <span class="text-gold">progression</span>
-    </h1>
-    <p class="page-subtitle">Les cours que tu as ouverts, ceux que tu as terminés et le temps que tu y as consacré.</p>
-  </div>
+  <!-- En-tête : titre, chiffres et carnet de bord -->
+  <header class="ph">
+    <div class="ph-txt">
+      <div class="eyebrow"><i></i>Ton parcours</div>
+      <h1>Ma <em>progression<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M6 13C70 4 200 3 294 9"/></svg></em></h1>
+      <p>Suivez vos <b>cours commencés</b>, vos <b>obligatoires</b> à terminer et les <b>notions</b> à revoir après vos quiz.</p>
+      <div class="kpis">
+        <div><b>{{ items.length }}</b><span>Cours commencés</span></div>
+        <div><b>{{ completed.length }}</b><span>Terminés</span></div>
+        <div><b>{{ formatDuration(totalStudySeconds) }}</b><span>Temps d'étude</span></div>
+      </div>
+    </div>
+
+    <div class="hbk" aria-hidden="true">
+      <div class="bk2">
+        <!-- Page de gauche : simple illustration « statistiques », sans données -->
+        <div class="pg l">
+          <div class="ill">
+            <span class="k">Mes statistiques</span>
+            <svg viewBox="0 0 200 120">
+              <defs><linearGradient id="prog-ilg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C4E8B" stop-opacity=".22"/><stop offset="1" stop-color="#1C4E8B" stop-opacity="0"/></linearGradient></defs>
+              <line x1="14" x2="190" y1="30" y2="30" class="gl"/><line x1="14" x2="190" y1="60" y2="60" class="gl"/><line x1="14" x2="190" y1="90" y2="90" class="gl"/>
+              <line x1="14" x2="14" y1="12" y2="104" class="ax"/><line x1="14" x2="190" y1="104" y2="104" class="ax"/>
+              <rect x="20" y="42" width="16" height="62" rx="3" class="br" style="--d:.2s"/>
+              <rect x="50" y="60" width="16" height="44" rx="3" class="br lt" style="--d:.28s"/>
+              <rect x="80" y="34" width="16" height="70" rx="3" class="br" style="--d:.36s"/>
+              <rect x="110" y="52" width="16" height="52" rx="3" class="br" style="--d:.44s"/>
+              <rect x="140" y="26" width="16" height="78" rx="3" class="br lt" style="--d:.52s"/>
+              <rect x="170" y="40" width="16" height="64" rx="3" class="br" style="--d:.6s"/>
+              <path d="M28 78 C45 70,48 58,58 56 S78 42,88 40 S108 50,118 46 S138 28,148 24 S168 30,178 20 L178 104 L28 104Z" fill="url(#prog-ilg)" class="ca"/>
+              <path d="M28 78 C45 70,48 58,58 56 S78 42,88 40 S108 50,118 46 S138 28,148 24 S168 30,178 20" class="cu" pathLength="1"/>
+              <circle cx="28" cy="78" r="4" class="dt" style="--d:1s"/><circle cx="88" cy="40" r="4" class="dt" style="--d:1.12s"/>
+              <circle cx="148" cy="24" r="4" class="dt" style="--d:1.24s"/><circle cx="178" cy="20" r="4" class="dt last" style="--d:1.36s"/>
+            </svg>
+            <span class="sub">Vue d'ensemble</span>
+          </div>
+        </div>
+        <div class="pg r">
+          <span class="k">Carnet de bord</span>
+          <div class="ln" style="--d:.3s">Terminés<i></i><b>{{ completed.length }}</b></div>
+          <div class="ln" style="--d:.42s">En cours<i></i><b>{{ inProgress.length }}</b></div>
+          <div class="ln" style="--d:.54s">Obligatoires à finir<i></i><b>{{ mandatoryTodo.length }}</b></div>
+          <div class="ln" style="--d:.66s">Notions à revoir<i></i><b>{{ conceptsOf('WEAK').length }}</b></div>
+          <div class="ln" style="--d:.78s">Temps d'étude<i></i><b>{{ formatDuration(totalStudySeconds) }}</b></div>
+        </div>
+      </div>
+      <span class="rib"></span>
+    </div>
+  </header>
 
   <div *ngIf="loading" class="state-box">Chargement de ta progression...</div>
   <div *ngIf="error && !loading" class="state-box is-error">
     {{ error }}
-    <button type="button" (click)="load()">Réessayer</button>
+    <button type="button" class="btn btn-o btn-sm" (click)="load()">Réessayer</button>
   </div>
 
   <!-- Aucun cours ouvert -->
-  <div *ngIf="!loading && !error && !items.length" class="empty-state">
+  <div *ngIf="!loading && !error && !items.length" class="card empty-state">
     <h2>Tu n'as encore commencé aucun cours</h2>
     <p>Ouvre un cours depuis la bibliothèque : ta progression apparaîtra ici automatiquement.</p>
-    <a routerLink="/frontoffice/courses" class="btn-primary">Parcourir les cours</a>
+    <a routerLink="/frontoffice/courses" class="btn btn-p">Parcourir les cours</a>
   </div>
 
   <ng-container *ngIf="!loading && !error && items.length">
 
-    <!-- Stats -->
-    <section class="stats-grid">
-      <div class="stat-card" style="border-top: 3px solid #0F1C3F">
-        <div class="stat-label">Cours commencés</div>
-        <div class="stat-value" style="color: #0F1C3F">{{ items.length }}</div>
+    <!-- 4 indicateurs à anneau -->
+    <section class="rk">
+      <div class="card rkc" style="--d:0s">
+        <span class="mr"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="tk"/><circle cx="20" cy="20" r="16" class="a" stroke="#1C4E8B" pathLength="100" [style.stroke-dashoffset]="ringOffset(averageProgress)"/></svg></span>
+        <div><span>Progression moyenne</span><b>{{ averageProgress }} %</b><small>{{ items.length }} cours commencé{{ items.length > 1 ? 's' : '' }}</small></div>
       </div>
-      <div class="stat-card" style="border-top: 3px solid #16a34a">
-        <div class="stat-label">Cours terminés</div>
-        <div class="stat-value" style="color: #16a34a">{{ completed.length }}</div>
+      <div class="card rkc" style="--d:.08s">
+        <span class="mr"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="tk"/><circle cx="20" cy="20" r="16" class="a" stroke="#86AEDD" pathLength="100" [style.stroke-dashoffset]="ringOffset(completedPct)"/></svg></span>
+        <div><span>Cours terminés</span><b>{{ completedPct }} %</b><small>{{ completed.length }} sur {{ items.length }}<ng-container *ngIf="toReview"> · {{ toReview }} avis à donner</ng-container></small></div>
       </div>
-      <div class="stat-card" style="border-top: 3px solid #CF293E">
-        <div class="stat-label">En cours</div>
-        <div class="stat-value" style="color: #9F2834">{{ inProgress.length }}</div>
+      <div class="card rkc" style="--d:.16s">
+        <span class="mr"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="tk"/><circle cx="20" cy="20" r="16" class="a" stroke="#CE2A3D" pathLength="100" [style.stroke-dashoffset]="ringOffset(mandatoryPct)"/></svg></span>
+        <div><span>Obligatoires faits</span><b>{{ mandatoryCourses.length ? mandatoryPct + ' %' : '—' }}</b><small>{{ mandatoryDone }} sur {{ mandatoryCourses.length }}<ng-container *ngIf="mandatoryTodo.length"> · {{ mandatoryTodo.length }} à finir</ng-container></small></div>
       </div>
-      <div class="stat-card" style="border-top: 3px solid #0b4ea2">
-        <div class="stat-label">Temps d'étude</div>
-        <div class="stat-value" style="color: #0b4ea2">{{ formatDuration(totalStudySeconds) }}</div>
+      <div class="card rkc" style="--d:.24s">
+        <span class="mr"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="tk"/><circle cx="20" cy="20" r="16" class="a" stroke="#1F9D55" pathLength="100" [style.stroke-dashoffset]="ringOffset(masteredPct)"/></svg></span>
+        <div><span>Notions maîtrisées</span><b>{{ mastery?.concepts?.length ? masteredPct + ' %' : '—' }}</b><small>{{ conceptsOf('MASTERED').length }} sur {{ mastery?.concepts?.length || 0 }}</small></div>
       </div>
     </section>
 
-    <!-- Vue d'ensemble + reprise -->
-    <div class="overview-grid">
-      <div class="glass-card overview">
-        <h3 class="chart-title">Progression globale</h3>
-        <p class="chart-subtitle">Moyenne sur les {{ items.length }} cours commencés</p>
-        <div class="overall">
-          <strong>{{ averageProgress }} %</strong>
-          <div class="skill-bar big">
-            <div class="skill-fill" [style.width.%]="animated ? averageProgress : 0"></div>
+    <div class="dash">
+      <div class="lc">
+
+        <!-- Reprendre + obligatoires, au-dessus de la liste -->
+        <div class="top2" [class.single]="!mandatoryCourses.length">
+          <div class="card resume" *ngIf="resumeCourse as course; else allDone">
+            <span class="k">Reprendre là où vous étiez</span>
+            <h3>{{ course.courseTitle }}</h3>
+            <p>{{ pageLabel(course) }}<span *ngIf="course.lastAccessedAt"> · consulté {{ relativeDate(course.lastAccessedAt) }}</span> · {{ formatDuration(course.timeSpentSeconds) }} d'étude</p>
+            <div class="row"><div class="pbx"><i [style.width.%]="animated ? progressOf(course) : 0"></i></div><em>{{ progressOf(course) }} %</em></div>
+            <a class="btn btn-p btn-sm" [routerLink]="['/frontoffice/courses', course.courseId, 'ai']">▶ Continuer</a>
           </div>
-        </div>
-        <p class="overview-note" *ngIf="toReview">
-          {{ toReview }} cours terminé{{ toReview > 1 ? 's' : '' }} en attente de ton avis.
-        </p>
-      </div>
-
-      <div class="glass-card resume" *ngIf="resumeCourse as course; else allDone">
-        <div class="section-label">REPRENDRE</div>
-        <h3 class="resume-title">{{ course.courseTitle }}</h3>
-        <p class="chart-subtitle">
-          {{ pageLabel(course) }}<span *ngIf="course.lastAccessedAt"> · consulté {{ relativeDate(course.lastAccessedAt) }}</span>
-        </p>
-        <div class="skill-bar">
-          <div class="skill-fill" [style.width.%]="animated ? progressOf(course) : 0"></div>
-        </div>
-        <a class="btn-primary" [routerLink]="['/frontoffice/courses', course.courseId, 'ai']">Continuer ({{ progressOf(course) }} %)</a>
-      </div>
-      <ng-template #allDone>
-        <div class="glass-card resume">
-          <div class="section-label">BRAVO</div>
-          <h3 class="resume-title">Tous tes cours sont terminés</h3>
-          <p class="chart-subtitle">Découvre un nouveau cours dans la bibliothèque.</p>
-          <a class="btn-primary" routerLink="/frontoffice/courses">Voir les cours</a>
-        </div>
-      </ng-template>
-    </div>
-
-    <!-- Liste des cours -->
-    <section class="courses-section">
-      <div class="list-header">
-        <h2 class="certs-title">Mes cours</h2>
-        <div class="filters" role="tablist">
-          <button type="button" [class.active]="filter === 'all'" (click)="filter = 'all'; page = 1">Tous ({{ items.length }})</button>
-          <button type="button" [class.active]="filter === 'in-progress'" (click)="filter = 'in-progress'; page = 1">En cours ({{ inProgress.length }})</button>
-          <button type="button" [class.active]="filter === 'completed'" (click)="filter = 'completed'; page = 1">Terminés ({{ completed.length }})</button>
-        </div>
-      </div>
-
-      <p class="state-box" *ngIf="!visibleItems.length">Aucun cours dans cette catégorie.</p>
-
-      <div class="course-list">
-        <article class="course-row" *ngFor="let item of visibleItems | paginate:page:8; trackBy: trackByCourse" [class.is-completed]="item.completed">
-          <div class="course-main">
-            <div class="course-top">
-              <span class="badge" [class.badge-done]="item.completed">{{ item.completed ? 'Terminé' : 'En cours' }}</span>
-              <span class="course-category" *ngIf="item.courseCategory">{{ item.courseCategory }}</span>
+          <ng-template #allDone>
+            <div class="card resume">
+              <span class="k">Bravo</span>
+              <h3>Tous tes cours sont terminés</h3>
+              <p>Découvre un nouveau cours dans la bibliothèque.</p>
+              <a class="btn btn-p btn-sm" routerLink="/frontoffice/courses">Voir les cours</a>
             </div>
-            <h3 class="course-title">{{ item.courseTitle }}</h3>
-            <div class="course-meta">
-              <span *ngIf="pageLabel(item)">{{ pageLabel(item) }}</span>
-              <span>{{ formatDuration(item.timeSpentSeconds) }} d'étude</span>
-              <span *ngIf="item.quizAnswered && item.quizTotal">Quiz : {{ item.quizCorrect || 0 }}/{{ item.quizTotal }} bonnes réponses</span>
-              <span *ngIf="item.completed && item.completedAt">Terminé {{ relativeDate(item.completedAt) }}</span>
-              <span *ngIf="!item.completed && item.lastAccessedAt">Consulté {{ relativeDate(item.lastAccessedAt) }}</span>
-            </div>
-            <div class="row-progress">
-              <div class="skill-bar">
-                <div class="skill-fill" [class.done]="item.completed" [style.width.%]="animated ? progressOf(item) : 0"></div>
-              </div>
-              <span class="skill-pct">{{ progressOf(item) }} %</span>
-            </div>
-          </div>
+          </ng-template>
 
-          <div class="course-actions">
-            <ng-container *ngIf="item.completed">
-              <div class="my-rating" *ngIf="item.myRating; else rateIt">
-                <span class="stars"><span *ngFor="let n of starValues" [class.on]="n <= (item.myRating || 0)">★</span></span>
-                <small>Ta note</small>
-              </div>
-              <ng-template #rateIt>
-                <a class="btn-outline" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']" [queryParams]="{ page: 'avis' }">Donner mon avis</a>
-              </ng-template>
-              <a class="btn-link" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">Revoir le cours</a>
+          <div class="card oblig" *ngIf="mandatoryCourses.length">
+            <h3>Obligatoires à terminer<em *ngIf="mandatoryTodo.length">{{ mandatoryTodo.length }}</em></h3>
+            <ng-container *ngIf="mandatoryTodo.length; else allMandatoryDone">
+              <a class="ob-row" *ngFor="let m of mandatoryTodo; trackBy: trackByMandatory"
+                 [routerLink]="['/frontoffice/courses', m.id, 'ai']" [attr.title]="deadlineLabel(m) || null">
+                <span class="spn"></span>
+                <div class="tx"><b>{{ m.title }}</b><small>{{ m.progress === null ? 'Pas encore commencé' : m.progress + ' % fait' }}</small></div>
+                <span class="dl" *ngIf="m.deadline" [class.late]="(m.daysLeft ?? 0) < 0"
+                      [class.soon]="(m.daysLeft ?? 99) >= 0 && (m.daysLeft ?? 99) <= 7">{{ deadlineChip(m) }}</span>
+                <span class="go">{{ m.progress === null ? 'Commencer' : 'Continuer' }} →</span>
+              </a>
             </ng-container>
-            <a *ngIf="!item.completed" class="btn-primary" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">Continuer</a>
+            <ng-template #allMandatoryDone>
+              <p class="ok-note">Tous tes cours obligatoires sont terminés ({{ mandatoryCourses.length }}).</p>
+            </ng-template>
           </div>
-        </article>
+        </div>
+
+        <!-- Tableau des cours dépliable -->
+        <div class="sh2">
+          <div><span class="lab">Mes cours</span><h2>Tableau des cours</h2></div>
+          <div class="fl" role="tablist">
+            <button type="button" [class.on]="filter === 'all'" (click)="filter = 'all'; page = 1">Tous ({{ items.length }})</button>
+            <button type="button" [class.on]="filter === 'in-progress'" (click)="filter = 'in-progress'; page = 1">En cours ({{ inProgress.length }})</button>
+            <button type="button" [class.on]="filter === 'completed'" (click)="filter = 'completed'; page = 1">Terminés ({{ completed.length }})</button>
+          </div>
+        </div>
+
+        <p class="state-box" *ngIf="!visibleItems.length">Aucun cours dans cette catégorie.</p>
+
+        <div class="card tbl" *ngIf="visibleItems.length">
+          <div class="tr h"><span></span><span>Cours</span><span>Pages</span><span>Temps</span><span>Avancée</span><span></span></div>
+          <div class="xr" *ngFor="let item of visibleItems | paginate:page:8; trackBy: trackByCourse" [class.open]="openId === item.courseId">
+            <div class="tr" role="button" tabindex="0" (click)="toggleRow(item.courseId)" (keydown.enter)="toggleRow(item.courseId)"
+                 [attr.aria-expanded]="openId === item.courseId">
+              <span class="mbk" [class.ob]="isMandatory(item.courseId)"><u>{{ coverTag(item) }}</u><s *ngIf="item.completed">✓</s></span>
+              <div class="tt"><b>{{ item.courseTitle }}</b>
+                <small><ng-container *ngIf="item.courseCategory">{{ item.courseCategory }}</ng-container><span class="obt" *ngIf="isMandatory(item.courseId)"> · Obligatoire</span><ng-container *ngIf="item.completed"> · Terminé</ng-container></small></div>
+              <span class="num">{{ shortPages(item) }}</span>
+              <span class="num">{{ formatDuration(item.timeSpentSeconds) }}</span>
+              <span class="mr sm">
+                <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="16" class="tk"/><circle cx="20" cy="20" r="16" class="a" pathLength="100"
+                  [attr.stroke]="item.completed ? '#1F9D55' : (isMandatory(item.courseId) ? '#86AEDD' : '#1C4E8B')" [style.stroke-dashoffset]="ringOffset(progressOf(item))"/></svg>
+                <b>{{ progressOf(item) }}</b>
+              </span>
+              <span class="chev" aria-hidden="true">⌄</span>
+            </div>
+            <div class="xd">
+              <div class="xg">
+                <div><span>Quiz</span><b>{{ item.quizAnswered && item.quizTotal ? (item.quizCorrect || 0) + '/' + item.quizTotal + ' bonnes réponses' : 'Pas encore de quiz' }}</b></div>
+                <div><span>{{ item.completed ? 'Terminé' : 'Dernière visite' }}</span>
+                  <b>{{ item.completed ? (relativeDate(item.completedAt) || '—') : (relativeDate(item.lastAccessedAt) || '—') }}</b></div>
+                <div class="nts"><span>Notions de ce cours</span>
+                  <ng-container *ngIf="conceptsOfCourse(item.courseId).length; else noNotion">
+                    <a class="bub" *ngFor="let c of conceptsOfCourse(item.courseId); trackBy: trackByConcept"
+                       [class.w]="c.level === 'WEAK'" [class.l]="c.level === 'LEARNING'" [class.m]="c.level === 'MASTERED'"
+                       [routerLink]="['/frontoffice/courses', item.courseId, 'ai']" [queryParams]="conceptParams(c)"
+                       title="Revoir cette notion dans le cours">{{ c.concept }} {{ percent(c.score) }} %</a>
+                  </ng-container>
+                  <ng-template #noNotion><b>—</b></ng-template>
+                </div>
+                <div class="xa">
+                  <ng-container *ngIf="item.completed">
+                    <span class="stars" *ngIf="item.myRating; else rateIt" title="Ta note"><span *ngFor="let n of starValues" [class.on]="n <= (item.myRating || 0)">★</span></span>
+                    <ng-template #rateIt>
+                      <a class="lk" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']" [queryParams]="{ page: 'avis' }">Donner mon avis →</a>
+                    </ng-template>
+                    <a class="btn btn-o btn-sm" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">Revoir le cours</a>
+                  </ng-container>
+                  <a *ngIf="!item.completed" class="btn btn-p btn-sm" [routerLink]="['/frontoffice/courses', item.courseId, 'ai']">▶ Continuer</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <app-pagination [total]="visibleItems.length" [(page)]="page" [pageSize]="8" label="cours"></app-pagination>
       </div>
-      <app-pagination [total]="visibleItems.length" [(page)]="page" [pageSize]="8" label="cours"></app-pagination>
-    </section>
+
+      <!-- Colonne : mes notions (réponses aux quiz) -->
+      <aside class="asd">
+        <div class="card asc">
+          <h3>Mes notions</h3>
+          <p class="hint">Estimé à partir de tes réponses aux quiz, en tenant compte de leur difficulté et de leur date.</p>
+
+          <p *ngIf="masteryLoading" class="hint">Calcul en cours...</p>
+          <p *ngIf="masteryError && !masteryLoading" class="hint">{{ masteryError }}</p>
+          <ng-container *ngIf="mastery && !masteryLoading">
+            <p class="hint" *ngIf="!mastery.available || !mastery.concepts.length">{{ mastery.message || 'Réponds à un quiz pour voir tes notions.' }}</p>
+
+            <ng-container *ngIf="mastery.concepts.length">
+              <div class="nbar">
+                <i class="w" [style.flex]="conceptsOf('WEAK').length"></i>
+                <i class="l" [style.flex]="conceptsOf('LEARNING').length"></i>
+                <i class="m" [style.flex]="conceptsOf('MASTERED').length"></i>
+              </div>
+
+              <!-- À revoir -->
+              <div class="ng w">
+                <div class="nh"><b>{{ conceptsOf('WEAK').length }}</b><span>À revoir</span></div>
+                <p class="ok-note" *ngIf="!conceptsOf('WEAK').length">Aucune notion à revoir pour l'instant.</p>
+                <a class="nt" *ngFor="let c of conceptsOf('WEAK') | paginate:weakPage:conceptPageSize; trackBy: trackByConcept"
+                   [class.is-link]="!!c.courseId" [routerLink]="c.courseId ? ['/frontoffice/courses', c.courseId, 'ai'] : null"
+                   [queryParams]="conceptParams(c)" [attr.title]="c.courseId ? 'Revoir cette notion dans le cours' : null">
+                  <div class="r"><b>{{ c.concept }}</b><em>{{ percent(c.score) }} %</em></div>
+                  <div class="r"><small>{{ c.correct }}/{{ c.answers }} bonne{{ c.correct > 1 ? 's' : '' }} réponse{{ c.correct > 1 ? 's' : '' }}<span *ngIf="c.courses.length"> · {{ c.courses.join(', ') }}</span></small>
+                    <span class="go" *ngIf="c.courseId">{{ c.page ? 'Revoir p. ' + c.page : 'Revoir' }} →</span></div>
+                </a>
+                <app-pagination *ngIf="conceptsOf('WEAK').length" [total]="conceptsOf('WEAK').length" [(page)]="weakPage"
+                                [pageSize]="conceptPageSize" label="notions"></app-pagination>
+              </div>
+
+              <!-- En cours d'apprentissage -->
+              <div class="ng l" *ngIf="conceptsOf('LEARNING').length">
+                <div class="nh"><b>{{ conceptsOf('LEARNING').length }}</b><span>En cours</span></div>
+                <a class="nt" *ngFor="let c of conceptsOf('LEARNING') | paginate:learningPage:conceptPageSize; trackBy: trackByConcept"
+                   [class.is-link]="!!c.courseId" [routerLink]="c.courseId ? ['/frontoffice/courses', c.courseId, 'ai'] : null"
+                   [queryParams]="conceptParams(c)" [attr.title]="c.courseId ? 'Revoir cette notion dans le cours' : null">
+                  <div class="r"><b>{{ c.concept }}</b><em>{{ percent(c.score) }} %</em></div>
+                  <div class="r"><small>{{ c.correct }}/{{ c.answers }} bonne{{ c.correct > 1 ? 's' : '' }} réponse{{ c.correct > 1 ? 's' : '' }}<span *ngIf="c.effectiveAnswers < 3"> · pas encore assez de réponses</span></small>
+                    <span class="go" *ngIf="c.courseId">{{ c.page ? 'Revoir p. ' + c.page : 'Revoir' }} →</span></div>
+                </a>
+                <app-pagination [total]="conceptsOf('LEARNING').length" [(page)]="learningPage" [pageSize]="conceptPageSize" label="notions"></app-pagination>
+              </div>
+
+              <!-- Maîtrisées -->
+              <div class="ng m" *ngIf="conceptsOf('MASTERED').length">
+                <div class="nh"><b>{{ conceptsOf('MASTERED').length }}</b><span>Maîtrisée{{ conceptsOf('MASTERED').length > 1 ? 's' : '' }}</span></div>
+                <div class="chips">
+                  <a class="bub m" *ngFor="let c of conceptsOf('MASTERED'); trackBy: trackByConcept"
+                     [routerLink]="c.courseId ? ['/frontoffice/courses', c.courseId, 'ai'] : null" [queryParams]="conceptParams(c)">{{ c.concept }}</a>
+                </div>
+              </div>
+
+              <p class="foot">
+                Le pourcentage est la chance estimée de réussir une question de difficulté moyenne sur la notion.
+                Une notion est « maîtrisée » à partir de 55 % avec au moins 3 réponses récentes.
+              </p>
+            </ng-container>
+          </ng-container>
+        </div>
+      </aside>
+    </div>
   </ng-container>
 </div>

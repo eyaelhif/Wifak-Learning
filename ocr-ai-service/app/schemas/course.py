@@ -67,19 +67,15 @@ class Chapter(BaseModel):
     images: list[str] = Field(default_factory=list)
 
 
-class Flashcard(BaseModel):
-    question: str
-    answer: str
-    difficulty: str = "medium"
-    source: str | None = None
-
-
 class QuizQuestion(BaseModel):
     question: str
     options: list[str]
     correct_answer: str
     explanation: str
     difficulty: str = "medium"
+    # notion évaluée (partie du cours) et page source : servent à la maîtrise par notion
+    concept: str | None = None
+    page: int | None = None
 
 
 class CourseAnalysisResponse(BaseModel):
@@ -98,11 +94,14 @@ class CourseAnalysisResponse(BaseModel):
     tables: list[TextBlock]
     examples: list[TextBlock]
     important_concepts: list[str]
-    flashcards: list[Flashcard]
     quiz: list[QuizQuestion]
     structured_content: list[TextBlock]
     metadata: dict[str, Any]
     created_at: datetime
+    # Document hiérarchique pour le lecteur du frontoffice (titres sur 3
+    # niveaux, paragraphes, listes, tableaux, figures, légendes), voir
+    # app/services/course_document.py. Absent des analyses plus anciennes.
+    document: dict[str, Any] | None = None
 
 
 class AskRequest(BaseModel):
@@ -115,6 +114,41 @@ class AskResponse(BaseModel):
     question: str
     answer: str
     sources: list[TextBlock]
+
+
+# ── assistant de la plateforme : questions sur TOUS les cours publiés ──────────
+class CourseRef(BaseModel):
+    """Cours publié transmis par le backend : identifiant de l'analyse (service IA) + cours (base)."""
+    python_course_id: str
+    course_id: int | str | None = None
+    title: str | None = None
+
+
+class AskAllRequest(BaseModel):
+    question: str = Field(min_length=3, max_length=1000)
+    courses: list[CourseRef] = Field(default_factory=list)
+    top_k: int | None = Field(default=None, ge=1, le=10)
+
+
+class CourseLink(BaseModel):
+    course_id: int | str | None = None
+    python_course_id: str | None = None
+    title: str | None = None
+
+
+class AskAllSource(TextBlock):
+    course_id: int | str | None = None
+    course_title: str | None = None
+
+
+class AskAllResponse(BaseModel):
+    question: str
+    answer: str
+    found: bool
+    mode: str                                   # llm | extractive | catalog | not_found | no_course
+    course: CourseLink | None = None            # cours qui a servi à répondre
+    sources: list[AskAllSource] = Field(default_factory=list)
+    related: list[CourseLink] = Field(default_factory=list)   # autres cours qui parlent du sujet
 
 
 class SearchResponse(BaseModel):

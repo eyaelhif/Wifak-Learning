@@ -1,0 +1,1160 @@
+{
+ "tag": "diag78",
+ "force_ocr": false,
+ "docs": {
+  "ae253a11-91bf-4eff-86eb-4abcba47d517": {
+   "title": "Chapitre 3 : les services Web REST",
+   "pages": {
+    "1": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Chapitre 3 : les services Web REST",
+       "level": 1
+      },
+      {
+       "text": "Architecture REST :",
+       "level": 2
+      },
+      {
+       "text": "Fonctionnement d’un Service Web REST",
+       "level": 2
+      }
+     ],
+     "n_text": 10
+    },
+    "2": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Description des étapes clés :",
+       "level": 2
+      }
+     ],
+     "n_text": 1
+    },
+    "3": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Principes de REST",
+       "level": 2
+      },
+      {
+       "text": "Précédent",
+       "level": 2
+      },
+      {
+       "text": "Suivant",
+       "level": 2
+      },
+      {
+       "text": "Explication des éléments :",
+       "level": 1
+      }
+     ],
+     "n_text": 11
+    },
+    "4": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "L'approche de développement d’un Service Web RES",
+       "level": 2
+      },
+      {
+       "text": "@Path",
+       "level": 2
+      }
+     ],
+     "n_text": 11
+    },
+    "5": {
+     "ocr": false,
+     "headings": [],
+     "n_text": 20
+    },
+    "6": {
+     "ocr": false,
+     "headings": [],
+     "n_text": 11
+    },
+    "7": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "L' annotation @PATH",
+       "level": 2
+      }
+     ],
+     "n_text": 13
+    },
+    "8": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Les Annotations : @GET, @POST, @PUT,@DELETE",
+       "level": 2
+      }
+     ],
+     "n_text": 20
+    },
+    "9": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Paramètres des requêtes",
+       "level": 2
+      }
+     ],
+     "n_text": 20
+    },
+    "10": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Mise en place du projet",
+       "level": 2
+      }
+     ],
+     "n_text": 16
+    },
+    "11": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Partie 1 : Classe d'Application",
+       "level": 1
+      },
+      {
+       "text": "Securiser l’acces aux services a travers les jetons JWT",
+       "level": 2
+      },
+      {
+       "text": "Avantages :",
+       "level": 2
+      },
+      {
+       "text": "Inconvénients :",
+       "level": 2
+      }
+     ],
+     "n_text": 17
+    },
+    "12": {
+     "ocr": false,
+     "headings": [],
+     "n_text": 1
+    },
+    "13": {
+     "ocr": false,
+     "headings": [],
+     "n_text": 3
+    },
+    "14": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Principe de fonctionnement du JWT pour l'authentification et l'autorisation",
+       "level": 2
+      },
+      {
+       "text": "Consommation des ressources sécurisées :",
+       "level": 2
+      }
+     ],
+     "n_text": 25
+    },
+    "15": {
+     "ocr": false,
+     "headings": [
+      {
+       "text": "Sécuriser une ressource et la tester :",
+       "level": 2
+      }
+     ],
+     "n_text": 7
+    },
+    "16": {
+     "ocr": true,
+     "headings": [],
+     "n_text": 2
+    }
+   },
+   "blocks": [
+    {
+     "type": "chapter_title",
+     "title": "Chapitre 3 : les services Web REST",
+     "page": 1
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Architecture REST :",
+     "page": 1
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Fonctionnement d’un Service Web REST",
+     "page": 1
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Description des étapes clés :",
+     "page": 2
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Principes de REST",
+     "page": 3
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Précédent",
+     "page": 3
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Suivant",
+     "page": 3
+    },
+    {
+     "type": "chapter_title",
+     "title": "Explication des éléments :",
+     "page": 3
+    },
+    {
+     "type": "subchapter_title",
+     "title": "L'approche de développement d’un Service Web RES",
+     "page": 4
+    },
+    {
+     "type": "subchapter_title",
+     "title": "@Path",
+     "page": 4
+    },
+    {
+     "type": "subchapter_title",
+     "title": "L' annotation @PATH",
+     "page": 7
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Les Annotations : @GET, @POST, @PUT,@DELETE",
+     "page": 8
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Paramètres des requêtes",
+     "page": 9
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Mise en place du projet",
+     "page": 10
+    },
+    {
+     "type": "chapter_title",
+     "title": "Partie 1 : Classe d'Application",
+     "page": 11
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Securiser l’acces aux services a travers les jetons JWT",
+     "page": 11
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Avantages :",
+     "page": 11
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Inconvénients :",
+     "page": 11
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Principe de fonctionnement du JWT pour l'authentification et l'autorisation",
+     "page": 14
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Consommation des ressources sécurisées :",
+     "page": 14
+    },
+    {
+     "type": "subchapter_title",
+     "title": "Sécuriser une ressource et la tester :",
+     "page": 15
+    }
+   ],
+   "seconds": 6.0,
+   "diag": {
+    "lines": {
+     "5": [
+      {
+       "text": "public class UserResource {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        72,
+        249,
+        83
+       ]
+      },
+      {
+       "text": "@Path( \"/{id}\" )",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        84,
+        192,
+        94
+       ]
+      },
+      {
+       "text": "public Response getUser( @PathParam( \"id\" ) String id) {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        96,
+        438,
+        106
+       ]
+      },
+      {
+       "text": "// Logic to retrieve user",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        107,
+        286,
+        118
+       ]
+      },
+      {
+       "text": "}",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        119,
+        110,
+        130
+       ]
+      },
+      {
+       "text": "}",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        131,
+        85,
+        142
+       ]
+      },
+      {
+       "text": "@GET, @PUT, @POST, @DELETE",
+       "size": 18.0,
+       "font": "Arial-ItalicMT",
+       "bold": false,
+       "bbox": [
+        72,
+        151,
+        374,
+        178
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        179,
+        61,
+        191
+       ]
+      },
+      {
+       "text": "Fonction : Définit l’action implémentée par le service.",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        179,
+        337,
+        191
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        191,
+        61,
+        203
+       ]
+      },
+      {
+       "text": "Détails : Ces annotations sont utilisées pour associer des méthodes Java à des méthodes",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        191,
+        515,
+        204
+       ]
+      },
+      {
+       "text": "HTTP spécifiques. Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        204,
+        513,
+        216
+       ]
+      },
+      {
+       "text": "utilisée pour accéder à une ressource particulière.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        216,
+        319,
+        229
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        229,
+        61,
+        241
+       ]
+      },
+      {
+       "text": "@GET : Utilisé pour les requêtes de récupération de données.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        229,
+        379,
+        242
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        242,
+        61,
+        254
+       ]
+      },
+      {
+       "text": "@PUT : Utilisé pour les requêtes de mise à jour de données.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        242,
+        371,
+        254
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        254,
+        61,
+        267
+       ]
+      },
+      {
+       "text": "@POST : Utilisé pour les requêtes de création de nouvelles données.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        254,
+        414,
+        267
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        267,
+        61,
+        279
+       ]
+      },
+      {
+       "text": "@DELETE : Utilisé pour les requêtes de suppression de données.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        267,
+        398,
+        279
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        280,
+        61,
+        292
+       ]
+      },
+      {
+       "text": "Exemple :",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        280,
+        127,
+        292
+       ]
+      },
+      {
+       "text": "@GET",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        305,
+        104,
+        315
+       ]
+      },
+      {
+       "text": "@Path(\"/{id}\")",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        317,
+        167,
+        327
+       ]
+      },
+      {
+       "text": "public Response getUser (@PathParam(\"id\") String id) {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        328,
+        412,
+        339
+       ]
+      },
+      {
+       "text": "// Logic to retrieve user",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        340,
+        261,
+        351
+       ]
+      },
+      {
+       "text": "}",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        352,
+        85,
+        363
+       ]
+      },
+      {
+       "text": "@POST",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        376,
+        110,
+        387
+       ]
+      },
+      {
+       "text": "@Consumes(MediaType.APPLICATION_JSON)",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        388,
+        312,
+        399
+       ]
+      },
+      {
+       "text": "public Response createUser (User user) {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        400,
+        324,
+        411
+       ]
+      },
+      {
+       "text": "// Logic to create user",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        412,
+        249,
+        422
+       ]
+      },
+      {
+       "text": "}",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        424,
+        85,
+        435
+       ]
+      },
+      {
+       "text": "@Produces",
+       "size": 18.0,
+       "font": "Arial-ItalicMT",
+       "bold": false,
+       "bbox": [
+        72,
+        437,
+        171,
+        457
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        459,
+        61,
+        471
+       ]
+      },
+      {
+       "text": "Fonction : Spécifie le type de la réponse du service.",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        459,
+        331,
+        471
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        472,
+        61,
+        484
+       ]
+      },
+      {
+       "text": "Détails : Cette annotation indique le type de média (MIME type) que la méthode peut",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        472,
+        489,
+        484
+       ]
+      },
+      {
+       "text": "produire en réponse à une requête. Par exemple, application/json, application/xml, etc. Elle",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        484,
+        518,
+        497
+       ]
+      },
+      {
+       "text": "permet de contrôler le format de sortie des données.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        497,
+        331,
+        509
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        510,
+        61,
+        522
+       ]
+      },
+      {
+       "text": "Exemple :",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        510,
+        127,
+        522
+       ]
+      },
+      {
+       "text": "@GET",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        535,
+        104,
+        545
+       ]
+      },
+      {
+       "text": "@Produces(MediaType.APPLICATION_JSON)",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        547,
+        312,
+        557
+       ]
+      },
+      {
+       "text": "public Response getUser (@PathParam(\"id\") String id) {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        558,
+        412,
+        569
+       ]
+      },
+      {
+       "text": "User user = // Logic to retrieve user",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        570,
+        337,
+        581
+       ]
+      },
+      {
+       "text": "return Response.ok(user).build();",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        582,
+        312,
+        593
+       ]
+      },
+      {
+       "text": "}",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        594,
+        85,
+        605
+       ]
+      },
+      {
+       "text": "@Consumes",
+       "size": 18.0,
+       "font": "Arial-ItalicMT",
+       "bold": false,
+       "bbox": [
+        72,
+        608,
+        181,
+        628
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        630,
+        61,
+        642
+       ]
+      },
+      {
+       "text": "Fonction : Spécifie le type accepté en entrée du service.",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        630,
+        353,
+        642
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        642,
+        61,
+        654
+       ]
+      },
+      {
+       "text": "Détails : Cette annotation indique le type de média que la méthode peut consommer dans la",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        642,
+        525,
+        654
+       ]
+      },
+      {
+       "text": "requête. Par exemple, application/json, application/xml, etc. Elle permet de définir le format",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        655,
+        518,
+        667
+       ]
+      },
+      {
+       "text": "des données d'entrée que la méthode peut traiter.",
+       "size": 11.0,
+       "font": "Helvetica",
+       "bold": false,
+       "bbox": [
+        72,
+        667,
+        318,
+        680
+       ]
+      },
+      {
+       "text": "•",
+       "size": 10.0,
+       "font": "SymbolMT",
+       "bold": false,
+       "bbox": [
+        54,
+        680,
+        61,
+        692
+       ]
+      },
+      {
+       "text": "Exemple :",
+       "size": 11.0,
+       "font": "Helvetica,Bold",
+       "bold": false,
+       "bbox": [
+        72,
+        680,
+        127,
+        692
+       ]
+      },
+      {
+       "text": "@POST",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        705,
+        110,
+        716
+       ]
+      },
+      {
+       "text": "@Consumes(MediaType.APPLICATION_JSON)",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        717,
+        312,
+        728
+       ]
+      },
+      {
+       "text": "public Response createUser (User user) {",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        729,
+        324,
+        740
+       ]
+      },
+      {
+       "text": "// Logic to create user",
+       "size": 10.6,
+       "font": "CourierNewPSMT",
+       "bold": false,
+       "bbox": [
+        72,
+        741,
+        249,
+        751
+       ]
+      }
+     ]
+    },
+    "elements": {
+     "5": [
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "public class UserResource { @Path(\"/{id}\")",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "public Response getUser(@PathParam(\"id\") String id) { // Logic to retrieve user",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@GET, @PUT, @POST, @DELETE",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Fonction : Définit l’action implémentée par le service.",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Détails : Ces annotations sont utilisées pour associer des méthodes Java à des méthodes HTTP spécifiques. Elles indiquent quelle méthode HTTP (GET, PUT, POST, DELETE) est utilisée pour accéder à une ressource particulière. @GET : Utilisé pour les requêtes de récupération de données. @PUT : Utilisé pour les requêtes de mise à jour de données. @POST : Utilisé pour les requêtes de création de nouvelles données. @DELETE : Utilisé pour les requêtes de suppression de données. Exemple :",
+       "bold": true
+      },
+      {
+       "kind": "image"
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@GET @Path(\"/{id}\")",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "public Response getUser(@PathParam(\"id\") String id) { // Logic to retrieve user",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@POST @Consumes(MediaType.APPLICATION_JSON) public Response createUser(User user) { // Logic to create user",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@Produces",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Fonction : Spécifie le type de la réponse du service.",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Détails : Cette annotation indique le type de média (MIME type) que la méthode peut produire en réponse à une requête. Par exemple, application/json, application/xml, etc. Elle permet de contrôler le format de sortie des données.",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Exemple :",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@GET @Produces(MediaType.APPLICATION_JSON)",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "public Response getUser(@PathParam(\"id\") String id) { User user = // Logic to retrieve user return Response.ok(user).build();",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@Consumes",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Fonction : Spécifie le type accepté en entrée du service.",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Détails : Cette annotation indique le type de média que la méthode peut consommer dans la requête. Par exemple, application/json, application/xml, etc. Elle permet de définir le format des données d'entrée que la méthode peut traiter.",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "Exemple :",
+       "bold": true
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "@POST @Consumes(MediaType.APPLICATION_JSON)",
+       "bold": false
+      },
+      {
+       "kind": "text",
+       "level": 0,
+       "text": "public Response createUser(User user) { // Logic to create user",
+       "bold": false
+      }
+     ]
+    }
+   }
+  }
+ },
+ "seconds": 6.0
+}

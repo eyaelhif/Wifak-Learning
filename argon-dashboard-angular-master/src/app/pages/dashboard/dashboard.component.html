@@ -1,192 +1,143 @@
 <div class="dashboard-container">
-  <!-- Header -->
+  <!-- En-tête -->
   <div class="dashboard-header">
     <div class="header-content">
       <div class="header-text">
         <p class="header-date">{{ today }}</p>
         <h1 class="header-title">Bon retour{{ firstName ? ', ' + firstName : '' }}.</h1>
-        <p class="header-subtitle">
-          Une banque se construit sur la confiance, gagnée une décision après l'autre. Vous avez <strong>2 leçons</strong> à terminer cette semaine.
+        <p class="header-subtitle" *ngIf="kpis as k">
+          <ng-container *ngIf="k.pendingCourses > 0; else noPending">
+            <strong>{{ k.pendingCourses }} cours</strong> {{ k.pendingCourses > 1 ? 'attendent' : 'attend' }} votre validation.
+          </ng-container>
+          <ng-template #noPending>Aucun cours n'attend de validation.</ng-template>
+          {{ k.activeUsers7d }} utilisateur{{ k.activeUsers7d > 1 ? 's' : '' }} actif{{ k.activeUsers7d > 1 ? 's' : '' }} ces 7 derniers jours.
         </p>
+        <p class="header-subtitle" *ngIf="!kpis && !loading">Voici les raccourcis de l'administration de Wifak Learning.</p>
       </div>
-      <button class="btn-resume">
-        <i class="fas fa-play"></i>
-        <span>Reprendre la formation</span>
-      </button>
+      <a class="btn-resume" [routerLink]="kpis && kpis.pendingCourses > 0 ? '/admin/publications' : '/admin/courses'">
+        <i class="fas" [ngClass]="kpis && kpis.pendingCourses > 0 ? 'fa-clipboard-check' : 'fa-book'"></i>
+        <span>{{ kpis && kpis.pendingCourses > 0 ? 'Voir les validations' : 'Gérer les cours' }}</span>
+      </a>
     </div>
 
-    <!-- Stats row -->
-    <div class="stats-grid">
+    <!-- Chiffres clés (réels) -->
+    <div class="stats-grid" *ngIf="kpis as k">
       <div class="stat-card">
-        <p class="stat-label">Cours terminés</p>
-        <p class="stat-value" style="color: #1b2b5e;">14</p>
+        <p class="stat-label">Utilisateurs actifs (7 j)</p>
+        <p class="stat-value" style="color: #1b2b5e;">{{ formatNumber(k.activeUsers7d) }}</p>
+        <p class="stat-hint">sur {{ formatNumber(k.totalUsers) }} comptes</p>
       </div>
       <div class="stat-card">
-        <p class="stat-label">Points ce mois-ci</p>
-        <p class="stat-value" style="color: #c0392b;">2 840</p>
+        <p class="stat-label">Cours publiés</p>
+        <p class="stat-value" style="color: #c0392b;">{{ formatNumber(k.publishedCourses) }}</p>
+        <p class="stat-hint">sur {{ formatNumber(k.totalCourses) }} cours</p>
       </div>
       <div class="stat-card">
-        <p class="stat-label">Certificats</p>
-        <p class="stat-value" style="color: #c9a84c;">6</p>
+        <p class="stat-label">Formations terminées</p>
+        <p class="stat-value" style="color: #c9a84c;">{{ percent(k.completionRate) }}</p>
+        <p class="stat-hint">{{ formatNumber(k.completions) }} sur {{ formatNumber(k.enrollments) }} inscriptions</p>
       </div>
       <div class="stat-card">
-        <p class="stat-label">Série (jours)</p>
-        <p class="stat-value" style="color: #2f7d78;">12</p>
+        <p class="stat-label">Réussite aux quiz</p>
+        <p class="stat-value" style="color: #2f7d78;">{{ percent(k.quizSuccessRate) }}</p>
+        <p class="stat-hint">{{ formatNumber(k.quizAnswered) }} réponses</p>
       </div>
     </div>
   </div>
 
-  <!-- Main Content -->
   <div class="dashboard-content">
-    <!-- Two-column grid -->
-    <div class="content-grid">
-      <!-- Left column -->
-      <section class="content-main">
-        <!-- Continue learning hero -->
-        <div class="continue-card">
-          <div class="continue-content">
-            <span class="continue-label">Chapitre 2 - Leçon 3 - Continuer</span>
-            <h2 class="continue-title">Signaux d'alerte dans la surveillance des transactions</h2>
-            <p class="continue-course">Les essentiels de la LBA</p>
-
-            <div class="progress-section">
-              <div class="progress-bar-container">
-                <div class="progress-bar">
-                  <div class="progress-fill" style="width: 65%;"></div>
-                </div>
-              </div>
-              <div class="progress-info">
-                <span>65 % terminé</span>
-                <span>18 min restantes</span>
-              </div>
-            </div>
-
-            <button class="btn-resume-lesson">
-              <i class="fas fa-play"></i> Reprendre la leçon
-            </button>
-          </div>
-        </div>
-
-        <!-- Recommended grid -->
-        <div class="recommended-section">
-          <div class="section-header">
-            <div>
-              <h2 class="section-title">Recommandé pour vous</h2>
-              <p class="section-subtitle">Sélectionné selon votre rôle et votre activité récente</p>
-            </div>
-            <a routerLink="/admin/courses" class="browse-link">Voir le catalogue <i class="fas fa-arrow-right"></i></a>
-          </div>
-          <div class="courses-grid">
-            <div class="course-card" *ngFor="let course of recommendedCourses">
-              <img class="course-cover" [src]="course.cover" [alt]="course.title">
-              <div class="course-info">
-                <h3 class="course-title">{{ course.title }}</h3>
-                <p class="course-instructor">{{ course.instructor }}</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Right column (sidebar) -->
-      <aside class="content-sidebar">
-        <!-- Daily Challenge -->
-        <div class="sidebar-card">
-          <div class="card-header">
-            <h3 class="card-title">Défi du jour</h3>
-            <span class="timer">
-              <i class="fas fa-clock"></i> 14:32
-            </span>
-          </div>
-          <p class="challenge-question">Lequel de ces éléments est un signal d'alerte dans la surveillance des transactions ?</p>
-          <div class="options-list">
-            <button class="option-btn" *ngFor="let option of dailyOptions; let i = index" 
-              (click)="selectOption(i)" [class.selected]="pickedOption === i">
-              {{ option }}
-            </button>
-          </div>
-          <p class="challenge-result" *ngIf="pickedOption !== null">
-            +{{ pickedOption === 3 ? 50 : 10 }} points gagnés - Nouveau défi demain.
-          </p>
-        </div>
-
-        <!-- Top learners -->
-        <div class="sidebar-card">
-          <div class="card-header">
-            <h3 class="card-title">Meilleurs apprenants</h3>
-            <a routerLink="/admin/users" class="view-all">Tout voir</a>
-          </div>
-          <div class="leaderboard">
-            <div class="learner-item" *ngFor="let learner of topLearners; let i = index">
-              <span class="rank">{{ i + 1 }}</span>
-              <div class="avatar" [style.background]="learner.avatarBg">{{ learner.avatar }}</div>
-              <div class="learner-info">
-                <p class="learner-name">{{ learner.name }} <span *ngIf="learner.you" class="you-badge">(vous)</span></p>
-                <p class="learner-dept">{{ learner.dept }}</p>
-              </div>
-              <p class="learner-xp">
-                <i *ngIf="i === 0" class="fas fa-crown"></i>
-                {{ learner.xp }}
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Streak -->
-        <div class="streak-card">
-          <div class="streak-icon">
-            <i class="fas fa-fire"></i>
-          </div>
-          <div>
-            <p class="streak-title">Série de 12 jours</p>
-            <p class="streak-subtitle">Terminez une leçon pour la prolonger.</p>
-          </div>
-        </div>
-      </aside>
+    <div class="sidebar-card text-center" *ngIf="loading">Chargement des statistiques…</div>
+    <div class="sidebar-card dash-notice" *ngIf="statsError">
+      <p>{{ statsError }}</p>
+      <div class="dash-links">
+        <a routerLink="/admin/courses">Cours</a>
+        <a routerLink="/admin/users">Utilisateurs</a>
+        <a routerLink="/admin/publications">Validations</a>
+      </div>
     </div>
 
-    <!-- Trending table -->
-    <section class="trending-section">
-      <div class="section-header">
-        <div>
-          <h2 class="section-title"><i class="fas fa-trending-up"></i> Tendances chez Wifak</h2>
-          <p class="section-subtitle">Ce que vos collègues étudient cette semaine</p>
-        </div>
-      </div>
-      <div class="table-container">
-        <table class="trending-table">
-          <thead>
-            <tr>
-              <th>#</th>
-              <th>Cours</th>
-              <th class="hidden-sm">Catégorie</th>
-              <th class="hidden-sm">Apprenants</th>
-              <th class="hidden-sm">Durée</th>
-              <th></th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr *ngFor="let course of trendingCourses; let i = index">
-              <td class="rank-cell" [style.color]="i === 0 ? '#b45309' : '#999'"><strong>{{ i + 1 }}</strong></td>
-              <td class="course-cell">
-                <div class="course-row">
-                  <img class="course-thumb" [src]="course.cover" [alt]="course.title">
-                  <div>
+    <ng-container *ngIf="overview">
+      <div class="content-grid">
+        <!-- Colonne principale : cours les plus suivis -->
+        <section class="content-main trending-section">
+          <div class="section-header">
+            <div>
+              <h2 class="section-title">Cours les plus suivis</h2>
+              <p class="section-subtitle">Cours publiés, classés par nombre d'apprenants</p>
+            </div>
+            <a routerLink="/admin/courses" class="browse-link">Tous les cours <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="table-container">
+            <table class="trending-table" *ngIf="topCourses.length; else noCourses">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Cours</th>
+                  <th class="hidden-sm">Apprenants</th>
+                  <th class="hidden-sm">Terminé</th>
+                  <th class="hidden-sm">Note</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr *ngFor="let course of topCourses; let i = index">
+                  <td class="rank-cell" [style.color]="i === 0 ? '#b45309' : '#999'"><strong>{{ i + 1 }}</strong></td>
+                  <td class="course-cell">
                     <p class="course-name">{{ course.title }}</p>
-                    <p class="course-inst">{{ course.instructor }}</p>
-                  </div>
+                    <p class="course-inst">{{ course.category || 'Sans catégorie' }}<ng-container *ngIf="course.creatorFullName"> · {{ course.creatorFullName }}</ng-container></p>
+                  </td>
+                  <td class="hidden-sm">{{ formatNumber(course.learners) }}</td>
+                  <td class="hidden-sm">{{ percent(course.completionRate) }}</td>
+                  <td class="hidden-sm">{{ course.averageRating !== null ? (course.averageRating + ' / 5') : '—' }}</td>
+                  <td><a [routerLink]="['/admin/courses', course.id, 'details']" class="open-link">Détails <i class="fas fa-arrow-right"></i></a></td>
+                </tr>
+              </tbody>
+            </table>
+            <ng-template #noCourses><p class="dash-empty">Aucun cours publié n'a encore d'apprenant.</p></ng-template>
+          </div>
+        </section>
+
+        <!-- Colonne latérale -->
+        <aside class="content-sidebar">
+          <div class="sidebar-card">
+            <div class="card-header">
+              <h3 class="card-title">Meilleurs apprenants</h3>
+              <a routerLink="/admin/users" class="view-all">Tout voir</a>
+            </div>
+            <div class="leaderboard" *ngIf="topLearners.length; else noLearners">
+              <div class="learner-item" *ngFor="let learner of topLearners; let i = index">
+                <span class="rank">{{ i + 1 }}</span>
+                <div class="avatar" [style.background]="avatarBg(learner.id)">{{ initials(learner.fullName) }}</div>
+                <div class="learner-info">
+                  <p class="learner-name">{{ learner.fullName }}</p>
+                  <p class="learner-dept">{{ learner.coursesCompleted }} cours terminé{{ learner.coursesCompleted > 1 ? 's' : '' }}</p>
                 </div>
-              </td>
-              <td class="hidden-sm">{{ course.category }}</td>
-              <td class="hidden-sm">{{ formatNumber(course.enrolled) }}</td>
-              <td class="hidden-sm">{{ course.duration }}</td>
-              <td>
-                <a routerLink="/admin/courses" class="open-link">Ouvrir <i class="fas fa-arrow-right"></i></a>
-              </td>
-            </tr>
-          </tbody>
-        </table>
+                <p class="learner-xp">
+                  <i *ngIf="i === 0" class="fas fa-crown"></i>
+                  {{ formatNumber(learner.points) }}
+                </p>
+              </div>
+            </div>
+            <ng-template #noLearners><p class="dash-empty">Aucun point gagné pour l'instant.</p></ng-template>
+          </div>
+
+          <div class="sidebar-card">
+            <div class="card-header">
+              <h3 class="card-title">Activité récente</h3>
+            </div>
+            <div class="dash-events" *ngIf="recentEvents.length; else noEvents">
+              <div class="dash-event" *ngFor="let e of recentEvents">
+                <i [ngClass]="eventIcon(e.type)"></i>
+                <div>
+                  <p class="dash-event-title">{{ e.title }}</p>
+                  <p class="dash-event-detail">{{ e.detail }} · {{ relativeDate(e.date) }}</p>
+                </div>
+              </div>
+            </div>
+            <ng-template #noEvents><p class="dash-empty">Pas encore d'activité.</p></ng-template>
+          </div>
+        </aside>
       </div>
-    </section>
+    </ng-container>
   </div>
 </div>

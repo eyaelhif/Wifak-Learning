@@ -40,8 +40,13 @@ export class CourseFormComponent implements OnInit {
     description: '',
     image: '',
     category: 'COMPLIANCE',
-    customCategory: ''
+    customCategory: '',
+    mandatory: false,
+    deadline: ''
   };
+
+  /** Aujourd'hui (AAAA-MM-JJ) : une nouvelle date limite ne peut pas être passée. */
+  readonly today = new Date(Date.now() - new Date().getTimezoneOffset() * 60000).toISOString().slice(0, 10);
 
   constructor(
     private route: ActivatedRoute,
@@ -157,6 +162,7 @@ export class CourseFormComponent implements OnInit {
     const payload = {
       ...this.form,
       customCategory: this.isOther ? this.form.customCategory.trim() : null,
+      deadline: this.form.deadline || null,
       contentType: this.contentType
     };
     const request = this.courseId
@@ -221,7 +227,9 @@ export class CourseFormComponent implements OnInit {
           description: course.description,
           image: course.image || '',
           category: course.category || 'OTHER',
-          customCategory: course.customCategory || ''
+          customCategory: course.customCategory || '',
+          mandatory: !!course.mandatory,
+          deadline: course.deadline || ''
         };
         this.contentType = course.contentType || 'EMPTY';
         this.existingVideo = course.hasVideo ? { name: course.videoOriginalName, size: course.videoSize } : null;

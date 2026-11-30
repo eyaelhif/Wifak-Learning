@@ -1,0 +1,2061 @@
+{
+ "version": 1,
+ "course_id": "92aa1617-b986-4065-a578-2bf43a73ddcc",
+ "source_file": "Chap1GL-Introduction.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Chapitre 1 : Introduction au génie logiciel",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "UP GL-BD",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "UP GL-BD"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "Acquis d’apprentissage du module",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Acquis d’apprentissage du module"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "A la validation de ce module l’étudiant sera capable de :",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "A la validation de ce module l’étudiant sera capable de :"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s5",
+   "title": "1. Exploiter et expliquer les concepts de base du Génie Logiciel, à savoir : 1. Les Enjeux & l’Importance du Génie Logiciel 2. Les cycles de vie logiciel 3. Les méthodologies de développement logiciel 4. La Spécification du logiciel & l’Ingénierie des exigences 5. L’ Architecture & la Conception des logiciels 6. La Gestion de Configuration logicielle 7. Le Test & la Vérification logicielle",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "1. Exploiter et expliquer les concepts de base du Génie Logiciel, à savoir : 1. Les Enjeux & l’Importance du Génie Logiciel 2. Les cycles de vie logiciel 3. Les méthodologies de développement logiciel 4. La Spécification du logiciel & l’Ingénierie des exigences 5. L’ Architecture & la Conception des logiciels 6. La Gestion de Configuration logicielle 7. Le Test & la Vérification logicielle"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s6",
+   "title": "2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet."
+   ],
+   "page": 2
+  },
+  {
+   "id": "s7",
+   "title": "Objectifs du Chapitre 1",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Objectifs du Chapitre 1"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s8",
+   "title": "Plan du Chapitre 1",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Plan du Chapitre 1"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s9",
+   "title": "Intérêt du génie logiciel (1/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Intérêt du génie logiciel (1/5)"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s10",
+   "title": "But de l’ingénieur : Construire un logiciel de qualité.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "But de l’ingénieur : Construire un logiciel de qualité."
+   ],
+   "page": 5
+  },
+  {
+   "id": "s11",
+   "title": "Intérêt du génie logiciel (2/5) La crise du logiciel",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Intérêt du génie logiciel (2/5) La crise du logiciel"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s12",
+   "title": "Crise du logiciel : La crise du logiciel est associée à une baisse significative de la qualité des logiciels",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Crise du logiciel : La crise du logiciel est associée à une baisse significative de la qualité des logiciels"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s13",
+   "title": "Intérêt du génie logiciel (3/5) Les catastrophes informatiques",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Intérêt du génie logiciel (3/5) Les catastrophes informatiques"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s14",
+   "title": "Intérêt du génie logiciel (4/5) Les catastrophes informatiques",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Intérêt du génie logiciel (4/5) Les catastrophes informatiques"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s15",
+   "title": "Intérêt du génie logiciel (5/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Intérêt du génie logiciel (5/5)"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s16",
+   "title": "Génie logiciel : Définition (1/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Génie logiciel : Définition (1/2)"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s17",
+   "title": "Génie logiciel : Définition (2/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Génie logiciel : Définition (2/2)"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s18",
+   "title": "Facteurs de qualité du logiciel (1/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Facteurs de qualité du logiciel (1/2)"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s19",
+   "title": "Facteurs de qualité du logiciel (2/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Facteurs de qualité du logiciel (2/2)"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s20",
+   "title": "Eléments clés du génie logiciel (1/4)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Eléments clés du génie logiciel (1/4)"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s21",
+   "title": "Eléments clés du génie logiciel (2/4)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Eléments clés du génie logiciel (2/4)"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s22",
+   "title": "Eléments clés du génie logiciel (3/4)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Eléments clés du génie logiciel (3/4)"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s23",
+   "title": "Eléments clés du génie logiciel (4/4)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 1 : Introduction au génie logiciel",
+    "Eléments clés du génie logiciel (4/4)"
+   ],
+   "page": 17
+  }
+ ],
+ "lists": [
+  {
+   "id": "s7:l9",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:2",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:3",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:4"
+   ]
+  },
+  {
+   "id": "s10:l21",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:17"
+   ]
+  },
+  {
+   "id": "s14:l33",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:21"
+   ]
+  },
+  {
+   "id": "s15:l38",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:25",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:26",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:27"
+   ]
+  },
+  {
+   "id": "s18:l50",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:31"
+   ]
+  },
+  {
+   "id": "s18:l53",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:33"
+   ]
+  },
+  {
+   "id": "s19:l58",
+   "section_id": "s19",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:35"
+   ]
+  },
+  {
+   "id": "s19:l61",
+   "section_id": "s19",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:37"
+   ]
+  },
+  {
+   "id": "s21:l65",
+   "section_id": "s21",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:38",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:39",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:40",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:41",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:42",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:43",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:44",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:45"
+   ]
+  },
+  {
+   "id": "s22:l75",
+   "section_id": "s22",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:47",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:49",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:51"
+   ]
+  },
+  {
+   "id": "s23:l81",
+   "section_id": "s23",
+   "ordered": false,
+   "items": [
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:52",
+    "k:92aa1617-b986-4065-a578-2bf43a73ddcc:53"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:1",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Source : Fiche module GL et AGL 2016/2017",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "2. Mettre en pratique ses connaissances de la méthode agile SCRUM à travers Un projet."
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0006",
+    "text": "Source : Fiche module GL et AGL 2016/2017"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Comprendre les enjeux du génie logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Objectifs du Chapitre 1"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0008",
+    "text": "Comprendre les enjeux du génie logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Identifier les critères de qualité d’un logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Objectifs du Chapitre 1"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0009",
+    "text": "Identifier les critères de qualité d’un logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Définir les concepts de base liés au génie logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Objectifs du Chapitre 1"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0010",
+    "text": "Définir les concepts de base liés au génie logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "I.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Intérêt du génie logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Intérêt du génie logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "a.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "a."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Crise du logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Crise du logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "b.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 15,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "b."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Catastrophes informatiques",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 15,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Catastrophes informatiques"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "II.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "II."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Génie logiciel : Définition",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0013",
+    "text": "Génie logiciel : Définition"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:13",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "III.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "III."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:14",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Facteurs de qualité du logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0014",
+    "text": "Facteurs de qualité du logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:15",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "IV.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "IV."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:16",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Eléments clés du GL",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Plan du Chapitre 1"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Eléments clés du GL"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:17",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Est-ce que la construction d’un logiciel est une aventure tranquille?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "But de l’ingénieur : Construire un logiciel de qualité."
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0017",
+    "text": "Est-ce que la construction d’un logiciel est une aventure tranquille?"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:18",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Question : Avant le Génie Logiciel, avait-on des logiciels?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (2/5) La crise du logiciel"
+    ],
+    "block_index": 23,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0019",
+    "text": "Question : Avant le Génie Logiciel, avait-on des logiciels?"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:19",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemple de catastrophe informatique : Ariane5",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (3/5) Les catastrophes informatiques"
+    ],
+    "block_index": 29,
+    "block_type": "example",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0022",
+    "text": "Exemple de catastrophe informatique : Ariane5"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Coût : 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (3/5) Les catastrophes informatiques"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0023",
+    "text": "Coût : 7 milliards de dollars Erreur : Le système de bord a été incapable de convertir une donnée provenant d’un processeur de 64 bits dans un système de 32 bits."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:21",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Catastrophe informatique : Airbus 380",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (4/5) Les catastrophes informatiques"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0025",
+    "text": "Catastrophe informatique : Airbus 380"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:22",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Coûts : N’ont jamais été dévoilés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (4/5) Les catastrophes informatiques"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0026",
+    "text": "Coûts : N’ont jamais été dévoilés."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:23",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Erreur : Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (4/5) Les catastrophes informatiques"
+    ],
+    "block_index": 35,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0027",
+    "text": "Erreur : Tout le monde utilisait le même logiciel, mais les Allemands se servaient d’une vieille version du programme"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:24",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Par conséquent, Le développement d’un logiciel est une aventure risquée car :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (5/5)"
+    ],
+    "block_index": 37,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0029",
+    "text": "Par conséquent, Le développement d’un logiciel est une aventure risquée car :"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Cela coûte cher (et plus que prévu)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l38",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (5/5)"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0030",
+    "text": "Cela coûte cher (et plus que prévu)"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:26",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Cela dure longtemps (et plus que prévu)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l38",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (5/5)"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0031",
+    "text": "Cela dure longtemps (et plus que prévu)"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:27",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Cela n’est même pas sûr d’aboutir ! (pas sûr d'obtenir ce qui a été demandé)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l38",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (5/5)"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Cela n’est même pas sûr d’aboutir ! (pas sûr d'obtenir ce qui a été demandé)"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:28",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Donc il faut apprendre à construire un logiciel de qualité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Intérêt du génie logiciel (5/5)"
+    ],
+    "block_index": 41,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0034",
+    "text": "Donc il faut apprendre à construire un logiciel de qualité"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:29",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Discipline méthodes, techniques et outils Basée sur le savoir théorique Le savoir-faire compétence, ressource humaine Le faire savoir communication Pour produire développement, réalisation Façon industrielle travail d’équipe, méthodologie Des logiciels Les produits De qualité au meilleur prix Qualité/Prix",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Génie logiciel : Définition (2/2)"
+    ],
+    "block_index": 46,
+    "block_type": "paragraph",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0037",
+    "text": "Discipline méthodes, techniques et outils Basée sur le savoir théorique Le savoir-faire compétence, ressource humaine Le faire savoir communication Pour produire développement, réalisation Façon industrielle travail d’équipe, méthodologie Des logiciels Les produits De qualité au meilleur prix Qualité/Prix"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:30",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Robustesse & Disponibilité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (1/2)"
+    ],
+    "block_index": 49,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Robustesse & Disponibilité"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:31",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le logiciel reste stable, disponible et capable de fournir des résultats toujours fiables dans les conditions de fonctionnement extrême dans le temps.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l50",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (1/2)"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0039",
+    "text": "Le logiciel reste stable, disponible et capable de fournir des résultats toujours fiables dans les conditions de fonctionnement extrême dans le temps."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:32",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Convivialité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (1/2)"
+    ],
+    "block_index": 52,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Convivialité"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "L’ergonomie et la facilité d’installation, de déploiement, d’apprentissage et d’utilisation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l53",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (1/2)"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0040",
+    "text": "L’ergonomie et la facilité d’installation, de déploiement, d’apprentissage et d’utilisation."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:34",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Portabilité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s19",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (2/2)"
+    ],
+    "block_index": 57,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Portabilité"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Le logiciel fonctionne indépendamment de son environnement cible d’exploitation avec le minimum de coût",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l58",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s19",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (2/2)"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0042",
+    "text": "Le logiciel fonctionne indépendamment de son environnement cible d’exploitation avec le minimum de coût"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:36",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Sécurité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s19",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (2/2)"
+    ],
+    "block_index": 60,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Sécurité"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:37",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "La mise en place de la politique d’attribution de droit d’accès pour un ensemble de ressources et de fonctionnalités du logiciel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l61",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s19",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Facteurs de qualité du logiciel (2/2)"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0043",
+    "text": "La mise en place de la politique d’attribution de droit d’accès pour un ensemble de ressources et de fonctionnalités du logiciel."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:38",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Méthodologie de développement :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0046",
+    "text": "Méthodologie de développement :"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:39",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ensemble de principes régissant la conception, le développement et la livraison du logiciel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 66,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0047",
+    "text": "Ensemble de principes régissant la conception, le développement et la livraison du logiciel."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:40",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Méta-méthode (méthode des méthodes).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0048",
+    "text": "Méta-méthode (méthode des méthodes)."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:41",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Méthode de développement :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0049",
+    "text": "Méthode de développement :"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Une modélisation (concepts manipulés).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0050",
+    "text": "Une modélisation (concepts manipulés)."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:43",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Une implémentation d’une méthodologie de développement logiciel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0051",
+    "text": "Une implémentation d’une méthodologie de développement logiciel."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Processus de développement logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0052",
+    "text": "Processus de développement logiciel"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:45",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "C’est l’ensemble des activités du",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0053",
+    "text": "C’est l’ensemble des activités du"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:46",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "développement logiciel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (2/4)"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "développement logiciel."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:47",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Modèles de cycle de vie de développement logiciel : chaque modèle de cycle de vie présente un procédé d’agencement des activités.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (3/4)"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0055",
+    "text": "Modèles de cycle de vie de développement logiciel : chaque modèle de cycle de vie présente un procédé d’agencement des activités."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Outils de développement : N’importe quel outil utilisé lors du développement logiciel.",
+   "subject": "Outils de développement",
+   "content": "N’importe quel outil utilisé lors du développement logiciel.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (3/4)"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0056",
+    "text": "Outils de développement : N’importe quel outil utilisé lors du développement logiciel."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:49",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemples : Editeurs de texte, Outils de gestion de projet, Compilateurs, IDE, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (3/4)"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0057",
+    "text": "Exemples : Editeurs de texte, Outils de gestion de projet, Compilateurs, IDE, etc."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Ateliers de génie logiciel (AGL) : Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .",
+   "subject": "Ateliers de génie logiciel (AGL)",
+   "content": "Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis .",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (3/4)"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0058",
+    "text": "Ateliers de génie logiciel (AGL) : Ensemble d’outils permettant de couvrir le cycle de vie logiciel depuis ."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:51",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemples : Rational Rose, Power AMC, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (3/4)"
+    ],
+    "block_index": 79,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0059",
+    "text": "Exemples : Rational Rose, Power AMC, etc."
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:52",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Norme qualité : « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné. » [ISO]",
+   "subject": "Norme qualité",
+   "content": "« Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné. » [ISO]",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s23",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (4/4)"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Norme qualité : « Document établi par consensus et approuvé par un organisme reconnu, qui fournit, pour des usages communs et répétés, des règles, des lignes directrices ou des caractéristiques, pour des activités ou leurs résultats garantissant un niveau d'ordre optimal dans un contexte donné. » [ISO]"
+   }
+  },
+  {
+   "id": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:53",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemples : ISO, ITIL, COBIT, PMBOK, CMMI.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s23",
+    "section_path": [
+     "Chapitre 1 : Introduction au génie logiciel",
+     "Eléments clés du génie logiciel (4/4)"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "92aa1617-b986-4065-a578-2bf43a73ddcc::0062",
+    "text": "Exemples : ISO, ITIL, COBIT, PMBOK, CMMI."
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Outils de développement",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48",
+   "evidence": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48"
+  },
+  {
+   "kind": "defines",
+   "a": "Ateliers de génie logiciel (AGL)",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50",
+   "evidence": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50"
+  },
+  {
+   "kind": "defines",
+   "a": "Norme qualité",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:52",
+   "evidence": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:52"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:2",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:3",
+   "evidence": "s7:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:3",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:4",
+   "evidence": "s7:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:25",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:26",
+   "evidence": "s15:l38"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:26",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:27",
+   "evidence": "s15:l38"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:38",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:39",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:39",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:40",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:40",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:41",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:41",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:42",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:42",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:43",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:43",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:44",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:44",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:45",
+   "evidence": "s21:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:47",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:48",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:49",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:49",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:50",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:51",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:52",
+   "b": "k:92aa1617-b986-4065-a578-2bf43a73ddcc:53",
+   "evidence": "s23:l81"
+  }
+ ],
+ "stats": {
+  "unites": 53,
+  "par_categorie": {
+   "FACT": 10,
+   "UNKNOWN": 36,
+   "EXAMPLE": 4,
+   "DEFINITION": 3
+  },
+  "unknown": 36,
+  "unknown_raisons": {
+   "partie méta (plan, objectifs, références)": 15,
+   "élément de liste nominal, sans indice": 10,
+   "fragment ou titre sans verbe": 6,
+   "annonce d'une liste (« … : »)": 3,
+   "question posée par le cours": 2
+  },
+  "sections": 23,
+  "listes": 11,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 3,
+   "sibling": 16
+  },
+  "blocs_texte": 47,
+  "blocs_couverts": 47,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.6792452830188679,
+  "secondes": 0.0202
+ }
+}

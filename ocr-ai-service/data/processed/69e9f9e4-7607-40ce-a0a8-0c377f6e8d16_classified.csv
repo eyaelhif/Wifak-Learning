@@ -1,0 +1,18 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0000,1,"Spring Boot, Maven et persistance des données avec Spring Data JPA",NON_IMPORTANT,0.022,,,,JPA,"Spring Boot, Maven et persistance des données avec Spring Data JPA"
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0001,1,"Spring Boot, Maven et persistance des données avec Spring Data JPA",NON_IMPORTANT,0.079,PROCESS,PROCESS,HARD,SI,Architecture des SI - UP ASI Bureaux E204 | E304
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0002,2,Plan du chapitre,NON_IMPORTANT,0.001,,,,,Plan du chapitre
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0003,2,Plan du chapitre,NON_IMPORTANT,0.002,,,,,Ce chapitre aborde les points suivants :
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0004,2,Plan du chapitre,NON_IMPORTANT,0.177,,,,Spring Boot,Spring Boot - Définition et Avantages.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0005,2,Plan du chapitre,NON_IMPORTANT,0.203,,,,Définition,Maven - Définition et Cycle de Build.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0006,2,Plan du chapitre,NON_IMPORTANT,0.103,,,,JPA,JPA / Hibernate / Spring Data JPA.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0007,2,Plan du chapitre,NON_IMPORTANT,0.081,,,,JPA,Entité JPA & Annotations.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0008,3,Plan du chapitre,NON_IMPORTANT,0.033,,,,,Lors de la creation du notre projet on va utiliser les 4 starters :
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0009,3,Plan du chapitre,NON_IMPORTANT,0.814,,,,Spring Data JPA,Spring Data JPA: pour gérer la persistance des données et le mapping objet-relationnel avec MySQL.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0010,3,Plan du chapitre,NON_IMPORTANT,0.794,,,,MySQL Driver,MySQL Driver : pour etablir la connexion entre Spring Boot et la base de donnees MySQL.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0011,3,Plan du chapitre,NON_IMPORTANT,0.821,,,,Lombok,"Lombok : pour éliminer le code boilerplate (getters, setters, constructeurs...) (détaillé dans la suite du chapitre)."
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0012,3,Plan du chapitre,NON_IMPORTANT,0.699,,,,Spring Web,Spring Web: pour creer les APIs REST et exposer les endpoints de l'application.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0013,4,Spring Boot — Avantages (Gestion des configurations),NON_IMPORTANT,0.015,,,,Spring Boot —,Spring Boot — Avantages (Gestion des configurations)
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0014,4,Spring Boot — Avantages (Gestion des configurations),IMPORTANT,0.742,EVALUATION,ADVANTAGE,EASY,Spring Boot —,Spring Boot facilite la gestion des configurations en centralisant les configurations dans un seul fichier.
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0015,4,Spring Boot — Avantages (Gestion des configurations),IMPORTANT,0.695,EVALUATION,ADVANTAGE,EASY,Spring Boot —,"Ainsi en se focalisant sur le métier au lieu de la configuration, le développeur devient beaucoup plus productif."
+69e9f9e4-7607-40ce-a0a8-0c377f6e8d16::0016,4,Spring Boot — Avantages (Gestion des configurations),NON_IMPORTANT,0.065,EVALUATION,ADVANTAGE,EASY,Spring Boot —,Avant Spring Boot Avec Spring Boot

@@ -41,6 +41,10 @@ export class CommunityComponent implements OnInit {
   sendingReply = false;
   expanded: { [postId: number]: boolean } = {};
 
+  /** Discussion affichée dans le panneau de lecture (liste + lecture). */
+  selectedId: number | null = null;
+  readonly postPageSize = 6;
+
   readonly bannerImage = `linear-gradient(100deg, rgba(15, 28, 63, 0.92) 0%, rgba(31, 67, 106, 0.7) 50%, rgba(15, 28, 63, 0.15) 100%), url('${COMMUNITY_PHOTO}')`;
 
   constructor(private communityService: CommunityService, private pointsService: PointsService) {}
@@ -85,6 +89,7 @@ export class CommunityComponent implements OnInit {
   filterBy(tag: string | null): void {
     this.activeTag = this.activeTag === tag ? null : tag;
     this.postPage = 1;
+    this.selectedId = null;
     this.loadPosts();
   }
 
@@ -130,6 +135,7 @@ export class CommunityComponent implements OnInit {
         this.publishing = false;
         this.posts = [post, ...this.posts];
         this.postPage = 1;
+        this.selectedId = post.id;
         this.newTitle = '';
         this.newContent = '';
         this.composerOpen = false;
@@ -196,6 +202,7 @@ export class CommunityComponent implements OnInit {
       next: () => {
         if (!post.parentId) {
           this.posts = this.posts.filter((p) => p.id !== post.id);
+          if (this.selectedId === post.id) { this.selectedId = null; }
         } else {
           this.loadPosts();
         }
@@ -227,6 +234,78 @@ export class CommunityComponent implements OnInit {
     if (days < 30) { return `il y a ${days} jours`; }
     return new Date(value).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' });
   }
+
+  // ── Escalier, « Ma montée » et top 10 ──
+
+  /** Les 5 premiers, du 5e (marche basse) au 1er (marche haute). */
+  get stairs(): LearnerRank[] {
+    return (this.leaderboard?.learners || []).slice(0, 5).reverse();
+  }
+
+  /** Apprenant juste au-dessus de moi dans le classement (null si je suis 1er ou hors liste). */
+  get nextAbove(): LearnerRank | null {
+    const me = this.leaderboard?.myRank;
+    if (!me || me.rank <= 1) { return null; }
+    const above = (this.leaderboard?.learners || []).filter((l) => l.rank < me.rank);
+    return above.length ? above[above.length - 1] : null;
+  }
+
+  /** Points qui me manquent pour passer la place au-dessus. */
+  get gapToNext(): number | null {
+    const me = this.leaderboard?.myRank;
+    const next = this.nextAbove;
+    return me && next ? Math.max(0, next.points - me.points) : null;
+  }
+
+  /** Marches de « Ma montée » : moi, puis jusqu'à 5 places au-dessus. */
+  get climbSteps(): LearnerRank[] {
+    const me = this.leaderboard?.myRank;
+    if (!me) { return []; }
+    const above = (this.leaderboard?.learners || []).filter((l) => l.rank < me.rank).slice(-5).reverse();
+    return [me, ...above];
+  }
+
+  get topTeacher(): TeacherRank | null {
+    return this.leaderboard?.teachers?.[0] || null;
+  }
+
+  get otherTeachers(): TeacherRank[] {
+    return (this.leaderboard?.teachers || []).slice(1);
+  }
+
+  /** Top 10 rangé en deux colonnes (1 à 5, puis 6 à 10). */
+  get topTenColumns(): LearnerRank[][] {
+    const top = (this.leaderboard?.learners || []).slice(0, 10);
+    return [top.slice(0, 5), top.slice(5)].filter((c) => c.length);
+  }
+
+  // ── Liste + lecture ──
+
+  /** Discussions de la page courante (6 par page). */
+  get pagedPosts(): CommunityPost[] {
+    const start = (this.postPage - 1) * this.postPageSize;
+    return this.posts.slice(start, start + this.postPageSize);
+  }
+
+  /** Discussion lue à droite : celle choisie, sinon la première de la page. */
+  get selectedPost(): CommunityPost | null {
+    return this.posts.find((p) => p.id === this.selectedId) || this.pagedPosts[0] || null;
+  }
+
+  select(post: CommunityPost): void {
+    this.selectedId = post.id;
+    this.replyingTo = null;
+  }
+
+  onPostPageChange(page: number): void {
+    this.postPage = page;
+    this.selectedId = null;
+  }
+
+  formatRating(value: number | null): string {
+    return value === null || value === undefined ? '—' : value.toFixed(1).replace('.', ',');
+  }
+
 
   trackById(_: number, item: { id: number }): number {
     return item.id;

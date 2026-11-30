@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 .wifak-admin-shell {
   --wifak-navy: #1b2b5e;
   --wifak-crimson: #c0392b;
@@ -46,4 +47,14 @@
   .wifak-footer-wrap {
     padding: 0 1rem 1rem;
   }
+}
+
+/* ═════════ Charte Wifak Learning : fond « papier » et police ═════════ */
+.wifak-admin-shell {
+  --wifak-navy: #1C4E8B;
+  --wifak-crimson: #CE2A3D;
+  --wifak-ink: #0A1A2F;
+  --wifak-muted: #64748B;
+  background: #F3F6FA;
+  font-family: 'Plus Jakarta Sans', 'Source Sans 3', system-ui, sans-serif;
 }

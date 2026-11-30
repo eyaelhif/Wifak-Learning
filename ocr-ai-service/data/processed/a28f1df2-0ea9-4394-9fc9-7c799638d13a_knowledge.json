@@ -1,0 +1,888 @@
+{
+ "version": 1,
+ "course_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a",
+ "source_file": "Convention de Stage.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Convention de Stage",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Convention de Stage"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Entre :",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "Entre :"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "ARTICLE 1 : Objet de la Convention",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "ARTICLE 1 : Objet de la Convention"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s4",
+   "title": "ARTICLE 2 : Objet du PFE",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "ARTICLE 2 : Objet du PFE"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s5",
+   "title": "ARTICLE 3 : Programme",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "ARTICLE 3 : Programme"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s6",
+   "title": "ARTICLE 4 : Statut de l'Étudiant",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "ARTICLE 4 : Statut de l'Étudiant"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s7",
+   "title": "ARTICLE 5 : Résiliation",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "ARTICLE 5 : Résiliation"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s8",
+   "title": "5.1 Rupture à l'initiative du Stagiaire",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "5.1 Rupture à l'initiative du Stagiaire"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s9",
+   "title": "5.2 Suspension ou Rupture pour raisons médicales",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "5.2 Suspension ou Rupture pour raisons médicales"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s10",
+   "title": "5.3 Rupture pour manquement à la discipline",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Convention de Stage",
+    "5.3 Rupture pour manquement à la discipline"
+   ],
+   "page": 1
+  }
+ ],
+ "lists": [],
+ "units": [
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "HONORIS UNITED UNIVERSITIES",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Convention de Stage"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "HONORIS UNITED UNIVERSITIES"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0002",
+    "text": "4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:3",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Représentée par son Directeur Fondateur Pr.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0003",
+    "text": "Représentée par son Directeur Fondateur Pr."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:4",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Tahar Benlakhdar",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Tahar Benlakhdar"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:5",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Ci-après dénommée ESPRIT,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ci-après dénommée ESPRIT,"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:6",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2- La Société : Wifak Bank",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0004",
+    "text": "2- La Société : Wifak Bank"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:7",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Adresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis",
+   "subject": "Adresse",
+   "content": "Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0005",
+    "text": "Adresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:8",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Représenté(e) par : Ahmed Chaouachi",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0006",
+    "text": "Représenté(e) par : Ahmed Chaouachi"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:9",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Adresse Électronique : Contact@wifakbank.com",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0007",
+    "text": "Adresse Électronique : Contact@wifakbank.com"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:10",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Ci-après dénommé(e) l'Entreprise,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ci-après dénommé(e) l'Entreprise,"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:11",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3- L'Étudiant (e) Eya ELHIF",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 12,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0008",
+    "text": "3- L'Étudiant (e) Eya ELHIF"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:12",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Inscrit(e) à ESPRIT en troisième année option : DS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 13,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0009",
+    "text": "Inscrit(e) à ESPRIT en troisième année option : DS"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:13",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "En vue d'obtenir le Diplôme National d'Ingénieur en : Informatique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0010",
+    "text": "En vue d'obtenir le Diplôme National d'Ingénieur en : Informatique"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:14",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Ci-après dénommé l'Étudiant,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 15,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ci-après dénommé l'Étudiant,"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:15",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Il a été arrêté et convenu ce qui suit :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s2",
+    "section_path": [
+     "Convention de Stage",
+     "Entre :"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0011",
+    "text": "Il a été arrêté et convenu ce qui suit :"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:16",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s3",
+    "section_path": [
+     "Convention de Stage",
+     "ARTICLE 1 : Objet de la Convention"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0013",
+    "text": "La présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:17",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s4",
+    "section_path": [
+     "Convention de Stage",
+     "ARTICLE 2 : Objet du PFE"
+    ],
+    "block_index": 20,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0015",
+    "text": "Le PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:18",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Le programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s5",
+    "section_path": [
+     "Convention de Stage",
+     "ARTICLE 3 : Programme"
+    ],
+    "block_index": 22,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0017",
+    "text": "Le programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:19",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Pendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s6",
+    "section_path": [
+     "Convention de Stage",
+     "ARTICLE 4 : Statut de l'Étudiant"
+    ],
+    "block_index": 24,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0019",
+    "text": "Pendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s6",
+    "section_path": [
+     "Convention de Stage",
+     "ARTICLE 4 : Statut de l'Étudiant"
+    ],
+    "block_index": 24,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0020",
+    "text": "Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s8",
+    "section_path": [
+     "Convention de Stage",
+     "5.1 Rupture à l'initiative du Stagiaire"
+    ],
+    "block_index": 27,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0023",
+    "text": "Le Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:22",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le stage peut être suspendu ou interrompu pour raisons médicales.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s9",
+    "section_path": [
+     "Convention de Stage",
+     "5.2 Suspension ou Rupture pour raisons médicales"
+    ],
+    "block_index": 29,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0025",
+    "text": "Le stage peut être suspendu ou interrompu pour raisons médicales."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s9",
+    "section_path": [
+     "Convention de Stage",
+     "5.2 Suspension ou Rupture pour raisons médicales"
+    ],
+    "block_index": 29,
+    "block_type": "paragraph",
+    "sentence_id": "a28f1df2-0ea9-4394-9fc9-7c799638d13a::0026",
+    "text": "Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu."
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:24",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "En cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s10",
+    "section_path": [
+     "Convention de Stage",
+     "5.3 Rupture pour manquement à la discipline"
+    ],
+    "block_index": 31,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "En cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de"
+   }
+  },
+  {
+   "id": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:25",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "mettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s10",
+    "section_path": [
+     "Convention de Stage",
+     "5.3 Rupture pour manquement à la discipline"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "mettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement."
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Adresse",
+   "b": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:7",
+   "evidence": "k:a28f1df2-0ea9-4394-9fc9-7c799638d13a:7"
+  }
+ ],
+ "stats": {
+  "unites": 25,
+  "par_categorie": {
+   "UNKNOWN": 17,
+   "DEFINITION": 1,
+   "FACT": 7
+  },
+  "unknown": 17,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 15,
+   "bruit : adresse web": 1,
+   "annonce d'une liste (« … : »)": 1
+  },
+  "sections": 10,
+  "listes": 0,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 1
+  },
+  "blocs_texte": 22,
+  "blocs_couverts": 22,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.72,
+  "secondes": 0.0115
+ }
+}

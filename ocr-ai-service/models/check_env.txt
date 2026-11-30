@@ -1,0 +1,14 @@
+[OK]    pydantic                         2.9.2
+[OK]    pydantic-settings / config       Wifak OCR AI Service
+[OK]    FastAPI : application complète   30 routes
+[OK]    OpenCV                           4.10.0
+[OK]    PyMuPDF                          1.28.0
+[OK]    Tesseract                        5.5.0.20241111
+[OK]    PaddleOCR (import)               3.7.0
+[OK]    LlamaIndex (chatbot)             0.12.3
+[OK]    LangGraph (agent)                ok
+[OK]    scikit-learn                     1.6.1
+[OK]    Docling : options                ok
+[OK]    Docling : convertisseur          ok
+[OK]    Docling : téléchargeur           ok
+13/13 vérifications réussies

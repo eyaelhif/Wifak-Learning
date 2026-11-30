@@ -25,8 +25,17 @@ contre 0,387 et 0,351 ; écarts-types ≈ 0,02) :
 Niveaux :
     UNKNOWN   aucune réponse
     WEAK      score < 0,50
-    LEARNING  0,50 ≤ score < 0,80, ou score ≥ 0,80 avec moins de 2 réponses récentes
-    MASTERED  score ≥ 0,80 et effective_n ≥ 2
+    LEARNING  0,50 ≤ score < 0,55, ou score ≥ 0,55 avec moins de 3 réponses récentes
+    MASTERED  score ≥ 0,55 et effective_n ≥ 3
+
+Seuil « maîtrisé » recalibré sur ASSISTments 2009-2010 (app/analytics/validate_assistments.py,
+4 163 vrais élèves, séparation par élève) avec CES paramètres (hasard 0,25, a priori N(0, 1),
+difficulté en 3 niveaux). L'ancien seuil (0,80 et 2 réponses) demandait 10 bonnes réponses moyennes
+d'affilée : il n'était atteint que pour 1,3 % des séries élève × compétence, contre 43,8 % avec le
+critère du tuteur ASSISTments (3 bonnes d'affilée). Le seuil retenu (choisi sur les élèves
+d'apprentissage pour coïncider au mieux avec ce critère) donne, sur les élèves de test : maîtrise
+déclarée après 3 réponses (médiane), accord avec le tuteur 75 %, maîtrise déclarée sans le critère
+du tuteur 4,4 %, réussite à la réponse suivante 80,7 % (tuteur : 80,2 %).
 """
 from __future__ import annotations
 
@@ -45,8 +54,8 @@ GUESS = 0.25
 DIFFICULTY_B = {"EASY": -1.0, "MEDIUM": 0.0, "HARD": 1.0}
 _GRID = [x / 20 for x in range(-80, 81)]          # θ de −4 à +4 par pas de 0,05
 WEAK_BELOW = 0.50
-MASTERED_FROM = 0.80
-MIN_EFFECTIVE_N = 2.0
+MASTERED_FROM = 0.55          # recalibré sur ASSISTments (voir la docstring) ; avant : 0,80
+MIN_EFFECTIVE_N = 3.0         # avant : 2
 NO_CONCEPT = "(sans concept)"
 
 

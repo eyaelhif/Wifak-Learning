@@ -8,10 +8,12 @@ const PHOTOS = {
   digital: 'assets/images/photos/digital.jpg',
   leadership: 'assets/images/photos/leadership.jpg',
   risques: 'assets/images/photos/risques.jpg',
-  ruban: 'assets/images/photos/wifak-ruban.jpg'
+  ruban: 'assets/images/photos/wifak-ruban.jpg',
+  siege: 'assets/images/photos/wifak-siege.jpg'
 };
 
-export const HERO_PHOTO = PHOTOS.ruban;
+// Bandeau d'accueil : siège de Wifak Bank
+export const HERO_PHOTO = PHOTOS.siege;
 export const COMMUNITY_PHOTO = PHOTOS.leadership;
 export const PROFILE_PHOTO = PHOTOS.ruban;
 

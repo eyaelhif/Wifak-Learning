@@ -1,14 +1,28 @@
 # Optional heavy AI dependencies.
 # Install these only after the basic OCR flow works.
-keybert==0.8.5
-sentence-transformers==3.0.1
-transformers==4.41.2
+# keybert et sentence-transformers ne sont PAS installés dans l'environnement testé :
+# sentence-transformers 3.0.1 exige transformers < 5, alors que Docling installe
+# transformers 5.22.1. Le code fonctionne sans eux (mots-clés sans KeyBERT,
+# embeddings du chatbot calculés par Ollama).
+# keybert==0.8.5
+# sentence-transformers==3.0.1
+transformers==5.22.1
 torch>=2.2.0
-faiss-cpu==1.8.0.post1
-langchain==0.2.5
-langchain-community==0.2.5
-spacy==3.7.5
+# Non installés dans l'environnement testé (ancien index vectoriel et anciennes
+# briques, remplacés par le chatbot RAG LlamaIndex) ; langchain 0.2.5 exige
+# langchain-core < 0.3 alors que langgraph installe langchain-core 0.3.86.
+# faiss-cpu==1.8.0.post1
+# langchain==0.2.5
+# langchain-community==0.2.5
+# spacy==3.7.5
 
 # Module Data Science (classification des phrases, phases 4-6) : install_ds_deps.bat
 scikit-learn==1.6.1
 matplotlib==3.9.2
+
+# Agent conversationnel des cours (app/agent, LangGraph)
+langgraph>=0.2.20,<0.3
+
+# Engagement des apprenants (app/engagement) : pandas pour les traces, pymysql pour lire learning_events
+pandas>=2.0
+pymysql>=1.1

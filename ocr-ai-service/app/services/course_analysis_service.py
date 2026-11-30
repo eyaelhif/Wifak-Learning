@@ -5,16 +5,16 @@ from fastapi import UploadFile
 from app.core.config import settings
 from app.core.logging import logger
 from app.core.storage import analysis_path, load_json, save_json
-from app.chat.course_chatbot import CourseChatbot
-from app.schemas.course import AskResponse, CourseAnalysisResponse, SearchResponse, TextBlock
+from app.chat.course_chatbot import CourseChatbot, stream_events
+from app.schemas.course import (AskAllResponse, AskAllSource, AskResponse, CourseAnalysisResponse, CourseLink,
+                                CourseRef, SearchResponse, TextBlock)
 from app.services.file_service import FileService
-from app.services.flashcard_service import FlashcardGenerator
 from app.services.keyword_service import KeywordService
 from app.services.ocr_service import OCRService
 from app.services.ocr_improver_service import OcrTextImproverService
 from app.services import progress_tracker
 from app.services.quiz_service import QuizGenerator
-from app.services.structure_analyzer import CourseStructureAnalyzer
+from app.services.structure_analyzer import CourseStructureAnalyzer, choose_course_title
 from app.services.summary_service import SummaryGenerator
 from app.services.vector_store_service import VectorStoreService
 
@@ -27,7 +27,6 @@ class CourseAnalysisService:
         self.structure_analyzer = CourseStructureAnalyzer()
         self.keyword_service = KeywordService()
         self.summary_generator = SummaryGenerator()
-        self.flashcard_generator = FlashcardGenerator()
         self.quiz_generator = QuizGenerator()
         self.vector_store = VectorStoreService()
         # Chatbot du cours : répond uniquement à partir de l'analyse du cours (app/chat/course_chatbot.py)
@@ -39,12 +38,13 @@ class CourseAnalysisService:
         source_course_id: str | None = None,
         created_by: str | None = None,
         job_id: str | None = None,
+        course_title: str | None = None,
     ) -> CourseAnalysisResponse:
         # Suivi de progression (affiché dans le backoffice pendant l'analyse).
         progress_tracker.start(job_id)
         token = progress_tracker.current_job.set(job_id)
         try:
-            response = await self._analyze_upload(file, source_course_id, created_by, job_id)
+            response = await self._analyze_upload(file, source_course_id, created_by, job_id, course_title)
         except Exception as exc:
             progress_tracker.fail(job_id, str(exc))
             raise
@@ -75,10 +75,12 @@ class CourseAnalysisService:
         source_course_id: str | None,
         created_by: str | None,
         job_id: str | None,
+        course_title: str | None = None,
     ) -> CourseAnalysisResponse:
         course_id, file_path = await self.file_service.save_upload(file)
         progress_tracker.update(job_id, "ocr", 0.0, "Lecture du document...")
-        document = await self._in_thread(self.ocr_service.extract_document, file_path, file.content_type or "")
+        document = await self._in_thread(self.ocr_service.extract_document, file_path, file.content_type or "",
+                                         True)
         progress_tracker.update(job_id, "ocr", 1.0, f"Document lu ({len(document.pages)} page(s)).",
                                 page=len(document.pages), pages=len(document.pages))
 
@@ -105,6 +107,13 @@ class CourseAnalysisService:
 
         progress_tracker.update(job_id, "analysis", 0.15, "Détection des chapitres et de la structure du cours...")
         structure = await self._async_in_thread(self.structure_analyzer.analyze, analysis_text, document.pages)
+        # Titre du cours : celui saisi par le créateur (backoffice) prime sur la ligne détectée dans le PDF.
+        detected_title = structure.get("title")
+        structure["title"] = choose_course_title(course_title, detected_title, file.filename)
+        progress_tracker.update(job_id, "analysis", 0.4, "Mise en forme du cours (titres, sections, tableaux)...")
+        course_document = await self._in_thread(self._build_document, file_path, document.pages,
+                                                course_id, structure["title"], document.pdf_facts)
+        document.pdf_facts = None
         progress_tracker.update(job_id, "analysis", 0.45, "Extraction des mots-clés et des résumés...")
         # Mots-clés propres au cours : s'appuient sur les titres et définitions détectés.
         keywords = await self._in_thread(self.keyword_service.extract, analysis_text, 15, structure)
@@ -112,13 +121,6 @@ class CourseAnalysisService:
         # Un seul passage : résumé structuré (chapitre par chapitre) + « En bref » tiré de ce résumé.
         short_summary, detailed_summary = await self._in_thread(
             self.summary_generator.summarize, analysis_text, structure, keywords
-        )
-        progress_tracker.update(job_id, "analysis", 0.6, "Création des flashcards...")
-        flashcards = await self._in_thread(
-            self.flashcard_generator.generate,
-            structure["definitions"],
-            structure["important_concepts"],
-            analysis_text,
         )
         progress_tracker.update(job_id, "analysis", 0.75, "Génération du quiz...")
         quiz = await self._in_thread(
@@ -151,11 +153,12 @@ class CourseAnalysisService:
             tables=structure["tables"],
             examples=structure["examples"],
             important_concepts=structure["important_concepts"],
-            flashcards=flashcards,
             quiz=quiz,
             structured_content=structure["structured_content"],
+            document=course_document,
             metadata={
                 "filename": file.filename,
+                "detected_title": detected_title,
                 "stored_file": str(file_path),
                 "created_by": created_by,
                 "pages": len(document.pages),
@@ -168,6 +171,20 @@ class CourseAnalysisService:
         )
         save_json(analysis_path(course_id), response.model_dump(mode="json"))
         return response
+
+    @staticmethod
+    def _build_document(file_path, pages, course_id: str, title: str, facts=None):
+        """Document hiérarchique du lecteur ; ne bloque jamais l'analyse.
+        `facts` : faits PyMuPDF relevés pendant l'extraction (pas de 2e lecture)."""
+        try:
+            from app.services.course_document import CourseDocumentBuilder
+
+            return CourseDocumentBuilder().build(file_path, pages, course_id, title, facts=facts)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("course_document_failed", course_id=course_id, error=str(exc))
+            if facts is not None:
+                facts.close()
+            return None
 
     def get_analysis(self, course_id: str) -> CourseAnalysisResponse:
         payload = load_json(analysis_path(course_id))
@@ -184,9 +201,36 @@ class CourseAnalysisService:
         result = self.chatbot.ask(course_id, question)
         logger.info("course_chat", course_id=course_id, mode=result.mode, found=result.found,
                     seconds=result.seconds, llm_status=result.detail.get("llm_status"),
-                    retrieval=result.detail.get("retrieval"))
+                    llm_error=result.detail.get("llm_error"), retrieval=result.detail.get("retrieval"))
         return AskResponse(course_id=course_id, question=question, answer=result.answer,
                            sources=[TextBlock(**src) for src in result.sources])
+
+    def ask_all(self, question: str, courses: list[CourseRef], top_k: int | None = None) -> AskAllResponse:
+        # assistant du catalogue : le cours le plus pertinent parmi les cours PUBLIÉS répond
+        # (même chatbot vérifié que pour un seul cours ; voir CourseChatbot.ask_all)
+        result = self.chatbot.ask_all(question, [c.model_dump() for c in courses], top_k)
+        detail = result.get("detail") or {}
+        logger.info("platform_chat", courses=len(courses), mode=result["mode"], found=result["found"],
+                    course=result.get("course_title"), seconds=result["seconds"],
+                    llm_status=detail.get("llm_status"), llm_error=detail.get("llm_error"), tried=detail.get("tried"),
+                    ranking=[(r["title"], r["score"]) for r in detail.get("ranking", [])[:3]])
+        course = None
+        if result.get("python_course_id"):
+            course = CourseLink(course_id=result.get("course_id"), python_course_id=result["python_course_id"],
+                                title=result.get("course_title"))
+        return AskAllResponse(question=question, answer=result["answer"], found=result["found"],
+                              mode=result["mode"], course=course,
+                              sources=[AskAllSource(**src) for src in result["sources"]],
+                              related=[CourseLink(**c) for c in result["related"]])
+
+    # ── réponses en direct (le texte s'affiche au fur et à mesure qu'il est rédigé) ──
+    def ask_stream(self, course_id: str, question: str, top_k: int = 5):
+        """Mêmes réponses que `ask`, envoyées en NDJSON pendant leur rédaction (voir stream_events)."""
+        return stream_events(lambda: self.ask(course_id, question, top_k).model_dump(mode="json"))
+
+    def ask_all_stream(self, question: str, courses: list[CourseRef], top_k: int | None = None):
+        """Mêmes réponses que `ask_all`, envoyées en NDJSON pendant leur rédaction."""
+        return stream_events(lambda: self.ask_all(question, courses, top_k).model_dump(mode="json"))
 
     def _average_confidence(self, pages: list[object]) -> float:
         values = [getattr(page, "confidence", 0.0) for page in pages]

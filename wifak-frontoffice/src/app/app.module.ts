@@ -1,3 +1,4 @@
+import { CourseReaderComponent } from './components/course-reader/course-reader.component';
 import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 import { FormsModule } from '@angular/forms';
@@ -15,6 +16,7 @@ import { CommunityComponent } from './pages/community/community.component';
 import { ProfileComponent } from './pages/profile/profile.component';
 import { AiAnalysisComponent } from './pages/ai-analysis/ai-analysis.component';
 import { AssistantOrbComponent } from './components/assistant-orb/assistant-orb.component';
+import { CourseAssistantPanelComponent } from './components/course-assistant-panel/course-assistant-panel.component';
 
 import { ButtonModule } from 'primeng/button';
 import { CardModule } from 'primeng/card';
@@ -23,6 +25,7 @@ import { AccessDeniedComponent } from './pages/access-denied/access-denied.compo
 import { CourseVideoComponent } from './pages/course-video/course-video.component';
 import { CourseReadComponent } from './pages/course-read/course-read.component';
 import { PaginatePipe, PaginationComponent } from './components/pagination/pagination.component';
+import { DeadlineCalendarComponent } from './components/deadline-calendar/deadline-calendar.component';
 
 @NgModule({
   declarations: [
@@ -35,10 +38,13 @@ import { PaginatePipe, PaginationComponent } from './components/pagination/pagin
     ProfileComponent,
     AiAnalysisComponent,
     AssistantOrbComponent,
+    CourseAssistantPanelComponent,
     AccessDeniedComponent,
     CourseVideoComponent,
     CourseReadComponent,
     PaginationComponent,
+    DeadlineCalendarComponent,
+    CourseReaderComponent,
     PaginatePipe,
   ],
   imports: [

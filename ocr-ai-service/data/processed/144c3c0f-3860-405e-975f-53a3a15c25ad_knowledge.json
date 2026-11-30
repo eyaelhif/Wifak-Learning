@@ -1,0 +1,3366 @@
+{
+ "version": 1,
+ "course_id": "144c3c0f-3860-405e-975f-53a3a15c25ad",
+ "source_file": "DevOps 3 - Livraison continue_Docker.pdf",
+ "engine": "docling",
+ "engine_reason": "document Docling exploitable (16 titres, 109% des mots)",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "Chapitre 3 :",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "DevOps",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "DevOps"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Plan du cours",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Plan du cours"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Evolution de la machine de production",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Evolution de la machine de production"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "La Virtualisation lourde",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "La Virtualisation lourde"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s5",
+   "title": "La virtualisation légère : la conteneurisation",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "La virtualisation légère : la conteneurisation"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s6",
+   "title": "Qu'est ce qu'un Conteneur ?",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Qu'est ce qu'un Conteneur ?"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s7",
+   "title": "Conteneurisation Vs Virtualisation",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Conteneurisation Vs Virtualisation"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s8",
+   "title": "Docker - Définition",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Définition"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s9",
+   "title": "Docker - Editions",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Editions"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s10",
+   "title": "Docker - Lexique",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Lexique"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s11",
+   "title": "Docker - Statistiques",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Statistiques"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s12",
+   "title": "Docker - Avantages",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Avantages"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s13",
+   "title": "Docker - Inconvénients",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Inconvénients"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s14",
+   "title": "Docker Engine",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker Engine"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s15",
+   "title": "Docker - Architecture",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Architecture"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s16",
+   "title": "Docker - Workflow et Commandes",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Docker - Workflow et Commandes"
+   ],
+   "page": 22
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:d13",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:3",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:4",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:5",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:6",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:7",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:8",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:9",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:10",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:11"
+   ]
+  },
+  {
+   "id": "s3:d16",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:12",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:13",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:14",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:15",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:16",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:17",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:18",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:19"
+   ]
+  },
+  {
+   "id": "s3:d18",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:20",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:21",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:22"
+   ]
+  },
+  {
+   "id": "s4:d22",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:24",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:25",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:26",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:28"
+   ]
+  },
+  {
+   "id": "s4:d25",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:30"
+   ]
+  },
+  {
+   "id": "s4:d27",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:32",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:33",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:34",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:35",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:36"
+   ]
+  },
+  {
+   "id": "s4:d31",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:39",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:40",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:41",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:42",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:43"
+   ]
+  },
+  {
+   "id": "s5:d35",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:45",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:47"
+   ]
+  },
+  {
+   "id": "s6:d39",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:49",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:50",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:51"
+   ]
+  },
+  {
+   "id": "s7:d45",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:53"
+   ]
+  },
+  {
+   "id": "s7:d47",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:55",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:56"
+   ]
+  },
+  {
+   "id": "s8:d52",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:59"
+   ]
+  },
+  {
+   "id": "s9:d55",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:60"
+   ]
+  },
+  {
+   "id": "s9:d57",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:62",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:63"
+   ]
+  },
+  {
+   "id": "s10:d62",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:65",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:67",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:69"
+   ]
+  },
+  {
+   "id": "s10:d64",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:70",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:71",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:72"
+   ]
+  },
+  {
+   "id": "s12:d75",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:73",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:74"
+   ]
+  },
+  {
+   "id": "s12:d77",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:76",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:77",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:78"
+   ]
+  },
+  {
+   "id": "s13:d79",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:79",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:80",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:81"
+   ]
+  },
+  {
+   "id": "s14:d83",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:83",
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:84"
+   ]
+  },
+  {
+   "id": "s14:d85",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:144c3c0f-3860-405e-975f-53a3a15c25ad:86"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "La livraison continue - Docker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "DevOps"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "La livraison continue - Docker"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ESPRIT -UP ASI (Architecture des Systèmes d'Information) Bureau E204",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "DevOps"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ESPRIT -UP ASI (Architecture des Systèmes d'Information) Bureau E204"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Evolution de la machine de production",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0003",
+    "text": "Evolution de la machine de production"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "La virtualisation, la conteneurisation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0004",
+    "text": "La virtualisation, la conteneurisation"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "La virtualisation Vs la conteneurisation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0005",
+    "text": "La virtualisation Vs la conteneurisation"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Docker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Définition et concepts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Définition et concepts"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Avantages et inconvénients",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Avantages et inconvénients"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Architecture de Docker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Architecture de Docker"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Installation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Installation"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Docker Hub, Docker File, commandes de base",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Plan du cours"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0006",
+    "text": "Docker Hub, Docker File, commandes de base"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:12",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Une seule application dans un seul serveur physique.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0008",
+    "text": "Une seule application dans un seul serveur physique."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:13",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Limites :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Limites :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:14",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Gaspillage de ressources",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Gaspillage de ressources"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:15",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Manque de flexibilité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Manque de flexibilité"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:16",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Complexité de la gestion",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Complexité de la gestion"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:17",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Redondance insuffisante",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Redondance insuffisante"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Coûts élevés",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Coûts élevés"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Difficultés de mise à l'échelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0009",
+    "text": "Difficultés de mise à l'échelle"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:20",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Virtualisation à base d'hyperviseur.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d18",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0011",
+    "text": "Virtualisation à base d'hyperviseur."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "C'est une technologie qui permet d'exécuter plusieurs systèmes d'exploitation et applications sur un même serveur physique.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d18",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "C'est une technologie qui permet d'exécuter plusieurs systèmes d'exploitation et applications sur un même serveur physique."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:22",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La popularité de la virtualisation a été grandement amplifiée grâce à l'émergence du cloud computing.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d18",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "La popularité de la virtualisation a été grandement amplifiée grâce à l'émergence du cloud computing."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:23",
+   "kind": "UNKNOWN",
+   "signal": "légende de figure",
+   "text": "Architecture virtuelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s3",
+    "section_path": [
+     "Evolution de la machine de production"
+    ],
+    "block_index": 19,
+    "block_type": "figure",
+    "sentence_id": null,
+    "text": "Architecture virtuelle"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:24",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La virtualisation lourde, appelée aussi virtualisation à base d'hyperviseur :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0018",
+    "text": "La virtualisation lourde, appelée aussi virtualisation à base d'hyperviseur :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Simulation de Machines Physiques : Elle permet de simuler une ou plusieurs machines physiques.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Simulation de Machines Physiques : Elle permet de simuler une ou plusieurs machines physiques."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:26",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Exécution sous forme de VM : Ces machines virtuelles (VM) s'exécutent sur un serveur.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Exécution sous forme de VM : Ces machines virtuelles (VM) s'exécutent sur un serveur."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "OS Intégré : Chaque VM intègre son propre système d'exploitation.",
+   "subject": "OS Intégré",
+   "content": "Chaque VM intègre son propre système d'exploitation.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "OS Intégré : Chaque VM intègre son propre système d'exploitation."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:28",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Exécution d'Applications : Les applications sont exécutées à l'intérieur de ces machines virtuelles.",
+   "subject": "Exécution d'Applications",
+   "content": "Les applications sont exécutées à l'intérieur de ces machines virtuelles.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Exécution d'Applications : Les applications sont exécutées à l'intérieur de ces machines virtuelles."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:29",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Avantages des VMs :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 24,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Avantages des VMs :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:30",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Optimisation des ressources",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d25",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Optimisation des ressources"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:31",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "○Division d'une machine physique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 26,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0026",
+    "text": "○Division d'une machine physique"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:32",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Division d'unemachine physique",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Division d'unemachine physique"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Facilité de mise à l'échelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0027",
+    "text": "Facilité de mise à l'échelle"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "VMs dans le Cloud (Azure, AmazonWeb Services (AWS), VMware)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "VMs dans le Cloud (Azure, AmazonWeb Services (AWS), VMware)"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Élasticité rapide",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Élasticité rapide"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:36",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Modèle Pay as You Go",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Modèle Pay as You Go"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:37",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "○VMs dans le Cloud (Azure, Amazon Web Services (AWS), VMware)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 29,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0028",
+    "text": "○VMs dans le Cloud (Azure, Amazon Web Services (AWS), VMware)"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:38",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Limites des VMs :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0030",
+    "text": "Limites des VMs :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Chaque VM a besoin des ressources (CPU, Stockage (Disque), RAM ,Un OS invité)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Chaque VM a besoin des ressources (CPU, Stockage (Disque), RAM ,Un OS invité)"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:40",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "En augmentant les VMs, on demande plus de ressources :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "En augmentant les VMs, on demande plus de ressources :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:41",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Chaque OS invité alloue ses propres ressources",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0035",
+    "text": "Chaque OS invité alloue ses propres ressources"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "→ Gaspillage",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "→ Gaspillage"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:43",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Portabilité d'application n'est pas garantie",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s4",
+    "section_path": [
+     "La Virtualisation lourde"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0034",
+    "text": "Portabilité d'application n'est pas garantie"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:44",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "La conteneurisation est une méthode légère et agile pour gérer la virtualisation.",
+   "subject": "conteneurisation",
+   "content": "est une méthode légère et agile pour gérer la virtualisation.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s5",
+    "section_path": [
+     "La virtualisation légère : la conteneurisation"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0037",
+    "text": "La conteneurisation est une méthode légère et agile pour gérer la virtualisation."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:45",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Fourniture de services complets : Fournit tout ce dont une application a besoin (les services, scripts, API, librairies) afin d'économiser les ressources.",
+   "subject": "Fourniture de services complets",
+   "content": "Fournit tout ce dont une application a besoin (les services, scripts, API, librairies) afin d'économiser les ressources.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s5",
+    "section_path": [
+     "La virtualisation légère : la conteneurisation"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Fourniture de services complets : Fournit tout ce dont une application a besoin (les services, scripts, API, librairies) afin d'économiser les ressources."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Isolation au niveau des conteneurs : Isole les applications les unes des autres, mais partage le même système d'exploitation (OS).",
+   "subject": "Isolation au niveau des conteneurs",
+   "content": "Isole les applications les unes des autres, mais partage le même système d'exploitation (OS).",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s5",
+    "section_path": [
+     "La virtualisation légère : la conteneurisation"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Isolation au niveau des conteneurs : Isole les applications les unes des autres, mais partage le même système d'exploitation (OS)."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:47",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Partage d'OS et d'espace mémoire : Permet aux applications de coexister sur le même OS et de partager la mémoire pour économiser les ressources.",
+   "subject": "Partage d'OS et d'espace mémoire",
+   "content": "Permet aux applications de coexister sur le même OS et de partager la mémoire pour économiser les ressources.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s5",
+    "section_path": [
+     "La virtualisation légère : la conteneurisation"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Partage d'OS et d'espace mémoire : Permet aux applications de coexister sur le même OS et de partager la mémoire pour économiser les ressources."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:48",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Enveloppe (emballage) standardisé des applications et leurs dépendances.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s6",
+    "section_path": [
+     "Qu'est ce qu'un Conteneur ?"
+    ],
+    "block_index": 38,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0045",
+    "text": "Enveloppe (emballage) standardisé des applications et leurs dépendances."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:49",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Isolation des applications : Chaque application est séparée des autres pour éviter les conflits.",
+   "subject": "Isolation des applications",
+   "content": "Chaque application est séparée des autres pour éviter les conflits.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:d39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s6",
+    "section_path": [
+     "Qu'est ce qu'un Conteneur ?"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0046",
+    "text": "Isolation des applications : Chaque application est séparée des autres pour éviter les conflits."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:50",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Partage du noyau OS : Il partage le noyau du système d'exploitation avec le système hôte pour économiser des ressources.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:d39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s6",
+    "section_path": [
+     "Qu'est ce qu'un Conteneur ?"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0047",
+    "text": "Partage du noyau OS : Il partage le noyau du système d'exploitation avec le système hôte pour économiser des ressources."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:51",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Compatible avec Linux et Windows Server : Il fonctionne sur tous les systèmes Linux et Windows Server, ce qui le rend largement pris en charge.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:d39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s6",
+    "section_path": [
+     "Qu'est ce qu'un Conteneur ?"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0048",
+    "text": "Compatible avec Linux et Windows Server : Il fonctionne sur tous les systèmes Linux et Windows Server, ce qui le rend largement pris en charge."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:52",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Machines Virtuelles (VMs) :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 44,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0050",
+    "text": "Machines Virtuelles (VMs) :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:53",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Recréent un serveur complet pour chaque application, y compris son propre système d'exploitation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d45",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0051",
+    "text": "Recréent un serveur complet pour chaque application, y compris son propre système d'exploitation."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:54",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Conteneurs :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 46,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Conteneurs :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:55",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Isolent chaque application, mais partagent le même système d'exploitation de l'ordinateur hôte.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d47",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0052",
+    "text": "Isolent chaque application, mais partagent le même système d'exploitation de l'ordinateur hôte."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Plusieurs conteneurs peuvent partager le même système d'exploitation pour différentes tâches.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d47",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0053",
+    "text": "Plusieurs conteneurs peuvent partager le même système d'exploitation pour différentes tâches."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:57",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "Virtualisation ; Conteneurisation | Une virtualisation lourde ; Une virtualisation légère | À base d'hyperviseur ; À base des conteneurs | Virtualisation des ressources hardware (CPU, RAM, disque, …) ; Virtualisation au niveau du système d'exploitation | Machine invité (machine virtuelle) ; Conteneur | Image ISO ; Librairies nécessaires | Machine hôte ; Moteur de conteneur | Démarrage plus lent ; Démarrage en quelques secondes | Entièrement isolé et donc plus sécurisé ; Isolation au niveau du processus et donc moins sécurisée",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s7",
+    "section_path": [
+     "Conteneurisation Vs Virtualisation"
+    ],
+    "block_index": 49,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "Virtualisation ; Conteneurisation | Une virtualisation lourde ; Une virtualisation légère | À base d'hyperviseur ; À base des conteneurs | Virtualisation des ressources hardware (CPU, RAM, disque, …) ; Virtualisation au niveau du système d'exploitation | Machine invité (machine virtuelle) ; Conteneur | Image ISO ; Librairies nécessaires | Machine hôte ; Moteur de conteneur | Démarrage plus lent ; Démarrage en quelques secondes | Entièrement isolé et donc plus sécurisé ; Isolation au niveau du processus et donc moins sécurisée"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Docker est un logiciel créé par Solomon Hykes et développé par Docker, Inc. Il permet de créer des environnements - appelés « Containers » - permettant d'isoler des applications.",
+   "subject": "Docker",
+   "content": "est un logiciel créé par Solomon Hykes et développé par Docker, Inc. Il permet de créer des environnements - appelés « Containers » - permettant d'isoler des applications.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s8",
+    "section_path": [
+     "Docker - Définition"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker est un logiciel créé par Solomon Hykes et développé par Docker, Inc. Il permet de créer des environnements - appelés « Containers » - permettant d'isoler des applications."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:59",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il permet d'embarquer une application dans un ou plusieurs conteneurs logiciels, ce qui lui permet de s'exécuter sur n'importe quel serveur, qu'il soit physique ou virtuel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s8",
+    "section_path": [
+     "Docker - Définition"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Il permet d'embarquer une application dans un ou plusieurs conteneurs logiciels, ce qui lui permet de s'exécuter sur n'importe quel serveur, qu'il soit physique ou virtuel."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:60",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Docker propose deux éditions distinctes, qui offrent des fonctionnalités adaptées à différents besoins :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:d55",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s9",
+    "section_path": [
+     "Docker - Editions"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker propose deux éditions distinctes, qui offrent des fonctionnalités adaptées à différents besoins :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:61",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "○Version Communauté ( C ommunity E dition : CE ) :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s9",
+    "section_path": [
+     "Docker - Editions"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "○Version Communauté ( C ommunity E dition : CE ) :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:62",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Version Communauté (Community Edition : CE) : Pour les utilisateurs individuels et les petites équipes. Elle offre les bases de Docker.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:d57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s9",
+    "section_path": [
+     "Docker - Editions"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Version Communauté (Community Edition : CE) : Pour les utilisateurs individuels et les petites équipes. Elle offre les bases de Docker."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:63",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Version Entreprise (Entreprise Edition : EE) : Pour les grandes organisations. Elle inclut des fonctionnalités avancées et un support technique.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:d57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s9",
+    "section_path": [
+     "Docker - Editions"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Version Entreprise (Entreprise Edition : EE) : Pour les grandes organisations. Elle inclut des fonctionnalités avancées et un support technique."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:64",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "○Version Entreprise ( E ntreprise E dition : EE ) : Pour",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s9",
+    "section_path": [
+     "Docker - Editions"
+    ],
+    "block_index": 58,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "○Version Entreprise ( E ntreprise E dition : EE ) : Pour"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:65",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Image : template de conteneur en read-only contenant un système de base et une application. Il contient tous les fichiers et dépendances nécessaires à l'exécution d'une application.",
+   "subject": "Image",
+   "content": "template de conteneur en read-only contenant un système de base et une application. Il contient tous les fichiers et dépendances nécessaires à l'exécution d'une application.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d62",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Image : template de conteneur en read-only contenant un système de base et une application. Il contient tous les fichiers et dépendances nécessaires à l'exécution d'une application."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Conteneur : Image exécutable d'un environnement complet incluant code, librairies, outils et configuration.",
+   "subject": "Conteneur",
+   "content": "Image exécutable d'un environnement complet incluant code, librairies, outils et configuration.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d62",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Conteneur : Image exécutable d'un environnement complet incluant code, librairies, outils et configuration."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:67",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "→ Un conteneur est une instance d'une image exécutée",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d62",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0081",
+    "text": "→ Un conteneur est une instance d'une image exécutée"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Docker HUB : Dépôt public d'images mises à disposition par Docker",
+   "subject": "Docker HUB",
+   "content": "Dépôt public d'images mises à disposition par Docker",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d62",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0082",
+    "text": "Docker HUB : Dépôt public d'images mises à disposition par Docker"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:69",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "DockerHub (https://store.docker.com)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d62",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "DockerHub (https://store.docker.com)"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:70",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Dockerfile : fichier texte de description d'une image",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d64",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0084",
+    "text": "Dockerfile : fichier texte de description d'une image"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:71",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Docker Machine : Outil de déploiement des hôtes Docker sur différentes plateformes (Mac, Windows) : https://docs.docker.com/machine/overview/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d64",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker Machine : Outil de déploiement des hôtes Docker sur différentes plateformes (Mac, Windows) : https://docs.docker.com/machine/overview/"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:72",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Registry : Dépôt privé d'images Docker",
+   "subject": "Registry",
+   "content": "Dépôt privé d'images Docker",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d64",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s10",
+    "section_path": [
+     "Docker - Lexique"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0087",
+    "text": "Registry : Dépôt privé d'images Docker"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:73",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+   "subject": "Flexible",
+   "content": "Même les applications les plus complexes peuvent être conteneurisées.",
+   "polarity": "ADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0090",
+    "text": "Flexible : Même les applications les plus complexes peuvent être conteneurisées."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:74",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Léger : Les conteneurs exploitent et partagent l'OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.",
+   "subject": "Léger",
+   "content": "Les conteneurs exploitent et partagent l'OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.",
+   "polarity": "ADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0091",
+    "text": "Léger : Les conteneurs exploitent et partagent l'OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:75",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "– Portable : Moins de dépendances avec la machine hôte.",
+   "subject": "– Portable",
+   "content": "Moins de dépendances avec la machine hôte.",
+   "polarity": "ADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 76,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0092",
+    "text": "– Portable : Moins de dépendances avec la machine hôte."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:76",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Portable : Moins de dépendances avec lamachine hôte.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d77",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Portable : Moins de dépendances avec lamachine hôte."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:77",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l'un sans en perturber les autres.",
+   "subject": "Faiblement couplé",
+   "content": "Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l'un sans en perturber les autres.",
+   "polarity": "ADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d77",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0093",
+    "text": "Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l'un sans en perturber les autres."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:78",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+   "subject": "Évolutif",
+   "content": "Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+   "polarity": "ADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d77",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Docker - Avantages"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0094",
+    "text": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:79",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Docker présente quelques inconvénients parmi lesquelles nous pouvons citer :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d79",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s13",
+    "section_path": [
+     "Docker - Inconvénients"
+    ],
+    "block_index": 79,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0096",
+    "text": "Docker présente quelques inconvénients parmi lesquelles nous pouvons citer :"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:80",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "La difficulté de gérer plusieurs conteneurs simultanément",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d79",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s13",
+    "section_path": [
+     "Docker - Inconvénients"
+    ],
+    "block_index": 79,
+    "block_type": "list",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0097",
+    "text": "La difficulté de gérer plusieurs conteneurs simultanément"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:81",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Possible failles de sécurité (conteneurs partagent le même système d'exploitation)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d79",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 19,
+    "section_id": "s13",
+    "section_path": [
+     "Docker - Inconvénients"
+    ],
+    "block_index": 79,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Possible failles de sécurité (conteneurs partagent le même système d'exploitation)"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:82",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Docker Engine est le cœur de Docker, responsable de l'exécution des conteneurs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s14",
+    "section_path": [
+     "Docker Engine"
+    ],
+    "block_index": 81,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0100",
+    "text": "Docker Engine est le cœur de Docker, responsable de l'exécution des conteneurs."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:83",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Docker Daemon : Le service en arrière-plan qui gère les opérations de conteneurisation sur le système hôte.",
+   "subject": "Docker Daemon",
+   "content": "Le service en arrière-plan qui gère les opérations de conteneurisation sur le système hôte.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:d83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s14",
+    "section_path": [
+     "Docker Engine"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker Daemon : Le service en arrière-plan qui gère les opérations de conteneurisation sur le système hôte."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:84",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Docker CLI (Command Line Interface) : L'interface en ligne de commande permettant aux utilisateurs d'interagir avec le démon Docker pour créer, gérer et exécuter des conteneurs.",
+   "subject": "Docker CLI (Command Line Interface)",
+   "content": "L'interface en ligne de commande permettant aux utilisateurs d'interagir avec le démon Docker pour créer, gérer et exécuter des conteneurs.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:d83",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s14",
+    "section_path": [
+     "Docker Engine"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker CLI (Command Line Interface) : L'interface en ligne de commande permettant aux utilisateurs d'interagir avec le démon Docker pour créer, gérer et exécuter des conteneurs."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:85",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Docker CLI ( C ommand L ine I nterface) : L'interface en ligne",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s14",
+    "section_path": [
+     "Docker Engine"
+    ],
+    "block_index": 84,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Docker CLI ( C ommand L ine I nterface) : L'interface en ligne"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:86",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Docker API : Une interface de programmation permettant aux applications de communiquer avec le démon Docker.",
+   "subject": "Docker API",
+   "content": "Une interface de programmation permettant aux applications de communiquer avec le démon Docker.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:d85",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s14",
+    "section_path": [
+     "Docker Engine"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Docker API : Une interface de programmation permettant aux applications de communiquer avec le démon Docker."
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:87",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "\"Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s16",
+    "section_path": [
+     "Docker - Workflow et Commandes"
+    ],
+    "block_index": 95,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0110",
+    "text": "\"Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.\""
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:88",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "nous supportons les objectifs de développement durable",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s16",
+    "section_path": [
+     "Docker - Workflow et Commandes"
+    ],
+    "block_index": 97,
+    "block_type": "paragraph",
+    "sentence_id": "144c3c0f-3860-405e-975f-53a3a15c25ad::0109",
+    "text": "nous supportons les objectifs de développement durable"
+   }
+  },
+  {
+   "id": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:89",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ESPRIT -UP ASI (Architecture des Systèmes d'Information) Bureau E204",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 23,
+    "section_id": "s16",
+    "section_path": [
+     "Docker - Workflow et Commandes"
+    ],
+    "block_index": 98,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ESPRIT -UP ASI (Architecture des Systèmes d'Information) Bureau E204"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "OS Intégré",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27"
+  },
+  {
+   "kind": "defines",
+   "a": "Exécution d'Applications",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:28",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:28"
+  },
+  {
+   "kind": "defines",
+   "a": "conteneurisation",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:44",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:44"
+  },
+  {
+   "kind": "defines",
+   "a": "Fourniture de services complets",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:45",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:45"
+  },
+  {
+   "kind": "defines",
+   "a": "Isolation au niveau des conteneurs",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46"
+  },
+  {
+   "kind": "defines",
+   "a": "Partage d'OS et d'espace mémoire",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:47",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:47"
+  },
+  {
+   "kind": "defines",
+   "a": "Isolation des applications",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:49",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:49"
+  },
+  {
+   "kind": "defines",
+   "a": "Docker",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "defines",
+   "a": "Image",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:65",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:65"
+  },
+  {
+   "kind": "defines",
+   "a": "Conteneur",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66"
+  },
+  {
+   "kind": "defines",
+   "a": "Docker HUB",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68"
+  },
+  {
+   "kind": "defines",
+   "a": "Registry",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:72",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:72"
+  },
+  {
+   "kind": "defines",
+   "a": "Docker Daemon",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:83",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:83"
+  },
+  {
+   "kind": "defines",
+   "a": "Docker CLI (Command Line Interface)",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:84",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:84"
+  },
+  {
+   "kind": "defines",
+   "a": "Docker API",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:86",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:3",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:4",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:4",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:5",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:5",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:6",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:6",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:7",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:7",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:8",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:8",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:9",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:9",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:10",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:10",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:11",
+   "evidence": "s2:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:12",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:13",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:13",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:14",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:14",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:15",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:15",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:16",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:16",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:17",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:17",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:18",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:18",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:19",
+   "evidence": "s3:d16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:20",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:21",
+   "evidence": "s3:d18"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:21",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:22",
+   "evidence": "s3:d18"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:24",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:25",
+   "evidence": "s4:d22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:25",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:26",
+   "evidence": "s4:d22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:26",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27",
+   "evidence": "s4:d22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:27",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:28",
+   "evidence": "s4:d22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:32",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:33",
+   "evidence": "s4:d27"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:33",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:34",
+   "evidence": "s4:d27"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:34",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:35",
+   "evidence": "s4:d27"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:35",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:36",
+   "evidence": "s4:d27"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:39",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:40",
+   "evidence": "s4:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:40",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:41",
+   "evidence": "s4:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:41",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:42",
+   "evidence": "s4:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:42",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:43",
+   "evidence": "s4:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:45",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46",
+   "evidence": "s5:d35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:46",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:47",
+   "evidence": "s5:d35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:49",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:50",
+   "evidence": "s6:d39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:50",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:51",
+   "evidence": "s6:d39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:55",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:56",
+   "evidence": "s7:d47"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:59",
+   "evidence": "s8:d52"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:62",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:63",
+   "evidence": "s9:d57"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:65",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66",
+   "evidence": "s10:d62"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:67",
+   "evidence": "s10:d62"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:67",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68",
+   "evidence": "s10:d62"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:68",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:69",
+   "evidence": "s10:d62"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:70",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:71",
+   "evidence": "s10:d64"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:71",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:72",
+   "evidence": "s10:d64"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:73",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:74",
+   "evidence": "s12:d75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:76",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:77",
+   "evidence": "s12:d77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:77",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:78",
+   "evidence": "s12:d77"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:79",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:80",
+   "evidence": "s13:d79"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:80",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:81",
+   "evidence": "s13:d79"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:83",
+   "b": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:84",
+   "evidence": "s14:d83"
+  },
+  {
+   "kind": "parent",
+   "a": "Conteneur",
+   "b": "s6",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:66"
+  },
+  {
+   "kind": "parent",
+   "a": "conteneurisation",
+   "b": "s7",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:44"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s9",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s10",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s11",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s12",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s13",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s14",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s15",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  },
+  {
+   "kind": "parent",
+   "a": "Docker",
+   "b": "s16",
+   "evidence": "k:144c3c0f-3860-405e-975f-53a3a15c25ad:58"
+  }
+ ],
+ "stats": {
+  "unites": 89,
+  "par_categorie": {
+   "UNKNOWN": 51,
+   "FACT": 16,
+   "DEFINITION": 15,
+   "PROPERTY": 5,
+   "DISADVANTAGE": 2
+  },
+  "unknown": 51,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 17,
+   "partie méta (plan, objectifs, références)": 9,
+   "annonce d'une liste (« … : »)": 9,
+   "fragment ou titre sans verbe": 6,
+   "bruit : mots déformés par l'OCR": 5,
+   "bruit : adresse web": 2,
+   "légende de figure": 1,
+   "table": 1,
+   "citation (exemple cité)": 1
+  },
+  "sections": 16,
+  "listes": 21,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 15,
+   "sibling": 48,
+   "parent": 10
+  },
+  "blocs_texte": 42,
+  "blocs_couverts": 41,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.4157303370786517,
+  "secondes": 0.0403
+ }
+}

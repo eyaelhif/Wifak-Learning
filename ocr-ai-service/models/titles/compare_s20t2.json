@@ -1,0 +1,3240 @@
+{
+ "tag": "s20t2",
+ "dpi": 300,
+ "engines": [
+  "tesseract",
+  "tesseract+layout"
+ ],
+ "pages": [
+  {
+   "upload": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+   "page": 1,
+   "ref": "Chapitre2 –\nEcosystème Hadoop\nMme Ines Slimene\nines.slimen@esprit.tn\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 1.16,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Chapitre2 — Ecosysteme Hadoop",
+       "level": 1
+      }
+     ],
+     "text": "Ecole Supérieure Privée d'ingénierie et de Technologies\n# Chapitre2 — Ecosysteme Hadoop\nines.slimen@esprit.tn",
+     "confidence": 78.1,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "logo",
+       "area": 0.031,
+       "label": "",
+       "bbox": [
+        2422,
+        35,
+        3000,
+        402
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 18.73,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Chapitre2 — Ecosysteme Hadoop",
+       "level": 1
+      }
+     ],
+     "text": "# Chapitre2 — Ecosysteme Hadoop",
+     "confidence": 78.1,
+     "layout": [
+      [
+       "header",
+       0.9,
+       [
+        81,
+        220,
+        827,
+        467
+       ]
+      ],
+      [
+       "doc_title",
+       0.89,
+       [
+        518,
+        617,
+        2497,
+        1120
+       ]
+      ],
+      [
+       "text",
+       0.74,
+       [
+        1017,
+        1333,
+        1980,
+        1564
+       ]
+      ],
+      [
+       "footer",
+       0.74,
+       [
+        2332,
+        2070,
+        2901,
+        2209
+       ]
+      ],
+      [
+       "header",
+       0.68,
+       [
+        2412,
+        20,
+        3000,
+        399
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "01bec9d3-2c78-4b8c-9d8d-6df6b142b2ef",
+   "page": 7,
+   "ref": "Hadoop\n• Hadoop n’est pas conçu pour des requêtes temps \nréel ou de faible latence.\n• Hadoop est performant dans le traitement des \nbatch hors ligne d’un grand volume de données.\n• Les SGBDNR sont meilleures pour les transactions \nen ligne et de faible latence.\n23/09/2020\nÉcosystème Hadoop\n7\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 26.35,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DHadoop",
+       "level": 2
+      }
+     ],
+     "text": "## DHadoop\n• Hadoop n’est pas conçu pour des requêtes temps réel ou de faible latence.\n• Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données.\n• Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence.",
+     "confidence": 91.2,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "logo",
+       "area": 0.031,
+       "label": "",
+       "bbox": [
+        2422,
+        35,
+        3000,
+        402
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 21.48,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DHadoop",
+       "level": 2
+      }
+     ],
+     "text": "## DHadoop\n• Hadoop n’est pas conçu pour des requêtes temps réel ou de faible latence.\n• Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données.\n• Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence.",
+     "confidence": 91.2,
+     "layout": [
+      [
+       "text",
+       0.96,
+       [
+        223,
+        619,
+        2637,
+        838
+       ]
+      ],
+      [
+       "text",
+       0.96,
+       [
+        225,
+        1207,
+        2649,
+        1434
+       ]
+      ],
+      [
+       "text",
+       0.95,
+       [
+        225,
+        912,
+        2581,
+        1141
+       ]
+      ],
+      [
+       "footer",
+       0.91,
+       [
+        231,
+        2121,
+        475,
+        2164
+       ]
+      ],
+      [
+       "footer",
+       0.91,
+       [
+        1284,
+        2118,
+        1703,
+        2167
+       ]
+      ],
+      [
+       "number",
+       0.79,
+       [
+        2734,
+        2127,
+        2758,
+        2160
+       ]
+      ],
+      [
+       "header",
+       0.68,
+       [
+        2409,
+        20,
+        2999,
+        398
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.51,
+       [
+        282,
+        250,
+        848,
+        415
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.5,
+       [
+        79,
+        218,
+        850,
+        424
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "06235f51-4138-42de-9ca2-8fc929b5532d",
+   "page": 3,
+   "ref": "© 2024-2025 \nQu'est-ce que l'intégration continue ?\n• Les développeurs soumettent régulièrement leur \ncode à un référentiel partagé.\n• Le système de contrôle de version est surveillé.\n• Lorsqu'une soumission est détectée, une \nconstruction sera déclenchée automatiquement.\n• Si la construction échoue, les développeurs \nseront immédiatement notifiés. \n \n \n3\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 34.0,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Qu'est-ce que l'intégration continue ?",
+       "level": 1
+      }
+     ],
+     "text": "# Qu'est-ce que l'intégration continue ?\n* Les développeurs soumettent régulièrement leur\ncode a un référentiel partagé. e Le système de contrôle de version est surveillé.\n• Lorsqu'une soumission est détectée, une\nconstruction sera déclenchée automatiquement.\n| | |\n] Si la construction échoue, les développeurs\nseront immédiatement notifiés.\n• 2024-2025",
+     "confidence": 78.9,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.248,
+       "label": "",
+       "bbox": [
+        63,
+        513,
+        1763,
+        1827
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 30.43,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Qu'est-ce que l'intégration continue ?",
+       "level": 1
+      }
+     ],
+     "text": "# Qu'est-ce que l'intégration continue ?\n* Les développeurs soumettent régulièrement leur\ncode a un référentiel partagé. e Le système de contrôle de version est surveillé.\n• Lorsqu'une soumission est détectée, une\nconstruction sera déclenchée automatiquement.\n| | |\n] Si la construction échoue, les développeurs\nseront immédiatement notifiés.",
+     "confidence": 78.9,
+     "layout": [
+      [
+       "text",
+       0.94,
+       [
+        1858,
+        497,
+        3966,
+        770
+       ]
+      ],
+      [
+       "image",
+       0.93,
+       [
+        54,
+        500,
+        1786,
+        1831
+       ]
+      ],
+      [
+       "footer",
+       0.91,
+       [
+        3765,
+        2127,
+        3975,
+        2210
+       ]
+      ],
+      [
+       "text",
+       0.89,
+       [
+        1859,
+        1120,
+        3962,
+        1394
+       ]
+      ],
+      [
+       "text",
+       0.88,
+       [
+        1858,
+        1521,
+        3736,
+        1788
+       ]
+      ],
+      [
+       "text",
+       0.88,
+       [
+        1860,
+        897,
+        3888,
+        990
+       ]
+      ],
+      [
+       "footer",
+       0.86,
+       [
+        4,
+        2156,
+        285,
+        2195
+       ]
+      ],
+      [
+       "number",
+       0.78,
+       [
+        3661,
+        2128,
+        3692,
+        2162
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.61,
+       [
+        159,
+        50,
+        2928,
+        215
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        1116,
+        567,
+        1769,
+        753
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.256,
+       "label": "image",
+       "bbox": [
+        54,
+        500,
+        1786,
+        1831
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "06235f51-4138-42de-9ca2-8fc929b5532d",
+   "page": 22,
+   "ref": "© 2024-2025 \nConfiguration d’un projet - Pipeline\n• La configuration d’un projet Pipeline comporte les éléments suivants :\n22\nDéfinir script \npipeline\n•\nScript interne (déclaratif, impératif)\n \n•\nJenkinsfile \nDéclencheurs du \nbuild\nConfigurer un SCM \npipeline \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 33.08,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Configuration d’un projet - Pipeline",
+       "level": 1
+      }
+     ],
+     "text": "# Configuration d’un projet - Pipeline\n• La configuration d’un projet Pipeline comporte les éléments suivants :\nDéfinir script °__ Scriptinterne (déclaratif, impératif) pipeline\nDéclencheurs du build\nConfigurer un SCM pipeline\n22 espr w",
+     "confidence": 83.9,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 36.94,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Configuration d’un projet - Pipeline",
+       "level": 1
+      }
+     ],
+     "text": "# Configuration d’un projet - Pipeline\n• La configuration d’un projet Pipeline comporte les éléments suivants :",
+     "confidence": 83.9,
+     "layout": [
+      [
+       "footer",
+       0.91,
+       [
+        3765,
+        2127,
+        3976,
+        2210
+       ]
+      ],
+      [
+       "footer",
+       0.86,
+       [
+        3,
+        2156,
+        283,
+        2194
+       ]
+      ],
+      [
+       "number",
+       0.85,
+       [
+        3636,
+        2126,
+        3691,
+        2162
+       ]
+      ],
+      [
+       "text",
+       0.8,
+       [
+        221,
+        455,
+        3206,
+        551
+       ]
+      ],
+      [
+       "image",
+       0.67,
+       [
+        468,
+        762,
+        3349,
+        1759
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.67,
+       [
+        158,
+        50,
+        2740,
+        218
+       ]
+      ],
+      [
+       "text",
+       0.52,
+       [
+        2398,
+        904,
+        3341,
+        973
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.319,
+       "label": "image",
+       "bbox": [
+        468,
+        762,
+        3349,
+        1759
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "08ad3edc-df1d-4aa3-bf64-2e8be22fa1f2",
+   "page": 1,
+   "ref": "",
+   "engines": {
+    "tesseract": {
+     "seconds": 25.85,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Convention de Stage",
+       "level": 1
+      },
+      {
+       "text": "Entre :",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 1 : Objet de la Convention",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 2 : Objet du PFE",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 3 : Programme",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 4 : Statut de l'Étudiant",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 5 : Résiliation",
+       "level": 2
+      },
+      {
+       "text": "5.1 Rupture à l'initiative du Stagiaire",
+       "level": 2
+      },
+      {
+       "text": "5.2 Suspension ou Rupture pour raisons médicales",
+       "level": 2
+      },
+      {
+       "text": "5.3 Rupture pour manquement à la discipline",
+       "level": 2
+      }
+     ],
+     "text": "# Convention de Stage\nHONORIS UNITED UNIVERSITIES\n## Entre :\n4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT\nReprésentée par son Directeur Fondateur Pr. Tahar Benlakhdar\nCi-après dénommée ESPRIT,\n2- La Société : Wifak Bank\nAdresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis\nReprésenté(e) par : Ahmed Chaouachi\nAdresse Électronique : Contact@wifakbank.com\nCi-après dénommé(e) l'Entreprise,\n3- L'Étudiant (e) Eya ELHIF\nInscrit(e) à ESPRIT en troisième année option : DS\nEn vue d'obtenir le Diplôme National d'Ingénieur en : Informatique\nCi-après dénommé l'Étudiant,\nIl a été arrêté et convenu ce qui suit :\n## ARTICLE 1 : Objet de la Convention\nLa présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise.\n## ARTICLE 2 : Objet du PFE\nLe PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT.\n## ARTICLE 3 : Programme\nLe programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise.\n## ARTICLE 4 : Statut de l'Étudiant\nPendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant. Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage.\n## ARTICLE 5 : Résiliation\n## 5.1 Rupture à l'initiative du Stagiaire\nLe Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit.\n## 5.2 Suspension ou Rupture pour raisons médicales\nLe stage peut être suspendu ou interrompu pour raisons médicales. Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu.\n## 5.3 Rupture pour manquement à la discipline\nEn cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de\nmettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement.",
+     "confidence": 92.7,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 37.67,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Convention de Stage",
+       "level": 1
+      },
+      {
+       "text": "Entre :",
+       "level": 2
+      },
+      {
+       "text": "3- L'Étudiant (e)",
+       "level": 2
+      },
+      {
+       "text": "Il a été arrêté et convenu ce qui suit :",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 1 : Objet de la Convention",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 2 : Objet du PFE",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 3 : Programme",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 4 : Statut de l'Étudiant",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 5 : Résiliation",
+       "level": 2
+      },
+      {
+       "text": "5.1 Rupture à l'initiative du Stagiaire",
+       "level": 2
+      },
+      {
+       "text": "5.2 Suspension ou Rupture pour raisons médicales",
+       "level": 2
+      },
+      {
+       "text": "5.3 Rupture pour manquement à la discipline",
+       "level": 2
+      }
+     ],
+     "text": "# Convention de Stage\n## Entre :\n4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT\nReprésentée par son Directeur Fondateur Pr. Tahar Benlakhdar\nCi-après dénommée ESPRIT,\n2- La Société : Wifak Bank\nAdresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis\nReprésenté(e) par : Ahmed Chaouachi\nAdresse Électronique : Contact@wifakbank.com\nCi-après dénommé(e) l'Entreprise,\n## 3- L'Étudiant (e)\nEya ELHIF\nInscrit(e) à ESPRIT en troisième année option : DS\nEn vue d'obtenir le Diplôme National d'Ingénieur en : Informatique\nCi-après dénommé l'Étudiant,\n## Il a été arrêté et convenu ce qui suit :\n## ARTICLE 1 : Objet de la Convention\nLa présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise.\n## ARTICLE 2 : Objet du PFE\nLe PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT.\n## ARTICLE 3 : Programme\nLe programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise.\n## ARTICLE 4 : Statut de l'Étudiant\nPendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant. Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage.\n## ARTICLE 5 : Résiliation\n## 5.1 Rupture à l'initiative du Stagiaire\nLe Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit.\n## 5.2 Suspension ou Rupture pour raisons médicales\nLe stage peut être suspendu ou interrompu pour raisons médicales. Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu.\n## 5.3 Rupture pour manquement à la discipline\nEn cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de\nmettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement.",
+     "confidence": 92.7,
+     "layout": [
+      [
+       "text",
+       0.97,
+       [
+        339,
+        1527,
+        2215,
+        1626
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        340,
+        1755,
+        2216,
+        1854
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        336,
+        2211,
+        2218,
+        2313
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        337,
+        1983,
+        2218,
+        2084
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        352,
+        2679,
+        2213,
+        2780
+       ]
+      ],
+      [
+       "text",
+       0.96,
+       [
+        374,
+        2505,
+        2211,
+        2605
+       ]
+      ],
+      [
+       "text",
+       0.95,
+       [
+        358,
+        2853,
+        2214,
+        2954
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        340,
+        2399,
+        793,
+        2434
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        343,
+        1712,
+        843,
+        1748
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        341,
+        1942,
+        814,
+        1977
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        342,
+        1484,
+        1022,
+        1520
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.93,
+       [
+        340,
+        2165,
+        955,
+        2203
+       ]
+      ],
+      [
+       "header",
+       0.93,
+       [
+        1844,
+        277,
+        2208,
+        416
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.9,
+       [
+        341,
+        1363,
+        1042,
+        1398
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.84,
+       [
+        347,
+        2461,
+        946,
+        2497
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.84,
+       [
+        351,
+        2810,
+        1085,
+        2847
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.83,
+       [
+        340,
+        527,
+        473,
+        562
+       ]
+      ],
+      [
+       "text",
+       0.66,
+       [
+        404,
+        980,
+        1199,
+        1017
+       ]
+      ],
+      [
+       "text",
+       0.64,
+       [
+        403,
+        836,
+        2022,
+        910
+       ]
+      ],
+      [
+       "text",
+       0.64,
+       [
+        406,
+        930,
+        1101,
+        967
+       ]
+      ],
+      [
+       "text",
+       0.63,
+       [
+        406,
+        1183,
+        1501,
+        1222
+       ]
+      ],
+      [
+       "text",
+       0.62,
+       [
+        408,
+        1236,
+        892,
+        1271
+       ]
+      ],
+      [
+       "text",
+       0.62,
+       [
+        401,
+        1030,
+        958,
+        1069
+       ]
+      ],
+      [
+       "text",
+       0.6,
+       [
+        406,
+        1133,
+        1356,
+        1169
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        348,
+        789,
+        987,
+        824
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.55,
+       [
+        349,
+        2635,
+        1183,
+        2672
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.54,
+       [
+        349,
+        1081,
+        636,
+        1118
+       ]
+      ],
+      [
+       "text",
+       0.54,
+       [
+        398,
+        737,
+        885,
+        775
+       ]
+      ],
+      [
+       "text",
+       0.5,
+       [
+        392,
+        686,
+        1427,
+        724
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "08d73d35-362a-45ed-88d2-d12bcef8d86e",
+   "page": 1,
+   "ref": "Chapitre 3 :\nLa livraison continue - Docker\nESPRIT – UP ASI (Architecture des Systèmes d’Information) \nBureau E204\nDevOps\n© 2024-2025\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 37.97,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DevOps",
+       "level": 2
+      },
+      {
+       "text": "Chapitre 3 : La livraison continue - Docker",
+       "level": 1
+      }
+     ],
+     "text": "## DevOps\n# Chapitre 3 : La livraison continue - Docker\nESPRIT — UP ASI (Architecture des Systèmes d'Information) Bureau E204\nCONFERENCE DES\nE° Commission ( > RANDE\nG N S\n• 2024-2025\n: 2 cdio ECOLES LR À CONCEIVE DESIGN IMPLEMENT OPERATE",
+     "confidence": 68.1,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.098,
+       "label": "",
+       "bbox": [
+        2797,
+        0,
+        4000,
+        733
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.062,
+       "label": "",
+       "bbox": [
+        123,
+        183,
+        1387,
+        623
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.322,
+       "label": "",
+       "bbox": [
+        230,
+        767,
+        2320,
+        2153
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.019,
+       "label": "",
+       "bbox": [
+        3293,
+        933,
+        3787,
+        1283
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 40.56,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DevOps",
+       "level": 2
+      },
+      {
+       "text": "Chapitre 3 : La livraison continue - Docker",
+       "level": 1
+      }
+     ],
+     "text": "HONORIS UNITED UNIVERSITIES\n## DevOps\n# Chapitre 3 : La livraison continue - Docker\nESPRIT — UP ASI (Architecture des Systèmes d'Information) Bureau E204\nDélivrée par la\n‘Ingénieur",
+     "confidence": 68.1,
+     "layout": [
+      [
+       "text",
+       0.84,
+       [
+        2247,
+        1718,
+        3903,
+        1907
+       ]
+      ],
+      [
+       "header",
+       0.79,
+       [
+        120,
+        128,
+        1390,
+        510
+       ]
+      ],
+      [
+       "image",
+       0.77,
+       [
+        199,
+        754,
+        2152,
+        2110
+       ]
+      ],
+      [
+       "image",
+       0.71,
+       [
+        3288,
+        924,
+        3790,
+        1284
+       ]
+      ],
+      [
+       "footer",
+       0.7,
+       [
+        86,
+        2163,
+        356,
+        2204
+       ]
+      ],
+      [
+       "footer",
+       0.69,
+       [
+        2429,
+        1977,
+        2984,
+        2158
+       ]
+      ],
+      [
+       "footer",
+       0.66,
+       [
+        3152,
+        1978,
+        3539,
+        2158
+       ]
+      ],
+      [
+       "text",
+       0.63,
+       [
+        2067,
+        1999,
+        2320,
+        2151
+       ]
+      ],
+      [
+       "header",
+       0.58,
+       [
+        2783,
+        0,
+        4000,
+        729
+       ]
+      ],
+      [
+       "text",
+       0.58,
+       [
+        1614,
+        2039,
+        2035,
+        2122
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.58,
+       [
+        2030,
+        1282,
+        3471,
+        1526
+       ]
+      ],
+      [
+       "text",
+       0.54,
+       [
+        662,
+        2113,
+        1266,
+        2180
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.51,
+       [
+        2347,
+        1005,
+        3043,
+        1204
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.294,
+       "label": "image",
+       "bbox": [
+        199,
+        754,
+        2152,
+        2110
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.02,
+       "label": "image",
+       "bbox": [
+        3288,
+        924,
+        3790,
+        1284
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "08d73d35-362a-45ed-88d2-d12bcef8d86e",
+   "page": 18,
+   "ref": "18\nDocker - Avantages\n– Flexible : Même les applications les plus complexes peuvent être conteneurisées.\n– Léger : Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup\nplus efficaces en termes de ressources système que les machines virtuelles.\n– Portable : Moins de dépendances avec la machine hôte.\n– Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce\nqui vous permet de remplacer ou de mettre à niveau l’un sans en perturber les\nautres.\n– Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de\nconteneurs dans un centre de données.\n© 2024-2025 – Module DevOps – La livraison continue - Docker\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 26.53,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Docker - Avantages",
+       "level": 2
+      }
+     ],
+     "text": "## Docker - Avantages\n— Flexible : Même les applications les plus complexes peuvent être conteneurisées.\n— Léger : Les conteneurs exploitent et partagent l'OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.\n— Portable : Moins de dépendances avec la machine hôte.\n— Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l’un sans en perturber les autres.\n— Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.\n>\na\n7 Se former autrement HONORIS UNITED UNIVERSITIES\n_ [= © 2024-2025 — Module DevOps - La livraison continue - Docker",
+     "confidence": 91.0,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 57.4,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Docker - Avantages",
+       "level": 2
+      }
+     ],
+     "text": "## Docker - Avantages\n— Flexible : Même les applications les plus complexes peuvent être conteneurisées.\n— Léger : Les conteneurs exploitent et partagent l'OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.\n— Portable : Moins de dépendances avec la machine hôte.\n— Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l’un sans en perturber les autres.\n— Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.\n_ [= © 2024-2025 — Module DevOps - La livraison continue - Docker",
+     "confidence": 91.0,
+     "layout": [
+      [
+       "text",
+       0.98,
+       [
+        242,
+        1216,
+        3758,
+        1571
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        243,
+        686,
+        3756,
+        909
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        241,
+        1682,
+        3755,
+        1907
+       ]
+      ],
+      [
+       "text",
+       0.94,
+       [
+        243,
+        1018,
+        2650,
+        1102
+       ]
+      ],
+      [
+       "footer",
+       0.92,
+       [
+        3383,
+        2008,
+        3771,
+        2162
+       ]
+      ],
+      [
+       "text",
+       0.92,
+       [
+        242,
+        489,
+        3672,
+        577
+       ]
+      ],
+      [
+       "number",
+       0.88,
+       [
+        3841,
+        2081,
+        3909,
+        2127
+       ]
+      ],
+      [
+       "footer",
+       0.85,
+       [
+        143,
+        2155,
+        1456,
+        2199
+       ]
+      ],
+      [
+       "header",
+       0.75,
+       [
+        3482,
+        182,
+        3997,
+        455
+       ]
+      ],
+      [
+       "header",
+       0.7,
+       [
+        69,
+        78,
+        310,
+        311
+       ]
+      ],
+      [
+       "footer",
+       0.7,
+       [
+        9,
+        1984,
+        135,
+        2112
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.64,
+       [
+        348,
+        119,
+        2215,
+        317
+       ]
+      ],
+      [
+       "footer",
+       0.55,
+       [
+        3,
+        2145,
+        117,
+        2224
+       ]
+      ],
+      [
+       "footer",
+       0.5,
+       [
+        3386,
+        2141,
+        3764,
+        2162
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "11c736f9-2dee-4d62-95a9-e5bdcbe461a3",
+   "page": 1,
+   "ref": "Back to deep \nlearning options\nFor sentiment analysis \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 21.48,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [],
+     "text": "",
+     "confidence": 95.9,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.129,
+       "label": "",
+       "bbox": [
+        96,
+        1599,
+        2388,
+        2087
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 56.63,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [],
+     "text": "Back to deep learning options\nFor sentiment analysis",
+     "confidence": 95.9,
+     "layout": [
+      [
+       "text",
+       0.65,
+       [
+        1585,
+        1814,
+        2168,
+        1876
+       ]
+      ],
+      [
+       "text",
+       0.55,
+       [
+        96,
+        1671,
+        1147,
+        2038
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "15d13170-b656-4f6f-a9ca-0ada4c438bd2",
+   "page": 1,
+   "ref": "Chapitre 2 : Ingénierie\ndes exigences\nUP GL-BD\nGL&AGL\n1\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 22.76,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Chapitre 2 : Ingénierie des exigences",
+       "level": 1
+      },
+      {
+       "text": "UP GL-BD",
+       "level": 2
+      }
+     ],
+     "text": "# Chapitre 2 : Ingénierie des exigences\n## UP GL-BD\n\"am N CONFERENCE DES va GRANDES\n4;\nÀ CONCEIVE DESIGN IMPLEMENT OPERATE À",
+     "confidence": 80.1,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.103,
+       "label": "",
+       "bbox": [
+        1945,
+        0,
+        2960,
+        688
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.096,
+       "label": "",
+       "bbox": [
+        192,
+        192,
+        1480,
+        698
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.026,
+       "label": "",
+       "bbox": [
+        1095,
+        1908,
+        1780,
+        2162
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 27.68,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Chapitre 2 : Ingénierie des exigences",
+       "level": 1
+      },
+      {
+       "text": "UP GL-BD",
+       "level": 2
+      }
+     ],
+     "text": "# Chapitre 2 : Ingénierie des exigences\n## UP GL-BD\nva GRANDES",
+     "confidence": 80.1,
+     "layout": [
+      [
+       "doc_title",
+       0.91,
+       [
+        415,
+        853,
+        2469,
+        1298
+       ]
+      ],
+      [
+       "text",
+       0.82,
+       [
+        1201,
+        1678,
+        1794,
+        1789
+       ]
+      ],
+      [
+       "footer",
+       0.8,
+       [
+        2293,
+        1904,
+        2840,
+        2157
+       ]
+      ],
+      [
+       "footer",
+       0.73,
+       [
+        187,
+        1884,
+        591,
+        2136
+       ]
+      ],
+      [
+       "header",
+       0.71,
+       [
+        188,
+        190,
+        1492,
+        708
+       ]
+      ],
+      [
+       "header",
+       0.6,
+       [
+        1931,
+        0,
+        3000,
+        704
+       ]
+      ],
+      [
+       "footer",
+       0.54,
+       [
+        1090,
+        1900,
+        1816,
+        2159
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "1ffb6454-7965-42a4-adec-9aa6d668d2fb",
+   "page": 1,
+   "ref": "",
+   "engines": {
+    "tesseract": {
+     "seconds": 21.31,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [],
+     "text": "THE ROLE OF IT IN THE DESIGN AND IMPLEMENTATION OF INTERNAL CONTROL OVER\nFINANCIAL REPORTING\n2\" EDITION\nSEPTEMBER 2006",
+     "confidence": 94.2,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.524,
+       "label": "",
+       "bbox": [
+        2,
+        151,
+        1800,
+        1568
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 17.97,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "FOR SARBANES-OXLEY",
+       "level": 1
+      },
+      {
+       "text": "THE ROLE OF IT IN THE DESIGN AND IMPLEMENTATION OF INTERNAL CONTROL OVER FINANCIAL REPORTING 2\" EDITION",
+       "level": 1
+      }
+     ],
+     "text": "# FOR SARBANES-OXLEY\n# THE ROLE OF IT IN THE DESIGN AND IMPLEMENTATION OF INTERNAL CONTROL OVER FINANCIAL REPORTING 2\" EDITION",
+     "confidence": 94.2,
+     "layout": [
+      [
+       "doc_title",
+       0.79,
+       [
+        422,
+        1646,
+        1467,
+        2390
+       ]
+      ],
+      [
+       "image",
+       0.67,
+       [
+        6,
+        143,
+        1800,
+        1244
+       ]
+      ],
+      [
+       "doc_title",
+       0.6,
+       [
+        404,
+        1261,
+        1486,
+        1515
+       ]
+      ],
+      [
+       "footer",
+       0.53,
+       [
+        673,
+        2520,
+        1202,
+        2586
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.406,
+       "label": "image",
+       "bbox": [
+        6,
+        143,
+        1800,
+        1244
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "25331e96-74d3-46d2-a615-c3c86f710ebe",
+   "page": 3,
+   "ref": "Examples\n■GoEmotions\n•\nReddit\nconversations  \nlabelled in 27 \nemotion\ncategories\n(annoyance, \nnervousness, \namusement, \netc.) \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 23.87,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "EE Examples",
+       "level": 1
+      },
+      {
+       "text": "GoEmotions",
+       "level": 1
+      }
+     ],
+     "text": "# EE Examples\n# GoEmotions\n• Reddit conversations labelled in 27 emotion categories\n(annoyance, nervousness, amusement, etc.)\n<] theres C440 Sagert\nAh, they are the Ooly duo that revel daft punk for he in Guabty\nTechicaty not à MUSICAL duo, Arte collaboration 6 probably more courte 45 (he Music end\n6 headed by one person, Darnon Albarn. The other Nail just Goes the art, jorme Hewett\nHuh. Ok. Thanks for the facts",
+     "confidence": 56.3,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.034,
+       "label": "",
+       "bbox": [
+        1383,
+        333,
+        2207,
+        693
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.046,
+       "label": "",
+       "bbox": [
+        1491,
+        889,
+        2301,
+        1389
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.197,
+       "label": "",
+       "bbox": [
+        149,
+        1848,
+        3236,
+        2403
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 47.02,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "EE Examples",
+       "level": 1
+      }
+     ],
+     "text": "# EE Examples\nGoEmotions\n• Reddit conversations labelled in 27 emotion categories\n(annoyance, nervousness, amusement, etc.)\n2\nGuess yes. | Gon’ realy ister to Shei music tbh\nst\n<] theres C440 Sagert\nAh, they are the Ooly duo that revel daft punk for he in Guabty\n* Sewage_Alyay OF\nTechicaty not à MUSICAL duo, Arte collaboration 6 probably more courte 45 (he Music end\n6 headed by one person, Darnon Albarn. The other Nail just Goes the art, jorme Hewett\nHuh. Ok. Thanks for the facts\nDefine check out Hewtetts other famous work, Tank Girl, f youTe iro corde\n?",
+     "confidence": 56.3,
+     "layout": [
+      [
+       "text",
+       0.63,
+       [
+        356,
+        567,
+        1161,
+        1555
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.59,
+       [
+        676,
+        291,
+        1228,
+        416
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "25331e96-74d3-46d2-a615-c3c86f710ebe",
+   "page": 9,
+   "ref": "Data Annotation Example  \nTo define: \n•\nThe annotation unit (sentence, document, word)\n•\nThe labels\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 20.77,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "EE Data Annotation Example",
+       "level": 1
+      }
+     ],
+     "text": "# EE Data Annotation Example\nTABLE I EXAMPLES OF TWEET-TARGET PAIRS FROM SEMEVAL2016-T6 DATASET AND COVID-19-STANCE DATASET.",
+     "confidence": 91.8,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.371,
+       "label": "",
+       "bbox": [
+        371,
+        751,
+        3195,
+        1894
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 6.42,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "EE Data Annotation Example",
+       "level": 1
+      }
+     ],
+     "text": "# EE Data Annotation Example\nTABLE I EXAMPLES OF TWEET-TARGET PAIRS FROM SEMEVAL2016-T6 DATASET AND COVID-19-STANCE DATASET.",
+     "confidence": 91.8,
+     "layout": [
+      [
+       "table",
+       0.99,
+       [
+        364,
+        749,
+        3193,
+        1418
+       ]
+      ],
+      [
+       "image",
+       0.83,
+       [
+        742,
+        1449,
+        2729,
+        1885
+       ]
+      ],
+      [
+       "footer",
+       0.76,
+       [
+        2908,
+        2237,
+        3244,
+        2403
+       ]
+      ],
+      [
+       "header",
+       0.75,
+       [
+        148,
+        276,
+        635,
+        403
+       ]
+      ],
+      [
+       "figure_title",
+       0.71,
+       [
+        644,
+        650,
+        2905,
+        696
+       ]
+      ],
+      [
+       "figure_title",
+       0.61,
+       [
+        1677,
+        596,
+        1881,
+        637
+       ]
+      ],
+      [
+       "doc_title",
+       0.54,
+       [
+        681,
+        295,
+        2081,
+        405
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.218,
+       "label": "table",
+       "bbox": [
+        364,
+        749,
+        3193,
+        1418
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.1,
+       "label": "image",
+       "bbox": [
+        742,
+        1449,
+        2729,
+        1885
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "57b79435-a596-43d2-b8e2-44d43ca3dcab",
+   "page": 1,
+   "ref": "Amazon EU Employee Privacy Notice \nNotice de confidentialité pour le personnel \nAmazon dans l’Union Européenne \nWe know that you care how we use information \nabout you, and we appreciate your trust in us to \ndo that carefully and sensibly.  This Notice \noutlines how we collect and use the personal \ndata of our employees. \nNous savons que vous êtes vigilants à la \nmanière dont nous utilisons vos informations \npersonnelles, et nous vous assurons que nous \nles utilisons de manière raisonnable et sensée. \nLa présente Notice décrit la manière dont nous \ncollectons \net \nutilisons \nles \ndonnées \npersonnelles de nos employés.  \nWho does this Notice apply to? \nA \nqui \ns’applique \ncette \nNotice \nde \nconfidentialité? \nThis Notice applies to all employees, temporary \nand permanent, of Amazon and its affiliated \ncompanies in the European Economic Area (the \n“EEA”), Switzerland and the United Kingdom.  \nFor purposes of this Notice, the term employees \nis intended to cover employees and non-\nemployees providing services to Amazon, as \nwell as trainees, officers, and directors.  If you \nare working for an Amazon subsidiary, you \nmay be covered by a separate notice.  Please \ncontact your local HR department for more \ninformation. \nLa présente Notice s’applique à l’ensemble \ndes employés temporaires ou permanents \nd’Amazon et de ses filiales dans l’Espace \nEconomique Européen (« EEE »), en Suisse et \nau Royaume-Uni. Aux fins de la présente \nNotice, le terme « employé » désigne les \nemployés et travailleurs indépendants qui \nfournissent des services à Amazon, ainsi que \nles stagiaires, dirigeants et administrateurs. Si \nvous travaillez pour une filiale d’Amazon, une \nnotice de confidentialité différente peut \ns’appliquer. Veuillez contacter le service des \nressources humaines local pour obtenir plus \nd’informations. \nWhat personal data does Amazon collect \nabout you, and how do we use it? \nQuelles \ndonnées \npersonnelles \nvous \nconcernant sont collectées par Amazon, et \ncomment les utilisons-nous ? \nThe Amazon company you work for controls \nwhat personal data is collected and how it is \nused.  In some countries, this is referred to as \nthe “controller”. \nLa société Amazon pour laquelle vous \ntravaillez contrôle les données personnelles \nqui sont collectées et la manière dont elles sont \nutilisées. Dans certains pays, elle pourra être \nqualifiée de « responsable de traitement ». \nGenerally, the personal data we collect from \nyou helps us manage the working relationship \nwith you, conduct Amazon’s businesses, and \ncomply with Amazon’s legal obligations.  \nDe manière générale, les données personnelles \nque nous collectons auprès de vous nous \npermettent de gérer la relation de travail que \nnous avons avec vous, de conduire les activités \nd’Amazon et de respecter nos obligations \nlégales.   \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 2.27,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Amazon EU Employee Privacy Notice",
+       "level": 2
+      },
+      {
+       "text": "Who does this Notice apply to?",
+       "level": 2
+      },
+      {
+       "text": "What personal data does Amazon collect about you, and how do we use it?",
+       "level": 2
+      },
+      {
+       "text": "Notice de confidentialité pour le personnel Amazon dans l’Union Européenne",
+       "level": 2
+      },
+      {
+       "text": "A qui s’applique cette Notice de",
+       "level": 2
+      },
+      {
+       "text": "Quelles données personnelles vous concernant sont collectées par Amazon, et comment les utilisons-nous ?",
+       "level": 2
+      }
+     ],
+     "text": "## Amazon EU Employee Privacy Notice\nWe know that you care how we use information about you, and we appreciate your trust in us to do that carefully and sensibly. This Notice outlines how we collect and use the personal data of our employees.\n## Who does this Notice apply to?\nThis Notice applies to all employees, temporary and permanent, of Amazon and its affiliated companies in the European Economic Area (the\n“EEA”), Switzerland and the United Kingdom.\nFor purposes of this Notice, the term employees is intended to cover employees and non-employees providing services to Amazon, as well as trainees, officers, and directors. If you are working for an Amazon subsidiary, you may be covered by a separate notice. Please contact your local HR department for more information.\n## What personal data does Amazon collect about you, and how do we use it?\nThe Amazon company you work for controls what personal data is collected and how it is used. In some countries, this is referred to as the “controller”.\nGenerally, the personal data we collect from you helps us manage the working relationship with you, conduct Amazon’s businesses, and comply with Amazon’s legal obligations.\n## Notice de confidentialité pour le personnel Amazon dans l’Union Européenne\nNous savons que vous êtes vigilants à la manière dont nous utilisons vos informations personnelles, et nous vous assurons que nous les utilisons de manière raisonnable et sensée. La présente Notice décrit la manière dont nous collectons et utilisons les données personnelles de nos employés.\n## A qui s’applique cette Notice de\nconfidentialité?\nLa présente Notice s’applique à l’ensemble des employés temporaires ou permanents d'Amazon et de ses filiales dans l’Espace Economique Européen (« EEE »), en Suisse et au Royaume-Uni. Aux fins de la présente Notice, le terme «employé» désigne les employés et travailleurs indépendants qui fournissent des services à Amazon, ainsi que les stagiaires, dirigeants et administrateurs. Si vous travaillez pour une filiale d’ Amazon, une notice de confidentialité différente peut s’appliquer. Veuillez contacter le service des ressources humaines local pour obtenir plus d’informations.\n## Quelles données personnelles vous concernant sont collectées par Amazon, et comment les utilisons-nous ?\nLa société Amazon pour laquelle vous travaillez contrôle les données personnelles qui sont collectées et la manière dont elles sont utilisées. Dans certains pays, elle pourra être qualifiée de « responsable de traitement ».\nDe manière générale, les données personnelles que nous collectons auprès de vous nous permettent de gérer la relation de travail que nous avons avec vous, de conduire les activités d'Amazon et de respecter nos obligations légales.",
+     "confidence": 94.7,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 7.08,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Who does this Notice apply to?",
+       "level": 2
+      },
+      {
+       "text": "What personal data does Amazon collect about you, and how do we use it?",
+       "level": 2
+      },
+      {
+       "text": "Notice de confidentialité pour le personnel Amazon dans l’Union Européenne",
+       "level": 2
+      },
+      {
+       "text": "A qui s’applique cette Notice de confidentialité?",
+       "level": 2
+      },
+      {
+       "text": "Quelles données personnelles vous concernant sont collectées par Amazon, et comment les utilisons-nous ?",
+       "level": 2
+      }
+     ],
+     "text": "We know that you care how we use information about you, and we appreciate your trust in us to do that carefully and sensibly. This Notice outlines how we collect and use the personal data of our employees.\n## Who does this Notice apply to?\nThis Notice applies to all employees, temporary and permanent, of Amazon and its affiliated companies in the European Economic Area (the\n“EEA”), Switzerland and the United Kingdom.\nFor purposes of this Notice, the term employees is intended to cover employees and non-employees providing services to Amazon, as well as trainees, officers, and directors. If you are working for an Amazon subsidiary, you may be covered by a separate notice. Please contact your local HR department for more information.\n## What personal data does Amazon collect about you, and how do we use it?\nThe Amazon company you work for controls what personal data is collected and how it is used. In some countries, this is referred to as the “controller”.\nGenerally, the personal data we collect from you helps us manage the working relationship with you, conduct Amazon’s businesses, and comply with Amazon’s legal obligations.\n## Notice de confidentialité pour le personnel Amazon dans l’Union Européenne\nNous savons que vous êtes vigilants à la manière dont nous utilisons vos informations personnelles, et nous vous assurons que nous les utilisons de manière raisonnable et sensée. La présente Notice décrit la manière dont nous collectons et utilisons les données personnelles de nos employés.\n## A qui s’applique cette Notice de confidentialité?\nLa présente Notice s’applique à l’ensemble des employés temporaires ou permanents d'Amazon et de ses filiales dans l’Espace Economique Européen (« EEE »), en Suisse et au Royaume-Uni. Aux fins de la présente Notice, le terme «employé» désigne les employés et travailleurs indépendants qui fournissent des services à Amazon, ainsi que les stagiaires, dirigeants et administrateurs. Si vous travaillez pour une filiale d’ Amazon, une notice de confidentialité différente peut s’appliquer. Veuillez contacter le service des ressources humaines local pour obtenir plus d’informations.\n## Quelles données personnelles vous concernant sont collectées par Amazon, et comment les utilisons-nous ?\nLa société Amazon pour laquelle vous travaillez contrôle les données personnelles qui sont collectées et la manière dont elles sont utilisées. Dans certains pays, elle pourra être qualifiée de « responsable de traitement ».\nDe manière générale, les données personnelles que nous collectons auprès de vous nous permettent de gérer la relation de travail que nous avons avec vous, de conduire les activités d'Amazon et de respecter nos obligations légales.",
+     "confidence": 94.7,
+     "layout": [
+      [
+       "text",
+       0.99,
+       [
+        1297,
+        1084,
+        2225,
+        1937
+       ]
+      ],
+      [
+       "text",
+       0.99,
+       [
+        311,
+        1085,
+        1261,
+        1814
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        1296,
+        462,
+        2225,
+        883
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        1296,
+        2549,
+        2224,
+        2910
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        312,
+        460,
+        1259,
+        757
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        1296,
+        2208,
+        2225,
+        2503
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        310,
+        2550,
+        1261,
+        2786
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        311,
+        2208,
+        1261,
+        2437
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.91,
+       [
+        1296,
+        932,
+        2225,
+        1034
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.91,
+       [
+        1297,
+        1990,
+        2225,
+        2157
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.88,
+       [
+        316,
+        930,
+        977,
+        977
+       ]
+      ],
+      [
+       "header",
+       0.87,
+       [
+        316,
+        306,
+        1126,
+        350
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.84,
+       [
+        311,
+        1989,
+        1261,
+        2098
+       ]
+      ],
+      [
+       "header",
+       0.53,
+       [
+        1301,
+        306,
+        2206,
+        351
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.53,
+       [
+        1300,
+        306,
+        2207,
+        415
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.52,
+       [
+        1301,
+        370,
+        2046,
+        414
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "57b79435-a596-43d2-b8e2-44d43ca3dcab",
+   "page": 8,
+   "ref": "How is your personal data secured? \nComment vos données personnelles sont-\nelles protégées ? \nWe \nmaintain \nappropriate \ntechnical \nand \norganizational \nmeasures \nto \nprotect \nthe \nconfidentiality of your personal data, including \nsecurity measures to protect against unlawful or \nunauthorized processing of personal data, and \nagainst the accidental loss of, or damage to, \nyour personal data. \nNous employons des mesures techniques et \norganisationnelles appropriées afin d’assurer \nla confidentialité de vos données personnelles, \ny compris des mesures de sécurité pour \nprévenir le traitement illicite ou non autorisé, \nla perte accidentelle ou l’altération de vos \ndonnées personnelles. \nHow long does Amazon store your personal \ndata? \nCombien \nde \ntemps \nvos \ndonnées \npersonnelles sont-elles conservées par \nAmazon ? \nWe will generally keep your personal data for \nas long as we need it to fulfil the purposes for \nwhich it was collected and in order to comply \nwith legal and regulatory requirements.  If you \nwould like further detail, please refer to our HR \nData Retention & Destruction Policy. \n. Nous conservons généralement vos données \npersonnelles aussi longtemps que nous en \navons besoin pour remplir les finalités pour \nlesquelles elles ont été collectées et pour nous \nconformer \naux \nexigences \nlégales \net \nréglementaires.  Si vous souhaitez obtenir de \nplus amples informations, veuillez consulter \nnotre Politique de Conservation et de \nDestruction des Données RH. \nWhat are my rights under applicable data \nprotection laws? \nQuels sont mes droits en application des lois \nrelatives à la protection des données ? \nYou have the right to request access to, \ncorrection, or deletion of your personal data, to \nask for data portability and the restriction of \nprocessing, as well as – depending on the laws \nof your country – the right to define instructions \non your personal data after your death. You are \nalso entitled to object to the processing of your \npersonal data in certain instances. When we \nprocess your personal data based on your \nconsent, you may withdraw it for the future at \nany time. To make a data subject request, \nplease \ncontact \nus \non \nEU-privacy-\nDSR@amazon.com. \nFor \nother \ngeneral \nquestions and queries on privacy and the \napplicable \nprivacy \nrights \nin \nyour \ncountry/region, please contact us as outlined \nunder “Questions and queries” below. You can \nVous disposez du droit de demander l’accès à \nvos données personnelles, la rectification ou \nl'effacement de celles-ci, et la portabilité des \ndonnées, ainsi que – selon les lois de votre \npays – du droit de définir des directives sur le \nsort de vos données personnelles après votre \nmort. Vous disposez également du droit de \nvous opposer au traitement de vos données \ndans certains cas. Lorsque nous traitons vos \ndonnées personnelles sur la base de votre \nconsentement, vous pouvez retirer votre \nconsentement pour l’avenir à tout moment. \nPour formuler une demande d’exercice de vos \ndroits, veuillez nous contacter à l’adresse EU-\nprivacy-DSR@amazon.com. Pour toute autre \nquestion ou demande générale sur la \nprotection de votre vie privée et les droits \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 2.52,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "How is your personal data secured?",
+       "level": 2
+      },
+      {
+       "text": "How long does Amazon store your personal data?",
+       "level": 2
+      },
+      {
+       "text": "What are my rights under applicable data protection laws?",
+       "level": 2
+      },
+      {
+       "text": "Comment vos données personnelles sont-",
+       "level": 2
+      },
+      {
+       "text": "Combien de temps vos données personnelles sont-elles conservées par Amazon ?",
+       "level": 2
+      },
+      {
+       "text": "Quels sont mes droits en application des lois relatives à la protection des données ?",
+       "level": 2
+      }
+     ],
+     "text": "## How is your personal data secured?\nWe maintain appropriate technical and organizational measures to protect the confidentiality of your personal data, including security measures to protect against unlawful or unauthorized processing of personal data, and against the accidental loss of, or damage to, your personal data.\n## How long does Amazon store your personal data?\nWe will generally keep your personal data for as long as we need it to fulfil the purposes for which it was collected and in order to comply with legal and regulatory requirements. If you would like further detail, please refer to our HR\nData Retention & Destruction Policy.\n## What are my rights under applicable data protection laws?\nYou have the right to request access to, correction, or deletion of your personal data, to ask for data portability and the restriction of processing, as well as — depending on the laws of your country — the right to define instructions on your personal data after your death. You are also entitled to object to the processing of your personal data in certain instances. When we process your personal data based on your consent, you may withdraw it for the future at any time. To make a data subject request, please contact us on EU-privacy-\nDSR@amazon.com. For other general questions and queries on privacy and the applicable privacy rights in your country/region, please contact us as outlined under “Questions and queries” below. You can\n## Comment vos données personnelles sont-\nelles protégées ?\nNous employons des mesures techniques et organisationnelles appropriées afin d’assurer la confidentialité de vos données personnelles, y compris des mesures de sécurité pour prévenir le traitement illicite ou non autorisé, la perte accidentelle ou l’altération de vos données personnelles.\n## Combien de temps vos données personnelles sont-elles conservées par Amazon ?\n. Nous conservons généralement vos données personnelles aussi longtemps que nous en avons besoin pour remplir les finalités pour lesquelles elles ont été collectées et pour nous conformer aux exigences légales et réglementaires. Si vous souhaitez obtenir de plus amples informations, veuillez consulter notre Politique de Conservation et de Destruction des Données RH\n## Quels sont mes droits en application des lois relatives à la protection des données ?\nVous disposez du droit de demander l’accès à vos données personnelles, la rectification ou l'effacement de celles-ci, et la portabilité des données, ainsi que — selon les lois de votre pays — du droit de définir des directives sur le sort de vos données personnelles après votre mort. Vous disposez également du droit de vous opposer au traitement de vos données dans certains cas. Lorsque nous traitons vos données personnelles sur la base de votre consentement, vous pouvez retirer votre consentement pour l’avenir a tout moment. Pour formuler une demande d’exercice de vos droits, veuillez nous contacter à l’adresse EU-privacy-DSR@amazon.com. Pour toute autre question ou demande générale sur la protection de votre vie privée et les droits",
+     "confidence": 94.5,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 7.33,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "How is your personal data secured?",
+       "level": 2
+      },
+      {
+       "text": "How long does Amazon store your personal data?",
+       "level": 2
+      },
+      {
+       "text": "What are my rights under applicable data protection laws?",
+       "level": 2
+      },
+      {
+       "text": "Comment vos données personnelles sont- elles protégées ?",
+       "level": 2
+      },
+      {
+       "text": "Combien de temps vos données personnelles sont-elles conservées par Amazon ?",
+       "level": 2
+      },
+      {
+       "text": "Quels sont mes droits en application des lois relatives à la protection des données ?",
+       "level": 2
+      }
+     ],
+     "text": "## How is your personal data secured?\nWe maintain appropriate technical and organizational measures to protect the confidentiality of your personal data, including security measures to protect against unlawful or unauthorized processing of personal data, and against the accidental loss of, or damage to, your personal data.\n## How long does Amazon store your personal data?\nWe will generally keep your personal data for as long as we need it to fulfil the purposes for which it was collected and in order to comply with legal and regulatory requirements. If you would like further detail, please refer to our HR\nData Retention & Destruction Policy.\n## What are my rights under applicable data protection laws?\nYou have the right to request access to, correction, or deletion of your personal data, to ask for data portability and the restriction of processing, as well as — depending on the laws of your country — the right to define instructions on your personal data after your death. You are also entitled to object to the processing of your personal data in certain instances. When we process your personal data based on your consent, you may withdraw it for the future at any time. To make a data subject request, please contact us on EU-privacy-\nDSR@amazon.com. For other general questions and queries on privacy and the applicable privacy rights in your country/region, please contact us as outlined under “Questions and queries” below. You can\n## Comment vos données personnelles sont- elles protégées ?\nNous employons des mesures techniques et organisationnelles appropriées afin d’assurer la confidentialité de vos données personnelles, y compris des mesures de sécurité pour prévenir le traitement illicite ou non autorisé, la perte accidentelle ou l’altération de vos données personnelles.\n## Combien de temps vos données personnelles sont-elles conservées par Amazon ?\n. Nous conservons généralement vos données personnelles aussi longtemps que nous en avons besoin pour remplir les finalités pour lesquelles elles ont été collectées et pour nous conformer aux exigences légales et réglementaires. Si vous souhaitez obtenir de plus amples informations, veuillez consulter notre Politique de Conservation et de Destruction des Données RH\n## Quels sont mes droits en application des lois relatives à la protection des données ?\nVous disposez du droit de demander l’accès à vos données personnelles, la rectification ou l'effacement de celles-ci, et la portabilité des données, ainsi que — selon les lois de votre pays — du droit de définir des directives sur le sort de vos données personnelles après votre mort. Vous disposez également du droit de vous opposer au traitement de vos données dans certains cas. Lorsque nous traitons vos données personnelles sur la base de votre consentement, vous pouvez retirer votre consentement pour l’avenir a tout moment. Pour formuler une demande d’exercice de vos droits, veuillez nous contacter à l’adresse EU-privacy-DSR@amazon.com. Pour toute autre question ou demande générale sur la protection de votre vie privée et les droits",
+     "confidence": 94.5,
+     "layout": [
+      [
+       "text",
+       0.99,
+       [
+        1296,
+        1897,
+        2226,
+        2938
+       ]
+      ],
+      [
+       "text",
+       0.99,
+       [
+        310,
+        1899,
+        1262,
+        2938
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        1296,
+        1147,
+        2226,
+        1691
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        1296,
+        461,
+        2226,
+        879
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        311,
+        460,
+        1261,
+        881
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        310,
+        1146,
+        1262,
+        1506
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.92,
+       [
+        311,
+        1741,
+        1260,
+        1849
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.91,
+       [
+        1297,
+        1741,
+        2224,
+        1849
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.87,
+       [
+        312,
+        932,
+        1261,
+        1035
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.86,
+       [
+        1297,
+        305,
+        2224,
+        417
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.85,
+       [
+        1296,
+        931,
+        2225,
+        1096
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.68,
+       [
+        316,
+        304,
+        1079,
+        355
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "8f899d6b-5984-4a9c-8349-9364817afb74",
+   "page": 13,
+   "ref": "Patrons d’architecture– Modèle en 3 \ncouches\n13\n3 couches de bases :\n<<Layer>>\nPrésentation\n<<Layer>>\nApplicative\n<<Layer>>\nInfrastructure\nGL & AGL                              \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 0.85,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "p trons d’architecture— Modèle etj 3 couches",
+       "level": 1
+      }
+     ],
+     "text": "# p trons d’architecture— Modèle etj 3 couches\n3 couches de bases :\nGL & AGL",
+     "confidence": 82.9,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.154,
+       "label": "",
+       "bbox": [
+        290,
+        955,
+        2685,
+        1390
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 5.72,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "p trons d’architecture— Modèle etj 3 couches",
+       "level": 1
+      }
+     ],
+     "text": "# p trons d’architecture— Modèle etj 3 couches\n3 couches de bases :",
+     "confidence": 82.9,
+     "layout": [
+      [
+       "number",
+       0.87,
+       [
+        2710,
+        2126,
+        2759,
+        2161
+       ]
+      ],
+      [
+       "text",
+       0.84,
+       [
+        383,
+        1172,
+        630,
+        1270
+       ]
+      ],
+      [
+       "footer",
+       0.84,
+       [
+        1404,
+        2124,
+        1596,
+        2163
+       ]
+      ],
+      [
+       "text",
+       0.79,
+       [
+        2356,
+        1172,
+        2628,
+        1272
+       ]
+      ],
+      [
+       "text",
+       0.79,
+       [
+        1389,
+        1170,
+        1609,
+        1271
+       ]
+      ],
+      [
+       "image",
+       0.68,
+       [
+        286,
+        945,
+        2686,
+        1389
+       ]
+      ],
+      [
+       "doc_title",
+       0.62,
+       [
+        77,
+        160,
+        2670,
+        478
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.158,
+       "label": "image",
+       "bbox": [
+        286,
+        945,
+        2686,
+        1389
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "8f899d6b-5984-4a9c-8349-9364817afb74",
+   "page": 37,
+   "ref": "Exemple du fort couplage\nGL & AGL                              \n37\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 0.82,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [],
+     "text": "",
+     "confidence": 40.8,
+     "layout": [],
+     "figures": []
+    },
+    "tesseract+layout": {
+     "seconds": 5.77,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [],
+     "text": "",
+     "confidence": 40.8,
+     "layout": [
+      [
+       "image",
+       0.97,
+       [
+        104,
+        528,
+        2769,
+        2198
+       ]
+      ],
+      [
+       "header",
+       0.73,
+       [
+        2411,
+        20,
+        3000,
+        404
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.61,
+       [
+        234,
+        245,
+        2106,
+        422
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.659,
+       "label": "image",
+       "bbox": [
+        104,
+        528,
+        2769,
+        2198
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "8f899d6b-5984-4a9c-8349-9364817afb74",
+   "page": 45,
+   "ref": "Exemple de patron de conception \nde création\n• Structure du prototype :\n45\nGL & AGL                              \n",
+   "engines": {
+    "tesseract": {
+     "seconds": 1.06,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "de création",
+       "level": 1
+      }
+     ],
+     "text": "# de création\n• Structure du prototype :\nperemple de patron de concept}",
+     "confidence": 68.7,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.25,
+       "label": "",
+       "bbox": [
+        385,
+        782,
+        2288,
+        1670
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 5.78,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "de création",
+       "level": 1
+      }
+     ],
+     "text": "# de création\n• Structure du prototype :\nperemple de patron de concept}",
+     "confidence": 68.7,
+     "layout": [
+      [
+       "image",
+       0.96,
+       [
+        346,
+        770,
+        2310,
+        1680
+       ]
+      ],
+      [
+       "footer",
+       0.88,
+       [
+        1405,
+        2123,
+        1596,
+        2162
+       ]
+      ],
+      [
+       "number",
+       0.87,
+       [
+        2711,
+        2126,
+        2758,
+        2161
+       ]
+      ],
+      [
+       "doc_title",
+       0.65,
+       [
+        216,
+        150,
+        2721,
+        492
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.52,
+       [
+        228,
+        623,
+        1484,
+        726
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.265,
+       "label": "image",
+       "bbox": [
+        346,
+        770,
+        2310,
+        1680
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+   "page": 3,
+   "ref": "Plan\n• MapReduce1\n• Fonctionnement\n• Exemple\n• Composants de MapReduce\n• Limites de MPR1\n• Nouveautés Hadoop2\n• Yarn\n• Gestion des ressources\n12/10/2020\nMapReduce\n3\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 0.86,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "D Plan",
+       "level": 1
+      }
+     ],
+     "text": "# D Plan\n• MapReduce1\n• Fonctionnement\n• Exemple\n• Composants de MapReduce\n• Limites de MPR1\n• Nouveautés Hadoop2\n• Yarn e Gestion des ressources",
+     "confidence": 77.4,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "logo",
+       "area": 0.031,
+       "label": "",
+       "bbox": [
+        2422,
+        35,
+        3000,
+        402
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 5.68,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "D Plan",
+       "level": 1
+      }
+     ],
+     "text": "# D Plan\n• MapReduce1\n• Fonctionnement\n• Exemple\n• Composants de MapReduce\n• Limites de MPR1\n• Nouveautés Hadoop2\n• Yarn e Gestion des ressources",
+     "confidence": 77.4,
+     "layout": [
+      [
+       "footer",
+       0.91,
+       [
+        231,
+        2121,
+        475,
+        2165
+       ]
+      ],
+      [
+       "footer",
+       0.9,
+       [
+        1373,
+        2124,
+        1617,
+        2167
+       ]
+      ],
+      [
+       "number",
+       0.81,
+       [
+        2734,
+        2127,
+        2759,
+        2161
+       ]
+      ],
+      [
+       "text",
+       0.62,
+       [
+        221,
+        617,
+        1628,
+        1820
+       ]
+      ],
+      [
+       "header",
+       0.58,
+       [
+        2411,
+        19,
+        2999,
+        400
+       ]
+      ],
+      [
+       "text",
+       0.58,
+       [
+        230,
+        1290,
+        1100,
+        1384
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        229,
+        1124,
+        1634,
+        1227
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        230,
+        790,
+        1094,
+        885
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        230,
+        955,
+        715,
+        1062
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.55,
+       [
+        321,
+        251,
+        628,
+        399
+       ]
+      ],
+      [
+       "text",
+       0.54,
+       [
+        228,
+        619,
+        934,
+        723
+       ]
+      ],
+      [
+       "header",
+       0.51,
+       [
+        80,
+        218,
+        284,
+        427
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+   "page": 8,
+   "ref": "MapReduce\n• Deux processus JobTracker et TaskTracker\n12/10/2020\nMapReduce\n8\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 1.21,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DMapReduce",
+       "level": 1
+      }
+     ],
+     "text": "# DMapReduce\n• Deux processus JobTracker et TaskTracker\n12/10/2020 MapReduce",
+     "confidence": 88.8,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "logo",
+       "area": 0.031,
+       "label": "",
+       "bbox": [
+        2422,
+        35,
+        3000,
+        402
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.268,
+       "label": "",
+       "bbox": [
+        570,
+        832,
+        2195,
+        1948
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 5.93,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DMapReduce",
+       "level": 1
+      }
+     ],
+     "text": "# DMapReduce\n• Deux processus JobTracker et TaskTracker",
+     "confidence": 88.8,
+     "layout": [
+      [
+       "image",
+       0.97,
+       [
+        570,
+        833,
+        2190,
+        1947
+       ]
+      ],
+      [
+       "footer",
+       0.92,
+       [
+        232,
+        2121,
+        475,
+        2164
+       ]
+      ],
+      [
+       "footer",
+       0.9,
+       [
+        1374,
+        2124,
+        1617,
+        2166
+       ]
+      ],
+      [
+       "number",
+       0.83,
+       [
+        2736,
+        2127,
+        2760,
+        2160
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.71,
+       [
+        227,
+        616,
+        1708,
+        690
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.71,
+       [
+        280,
+        255,
+        1149,
+        418
+       ]
+      ],
+      [
+       "header",
+       0.68,
+       [
+        2411,
+        20,
+        3000,
+        399
+       ]
+      ],
+      [
+       "header",
+       0.56,
+       [
+        81,
+        218,
+        267,
+        427
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.267,
+       "label": "image",
+       "bbox": [
+        570,
+        833,
+        2190,
+        1947
+       ]
+      }
+     ]
+    }
+   }
+  },
+  {
+   "upload": "f3e29deb-1ce1-4942-bd93-1ed0686cf524",
+   "page": 1,
+   "ref": "DECISION UNILATERALE DE L’EMPLOYEUR\nRELATIVE A LA MODIFICATION DU REGIME DE REMBOURSEMENT DE\nPREVOYANCE LOURDE\n« INCAPACITE, INVALIDITE, DECES »\nMadame, Monsieur,\nAprès information et consultation du comité social et économique, le régime complémentaire de \nprévoyance lourde « incapacité, invalidité, décès » formalisé dans le cadre des dispositions de \nl’article L. 911-1 du Code de la sécurité sociale ayant pris effet en date du évolue à compter du 1er \njanvier 2022.\nArticle 1 : Objet\nLa présente décision a pour objet d’organiser l’adhésion des salariés visés à l’article 2 au régime \ncomplémentaire de prévoyance à adhésion obligatoire souscrit par l’entreprise AWS EMEA SARL \n(France Branch) auprès d’un organisme habilité.\nArticle 2 : Salariés bénéficiaires\nLe présent régime est institué au profit des salariés relevant des articles 2.1 et 2.2 de l’ANI du 17 \nnovembre 2017, sans condition d’ancienneté.\nArticle 3 : Adhésion des salariés\nL’adhésion au présent régime est obligatoire pour les salariés visés à l’article 2.\nArticle 4 : Cotisations\nLe contrat d’assurance de groupe souscrit en application de la présente décision unilatérale, \ngarantissant les salariés visés à l’article 2 contre les risques Incapacité, Invalidité et Décès, est \nfinancé par une cotisation repartie entre l’employeur et le salarié.\n \nTaux \nde \ncotisation \nemployeur\nTaux de cotisation \nsalarié\nTaux \nde \ncotisation \nglobale\nSalaire compris entre \n0 et 1 fois le plafond \nde la Sécurité sociale \n(ex TA)\n2,05%\n(Soit 100 %)\n0%\n(soit 0 %)\n2,05% \nSalaire compris entre \n1 fois et 4 fois le \n0,22%\n(soit 64,71 %)\n0,12%\n(soit 35,29 %)\n0,34%\n",
+   "engines": {
+    "tesseract": {
+     "seconds": 2.2,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "aWws",
+       "level": 1
+      },
+      {
+       "text": "DECISION UNILATERALE DE L'EMPLOYEUR RELATIVE A LA MODIFICATION DU REGIME DE REMBOURSEMENT DE PREVOYANCE LOURDE « INCAPACITE, INVALIDITE, DECES »",
+       "level": 2
+      },
+      {
+       "text": "Article 1 : Objet",
+       "level": 2
+      },
+      {
+       "text": "Article 2 : Salariés bénéficiaires",
+       "level": 2
+      },
+      {
+       "text": "Article 3 : Adhésion des salariés",
+       "level": 2
+      },
+      {
+       "text": "Article 4 : Cotisations",
+       "level": 2
+      }
+     ],
+     "text": "# aWws\n## DECISION UNILATERALE DE L'EMPLOYEUR RELATIVE A LA MODIFICATION DU REGIME DE REMBOURSEMENT DE PREVOYANCE LOURDE « INCAPACITE, INVALIDITE, DECES »\nMadame, Monsieur,\nAprès information et consultation du comité social et économique, le régime complémentaire de prévoyance lourde « incapacité, invalidité, décés » formalisé dans le cadre des dispositions de l'article L. 911-1 du Code de la sécurité sociale ayant pris effet en date du évolue à compter du 1er janvier 2022.\n## Article 1 : Objet\nLa présente décision a pour objet d'organiser l'adhésion des salariés visés à l'article 2 au régime complémentaire de prévoyance à adhésion obligatoire souscrit par l'entreprise AWS EMEA SARL (France Branch) auprès d'un organisme habilité.\n## Article 2 : Salariés bénéficiaires\nLe présent régime est institué au profit des salariés relevant des articles 2.1 et 2.2 de l'ANI du 17 novembre 2017, sans condition d'ancienneté.\n## Article 3 : Adhésion des salariés\nL'adhésion au présent régime est obligatoire pour Les salariés visés à l'article 2.\n## Article 4 : Cotisations\nLe contrat d'assurance de groupe souscrit en application de la présente décision unilatérale, garantissant les salariés visés à l'article 2 contre les risques Incapacité, Invalidité et Décès, est financé par une cotisation repartie entre l'employeur et le salarié.\nAMAZON WEB SERVICES EMEA SARL\n38 AVENUE JOHN F. KENNEDY, L-1855 LUXEMBOURG\nR.C.S. LUXEMBOURG: B186284\nAMAZON WEB SERVICES EMEA SARL, SUCCURSALE FRANCAISE\n31 PLACE DES COROLLES, TOUR CARPE DIEM, 92400 COURBEVOIE, FRANCE SIREN : 831 001 334* RCS Nanterre * APE : 6311Z + TVA: FR30831001334",
+     "confidence": 93.8,
+     "layout": [],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.147,
+       "label": "",
+       "bbox": [
+        298,
+        2532,
+        2184,
+        3210
+       ]
+      }
+     ]
+    },
+    "tesseract+layout": {
+     "seconds": 6.95,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DECISION UNILATERALE DE L'EMPLOYEUR RELATIVE A LA MODIFICATION DU REGIME DE REMBOURSEMENT DE PREVOYANCE LOURDE « INCAPACITE, INVALIDITE, DECES »",
+       "level": 1
+      },
+      {
+       "text": "Article 1 : Objet",
+       "level": 2
+      },
+      {
+       "text": "Article 2 : Salariés bénéficiaires",
+       "level": 2
+      },
+      {
+       "text": "Article 3 : Adhésion des salariés",
+       "level": 2
+      },
+      {
+       "text": "Article 4 : Cotisations",
+       "level": 2
+      }
+     ],
+     "text": "# DECISION UNILATERALE DE L'EMPLOYEUR RELATIVE A LA MODIFICATION DU REGIME DE REMBOURSEMENT DE PREVOYANCE LOURDE « INCAPACITE, INVALIDITE, DECES »\nMadame, Monsieur,\nAprès information et consultation du comité social et économique, le régime complémentaire de prévoyance lourde « incapacité, invalidité, décés » formalisé dans le cadre des dispositions de l'article L. 911-1 du Code de la sécurité sociale ayant pris effet en date du évolue à compter du 1er janvier 2022.\n## Article 1 : Objet\nLa présente décision a pour objet d'organiser l'adhésion des salariés visés à l'article 2 au régime complémentaire de prévoyance à adhésion obligatoire souscrit par l'entreprise AWS EMEA SARL (France Branch) auprès d'un organisme habilité.\n## Article 2 : Salariés bénéficiaires\nLe présent régime est institué au profit des salariés relevant des articles 2.1 et 2.2 de l'ANI du 17 novembre 2017, sans condition d'ancienneté.\n## Article 3 : Adhésion des salariés\nL'adhésion au présent régime est obligatoire pour Les salariés visés à l'article 2.\n## Article 4 : Cotisations\nLe contrat d'assurance de groupe souscrit en application de la présente décision unilatérale, garantissant les salariés visés à l'article 2 contre les risques Incapacité, Invalidité et Décès, est financé par une cotisation repartie entre l'employeur et le salarié.\nAMAZON WEB SERVICES EMEA SARL\n38 AVENUE JOHN F. KENNEDY, L-1855 LUXEMBOURG\nR.C.S. LUXEMBOURG: B186284\nAMAZON WEB SERVICES EMEA SARL, SUCCURSALE FRANCAISE\n31 PLACE DES COROLLES, TOUR CARPE DIEM, 92400 COURBEVOIE, FRANCE SIREN : 831 001 334* RCS Nanterre * APE : 6311Z + TVA: FR30831001334",
+     "confidence": 93.8,
+     "layout": [
+      [
+       "table",
+       0.99,
+       [
+        299,
+        2529,
+        2175,
+        3204
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        288,
+        725,
+        2177,
+        944
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        288,
+        1146,
+        2177,
+        1309
+       ]
+      ],
+      [
+       "text",
+       0.98,
+       [
+        288,
+        2232,
+        2179,
+        2395
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        288,
+        1568,
+        2176,
+        1670
+       ]
+      ],
+      [
+       "text",
+       0.94,
+       [
+        290,
+        1929,
+        1767,
+        1972
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.93,
+       [
+        291,
+        2115,
+        716,
+        2153
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.93,
+       [
+        291,
+        1448,
+        910,
+        1489
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.92,
+       [
+        291,
+        1811,
+        916,
+        1850
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.91,
+       [
+        291,
+        1028,
+        610,
+        1069
+       ]
+      ],
+      [
+       "text",
+       0.88,
+       [
+        590,
+        3383,
+        1874,
+        3491
+       ]
+      ],
+      [
+       "text",
+       0.79,
+       [
+        788,
+        3243,
+        1677,
+        3349
+       ]
+      ],
+      [
+       "doc_title",
+       0.69,
+       [
+        565,
+        299,
+        1906,
+        524
+       ]
+      ],
+      [
+       "text",
+       0.65,
+       [
+        292,
+        603,
+        661,
+        644
+       ]
+      ],
+      [
+       "image",
+       0.59,
+       [
+        1032,
+        13,
+        1451,
+        270
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.145,
+       "label": "table",
+       "bbox": [
+        299,
+        2529,
+        2175,
+        3204
+       ]
+      },
+      {
+       "kind": "figure",
+       "area": 0.012,
+       "label": "image",
+       "bbox": [
+        1032,
+        13,
+        1451,
+        270
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

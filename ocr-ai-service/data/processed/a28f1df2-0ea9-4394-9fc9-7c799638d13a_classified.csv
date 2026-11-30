@@ -1,0 +1,30 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0000,1,Convention de Stage,NON_IMPORTANT,0.001,,,,Convention de Stage,Convention de Stage
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0001,1,Entre :,NON_IMPORTANT,0.0,,,,Entre,Entre :
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0002,1,Entre :,NON_IMPORTANT,0.119,,,,Entre,"4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT"
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0003,1,Entre :,NON_IMPORTANT,0.183,,,,Entre,Représentée par son Directeur Fondateur Pr.
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0004,1,Entre :,NON_IMPORTANT,0.162,,,,2- La Société,2- La Société : Wifak Bank
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0005,1,Entre :,IMPORTANT,0.737,DEFINITION,DEFINITION,EASY,Adresse,"Adresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis"
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0006,1,Entre :,NON_IMPORTANT,0.168,,,,Représenté e,Représenté(e) par : Ahmed Chaouachi
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0007,1,Entre :,NON_IMPORTANT,0.44,,,,Adresse Électronique,Adresse Électronique : Contact@wifakbank.com
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0008,1,Entre :,NON_IMPORTANT,0.034,,,,Entre,3- L'Étudiant (e) Eya ELHIF
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0009,1,Entre :,NON_IMPORTANT,0.128,,,,Entre,Inscrit(e) à ESPRIT en troisième année option : DS
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0010,1,Entre :,NON_IMPORTANT,0.376,,,,Entre,En vue d'obtenir le Diplôme National d'Ingénieur en : Informatique
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0011,1,Entre :,NON_IMPORTANT,0.001,,,,Entre,Il a été arrêté et convenu ce qui suit :
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0012,1,ARTICLE 1 : Objet de la Convention,NON_IMPORTANT,0.004,,,,ARTICLE 1,ARTICLE 1 : Objet de la Convention
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0013,1,ARTICLE 1 : Objet de la Convention,IMPORTANT,0.868,FACT,FACT,HARD,ARTICLE 1,"La présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise."
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0014,1,ARTICLE 2 : Objet du PFE,NON_IMPORTANT,0.001,,,,ARTICLE 2,ARTICLE 2 : Objet du PFE
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0015,1,ARTICLE 2 : Objet du PFE,IMPORTANT,0.877,FACT,APPLICATION,HARD,Objet du PFE,"Le PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT."
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0016,1,ARTICLE 3 : Programme,NON_IMPORTANT,0.002,,,,ARTICLE 3,ARTICLE 3 : Programme
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0017,1,ARTICLE 3 : Programme,IMPORTANT,0.733,FACT,FACT,MEDIUM,ARTICLE 3,"Le programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise."
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0018,1,ARTICLE 4 : Statut de l'Étudiant,NON_IMPORTANT,0.005,,,,ARTICLE 4,ARTICLE 4 : Statut de l'Étudiant
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0019,1,ARTICLE 4 : Statut de l'Étudiant,IMPORTANT,0.638,FACT,FACT,EASY,Statut de l'Étudiant,"Pendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant."
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0020,1,ARTICLE 4 : Statut de l'Étudiant,IMPORTANT,0.597,FACT,FACT,EASY,Statut de l'Étudiant,Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage.
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0021,1,ARTICLE 5 : Résiliation,NON_IMPORTANT,0.002,,,,ARTICLE 5,ARTICLE 5 : Résiliation
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0022,1,5.1 Rupture à l'initiative du Stagiaire,NON_IMPORTANT,0.013,,,,5.1 Rupture,5.1 Rupture à l'initiative du Stagiaire
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0023,1,5.1 Rupture à l'initiative du Stagiaire,IMPORTANT,0.853,FACT,FACT,MEDIUM,5.1 Rupture,Le Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit.
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0024,1,5.2 Suspension ou Rupture pour raisons médicales,NON_IMPORTANT,0.015,,,,5.2 Suspension ou,5.2 Suspension ou Rupture pour raisons médicales
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0025,1,5.2 Suspension ou Rupture pour raisons médicales,NON_IMPORTANT,0.395,,,,5.2 Suspension ou,Le stage peut être suspendu ou interrompu pour raisons médicales.
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0026,1,5.2 Suspension ou Rupture pour raisons médicales,IMPORTANT,0.713,FACT,FACT,EASY,5.2 Suspension ou,"Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu."
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0027,1,5.3 Rupture pour manquement à la discipline,NON_IMPORTANT,0.016,,,,5.3 Rupture,5.3 Rupture pour manquement à la discipline
+a28f1df2-0ea9-4394-9fc9-7c799638d13a::0028,1,5.3 Rupture pour manquement à la discipline,IMPORTANT,0.905,FACT,FACT,MEDIUM,5.3 Rupture,"En cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de mettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement."

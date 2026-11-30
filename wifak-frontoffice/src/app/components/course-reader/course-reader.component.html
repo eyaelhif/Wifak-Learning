@@ -1,0 +1,171 @@
+<div class="reader" *ngIf="doc; else empty">
+  <!-- Sommaire (mobile : bouton) -->
+  <button type="button" class="toc-toggle" (click)="tocOpen = !tocOpen" [attr.aria-expanded]="tocOpen">
+    <i class="fas fa-list-ul"></i> Sommaire
+    <span class="toc-toggle-count" *ngIf="sectionCount">{{ sectionCount }} sections</span>
+  </button>
+
+  <aside class="reader-toc" [class.open]="tocOpen" aria-label="Sommaire du cours">
+    <div class="toc-head">
+      <span class="toc-label">Sommaire</span>
+      <span class="toc-percent">{{ readPercent }} %</span>
+    </div>
+    <div class="toc-bar" role="progressbar" [attr.aria-valuenow]="readPercent" aria-valuemin="0" aria-valuemax="100">
+      <div [style.width.%]="readPercent"></div>
+    </div>
+
+    <nav class="toc-tree" *ngIf="doc.outline.length; else noOutline">
+      <ng-container *ngTemplateOutlet="tree; context: { $implicit: doc.outline, depth: 1 }"></ng-container>
+    </nav>
+    <ng-template #noOutline>
+      <p class="toc-empty">Ce document ne contient pas de titres de section reconnus : il est affiché d'un seul tenant.</p>
+    </ng-template>
+  </aside>
+
+  <ng-template #tree let-nodes let-depth="depth">
+    <ul [class]="'toc-level toc-depth-' + depth">
+      <li *ngFor="let s of nodes; trackBy: trackByIndex">
+        <div class="toc-row" [class.active]="isActive(s)" [class.in-active]="!isActive(s) && containsActive(s)"
+             [class.read]="isRead(s)">
+          <button type="button" class="toc-chevron" *ngIf="s.children?.length; else dot"
+                  (click)="toggle(s, $event)" [attr.aria-expanded]="isOpen(s)"
+                  [attr.aria-label]="(isOpen(s) ? 'Replier ' : 'Déplier ') + s.title">
+            <i class="fas" [class.fa-chevron-down]="isOpen(s)" [class.fa-chevron-right]="!isOpen(s)"></i>
+          </button>
+          <ng-template #dot><span class="toc-dot"></span></ng-template>
+          <button type="button" class="toc-link" (click)="goTo(s)" [title]="s.title"
+                  [attr.aria-current]="isActive(s) ? 'location' : null">
+            <span class="toc-number" *ngIf="s.number && !s.title.startsWith(s.number)">{{ s.number }}</span>
+            <span class="toc-title">{{ s.title }}</span>
+          </button>
+        </div>
+        <ng-container *ngIf="s.children?.length && isOpen(s)">
+          <ng-container *ngTemplateOutlet="tree; context: { $implicit: s.children, depth: depth + 1 }"></ng-container>
+        </ng-container>
+      </li>
+    </ul>
+  </ng-template>
+
+  <!-- Zone de lecture -->
+  <article class="reader-body">
+    <ng-container *ngFor="let b of doc.blocks; let i = index; trackBy: trackByIndex">
+
+      <header class="reader-hero" *ngIf="b.type === 'title'">
+        <span class="hero-eyebrow"><i class="fas fa-book-open"></i> Support de cours</span>
+        <h1>{{ b.text }}</h1>
+        <div class="hero-meta">
+          <span *ngIf="sectionCount"><i class="fas fa-layer-group"></i> {{ sectionCount }} sections</span>
+          <span *ngIf="doc.pages"><i class="fas fa-file-pdf"></i> {{ doc.pages }} page{{ doc.pages > 1 ? 's' : '' }}</span>
+          <span><i class="fas fa-clock"></i> ~{{ readingMinutes }} min de lecture</span>
+        </div>
+      </header>
+
+      <div class="chapter-separator" *ngIf="isChapterStart(b, i)" aria-hidden="true"></div>
+
+      <ng-container *ngIf="b.type === 'heading'">
+        <div class="heading-anchor" #anchor [attr.data-section-anchor]="b.id"></div>
+        <h2 *ngIf="headingTag(b) === 2" class="rd-h rd-h1" [id]="b.id">
+          <span class="rd-num" *ngIf="headingNumber(b) as n">{{ n }}</span>{{ b.text }}
+        </h2>
+        <h3 *ngIf="headingTag(b) === 3" class="rd-h rd-h2" [id]="b.id">
+          <span class="rd-num" *ngIf="headingNumber(b) as n">{{ n }}</span>{{ b.text }}
+        </h3>
+        <h4 *ngIf="headingTag(b) === 4" class="rd-h rd-h3" [id]="b.id">
+          <span class="rd-num" *ngIf="headingNumber(b) as n">{{ n }}</span>{{ b.text }}
+        </h4>
+      </ng-container>
+
+      <p class="rd-p" *ngIf="b.type === 'paragraph'" [class.rd-strong]="b.bold">{{ b.text }}</p>
+
+      <ng-container *ngIf="b.type === 'list'">
+        <ol class="rd-list" *ngIf="b.ordered; else bullets">
+          <li *ngFor="let it of b.items" [style.marginLeft.rem]="listIndent(it.level)">{{ it.text }}</li>
+        </ol>
+        <ng-template #bullets>
+          <ul class="rd-list">
+            <li *ngFor="let it of b.items" [style.marginLeft.rem]="listIndent(it.level)"
+                [class.sub]="it.level > 0">{{ it.text }}</li>
+          </ul>
+        </ng-template>
+      </ng-container>
+
+      <figure class="rd-table" *ngIf="b.type === 'table'">
+        <div class="table-scroll" *ngIf="b.rows?.length; else tableImage" tabindex="0" role="region"
+             [attr.aria-label]="b.caption || 'Tableau'">
+          <table>
+            <thead *ngIf="tableHasHeader(b.rows!)">
+              <tr><th *ngFor="let c of b.rows![0]">{{ c }}</th></tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let r of (tableHasHeader(b.rows!) ? b.rows!.slice(1) : b.rows!)">
+                <td *ngFor="let c of r">{{ c }}</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <ng-template #tableImage>
+          <button type="button" class="zoomable" (click)="zoomed = b" *ngIf="b.image">
+            <img [src]="imageUrl(b.image)" [alt]="b.caption || 'Tableau du cours'" loading="lazy">
+          </button>
+        </ng-template>
+        <figcaption>
+          <span *ngIf="b.caption">{{ b.caption }}</span>
+          <button type="button" class="link-original" *ngIf="b.rows?.length && b.image" (click)="zoomed = b">
+            <i class="fas fa-image"></i> Voir le tableau original
+          </button>
+        </figcaption>
+      </figure>
+
+      <figure class="rd-figure" *ngIf="b.type === 'figure' && b.image" [style.width]="figureWidth(b)">
+        <button type="button" class="zoomable" (click)="zoomed = b" [attr.aria-label]="'Agrandir ' + (b.caption || 'l\'image')">
+          <img [src]="imageUrl(b.image)" [alt]="b.caption || 'Illustration du cours'" loading="lazy">
+        </button>
+        <figcaption *ngIf="b.caption">{{ b.caption }}</figcaption>
+      </figure>
+
+      <div class="rd-formula" *ngIf="b.type === 'formula'">
+        <img *ngIf="b.image; else formulaText" [src]="imageUrl(b.image)" alt="Formule" loading="lazy">
+        <ng-template #formulaText><code>{{ b.text }}</code></ng-template>
+      </div>
+
+      <pre class="rd-code" *ngIf="b.type === 'code'"><code>{{ b.text }}</code></pre>
+
+      <aside class="rd-callout" *ngIf="b.type === 'callout'" [ngClass]="'role-' + (b.role || 'remark')">
+        <span class="callout-label">
+          <i class="fas" [ngClass]="{
+            'fa-book': b.role === 'definition', 'fa-lightbulb': b.role === 'example',
+            'fa-triangle-exclamation': b.role === 'warning', 'fa-star': b.role === 'important',
+            'fa-circle-info': !b.role || b.role === 'remark' }"></i>
+          {{ calloutLabel(b.role, b.label) }}
+        </span>
+        <p>{{ b.text }}</p>
+      </aside>
+
+      <p class="rd-footnote" *ngIf="b.type === 'footnote'">{{ b.text }}</p>
+    </ng-container>
+
+    <footer class="reader-end">
+      <i class="fas fa-flag-checkered"></i>
+      <div>
+        <strong>Fin du support de cours</strong>
+        <span *ngIf="hasQuiz">Vérifie tes acquis avec le quiz du cours.</span>
+      </div>
+      <button type="button" class="btn-quiz" *ngIf="hasQuiz" (click)="startQuiz.emit()" [disabled]="quizLocked">
+        Passer au quiz <i class="fas fa-arrow-right"></i>
+      </button>
+    </footer>
+  </article>
+</div>
+
+<ng-template #empty>
+  <div class="reader-empty">Le contenu de ce cours n'est pas encore disponible en mode lecture.</div>
+</ng-template>
+
+<!-- Image agrandie -->
+<div class="reader-lightbox" *ngIf="zoomed" (click)="zoomed = null" role="dialog" aria-modal="true">
+  <figure (click)="$event.stopPropagation()">
+    <img [src]="imageUrl(zoomed.image)" [alt]="zoomed.caption || 'Image du cours'">
+    <figcaption *ngIf="zoomed.caption">{{ zoomed.caption }}</figcaption>
+  </figure>
+  <button type="button" class="lightbox-close" (click)="zoomed = null" aria-label="Fermer"><i class="fas fa-xmark"></i></button>
+</div>

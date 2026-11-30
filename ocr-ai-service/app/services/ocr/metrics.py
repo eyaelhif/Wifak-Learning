@@ -145,4 +145,6 @@ class MetricsMixin:
                     bold_count += 1
         if total == 0:
             return 0.0
+        if total < 8 and bold_count < total:
+            return 0.0
         return bold_count / total

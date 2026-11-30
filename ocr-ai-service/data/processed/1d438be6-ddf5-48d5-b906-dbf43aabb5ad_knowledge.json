@@ -1,0 +1,2953 @@
+{
+ "version": 1,
+ "course_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad",
+ "source_file": "Clustering.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Clustering"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Unsupervised learning when data without labels",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Clustering",
+    "Unsupervised learning when data without labels"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "Text clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Text clustering"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "Clustering vs. classification",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Clustering vs. classification"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s5",
+   "title": "Text clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Text clustering"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s6",
+   "title": "Text clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Text clustering"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s7",
+   "title": "Key inputs to clustering algorithms",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Key inputs to clustering algorithms"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s8",
+   "title": "Key inputs to clustering algorithms",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Key inputs to clustering algorithms"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s9",
+   "title": "Key inputs to clustering algorithms",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Key inputs to clustering algorithms"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s10",
+   "title": "Key input to clustering algorithms",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Key input to clustering algorithms"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s11",
+   "title": "Word Mover Distance using word embeddings representation",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Word Mover Distance using word embeddings representation"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s12",
+   "title": "Focus on flat clustering",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on flat clustering"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s13",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s14",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s15",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s16",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s17",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s18",
+   "title": "Focus on k-means",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Focus on k-means"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s19",
+   "title": "Latent Semantic Analysis",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Latent Semantic Analysis"
+   ],
+   "page": 18
+  }
+ ],
+ "lists": [
+  {
+   "id": "s3:l4",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:2",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:3",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:4"
+   ]
+  },
+  {
+   "id": "s4:l12",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:6",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:7",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:9"
+   ]
+  },
+  {
+   "id": "s5:l17",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:10",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:11",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:12"
+   ]
+  },
+  {
+   "id": "s5:l21",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:14"
+   ]
+  },
+  {
+   "id": "s6:l23",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:15",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:17",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:18"
+   ]
+  },
+  {
+   "id": "s7:l29",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:20",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:21",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:22",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:23",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:24"
+   ]
+  },
+  {
+   "id": "s8:l36",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:26",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:27",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:28",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:29"
+   ]
+  },
+  {
+   "id": "s9:l41",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:30",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:31",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:32",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:33",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:34",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:35"
+   ]
+  },
+  {
+   "id": "s10:l48",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:36",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:37",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:38",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:39",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:40"
+   ]
+  },
+  {
+   "id": "s12:l58",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:42",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:43",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:44",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:45",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:46",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:47",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:48",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:49"
+   ]
+  },
+  {
+   "id": "s13:l67",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:50",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:51",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:52",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:53",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:54"
+   ]
+  },
+  {
+   "id": "s14:l74",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:55",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:56",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:57",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:58",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:59"
+   ]
+  },
+  {
+   "id": "s15:l82",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:61",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:62"
+   ]
+  },
+  {
+   "id": "s16:l86",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:63",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:64"
+   ]
+  },
+  {
+   "id": "s17:l91",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:65",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:66"
+   ]
+  },
+  {
+   "id": "s18:l94",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:67",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:68",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:69",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:70",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:71"
+   ]
+  },
+  {
+   "id": "s19:l102",
+   "section_id": "s19",
+   "ordered": false,
+   "items": [
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:72",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:73",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:74",
+    "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:75"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:1",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Unsupervised learning : no labelling based on human expertise",
+   "subject": "Unsupervised learning",
+   "content": "no labelling based on human expertise",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0002",
+    "text": "Unsupervised learning : no labelling based on human expertise"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:2",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Principles:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Principles:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:3",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Methods for grouping similar textual documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0003",
+    "text": "Methods for grouping similar textual documents"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:4",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Problem of partitioning documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0004",
+    "text": "Problem of partitioning documents"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:5",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Require the definition of criteria to evaluate the quality of the partitionning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 7,
+    "block_type": "definition",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0005",
+    "text": "Require the definition of criteria to evaluate the quality of the partitionning"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:6",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Classification is a form of supervised learning",
+   "subject": "Classification",
+   "content": "is a form of supervised learning",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l12",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Clustering vs. classification"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0007",
+    "text": "Classification is a form of supervised learning"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:7",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The goal is to replicate a categorical distinction that a human supervisor imposes on the data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l12",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Clustering vs. classification"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0008",
+    "text": "The goal is to replicate a categorical distinction that a human supervisor imposes on the data"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Clustering is a form of unsupervised learning",
+   "subject": "Clustering",
+   "content": "is a form of unsupervised learning",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l12",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Clustering vs. classification"
+    ],
+    "block_index": 14,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0009",
+    "text": "Clustering is a form of unsupervised learning"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:9",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "We have no teacher (human labeller) to guide the clustering and we hope that the formed clusters will reflect relevant characteristics (e.g., the sentiments)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l12",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Clustering vs. classification"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0010",
+    "text": "We have no teacher (human labeller) to guide the clustering and we hope that the formed clusters will reflect relevant characteristics (e.g., the sentiments)"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:10",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "The cluster membership is determined by :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0012",
+    "text": "The cluster membership is determined by :"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:11",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "the distribution of the data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0013",
+    "text": "the distribution of the data"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:12",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "the make-up of the data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "the make-up of the data"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:13",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "In this figure, it is visually clear that there are three distinct clusters of points",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 20,
+    "block_type": "paragraph",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0014",
+    "text": "In this figure, it is visually clear that there are three distinct clusters of points"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:14",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "> Clustering methods are algorithms that find such clusters in an unsupervised fashion",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l21",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0015",
+    "text": "> Clustering methods are algorithms that find such clusters in an unsupervised fashion"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:15",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The different types of clustering methods",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l23",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 23,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0017",
+    "text": "The different types of clustering methods"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Hierarchical Clustering : creates a hierarchy of clusters",
+   "subject": "Hierarchical Clustering",
+   "content": "creates a hierarchy of clusters",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l23",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0018",
+    "text": "Hierarchical Clustering : creates a hierarchy of clusters"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:17",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Graphs, Trees",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l23",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Graphs, Trees"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:18",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l23",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0019",
+    "text": "Non hierarchical methods/Flat clustering : creates a flat set of clusters without any explicit structure that would relate clusters to each other"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:19",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "k-means, ISODATA,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Text clustering"
+    ],
+    "block_index": 27,
+    "block_type": "definition",
+    "sentence_id": null,
+    "text": "k-means, ISODATA,"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Different vector space models and distance measures give rise to different clustering",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 29,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0021",
+    "text": "Different vector space models and distance measures give rise to different clustering"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:21",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "=> make up your text representation and your distance according to your clustering task:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 30,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0022",
+    "text": "=> make up your text representation and your distance according to your clustering task:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:22",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Topic similarity for topic clustering",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0023",
+    "text": "Topic similarity for topic clustering"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:23",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Language similarity for language clustering",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 32,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0024",
+    "text": "Language similarity for language clustering"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:24",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sentiment similarity for sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0025",
+    "text": "Sentiment similarity for sentiment analysis"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:25",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "[Exemple]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s7",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 34,
+    "block_type": "example",
+    "sentence_id": null,
+    "text": "[Exemple]"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:26",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Make up your textual representation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l36",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0027",
+    "text": "Make up your textual representation"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:27",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "PRACTICE :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l36",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "PRACTICE :"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:28",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "What are the different options in order to represent documents for the clustering?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l36",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0028",
+    "text": "What are the different options in order to represent documents for the clustering?"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:29",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "How can we influence the clustering at this step?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l36",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s8",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0029",
+    "text": "How can we influence the clustering at this step?"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:30",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Make up your vector space/textual representation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0031",
+    "text": "Make up your vector space/textual representation"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:31",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Choice of the representation granularity",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0032",
+    "text": "Choice of the representation granularity"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Document/sentence/word representation -> document/sentence/word clustering",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0033",
+    "text": "Document/sentence/word representation -> document/sentence/word clustering"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Choice of tfi-idif representation OR Document/sentence/word embedding",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0034",
+    "text": "Choice of tfi-idif representation OR Document/sentence/word embedding"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:34",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Choice of pre-processing (lemmatisation, use of punctuation, etc.) will be determinent.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0035",
+    "text": "Choice of pre-processing (lemmatisation, use of punctuation, etc.) will be determinent."
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Can add hand-crafted features integrating knowledge from lexicons, Part Of Speech (POS), lexical/syntactic rules",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s9",
+    "section_path": [
+     "Key inputs to clustering algorithms"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0036",
+    "text": "Can add hand-crafted features integrating knowledge from lexicons, Part Of Speech (POS), lexical/syntactic rules"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:36",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Some distances used in NLP:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Key input to clustering algorithms"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0038",
+    "text": "Some distances used in NLP:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:37",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Euclidean distance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Key input to clustering algorithms"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Euclidean distance"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:38",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Distance / similarity cosine (seen previously in this lecture)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Key input to clustering algorithms"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0039",
+    "text": "Distance / similarity cosine (seen previously in this lecture)"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:39",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Distance from Jaccard",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Key input to clustering algorithms"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Distance from Jaccard"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:40",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Word Mover Distance using word embeddings representation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s10",
+    "section_path": [
+     "Key input to clustering algorithms"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0040",
+    "text": "Word Mover Distance using word embeddings representation"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:41",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "distance (doc 1, doc2) = the minimum (weighted) cumulative cost required to move all words from doc1 to doc2 Optimal Transport problem: to find the optimal move cost associated with “traveling” from one word to another =euclidean distance between each word pair",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s11",
+    "section_path": [
+     "Word Mover Distance using word embeddings representation"
+    ],
+    "block_index": 54,
+    "block_type": "paragraph",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0042",
+    "text": "distance (doc 1, doc2) = the minimum (weighted) cumulative cost required to move all words from doc1 to doc2 Optimal Transport problem: to find the optimal move cost associated with “traveling” from one word to another =euclidean distance between each word pair"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Problem statement",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Problem statement"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:43",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Inputs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Inputs"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:44",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "a set of N documents D = {D1,…, DN}",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0044",
+    "text": "a set of N documents D = {D1,…, DN}"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:45",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "A desired number of clusters K",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0045",
+    "text": "A desired number of clusters K"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:46",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "An objective function that evaluates the quality of the clustering",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0046",
+    "text": "An objective function that evaluates the quality of the clustering"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:47",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Outputs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Outputs"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:48",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "An assignment function f: D -> {1,…,K} that minimizes/maximizes the objective function",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0047",
+    "text": "An assignment function f: D -> {1,…,K} that minimizes/maximizes the objective function"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "NB : the algo has also to identify the best K",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s12:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s12",
+    "section_path": [
+     "Focus on flat clustering"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0048",
+    "text": "NB : the algo has also to identify the best K"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:50",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "General principle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "General principle"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:51",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Distance measure :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Distance measure :"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:52",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Objective function to minimize",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0050",
+    "text": "Objective function to minimize"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:53",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Intra-cluster inertia :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Intra-cluster inertia :"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:54",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "ex: average squared Euclidean distance of documents from their cluster centers μk",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s13",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0051",
+    "text": "ex: average squared Euclidean distance of documents from their cluster centers μk"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:55",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "ALGO",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ALGO"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "INPUT: D set of N documents = points of a multi- dimensional space, provided with a distance d.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l74",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0053",
+    "text": "INPUT: D set of N documents = points of a multi- dimensional space, provided with a distance d."
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:57",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Initialization:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Initialization:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:58",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Select randomly K documents in D",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0054",
+    "text": "Select randomly K documents in D"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:59",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "to define the K initial cluster centers = the seeds",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l74",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0055",
+    "text": "to define the K initial cluster centers = the seeds"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:60",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "From IR book",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s14",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 80,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "From IR book"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:61",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "ith Iteration",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ith Iteration"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:62",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Assign the N documents to the cluster with the closest cluster center (assignment function fi: D -> {1,…,K} )",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s15",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0057",
+    "text": "Assign the N documents to the cluster with the closest cluster center (assignment function fi: D -> {1,…,K} )"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:63",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "ith Iteration",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s16",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ith Iteration"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:64",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Calculation of the centroid of each cluster as the barycenter of the current members of the cluster:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s16",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0059",
+    "text": "Calculation of the centroid of each cluster as the barycenter of the current members of the cluster:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:65",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "calculation of intra-cluster inertia",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l91",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0061",
+    "text": "calculation of intra-cluster inertia"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "i-> i+1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l91",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s17",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 92,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "i-> i+1"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Termination options",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Termination options"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:68",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Stop after a fixed number of iterations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 95,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0063",
+    "text": "Stop after a fixed number of iterations"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:69",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Stop when the assignment function or centroids do not change between iterations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 96,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0064",
+    "text": "Stop when the assignment function or centroids do not change between iterations"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:70",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Stop when inertia falls below a threshold",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 97,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0065",
+    "text": "Stop when inertia falls below a threshold"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:71",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Stop when inertia converges (the decrease of inertia falls below a small threshold)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s18",
+    "section_path": [
+     "Focus on k-means"
+    ],
+    "block_index": 98,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0066",
+    "text": "Stop when inertia converges (the decrease of inertia falls below a small threshold)"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:72",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Principle:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s19",
+    "section_path": [
+     "Latent Semantic Analysis"
+    ],
+    "block_index": 102,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Principle:"
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:73",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "decomposition of matrices (here term/document matrix) according to their eigen (or singular) directions to retain a maximum of information on a minimum number of dimensions.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s19",
+    "section_path": [
+     "Latent Semantic Analysis"
+    ],
+    "block_index": 103,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0068",
+    "text": "decomposition of matrices (here term/document matrix) according to their eigen (or singular) directions to retain a maximum of information on a minimum number of dimensions."
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:74",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "makes it possible to obtain dominant themes in the corpus, each associated with a singular subspace.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s19",
+    "section_path": [
+     "Latent Semantic Analysis"
+    ],
+    "block_index": 104,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0069",
+    "text": "makes it possible to obtain dominant themes in the corpus, each associated with a singular subspace."
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:75",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "consider the underlying links between terms in the corpus (discover a latent structure in the corpus).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s19",
+    "section_path": [
+     "Latent Semantic Analysis"
+    ],
+    "block_index": 105,
+    "block_type": "list",
+    "sentence_id": "1d438be6-ddf5-48d5-b906-dbf43aabb5ad::0070",
+    "text": "consider the underlying links between terms in the corpus (discover a latent structure in the corpus)."
+   }
+  },
+  {
+   "id": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:76",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Analyse de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s19",
+    "section_path": [
+     "Latent Semantic Analysis"
+    ],
+    "block_index": 106,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Analyse de"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Unsupervised learning",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:1",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:1"
+  },
+  {
+   "kind": "defines",
+   "a": "Classification",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:6",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:6"
+  },
+  {
+   "kind": "defines",
+   "a": "Clustering",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "defines",
+   "a": "Hierarchical Clustering",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:2",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:3",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:3",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:4",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:6",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:7",
+   "evidence": "s4:l12"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:7",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8",
+   "evidence": "s4:l12"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:9",
+   "evidence": "s4:l12"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:10",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:11",
+   "evidence": "s5:l17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:11",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:12",
+   "evidence": "s5:l17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:15",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16",
+   "evidence": "s6:l23"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:16",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:17",
+   "evidence": "s6:l23"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:17",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:18",
+   "evidence": "s6:l23"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:20",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:21",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:21",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:22",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:22",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:23",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:23",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:24",
+   "evidence": "s7:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:26",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:27",
+   "evidence": "s8:l36"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:27",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:28",
+   "evidence": "s8:l36"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:28",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:29",
+   "evidence": "s8:l36"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:30",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:31",
+   "evidence": "s9:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:31",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:32",
+   "evidence": "s9:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:32",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:33",
+   "evidence": "s9:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:33",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:34",
+   "evidence": "s9:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:34",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:35",
+   "evidence": "s9:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:36",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:37",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:37",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:38",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:38",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:39",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:39",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:40",
+   "evidence": "s10:l48"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:42",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:43",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:43",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:44",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:44",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:45",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:45",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:46",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:46",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:47",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:47",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:48",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:48",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:49",
+   "evidence": "s12:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:50",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:51",
+   "evidence": "s13:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:51",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:52",
+   "evidence": "s13:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:52",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:53",
+   "evidence": "s13:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:53",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:54",
+   "evidence": "s13:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:55",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:56",
+   "evidence": "s14:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:56",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:57",
+   "evidence": "s14:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:57",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:58",
+   "evidence": "s14:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:58",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:59",
+   "evidence": "s14:l74"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:61",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:62",
+   "evidence": "s15:l82"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:63",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:64",
+   "evidence": "s16:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:65",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:66",
+   "evidence": "s17:l91"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:67",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:68",
+   "evidence": "s18:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:68",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:69",
+   "evidence": "s18:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:69",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:70",
+   "evidence": "s18:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:70",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:71",
+   "evidence": "s18:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:72",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:73",
+   "evidence": "s19:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:73",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:74",
+   "evidence": "s19:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:74",
+   "b": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:75",
+   "evidence": "s19:l102"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s1",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Unsupervised learning",
+   "b": "s2",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:1"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s3",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s5",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s6",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s7",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s8",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s9",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s10",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  },
+  {
+   "kind": "parent",
+   "a": "Clustering",
+   "b": "s12",
+   "evidence": "k:1d438be6-ddf5-48d5-b906-dbf43aabb5ad:8"
+  }
+ ],
+ "stats": {
+  "unites": 76,
+  "par_categorie": {
+   "DEFINITION": 4,
+   "UNKNOWN": 46,
+   "FACT": 15,
+   "EXAMPLE": 2,
+   "PROCEDURE": 9
+  },
+  "unknown": 46,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 25,
+   "annonce d'une liste (« … : »)": 10,
+   "code": 4,
+   "fragment ou titre sans verbe": 3,
+   "bruit : mots déformés par l'OCR": 2,
+   "question posée par le cours": 2
+  },
+  "sections": 19,
+  "listes": 17,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 4,
+   "sibling": 51,
+   "parent": 10
+  },
+  "blocs_texte": 76,
+  "blocs_couverts": 76,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.6973684210526315,
+  "secondes": 0.0196
+ }
+}

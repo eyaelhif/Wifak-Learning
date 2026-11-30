@@ -1,0 +1,103 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0000,1,Chapitre 2 : Ingénierie des exigences,NON_IMPORTANT,0.015,,,,Chapitre 2,Chapitre 2 : Ingénierie des exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0001,1,UP GL-BD,NON_IMPORTANT,0.001,,,,UP GL-BD,UP GL-BD
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0002,2,Objectifs du Chapitre 2,NON_IMPORTANT,0.002,,,,Objectifs du Chapitre,Objectifs du Chapitre 2
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0003,2,Objectifs du Chapitre 2,IMPORTANT,0.502,FACT,FACT,EASY,Objectifs du Chapitre,Comprendre le processus d’ingénierie des exigences.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0004,2,Objectifs du Chapitre 2,NON_IMPORTANT,0.436,,,,Objectifs du Chapitre,Différencier entre les différents types des besoins et exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0005,2,Objectifs du Chapitre 2,NON_IMPORTANT,0.278,,,,Objectifs du Chapitre,Distinguer entre les différents artefacts du processus
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0006,2,Objectifs du Chapitre 2,NON_IMPORTANT,0.167,,,,Objectifs du Chapitre,Distinguer entre les différentes méthodes
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0007,2,Objectifs du Chapitre 2,NON_IMPORTANT,0.363,,,,Objectifs du Chapitre,Mettre en pratique le processus d’ingénierie des exigences.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0008,3,Plan Chapitre 2,NON_IMPORTANT,0.002,,,,Plan Chapitre,Plan Chapitre 2
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0009,3,Plan Chapitre 2,NON_IMPORTANT,0.262,,,,II,Intérêt de l’ingénierie des exigences II.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0010,3,Plan Chapitre 2,NON_IMPORTANT,0.275,,,,III,Le processus de l’ingénierie des exigences III.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0011,3,Plan Chapitre 2,NON_IMPORTANT,0.141,,,,IV,Catégories des exigences IV.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0012,3,Plan Chapitre 2,NON_IMPORTANT,0.159,,,,,Types de documents de spécification V.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0013,3,Plan Chapitre 2,NON_IMPORTANT,0.115,,,,VI,Méthodes de spécification VI.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0014,3,Plan Chapitre 2,NON_IMPORTANT,0.072,,,,Devops,Ingénierie des exigences et Devops
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0015,4,Intérêt de l’ingénierie des exigences (1/2),NON_IMPORTANT,0.006,,,,Intérêt de l’ingénierie,Intérêt de l’ingénierie des exigences (1/2)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0016,4,Ce que le Ce qui a été client a,NON_IMPORTANT,0.002,,,,,Ce que le Ce qui a été client a
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0017,4,compris expliqué,NON_IMPORTANT,0.002,,,,compris expliqué,compris expliqué
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0018,4,Ce dont le client Ce qui a été réalisé avait réellement besoin,NON_IMPORTANT,0.065,,,,,Ce dont le client Ce qui a été réalisé avait réellement besoin
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0019,5,Intérêt de l’ingénierie des exigences(2/2),NON_IMPORTANT,0.006,,,,Intérêt de l’ingénierie,Intérêt de l’ingénierie des exigences(2/2)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0020,5,Langage naturel,NON_IMPORTANT,0.003,,,,Langage naturel,Langage naturel
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0021,6,Analyse & spécification dans le cycle de vie logiciel,NON_IMPORTANT,0.024,,,,,Analyse & spécification dans le cycle de vie logiciel
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0022,6,source : https://www.sciencedirect.com/topics/computer-science/cycle-requirement,NON_IMPORTANT,0.005,,,,source,source : https://www.sciencedirect.com/topics/computer-science/cycle-requirement
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0023,7,Processus d’ingénierie des exigences (1/5),NON_IMPORTANT,0.006,,,,Processus d’ingénierie,Processus d’ingénierie des exigences (1/5)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0024,7,Processus d’ingénierie des exigences (1/5),NON_IMPORTANT,0.066,,,,Processus d’ingénierie,3.Spécification spécification des exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0025,8,Processus d’ingénierie des exigences (2/5),NON_IMPORTANT,0.008,,,,Processus d’ingénierie,Processus d’ingénierie des exigences (2/5)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0026,8,Processus d’ingénierie des exigences (2/5),IMPORTANT,0.722,DEFINITION,DEFINITION,EASY,Recueil des besoins,"1.Recueil des besoins : Collecte des besoins à travers des questionnaires, interviews, réunions, brainstorming, etc."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0027,9,Processus d’ingénierie des exigences (3/5),NON_IMPORTANT,0.008,,,,Processus d’ingénierie,Processus d’ingénierie des exigences (3/5)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0028,10,Processus d’ingénierie des exigences (4/5),NON_IMPORTANT,0.009,,,,Processus d’ingénierie,Processus d’ingénierie des exigences (4/5)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0029,11,Processus d’ingénierie des exigences (5/5),NON_IMPORTANT,0.009,,,,Processus d’ingénierie,Processus d’ingénierie des exigences (5/5)
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0030,11,Processus d’ingénierie des exigences (5/5),NON_IMPORTANT,0.101,,,,Processus d’ingénierie,3.Spécification des exigences spécification
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0031,12,Catégories des exigences,NON_IMPORTANT,0.004,,,,Catégories des exigences,Catégories des exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0032,12,Catégories des exigences,NON_IMPORTANT,0.081,,,,Trois grandes catégories,Trois grandes catégories d’exigences :
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0033,12,Catégories des exigences,NON_IMPORTANT,0.228,,,,o Fonctionnelles,o Fonctionnelles : définit les services du système en termes de relation entre les entrées et les sorties :
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0034,12,Catégories des exigences,IMPORTANT,0.703,FACT,FACT,EASY,Catégories des exigences,Décrivent le quoi dans les termes du métier.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0035,12,Catégories des exigences,IMPORTANT,0.585,FACT,FACT,EASY,Catégories des exigences,Elles décrivent ce qui doit être fourni ou réalisé pour produire de la valeur.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0036,12,Catégories des exigences,IMPORTANT,0.74,FACT,FACT,EASY,Catégories des exigences,Formulent les fonctionnalités que le système doit réaliser.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0037,12,Catégories des exigences,IMPORTANT,0.852,DEFINITION,DEFINITION,EASY,o Non Fonctionnelles,o Non Fonctionnelles : ce sont les contraintes et les propriétés remplies par le système dans son intégralité.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0038,12,Catégories des exigences,IMPORTANT,0.92,DEFINITION,DEFINITION,EASY,Contraintes de performance,"Contraintes de performance : efficacité, robustesse, sécurité, etc."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0039,12,Catégories des exigences,IMPORTANT,0.974,DEFINITION,DEFINITION,EASY,Contraintes d’ interface,Contraintes d’ interface : Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0040,12,Catégories des exigences,IMPORTANT,0.897,DEFINITION,DEFINITION,EASY,o Liées,"o Liées au processus : ce sont des contraintes liées au développement du produit (coût, délai, assurance qualité), ou liées à l’exploitation future (prix de vente, marché de distribution, etc.)."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0041,13,Catégories des exigences,NON_IMPORTANT,0.004,,,,Catégories des exigences,Catégories des exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0042,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.086,,,,FR,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0043,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.606,FACT,FACT,EASY,SW,Les exigences non fonctionnelles complètent le système SW en aidant les
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0044,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.119,,,,,Ils disent ce qu'un système devrait faire.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0045,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.117,,,,,Ils disent ce que devrait être un système.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0046,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.427,,,,,Ils parlent du comportement de fonctionnement d'un système entier ou d'un
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0047,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.834,FACT,APPLICATION,MEDIUM,,"Dans une application Web, combien de temps faut-il pour se connecter au site Web, l'apparence de la page de connexion, la facilité d'utilisation d'une page"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0048,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.838,FACT,FACT,EASY,,Une exigence fonctionnelle peut avoir de nombreux attributs d'exigences non fonctionnelles.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0049,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.788,FACT,FACT,EASY,,"Exemple, temps de connexion (performances), aspect et convivialité de la page de profil (convivialité), nombre d'utilisateurs pouvant se"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0050,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.535,FACT,FACT,EASY,NFR,"Lorsque l'utilisateur transmet une entrée, les NFR peuvent répondre aux"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0051,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.76,FACT,FACT,EASY,,Les exigences fonctionnelles forment le squelette de la mise en œuvre du système logiciel
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0052,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.477,,,,,Ils sont détaillés dans le document de conception du système.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0053,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.334,,,,,Ils parlent du comportement d'une fonction ou d'une fonctionnalité.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0054,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.492,,,,FR,"Dans une application Web, l'utilisateur doit pouvoir se connecter via l'authentification est FR"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0055,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.921,FACT,FACT,EASY,Facebook,"Une exigence fonctionnelle donne des informations concrètes sur une fonctionnalité, Exemple , La photo de profil sur Facebook doit être visible lors de la connexion."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0056,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,IMPORTANT,0.728,FACT,FACT,EASY,,L'utilisateur passera l'entrée et vérifiera si la sortie est correctement affichée.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0057,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.186,,,,,"exigences fonctionnelles à coller ensemble, comme un muscle."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0058,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.464,,,,,Ils sont détaillés dans le document sur l'architecture du système.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0059,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.15,,,,,composant du système et non d'une fonction particulière.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0060,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.146,,,,NFR,"font partie de NFR connecter à la fois (capacité, performances)"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0061,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.086,,,,,i) Combien de temps faut-il pour afficher la sortie?
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0062,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.077,,,,,ii) La production est-elle cohérente avec le temps?
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0063,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.155,,,,Existe,iii) Existe-t-il d'autres moyens de transmettre le paramètre d'entrée?
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0064,13,Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus,NON_IMPORTANT,0.062,,,,,iv) Est-il facile de passer le paramètre d'entrée?
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0065,14,Besoins fonctionnels,NON_IMPORTANT,0.004,,,,Besoins fonctionnels,Besoins fonctionnels
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0066,14,Besoins fonctionnels,NON_IMPORTANT,0.462,,,,Besoins fonctionnels,Nous souhaitons rationaliser le processus de recrutement
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0067,14,pour attirer les meilleurs talents,NON_IMPORTANT,0.004,,,,pour attirer,pour attirer les meilleurs talents
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0068,14,pour attirer les meilleurs talents,IMPORTANT,0.879,FACT,FACT,EASY,pour attirer,Nous souhaitons augmenter la satisfaction des clients en offrant un support client en temps réel.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0069,14,pour attirer les meilleurs talents,IMPORTANT,0.786,EVALUATION,ADVANTAGE,EASY,pour attirer,Nous avons besoin d'une meilleure visibilité sur notre inventaire pour optimiser nos niveaux de stock.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0070,14,pour attirer les meilleurs talents,IMPORTANT,0.79,FACT,FACT,EASY,pour attirer,Nous voulons faciliter le processus de gestion des congés pour les employés et les responsables.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0071,14,pour attirer les meilleurs talents,IMPORTANT,0.794,FACT,FACT,EASY,pour attirer,Nous avons besoin d'une solution de gestion de projet pour suivre l'avancement des tâches et respecter les délais
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0072,14,Du besoin fonctionnel vers l’exigence fonctionnelle.,NON_IMPORTANT,0.056,,,,Du besoin fonctionnel,Du besoin fonctionnel vers l’exigence fonctionnelle.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0073,14,Exigences fonctionnelles,NON_IMPORTANT,0.005,,,,Exigences fonctionnelles,Exigences fonctionnelles
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0074,14,Exigences fonctionnelles,IMPORTANT,0.968,FACT,APPLICATION,MEDIUM,Exigences fonctionnelles,"Le système doit comporter un système de suivi des candidatures qui permet aux recruteurs de gérer les candidatures, de trier les CV en fonction de critères spécifiques et de programmer des entretiens directement depuis l'application."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0075,14,Exigences fonctionnelles,IMPORTANT,0.947,FACT,FACT,EASY,Exigences fonctionnelles,Le système doit inclure une fonction de chat en direct permettant aux utilisateurs de communiquer avec les agents du service client en temps réel.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0076,14,Exigences fonctionnelles,IMPORTANT,0.959,FACT,FACT,MEDIUM,Exigences fonctionnelles,"Le système doit fournir des rapports d'inventaire actualisés en temps réel, y compris les quantités disponibles, les emplacements de stockage et les dates de réapprovisionnement prévues."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0077,14,Exigences fonctionnelles,IMPORTANT,0.966,FACT,FACT,MEDIUM,Exigences fonctionnelles,"Le système doit permettre aux employés de soumettre électroniquement leurs demandes de congé, tandis que les responsables doivent pouvoir approuver ou rejeter les demandes directement à partir de l'interface du système."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0078,14,Exigences fonctionnelles,IMPORTANT,0.972,FACT,FACT,MEDIUM,Exigences fonctionnelles,"Le système doit permettre aux chefs de projet de créer des tâches, d'assigner des membres d'équipe à ces tâches, de définir des échéances et de visualiser le diagramme de Gantt pour suivre l'état d'avancement du projet."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0079,15,Du besoin Fonctionnel vers l’exigence non fonctionnelle.,NON_IMPORTANT,0.084,,,,Du besoin Fonctionnel,Du besoin Fonctionnel vers l’exigence non fonctionnelle.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0080,16,Types de documents de spécification,NON_IMPORTANT,0.007,,,,documents de spécification,Types de documents de spécification
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0081,16,Types de documents de spécification,NON_IMPORTANT,0.088,,,,documents de spécification,"Deux points de vue dans la description d’un système, :"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0082,16,Types de documents de spécification,NON_IMPORTANT,0.236,,,,documents de spécification,"interne (celui des concepteurs, des personnels techniques, etc.),"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0083,16,Types de documents de spécification,NON_IMPORTANT,0.254,,,,documents de spécification,"externe (celui des utilisateurs non informaticiens, des décideurs, etc.)."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0084,17,Les méthodes de spécification,NON_IMPORTANT,0.005,,,,méthodes de spécification,Les méthodes de spécification
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0085,17,Inconvénients,IMPORTANT,0.613,EVALUATION,DISADVANTAGE,EASY,,Exemples Le client déclenche le processus d’achat
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0086,17,Semi -Formelle Formelle,NON_IMPORTANT,0.005,,,,Semi -Formelle Formelle,Semi -Formelle Formelle
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0087,17,Semi -Formelle Formelle,NON_IMPORTANT,0.105,,,,Semi -Formelle Formelle,"graphique et de texte pseudo-mathématiques formaté (théories, logiques et calculs)"
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0088,17,Semi -Formelle Formelle,NON_IMPORTANT,0.337,,,,Semi -Formelle Formelle,"apprentissage pour rédiger comprendre et pour rédiger langages formels tels que Z, VDM, B..."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0089,18,Exemple de spécification,NON_IMPORTANT,0.005,,,,,Exemple de spécification
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0090,18,Exemple de spécification,NON_IMPORTANT,0.089,,,,Cahier,Plan type d’un document de spécification (Cahier de charges) :
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0091,19,Devops & Ingénierie des exigences,NON_IMPORTANT,0.007,,,,Devops & Ingénierie,Devops & Ingénierie des exigences
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0092,19,Devops & Ingénierie des exigences,NON_IMPORTANT,0.356,,,,Devops & Ingénierie,Collaboration dès le début
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0093,19,Devops & Ingénierie des exigences,IMPORTANT,0.925,DEFINITION,DEFINITION,EASY,Entre,"Entre : le développement, l'exploitation (ops) et d'autres parties prenantes ."
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0094,19,Devops & Ingénierie des exigences,IMPORTANT,0.685,DEFINITION,DEFINITION,EASY,Devops & Ingénierie,> Garantie que tous les besoins et les contraintes de toutes les parties impliquées sont pris en compte.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0095,19,Devops & Ingénierie des exigences,IMPORTANT,0.684,DEFINITION,DEFINITION,EASY,Automatisation,Automatisation : Aspect central du DevOps.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0096,19,Devops & Ingénierie des exigences,IMPORTANT,0.601,FACT,FACT,EASY,Devops & Ingénierie,Génération automatique des documents de spécification.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0097,19,Devops & Ingénierie des exigences,IMPORTANT,0.79,FACT,FACT,EASY,Devops & Ingénierie,Vérification directe des cohérences pour garantir une formulation correcte des exigences.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0098,19,Devops & Ingénierie des exigences,IMPORTANT,0.721,FACT,FACT,EASY,Devops & Ingénierie,Evolution des exigences au fil du temps en fonction des nouvelles informations
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0099,19,Devops & Ingénierie des exigences,IMPORTANT,0.731,FACT,FACT,EASY,Devops & Ingénierie,Prise en compte des retours d'expérience et des besoins changeants des utilisateurs.
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0100,19,Devops & Ingénierie des exigences,NON_IMPORTANT,0.241,,,,Devops & Ingénierie,Graphiques et schémas illustratifs
+15d13170-b656-4f6f-a9ca-0ada4c438bd2::0101,20,Devops & Ingénierie des exigences,NON_IMPORTANT,0.006,,,,Devops & Ingénierie,Devops & Ingénierie des exigences

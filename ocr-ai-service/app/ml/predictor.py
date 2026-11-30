@@ -75,15 +75,33 @@ TOP_MIN = 8
 SUBTYPES = {"EVALUATION": {"ADVANTAGE", "DISADVANTAGE"}, "FACT": {"COMPARISON", "APPLICATION"}}
 
 
+def _load_hybrid(models_dir: Path, meta: dict):
+    """Classificateur hybride si le réglage le demande ET si son fichier existe ; sinon None (règles)."""
+    try:
+        from app.core.config import settings
+        if str(getattr(settings, "type_classifier", "rules")).lower() != "hybrid":
+            return None
+    except Exception:  # noqa: BLE001
+        return None
+    path = Path(models_dir) / "knowledge_type_hybrid" / "model.joblib"
+    if not path.exists():
+        meta["knowledge_type_hybrid"] = {"absent": str(path), "repli": "règles"}
+        return None
+    import joblib
+    meta["knowledge_type_hybrid"] = {"model": "hybride règles + régression logistique", "path": str(path)}
+    return joblib.load(path)
+
+
 class CoursePredictor:
     """Charge une fois les modèles sauvegardés (importance, type) et classe des cours."""
 
     _instance: "CoursePredictor | None" = None
 
-    def __init__(self, importance_model, type_model, meta: dict):
+    def __init__(self, importance_model, type_model, meta: dict, type_hybrid=None):
         self.importance_model = importance_model
         self.type_model = type_model
         self.meta = meta
+        self.type_hybrid = type_hybrid          # classificateur hybride (réglage type_classifier = "hybrid")
 
     @classmethod
     def load(cls, models_dir: Path | str = MODELS_DIR) -> "CoursePredictor":
@@ -103,7 +121,7 @@ class CoursePredictor:
                 if mp.exists():
                     m = json.loads(mp.read_text(encoding="utf-8"))
                     meta[name] = {"model": m.get("model"), "created": m.get("created"), "sklearn": m.get("sklearn")}
-            cls._instance = cls(joblib.load(imp_path), joblib.load(typ_path), meta)
+            cls._instance = cls(joblib.load(imp_path), joblib.load(typ_path), meta, _load_hybrid(models_dir, meta))
         return cls._instance
 
     # ── classification ─────────────────────────────────────────────────────
@@ -145,10 +163,16 @@ class CoursePredictor:
         for i in sorted(eligible, key=lambda i: -scores[i])[:k_top]:
             cand_rule.setdefault(i, "top_rank")
         cand_idx = sorted(cand_rule)
-        types = {}
+        types, traces = {}, {}
         if cand_idx:
-            pred_t = self.type_model.predict([rows[i] for i in cand_idx])
-            types = dict(zip(cand_idx, pred_t))
+            if self.type_hybrid is not None:
+                ex = self.type_hybrid.explain([rows[i] for i in cand_idx])
+                types = {i: d["label"] for i, d in zip(cand_idx, ex)}
+                traces = {i: {k: d[k] for k in ("source", "ml_confidence", "rule_id", "needs_review", "abstained",
+                                                 "reason")} for i, d in zip(cand_idx, ex)}
+            else:
+                pred_t = self.type_model.predict([rows[i] for i in cand_idx])
+                types = dict(zip(cand_idx, pred_t))
 
         sentences = []
         for i, r in enumerate(rows):
@@ -170,6 +194,8 @@ class CoursePredictor:
                 s["knowledge_subtype"] = fine if fine in SUBTYPES.get(kt, set()) else kt
                 lvl, score, detail = prior_difficulty(r, kt)
                 s.update({"difficulty": lvl, "difficulty_score": score, "difficulty_detail": detail})
+                if i in traces:                 # seulement en mode hybride : trace de la décision
+                    s["type_decision"] = traces[i]
             sentences.append(s)
 
         imp_s = [s for s in sentences if s["importance"] == "IMPORTANT"]

@@ -318,3 +318,51 @@ a.wifak-streak {
   font-style: normal;
   margin-top: .25rem;
 }
+
+/* ═════════ Charte Wifak Learning : barre du haut ═════════ */
+.wifak-topbar {
+  background: rgba(243, 246, 250, .88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(28, 78, 139, .1);
+  font-family: 'Plus Jakarta Sans', 'Source Sans 3', system-ui, sans-serif;
+}
+.wifak-crumb {
+  align-items: center;
+  color: #64748B;
+  display: flex;
+  font-size: .8rem;
+  font-weight: 600;
+  gap: .5rem;
+  white-space: nowrap;
+  i { font-size: .55rem; opacity: .6; }
+}
+.wifak-page-title { color: #0A1A2F; font-size: .85rem; font-weight: 800; }
+.wifak-page-title:hover { color: #1C4E8B; text-decoration: none; }
+.wifak-search {
+  background: #fff;
+  border: 1px solid rgba(28, 78, 139, .12);
+  border-radius: 12px;
+  i { color: #1C4E8B; }
+  input { font-family: inherit; }
+}
+.wifak-icon-btn {
+  background: #fff;
+  border: 1px solid rgba(28, 78, 139, .12);
+  border-radius: 12px;
+  color: #1C4E8B;
+}
+.notif-badge { background: #CE2A3D; }
+a.wifak-streak {
+  background: rgba(206, 42, 61, .08);
+  border: 1px solid rgba(206, 42, 61, .2);
+  border-radius: 999px;
+  color: #CE2A3D;
+}
+.wifak-user-btn { border-radius: 12px; }
+.wifak-avatar {
+  background: linear-gradient(135deg, #CE2A3D, #14355E) !important;
+  border-radius: 12px !important;
+  color: #fff !important;
+  font-weight: 800;
+}
+.wifak-user-name { color: #0A1A2F; font-weight: 700; }

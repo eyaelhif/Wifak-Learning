@@ -1,0 +1,3511 @@
+{
+ "version": 1,
+ "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+ "source_file": "chap4_MapReduce.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Chapitre 4 –Mapreduce",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Chapitre 4 –Mapreduce"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Plan module",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Plan module"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Plan",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Plan"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "MapReduce",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "MapReduce",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "MapReduce: Fonctionnement",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce: Fonctionnement"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s7",
+   "title": "MapReduce: Exemple",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce: Exemple"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s8",
+   "title": "MapReduce",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s9",
+   "title": "MapReduce",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "MapReduce"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s10",
+   "title": "Gestion des ressources",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Gestion des ressources"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s11",
+   "title": "Limites de MPR1",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Limites de MPR1"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s12",
+   "title": "Nouveautés Hadoop 2",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Nouveautés Hadoop 2"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s13",
+   "title": "YARN",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "YARN"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s14",
+   "title": "Gestion des ressources",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Gestion des ressources"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s15",
+   "title": "Gestion des ressources",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Gestion des ressources"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s16",
+   "title": "Exécution d’un job",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Exécution d’un job"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s17",
+   "title": "Fault Tolerance",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 4 –Mapreduce",
+    "Fault Tolerance"
+   ],
+   "page": 17
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l5",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:1",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:2",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:3",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:4",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:5",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:6",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:7",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:8",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:9"
+   ]
+  },
+  {
+   "id": "s3:l15",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:10",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:11",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:12",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:13",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:14",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:15",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:16",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:17"
+   ]
+  },
+  {
+   "id": "s4:l24",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:18",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:19",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:21"
+   ]
+  },
+  {
+   "id": "s5:l29",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:22",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:24"
+   ]
+  },
+  {
+   "id": "s6:l33",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:25",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:26",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:27",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:28",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:29",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:31"
+   ]
+  },
+  {
+   "id": "s7:l42",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:32",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:33"
+   ]
+  },
+  {
+   "id": "s8:l46",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:34"
+   ]
+  },
+  {
+   "id": "s9:l49",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:35",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:36",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:37"
+   ]
+  },
+  {
+   "id": "s9:l54",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:39",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:40",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:41",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:42"
+   ]
+  },
+  {
+   "id": "s9:l61",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:45",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:46"
+   ]
+  },
+  {
+   "id": "s10:l64",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:47",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:48"
+   ]
+  },
+  {
+   "id": "s10:l68",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:51",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:52"
+   ]
+  },
+  {
+   "id": "s11:l72",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:53"
+   ]
+  },
+  {
+   "id": "s11:l76",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:57",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:58"
+   ]
+  },
+  {
+   "id": "s11:l80",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:62",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:63"
+   ]
+  },
+  {
+   "id": "s12:l86",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:66",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:67",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:68",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:69"
+   ]
+  },
+  {
+   "id": "s13:l93",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:71",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:72"
+   ]
+  },
+  {
+   "id": "s14:l97",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:73",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:74"
+   ]
+  },
+  {
+   "id": "s15:l102",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:75",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:76",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:77",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:78",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:79",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:80",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:81",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:82",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:83",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:84",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:85",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:86",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:87",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:88"
+   ]
+  },
+  {
+   "id": "s17:l119",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:89",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:91",
+    "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:92"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:1",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Introduction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Introduction"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Écosystème Hadoop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Écosystème Hadoop"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "HDFS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "HDFS"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "MapReduce"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Langages de requête Hadoop :Pig, Hive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0002",
+    "text": "Langages de requête Hadoop :Pig, Hive"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "SGBDNR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "SGBDNR"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Différences entre une BDNR et une BD relationnelle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0003",
+    "text": "Différences entre une BDNR et une BD relationnelle"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Typologies des BD non relationnelles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0004",
+    "text": "Typologies des BD non relationnelles"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Etude d’un SGBDNR : HBase",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l5",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan module"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0005",
+    "text": "Etude d’un SGBDNR : HBase"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "MapReduce1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "MapReduce1"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Fonctionnement",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Fonctionnement"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Exemple",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Exemple"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:13",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Composants de MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Composants de MapReduce"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:14",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Limites de MPR1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0035",
+    "text": "Limites de MPR1"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:15",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Nouveautés Hadoop2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Nouveautés Hadoop2"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:16",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Yarn",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Yarn"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:17",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Gestion des ressources",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Plan"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0030",
+    "text": "Gestion des ressources"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Patron d’architecture de développement",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0006",
+    "text": "Patron d’architecture de développement"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Permet de traiter des données volumineuses de manière parallèle et distribuée",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l24",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0007",
+    "text": "Permet de traiter des données volumineuses de manière parallèle et distribuée"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Les langages utilisés : Java, Python ou Ruby",
+   "subject": "langages utilisés",
+   "content": "Java, Python ou Ruby",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0008",
+    "text": "Les langages utilisés : Java, Python ou Ruby"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Au lieu de parcourir le fichier séquentiellement (beaucoup de temps), il est divisé en morceaux qui sont parcourus en parallèle.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l24",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0009",
+    "text": "Au lieu de parcourir le fichier séquentiellement (beaucoup de temps), il est divisé en morceaux qui sont parcourus en parallèle."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:22",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Ce modèle se base sur 2 étapes :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 29,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0010",
+    "text": "Ce modèle se base sur 2 étapes :"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Mapping (map tasks) : le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées.",
+   "subject": "Mapping (map tasks)",
+   "content": "le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 30,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0011",
+    "text": "Mapping (map tasks) : le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:24",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Réduction (reduce tasks) : cette tâche récupère les données construites dans l'étape du mappage et s'occupe de les analyser dans le but d'en extraire les informations les plus importantes.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l29",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0012",
+    "text": "Réduction (reduce tasks) : cette tâche récupère les données construites dans l'étape du mappage et s'occupe de les analyser dans le but d'en extraire les informations les plus importantes."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les Mappers sont de petits programmes qui commencent par traiter chacun une petite partie des données",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0014",
+    "text": "Les Mappers sont de petits programmes qui commencent par traiter chacun une petite partie des données"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:26",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils fonctionnent en parallèle",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 34,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0015",
+    "text": "Ils fonctionnent en parallèle"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:27",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Leurs sorties représentent les enregistrements intermédiaires : sous forme d’un couple (clef, valeur)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0016",
+    "text": "Leurs sorties représentent les enregistrements intermédiaires : sous forme d’un couple (clef, valeur)"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:28",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Une étape de Mélange et Tri s’ensuit",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0017",
+    "text": "Une étape de Mélange et Tri s’ensuit"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:29",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Chaque Reducer traite un ensemble d’enregistrements à la fois, pour générer les résultats finaux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0018",
+    "text": "Chaque Reducer traite un ensemble d’enregistrements à la fois, pour générer les résultats finaux"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Mélange : Sélection des piles de fiches à partir des Mappers",
+   "subject": "Mélange",
+   "content": "Sélection des piles de fiches à partir des Mappers",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0019",
+    "text": "Mélange : Sélection des piles de fiches à partir des Mappers"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:31",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Tri: Rangement des piles par ordre au niveau de chaque Reducer",
+   "subject": "Tri",
+   "content": "Rangement des piles par ordre au niveau de chaque Reducer",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l33",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Fonctionnement"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0020",
+    "text": "Tri: Rangement des piles par ordre au niveau de chaque Reducer"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:32",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "But : Calculer le nombre d’occurrences des mots constituant le texte.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l42",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Exemple"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0022",
+    "text": "But : Calculer le nombre d’occurrences des mots constituant le texte."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:33",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L’ensemble du processus est schématisé ci-dessous",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l42",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce: Exemple"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0023",
+    "text": "L’ensemble du processus est schématisé ci-dessous"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Deux processus JobTracker et TaskTracker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0024",
+    "text": "Deux processus JobTracker et TaskTracker"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "JobTracker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "JobTracker"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:36",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Planifie les taches,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Planifie les taches,"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:37",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Affecte les tâches aux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l49",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Affecte les tâches aux"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:38",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "TaskTrackers.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 53,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "TaskTrackers."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Gère les jobs MapReduce et surveille les progrès réalisés",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0025",
+    "text": "Gère les jobs MapReduce et surveille les progrès réalisés"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:40",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Récupère les erreurs, et redémarre les tâches lentes et les taches qui ont échoué",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l54",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0026",
+    "text": "Récupère les erreurs, et redémarre les tâches lentes et les taches qui ont échoué"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:41",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "TaskTracker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 56,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "TaskTracker"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Notifie périodiquement le",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Notifie périodiquement le"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:43",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "JobTracker du niveau de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 59,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JobTracker du niveau de"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:44",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "progression d’une tâche ou bien le notifie en cas d’erreur afin que celui-ci puisse reprogrammer et assigner une nouvelle tâche.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 60,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "progression d’une tâche ou bien le notifie en cas d’erreur afin que celui-ci puisse reprogrammer et assigner une nouvelle tâche."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:45",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "S’exécute sur chacun des nœuds pour exécuter les vraies tâches de MapeReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l61",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0028",
+    "text": "S’exécute sur chacun des nœuds pour exécuter les vraies tâches de MapeReduce"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:46",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Choisit en général de traiter (Map ou Reduce) un bloc sur la même machine que lui",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l61",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "MapReduce"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0029",
+    "text": "Choisit en général de traiter (Map ou Reduce) un bloc sur la même machine que lui"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:47",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "MapReduce a un modèle de gestion de mémoire inflexible basé sur les slot.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l64",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0031",
+    "text": "MapReduce a un modèle de gestion de mémoire inflexible basé sur les slot."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:48",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Chaque",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l64",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Chaque"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "TaskTracker est configuré au démarrage pour avoir un",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 66,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "TaskTracker est configuré au démarrage pour avoir un"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:50",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "nombre bien déterminé de slots (map slot, reduce slot) pour l’exécution des tâches",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 67,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "nombre bien déterminé de slots (map slot, reduce slot) pour l’exécution des tâches"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:51",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Une tache est exécutée dans un seul slot",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l68",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0033",
+    "text": "Une tache est exécutée dans un seul slot"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:52",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les slots sont configurés au démarrage pour avoir un maximum d’espace mémoire",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l68",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0034",
+    "text": "Les slots sont configurés au démarrage pour avoir un maximum d’espace mémoire"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:53",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Scalabilité limitée : Le",
+   "subject": "Scalabilité limitée",
+   "content": "Le",
+   "polarity": "DISADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l72",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Scalabilité limitée : Le"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:54",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "JobTracker s’exécute sur une seule",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JobTracker s’exécute sur une seule"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:55",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "machine.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 74,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "machine."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:56",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Ses rôles sont :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 75,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ses rôles sont :"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:57",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Ordonnancement et suivi des Job",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l76",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0037",
+    "text": "Ordonnancement et suivi des Job"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:58",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Problème de disponibilité : Le",
+   "subject": "Problème de disponibilité",
+   "content": "Le",
+   "polarity": "DISADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s11:l76",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0038",
+    "text": "Problème de disponibilité : Le"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:59",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "JobTracker est un SPOF.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JobTracker est un SPOF."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:60",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "S’il",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "S’il"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:61",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "est endommagé, tous les jobs doivent être redémarrés",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 79,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "est endommagé, tous les jobs doivent être redémarrés"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:62",
+   "kind": "PROPERTY",
+   "signal": "qualité en étiquette sous un titre d'évaluation",
+   "text": "Problème d’utilisation des ressources : Il y a un nombre prédéfini de map slots et reduce slots pour chaque TaskTrackers.",
+   "subject": "Problème d’utilisation des ressources",
+   "content": "Il y a un nombre prédéfini de map slots et reduce slots pour chaque TaskTrackers.",
+   "polarity": "DISADVANTAGE",
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s11:l80",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0040",
+    "text": "Problème d’utilisation des ressources : Il y a un nombre prédéfini de map slots et reduce slots pour chaque TaskTrackers."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:63",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Utilisation des applications non-MapReduce : Le",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0041",
+    "text": "Utilisation des applications non-MapReduce : Le"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:64",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "JobTracker",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 83,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JobTracker"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:65",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "est intégré à MapReduce et ne supporte que les applications utilisant le framework de programmation MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Limites de MPR1"
+    ],
+    "block_index": 84,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "est intégré à MapReduce et ne supporte que les applications utilisant le framework de programmation MapReduce"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "YARN – Possibilité de traitement de Terabytes et Petabytes de données existants dans HDFS en utilisant des application Non-MapReduce",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l86",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Nouveautés Hadoop 2"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0044",
+    "text": "YARN – Possibilité de traitement de Terabytes et Petabytes de données existants dans HDFS en utilisant des application Non-MapReduce"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:67",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Resource Manager – Séparation des deux fonctionnalités essentielles du jobtracker (gestion des ressources et ordonnancement et suivi des jobs) en deux composants séparés :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Nouveautés Hadoop 2"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0045",
+    "text": "Resource Manager – Séparation des deux fonctionnalités essentielles du jobtracker (gestion des ressources et ordonnancement et suivi des jobs) en deux composants séparés :"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:68",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Gestionnaire de Resource",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Nouveautés Hadoop 2"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Gestionnaire de Resource"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:69",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Gestionnaire d’application",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Nouveautés Hadoop 2"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Gestionnaire d’application"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:70",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Jobtracker et Tascktracker n’existent plus.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Nouveautés Hadoop 2"
+    ],
+    "block_index": 91,
+    "block_type": "paragraph",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0046",
+    "text": "Jobtracker et Tascktracker n’existent plus."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:71",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "YARN sépare la gestion des ressources/ordonnancement des job du traitement des données. Permettant a Hadoop de supporter d’autre applications de traitement de données.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "YARN"
+    ],
+    "block_index": 93,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "YARN sépare la gestion des ressources/ordonnancement des job du traitement des données. Permettant a Hadoop de supporter d’autre applications de traitement de données."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:72",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Par exemple, Hadoop peut maintenant exécuter des requêtes interactives et des flot de données simultanément avec des jobs mapreduce.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "YARN"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0049",
+    "text": "Par exemple, Hadoop peut maintenant exécuter des requêtes interactives et des flot de données simultanément avec des jobs mapreduce."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:73",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La nouvelle génération du framework MapReduce est une application qui s’exécute avec Yarn.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l97",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 97,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0051",
+    "text": "La nouvelle génération du framework MapReduce est une application qui s’exécute avec Yarn."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:74",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le nouveau framework MRv2 divise les deux fonctions majeurs du JobTracker, en gestion des ressources et ordonnancement/suivi des jobs avec des composants séparés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l97",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 98,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0052",
+    "text": "Le nouveau framework MRv2 divise les deux fonctions majeurs du JobTracker, en gestion des ressources et ordonnancement/suivi des jobs avec des composants séparés."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:75",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Resource Manager (RM)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 102,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Resource Manager (RM)"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:76",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Tourne sur le nœud master",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 103,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0054",
+    "text": "Tourne sur le nœud master"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:77",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ordonnanceur de ressources global",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 104,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0055",
+    "text": "Ordonnanceur de ressources global"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:78",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Permet l’arbitrage des ressources entre plusieurs applications",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 105,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0056",
+    "text": "Permet l’arbitrage des ressources entre plusieurs applications"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:79",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Node Manager (NM)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 106,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Node Manager (NM)"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:80",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "S’exécute sur les nœuds esclaves",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 107,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0057",
+    "text": "S’exécute sur les nœuds esclaves"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:81",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Communique avec le RM",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 108,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Communique avec le RM"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:82",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Application Master (AM)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 109,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Application Master (AM)"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:83",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Crée par le NM",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 110,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Crée par le NM"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:84",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Un seul AM par application",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 111,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0058",
+    "text": "Un seul AM par application"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:85",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Demande plusieurs containers pour exécuter les tâches de l’application",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 112,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0059",
+    "text": "Demande plusieurs containers pour exécuter les tâches de l’application"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:86",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Container",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 113,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Container"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:87",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Crée par l’AM",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 114,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Crée par l’AM"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:88",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Se voit allouer des ressources sur le nœud esclave",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l102",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Gestion des ressources"
+    ],
+    "block_index": 115,
+    "block_type": "list",
+    "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0060",
+    "text": "Se voit allouer des ressources sur le nœud esclave"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:89",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Task (Container) : L’application Master essaye de re-exécuter la tache. Si au bout de 4 tentatives aucune réponse, la tache est considérée comme failed.",
+   "subject": "Task (Container)",
+   "content": "L’application Master essaye de re-exécuter la tache. Si au bout de 4 tentatives aucune réponse, la tache est considérée comme failed.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Fault Tolerance"
+    ],
+    "block_index": 119,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Task (Container) : L’application Master essaye de re-exécuter la tache. Si au bout de 4 tentatives aucune réponse, la tache est considérée comme failed."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Application Master : si AM n’envois plus de heartbeat, RM essayera de re-exécuter la totalité de l’application (2tentatives) Si la valeur de l’option Job recovery du AppMaster est false, toutes les taches seront re-exécutées. Sinon, l’AppMaster reprend l’état des taches lors du démarrage et re- exécute les taches incomplètes",
+   "subject": "Application Master",
+   "content": "si AM n’envois plus de heartbeat, RM essayera de re-exécuter la totalité de l’application (2tentatives) Si la valeur de l’option Job recovery du AppMaster est false, toutes les taches seront re-exécutées. Sinon, l’AppMaster reprend l’état des taches lors du démarrage et re- exécute les taches incomplètes",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Fault Tolerance"
+    ],
+    "block_index": 120,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Application Master : si AM n’envois plus de heartbeat, RM essayera de re-exécuter la totalité de l’application (2tentatives) Si la valeur de l’option Job recovery du AppMaster est false, toutes les taches seront re-exécutées. Sinon, l’AppMaster reprend l’état des taches lors du démarrage et re- exécute les taches incomplètes"
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:91",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "NodeManager : si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des nœuds. Les taches seront considérées comme failed par l’AppMaster.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Fault Tolerance"
+    ],
+    "block_index": 121,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "NodeManager : si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des nœuds. Les taches seront considérées comme failed par l’AppMaster."
+   }
+  },
+  {
+   "id": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:92",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "ResourceManager : aucune application ni tache ne peut être exécutée si le RM est non fonctionnel. (possibilité d’avoir un Resource Manager active et un Resource Manager (standby)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 4 –Mapreduce",
+     "Fault Tolerance"
+    ],
+    "block_index": 122,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ResourceManager : aucune application ni tache ne peut être exécutée si le RM est non fonctionnel. (possibilité d’avoir un Resource Manager active et un Resource Manager (standby)"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "langages utilisés",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20"
+  },
+  {
+   "kind": "defines",
+   "a": "Mapping (map tasks)",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23"
+  },
+  {
+   "kind": "defines",
+   "a": "Mélange",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30"
+  },
+  {
+   "kind": "defines",
+   "a": "Tri",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:31",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:31"
+  },
+  {
+   "kind": "defines",
+   "a": "Task (Container)",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:89",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:89"
+  },
+  {
+   "kind": "defines",
+   "a": "Application Master",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90",
+   "evidence": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:1",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:2",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:2",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:3",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:3",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:4",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:4",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:5",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:5",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:6",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:6",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:7",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:7",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:8",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:8",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:9",
+   "evidence": "s2:l5"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:10",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:11",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:11",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:12",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:12",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:13",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:13",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:14",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:14",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:15",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:15",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:16",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:16",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:17",
+   "evidence": "s3:l15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:18",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:19",
+   "evidence": "s4:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:19",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20",
+   "evidence": "s4:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:20",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:21",
+   "evidence": "s4:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:22",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23",
+   "evidence": "s5:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:23",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:24",
+   "evidence": "s5:l29"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:25",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:26",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:26",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:27",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:27",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:28",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:28",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:29",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:29",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:30",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:31",
+   "evidence": "s6:l33"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:32",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:33",
+   "evidence": "s7:l42"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:35",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:36",
+   "evidence": "s9:l49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:36",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:37",
+   "evidence": "s9:l49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:39",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:40",
+   "evidence": "s9:l54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:40",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:41",
+   "evidence": "s9:l54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:41",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:42",
+   "evidence": "s9:l54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:45",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:46",
+   "evidence": "s9:l61"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:47",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:48",
+   "evidence": "s10:l64"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:51",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:52",
+   "evidence": "s10:l68"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:57",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:58",
+   "evidence": "s11:l76"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:62",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:63",
+   "evidence": "s11:l80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:66",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:67",
+   "evidence": "s12:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:67",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:68",
+   "evidence": "s12:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:68",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:69",
+   "evidence": "s12:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:71",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:72",
+   "evidence": "s13:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:73",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:74",
+   "evidence": "s14:l97"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:75",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:76",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:76",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:77",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:77",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:78",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:78",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:79",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:79",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:80",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:80",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:81",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:81",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:82",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:82",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:83",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:83",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:84",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:84",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:85",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:85",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:86",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:86",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:87",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:87",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:88",
+   "evidence": "s15:l102"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:89",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90",
+   "evidence": "s17:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:90",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:91",
+   "evidence": "s17:l119"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:91",
+   "b": "k:938514a6-c7b3-43e6-a652-b0026c1de0c5:92",
+   "evidence": "s17:l119"
+  }
+ ],
+ "stats": {
+  "unites": 92,
+  "par_categorie": {
+   "UNKNOWN": 52,
+   "DEFINITION": 6,
+   "FACT": 24,
+   "PROCEDURE": 1,
+   "PROPERTY": 3,
+   "DISADVANTAGE": 6
+  },
+  "unknown": 52,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 24,
+   "partie méta (plan, objectifs, références)": 17,
+   "fragment ou titre sans verbe": 8,
+   "annonce d'une liste (« … : »)": 3
+  },
+  "sections": 17,
+  "listes": 20,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 6,
+   "sibling": 58
+  },
+  "blocs_texte": 91,
+  "blocs_couverts": 91,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5108695652173914,
+  "secondes": 0.0314
+ }
+}

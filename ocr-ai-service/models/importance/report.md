@@ -1,57 +1,57 @@
 # Modèle d'importance — rapport d'entraînement
 
-Généré le 2026-09-29T20:32:23 · scikit-learn 1.6.1 · durée 104 s
+Généré le 2026-10-15T15:21:12 · scikit-learn 1.6.1 · durée 193 s
 
 ## Données
 
-- Fichier : `data/datasets/annotation_v2_2_labeled.csv` (empreinte 48eb80e51f6aa1f9)
-- Entraînement + validation : **1144 phrases**, 11 documents — NON_IMPORTANT 1025 (90 %) · IMPORTANT 119 (10 %)
+- Fichier : `data\datasets\annotation_v3_labeled.csv` (empreinte eb6bd635dfb8a76c)
+- Entraînement + validation : **2304 phrases**, 20 documents — NON_IMPORTANT 2070 (90 %) · IMPORTANT 234 (10 %)
 - Test humain (rounds 2 + 3, exclu de l'entraînement) : **80 phrases**
-- Hold-out 80/20 par document : 917 / 227 phrases ; documents de test : Clustering.pdf, DevOps 3 - Livraison continue_Docker.pdf, SentimentAnalysis_Data.pdf
+- Hold-out 80/20 par document : 1843 / 461 phrases ; documents de test : AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf, Chap1_Introduction_Big_Data.pdf, DevOps 3 - Livraison continue_Docker.pdf, Sequence_Modeling_Part1.pdf
 - Features du modèle retenu : 48 (jeu « struct·struct » ; familles possibles : TF-IDF mots 1-2 grammes, TF-IDF caractères 3-5, 48 features structurelles et lexicales)
 
 ## 1. Comparaison des modèles (validation croisée par document, 5 plis, sur les 80 %)
 
 | Modèle · features | F1 macro (moy. ± écart-type) | Accuracy | κ | F1 IMPORTANT |
 |---|---|---|---|---|
-| vote_lrx+hgb · xword+struct·struct | 0.663 ± 0.024 | 89.5 % | 0.510 | 56.8 % |
-| vote_lrs+hgb · struct·struct **← retenu** | 0.659 ± 0.019 | 88.5 % | 0.483 | 54.5 % |
-| logreg_C10 · struct | 0.631 ± 0.014 | 85.5 % | 0.415 | 49.0 % |
-| linsvm_C1 · xword+struct | 0.626 ± 0.013 | 85.7 % | 0.424 | 49.8 % |
-| logreg_C10 · xword+struct | 0.626 ± 0.014 | 85.6 % | 0.404 | 48.0 % |
-| vote_lr+hgb · word+struct·struct | 0.620 ± 0.028 | 91.3 % | 0.447 | 49.4 % |
-| linsvm_C1 · struct | 0.610 ± 0.111 | 85.1 % | 0.410 | 48.7 % |
-| linsvm_C0.3 · struct | 0.602 ± 0.104 | 83.3 % | 0.387 | 47.1 % |
-| logreg_C1 · word+struct | 0.601 ± 0.112 | 88.7 % | 0.319 | 38.1 % |
-| logreg_C3 · xword+struct | 0.599 ± 0.114 | 84.3 % | 0.373 | 45.5 % |
-| linsvm_C0.3 · xword+struct | 0.598 ± 0.121 | 83.6 % | 0.381 | 46.4 % |
-| linsvm_C0.1 · word+struct | 0.598 ± 0.105 | 88.9 % | 0.303 | 36.2 % |
-| logreg_C3 · struct | 0.598 ± 0.110 | 83.5 % | 0.383 | 46.6 % |
-| logreg_C0.3 · word+struct | 0.595 ± 0.105 | 86.0 % | 0.289 | 36.6 % |
-| vote_lr+rf · word+struct·struct | 0.592 ± 0.088 | 90.3 % | 0.295 | 34.1 % |
-| logreg_C3 · word+struct | 0.588 ± 0.100 | 89.2 % | 0.288 | 34.4 % |
-| linsvm_C0.1 · struct | 0.587 ± 0.101 | 81.2 % | 0.351 | 44.2 % |
-| logreg_C1 · struct | 0.583 ± 0.115 | 81.1 % | 0.345 | 43.6 % |
-| linsvm_C0.3 · word+struct | 0.583 ± 0.069 | 89.1 % | 0.251 | 30.6 % |
-| logreg_C1 · xword+struct | 0.582 ± 0.118 | 81.9 % | 0.333 | 42.4 % |
-| linsvm_C0.1 · xword+struct | 0.578 ± 0.110 | 81.5 % | 0.321 | 41.4 % |
-| logreg_C10 · word+struct | 0.577 ± 0.078 | 89.2 % | 0.254 | 30.8 % |
-| logreg_C0.3 · struct | 0.567 ± 0.112 | 78.3 % | 0.306 | 40.6 % |
-| logreg_C0.3 · xword+struct | 0.562 ± 0.119 | 78.7 % | 0.283 | 38.5 % |
-| linsvm_C1 · word+struct | 0.562 ± 0.057 | 88.9 % | 0.207 | 26.1 % |
-| logreg_C0.3 · all | 0.517 ± 0.044 | 88.4 % | 0.085 | 13.1 % |
-| logreg_C1 · all | 0.516 ± 0.042 | 88.3 % | 0.083 | 13.0 % |
-| logreg_C3 · all | 0.513 ± 0.038 | 88.2 % | 0.080 | 12.9 % |
-| logreg_C10 · all | 0.513 ± 0.037 | 88.1 % | 0.078 | 12.8 % |
-| linsvm_C0.3 · all | 0.511 ± 0.030 | 87.4 % | 0.075 | 13.4 % |
-| linsvm_C0.1 · all | 0.510 ± 0.032 | 88.4 % | 0.072 | 11.7 % |
-| linsvm_C1 · all | 0.508 ± 0.032 | 86.8 % | 0.065 | 12.9 % |
-| rf_400 · xword+struct | 0.480 ± 0.031 | 90.0 % | 0.015 | 2.1 % |
-| rf_400 · all | 0.472 ± 0.026 | 90.1 % | 0.000 | 0.0 % |
-| rf_400 · word+struct | 0.472 ± 0.026 | 90.1 % | 0.000 | 0.0 % |
-| baseline_majoritaire | 0.472 ± 0.026 | 90.1 % | 0.000 | 0.0 % |
-| rf_400 · struct | 0.471 ± 0.026 | 90.0 % | -0.002 | 0.0 % |
-| baseline_regles | 0.203 ± 0.000 | 20.3 % | 0.017 | 19.2 % |
+| vote_lrs+hgb · struct·struct **← retenu** | 0.666 ± 0.012 | 82.4 % | 0.366 | 45.1 % |
+| logreg_C10 · struct | 0.646 ± 0.015 | 80.5 % | 0.322 | 41.4 % |
+| logreg_C3 · struct | 0.641 ± 0.016 | 80.5 % | 0.327 | 41.9 % |
+| linsvm_C0.3 · struct | 0.639 ± 0.015 | 80.0 % | 0.321 | 41.5 % |
+| linsvm_C1 · struct | 0.633 ± 0.057 | 80.3 % | 0.320 | 41.4 % |
+| vote_lr+hgb · word+struct·struct | 0.632 ± 0.017 | 88.6 % | 0.318 | 38.1 % |
+| vote_lrx+hgb · xword+struct·struct | 0.632 ± 0.042 | 83.3 % | 0.292 | 37.9 % |
+| logreg_C0.3 · word+struct | 0.631 ± 0.047 | 85.0 % | 0.279 | 36.1 % |
+| logreg_C1 · word+struct | 0.626 ± 0.013 | 87.7 % | 0.296 | 36.4 % |
+| linsvm_C0.1 · struct | 0.621 ± 0.055 | 78.7 % | 0.301 | 39.9 % |
+| logreg_C1 · struct | 0.621 ± 0.056 | 78.8 % | 0.300 | 39.8 % |
+| vote_lr+rf · word+struct·struct | 0.618 ± 0.049 | 89.5 % | 0.264 | 31.7 % |
+| linsvm_C0.1 · word+struct | 0.615 ± 0.052 | 87.7 % | 0.251 | 31.8 % |
+| logreg_C3 · word+struct | 0.613 ± 0.041 | 88.2 % | 0.244 | 30.7 % |
+| logreg_C10 · xword+struct | 0.609 ± 0.052 | 82.3 % | 0.247 | 34.0 % |
+| logreg_C10 · word+struct | 0.607 ± 0.036 | 88.5 % | 0.228 | 28.9 % |
+| linsvm_C0.3 · word+struct | 0.605 ± 0.030 | 88.5 % | 0.224 | 28.4 % |
+| linsvm_C0.3 · xword+struct | 0.605 ± 0.061 | 81.1 % | 0.239 | 33.6 % |
+| linsvm_C1 · xword+struct | 0.602 ± 0.053 | 81.5 % | 0.234 | 33.0 % |
+| logreg_C3 · xword+struct | 0.602 ± 0.054 | 81.2 % | 0.233 | 32.9 % |
+| linsvm_C0.1 · xword+struct | 0.601 ± 0.058 | 80.1 % | 0.234 | 33.4 % |
+| logreg_C1 · xword+struct | 0.600 ± 0.057 | 80.0 % | 0.233 | 33.3 % |
+| logreg_C0.3 · struct | 0.596 ± 0.059 | 76.1 % | 0.256 | 36.2 % |
+| logreg_C0.3 · xword+struct | 0.589 ± 0.053 | 77.4 % | 0.222 | 32.9 % |
+| linsvm_C1 · word+struct | 0.589 ± 0.030 | 88.4 % | 0.194 | 25.3 % |
+| logreg_C1 · all | 0.565 ± 0.057 | 88.5 % | 0.143 | 19.7 % |
+| logreg_C0.3 · all | 0.564 ± 0.053 | 88.3 % | 0.143 | 20.0 % |
+| logreg_C3 · all | 0.553 ± 0.051 | 88.4 % | 0.119 | 17.1 % |
+| logreg_C10 · all | 0.544 ± 0.042 | 88.3 % | 0.097 | 15.0 % |
+| rf_400 · struct | 0.537 ± 0.079 | 90.2 % | 0.115 | 14.2 % |
+| linsvm_C1 · all | 0.537 ± 0.032 | 88.2 % | 0.084 | 13.5 % |
+| linsvm_C0.3 · all | 0.529 ± 0.037 | 88.2 % | 0.071 | 12.1 % |
+| linsvm_C0.1 · all | 0.527 ± 0.037 | 88.0 % | 0.066 | 11.9 % |
+| rf_400 · xword+struct | 0.516 ± 0.063 | 89.9 % | 0.064 | 8.8 % |
+| rf_400 · word+struct | 0.504 ± 0.039 | 90.3 % | 0.041 | 5.3 % |
+| baseline_majoritaire | 0.474 ± 0.014 | 90.4 % | 0.000 | 0.0 % |
+| rf_400 · all | 0.474 ± 0.014 | 90.3 % | -0.001 | 0.0 % |
+| baseline_regles | 0.196 ± 0.000 | 19.6 % | 0.018 | 18.8 % |
 
 Règle de choix fixée à l'avance : meilleur F1 macro moyen ; en cas d'écart < 0,01, préférence à la régression logistique (probabilités), puis au jeu de features le plus simple.
 
@@ -59,8 +59,8 @@ Règle de choix fixée à l'avance : meilleur F1 macro moyen ; en cas d'écart <
 
 | Validation croisée (modèle retenu) | F1 macro | κ |
 |---|---|---|
-| par document (cours de test jamais vus) | 0.740 | 0.483 |
-| aléatoire (mêmes cours en train et en test) | 0.741 | 0.490 |
+| par document (cours de test jamais vus) | 0.673 | 0.366 |
+| aléatoire (mêmes cours en train et en test) | 0.670 | 0.362 |
 
 L'écart mesure la difficulté de passer à un nouveau cours : vocabulaire différent et taux de phrases importantes très variable d'un cours à l'autre. La CV par document est l'estimation honnête pour l'usage réel (un nouveau PDF).
 
@@ -68,29 +68,29 @@ L'écart mesure la difficulté de passer à un nouveau cours : vocabulaire diff�
 
 | Features | F1 macro |
 |---|---|
-| texte seul (mots + caractères) | 0.511 ± 0.032 |
-| mots seuls | 0.484 ± 0.009 |
-| structure + indices seuls | 0.615 ± 0.111 |
-| mots + structure | 0.577 ± 0.078 |
-| tout | 0.513 ± 0.037 |
+| texte seul (mots + caractères) | 0.517 ± 0.022 |
+| mots seuls | 0.508 ± 0.021 |
+| structure + indices seuls | 0.634 ± 0.057 |
+| mots + structure | 0.607 ± 0.036 |
+| tout | 0.544 ± 0.042 |
 
 ## 3. Hold-out 20 % (documents jamais vus) — vote_lrs+hgb · struct·struct
 
 | | Accuracy | F1 macro | κ |
 |---|---|---|---|
-| **vote_lrs+hgb · struct·struct** | 83.3 % | 0.679 | 0.363 |
-| baseline classe majoritaire | 87.7 % | 0.467 | — |
-| baseline règles lexicales | 26.9 % | 0.268 | 0.047 |
+| **vote_lrs+hgb · struct·struct** | 83.5 % | 0.715 | 0.441 |
+| baseline classe majoritaire | 87.6 % | 0.467 | — |
+| baseline règles lexicales | 20.4 % | 0.202 | 0.024 |
 
 | Classe | Précision | Rappel | F1 | Support |
 |---|---|---|---|---|
-| IMPORTANT | 38.1 % | 57.1 % | 45.7 % | 28 |
-| NON_IMPORTANT | 93.5 % | 86.9 % | 90.1 % | 199 |
+| IMPORTANT | 41.0 % | 75.4 % | 53.1 % | 57 |
+| NON_IMPORTANT | 96.1 % | 84.7 % | 90.0 % | 404 |
 
 | réel \ prédit | IMPORTANT | NON_IMPORTANT |
 |---|---|---|
-| **IMPORTANT** | 16 | 12 |
-| **NON_IMPORTANT** | 26 | 173 |
+| **IMPORTANT** | 43 | 14 |
+| **NON_IMPORTANT** | 62 | 342 |
 
 ## 4. Test humain (80 phrases validées en aveugle, rounds 2 + 3)
 
@@ -100,19 +100,19 @@ Référence : l'accord entre l'annotation IA (grille v2.1) et l'humaine sur les 
 
 | Comparaison | Accuracy | F1 macro | κ |
 |---|---|---|---|
-| **modèle vs humaine** | 86.2 % | 0.834 | 0.669 |
+| **modèle vs humaine** | 81.2 % | 0.768 | 0.536 |
 | annotation IA v2.1 vs humaine (référence) | 81.2 % | 0.784 | 0.570 |
-| modèle vs annotation IA | 77.5 % | 0.744 | 0.489 |
+| modèle vs annotation IA | 72.5 % | 0.680 | 0.364 |
 
 | Classe | Précision | Rappel | F1 | Support |
 |---|---|---|---|---|
-| IMPORTANT | 75.0 % | 78.3 % | 76.6 % | 23 |
-| NON_IMPORTANT | 91.1 % | 89.5 % | 90.3 % | 57 |
+| IMPORTANT | 68.2 % | 65.2 % | 66.7 % | 23 |
+| NON_IMPORTANT | 86.2 % | 87.7 % | 87.0 % | 57 |
 
 | réel \ prédit | IMPORTANT | NON_IMPORTANT |
 |---|---|---|
-| **IMPORTANT** | 18 | 5 |
-| **NON_IMPORTANT** | 6 | 51 |
+| **IMPORTANT** | 15 | 8 |
+| **NON_IMPORTANT** | 7 | 50 |
 
 Attention : 80 phrases seulement, l'intervalle de confiance est large (± ~10 points).
 
@@ -120,19 +120,19 @@ Attention : 80 phrases seulement, l'intervalle de confiance est large (± ~10 po
 
 | Phrases d'entraînement | F1 train | F1 validation |
 |---|---|---|
-| 233 | 0.868 | 0.582 ± 0.118 |
-| 320 | 0.873 | 0.547 ± 0.094 |
-| 507 | 0.840 | 0.573 ± 0.130 |
-| 638 | 0.825 | 0.626 ± 0.141 |
-| 733 | 0.831 | 0.636 ± 0.146 |
+| 314 | 0.869 | 0.601 ± 0.049 |
+| 673 | 0.791 | 0.640 ± 0.049 |
+| 929 | 0.766 | 0.625 ± 0.042 |
+| 1234 | 0.737 | 0.641 ± 0.042 |
+| 1474 | 0.733 | 0.656 ± 0.063 |
 
 ![courbe d'apprentissage](learning_curve.png)
 
 ## 6. Interprétation : features les plus influentes (modèle final)
 
-**vers IMPORTANT** : `struct__n_tokens` (-5.718), `struct__log_chars` (-4.858), `struct__cue_definition` (-1.336), `struct__block_definition` (-1.289), `struct__ratio_content` (-1.205), `struct__colon_head` (-1.205), `struct__lang_fr` (-1.046), `struct__sec_comparison` (-0.893), `struct__position_in_course` (-0.822), `struct__sec_disadvantage` (-0.631), `struct__ends_period` (-0.594), `struct__starts_upper` (-0.347), `struct__sec_definition` (-0.343), `struct__cue_disadvantage` (-0.286), `struct__is_bold` (-0.148)
+**vers IMPORTANT** : `struct__log_chars` (-6.955), `struct__n_tokens` (-5.059), `struct__cue_definition` (-1.45), `struct__block_definition` (-1.26), `struct__colon_head` (-1.244), `struct__sec_disadvantage` (-0.95), `struct__sec_comparison` (-0.843), `struct__sec_definition` (-0.733), `struct__is_bold` (-0.509), `struct__ratio_content` (-0.498), `struct__cue_disadvantage` (-0.438), `struct__position_in_course` (-0.39), `struct__ends_period` (-0.199), `struct__lang_fr` (-0.16), `struct__starts_upper` (-0.02)
 
-**vers NON_IMPORTANT** : `struct__code_score` (5.209), `struct__ends_colon` (3.508), `struct__ratio_upper` (2.948), `struct__starts_pronoun` (2.59), `struct__is_title` (2.426), `struct__ends_question` (2.358), `struct__same_as_section` (2.048), `struct__sec_application` (1.776), `struct__had_enum` (1.739), `struct__cue_comparison` (1.605), `struct__block_subchapter_title` (1.462), `struct__block_example` (1.429), `struct__had_arrow` (1.402), `struct__had_url` (1.377), `struct__block_paragraph` (1.35)
+**vers NON_IMPORTANT** : `struct__code_score` (5.303), `struct__ends_colon` (4.441), `struct__starts_pronoun` (3.317), `struct__ends_question` (2.978), `struct__is_title` (2.847), `struct__ratio_upper` (2.626), `struct__block_subchapter_title` (2.083), `struct__block_example` (1.75), `struct__had_url` (1.711), `struct__had_arrow` (1.622), `struct__sec_application` (1.594), `struct__same_as_section` (1.555), `struct__cue_comparison` (1.534), `struct__n_merged_blocks` (1.386), `struct__starts_lower` (1.383)
 
 ## Fichiers
 

@@ -1,0 +1,371 @@
+{
+ "version": 1,
+ "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+ "source_file": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+   ],
+   "page": 1
+  }
+ ],
+ "lists": [],
+ "units": [
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Comprehensive yet streamlined approach, useful for organizations starting AI governance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0001",
+    "text": "Comprehensive yet streamlined approach, useful for organizations starting AI governance"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:2",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0002",
+    "text": "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:3",
+   "kind": "DISADVANTAGE",
+   "signal": "mot évaluatif négatif",
+   "text": "Transparency is essential: Documenting AI systems, explaining how they work, disclosing use, being open about limitations and risks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0003",
+    "text": "Transparency is essential: Documenting AI systems, explaining how they work, disclosing use, being open about limitations and risks"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:4",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Nutrition labels for AI models",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0004",
+    "text": "Nutrition labels for AI models"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:5",
+   "kind": "UNKNOWN",
+   "signal": "indices contradictoires : DEFINITION, DISADVANTAGE",
+   "text": "Model Cards: Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0005",
+    "text": "Model Cards: Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:6",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Data Sheets: Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)",
+   "subject": "Data Sheets",
+   "content": "Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0006",
+    "text": "Data Sheets: Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:7",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Four pillars:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Four pillars:"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:8",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Risk Cards: Document potential risks associated with AI systems (technical, ethical, security, societal)",
+   "subject": "Risk Cards",
+   "content": "Document potential risks associated with AI systems (technical, ethical, security, societal)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0007",
+    "text": "Risk Cards: Document potential risks associated with AI systems (technical, ethical, security, societal)"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:9",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Rehearsal for your AI",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Rehearsal for your AI"
+   }
+  },
+  {
+   "id": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:10",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Scenario Planning: Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes",
+   "subject": "Scenario Planning",
+   "content": "Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Cloud Security Alliance (CSA) Four Pillars for AI Governance"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0008",
+    "text": "Scenario Planning: Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Data Sheets",
+   "b": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:6",
+   "evidence": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:6"
+  },
+  {
+   "kind": "defines",
+   "a": "Risk Cards",
+   "b": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:8",
+   "evidence": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:8"
+  },
+  {
+   "kind": "defines",
+   "a": "Scenario Planning",
+   "b": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:10",
+   "evidence": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:10"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:6",
+   "b": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:8",
+   "evidence": "s1"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:8",
+   "b": "k:a7e9cfce-8538-40c2-bd76-cd3b18adba95:10",
+   "evidence": "s1"
+  }
+ ],
+ "stats": {
+  "unites": 10,
+  "par_categorie": {
+   "UNKNOWN": 5,
+   "FACT": 1,
+   "DISADVANTAGE": 1,
+   "DEFINITION": 3
+  },
+  "unknown": 5,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 3,
+   "indices contradictoires : DEFINITION, DISADVANTAGE": 1,
+   "annonce d'une liste (« … : »)": 1
+  },
+  "sections": 1,
+  "listes": 0,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 3,
+   "sibling": 2
+  },
+  "blocs_texte": 10,
+  "blocs_couverts": 10,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.8,
+  "secondes": 0.008
+ }
+}

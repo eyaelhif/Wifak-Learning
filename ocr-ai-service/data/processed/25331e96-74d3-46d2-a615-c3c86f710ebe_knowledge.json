@@ -1,0 +1,5056 @@
+{
+ "version": 1,
+ "course_id": "25331e96-74d3-46d2-a615-c3c86f710ebe",
+ "source_file": "SentimentAnalysis_Data.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Some advices to build an annotated dataset",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Some advices to build an annotated dataset"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Examples of datasets for sentiment analysis",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Examples of datasets for sentiment analysis"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Examples",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Examples"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Examples of datasets for sentiment analysis",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Examples of datasets for sentiment analysis"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "How to build a labelled dataset?",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "How to build a labelled dataset?"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "Data collection",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Data collection"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s7",
+   "title": "Data collection - Different types of sources",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Data collection - Different types of sources"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s8",
+   "title": "Data Annotation: defining labels",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Data Annotation: defining labels"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s9",
+   "title": "Relevant opinion/emotion phenomena depend on the applications and studied data",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Relevant opinion/emotion phenomena depend on the applications and studied data"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s10",
+   "title": "Relevant opinion/emotion phenomena depend on the applications and studied data",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Relevant opinion/emotion phenomena depend on the applications and studied data"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s11",
+   "title": "Relevant opinion/emotion phenomena depend on the applications and studied data",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Relevant opinion/emotion phenomena depend on the applications and studied data"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s12",
+   "title": "Categories vs. dimension",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Categories vs. dimension"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s13",
+   "title": "Annotation unit",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Annotation unit"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s14",
+   "title": "Existing Annotation Schemes",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Existing Annotation Schemes"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s15",
+   "title": "Data Annotation",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Data Annotation"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s16",
+   "title": "Importance of Interaction Context in Conversations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Importance of Interaction Context in Conversations"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s17",
+   "title": "Importance of Interaction Context in Conversations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Importance of Interaction Context in Conversations"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s18",
+   "title": "Importance of Multimodal Context",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Importance of Multimodal Context"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s19",
+   "title": "Other Example of Annotation Tool: GATE",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Other Example of Annotation Tool: GATE"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s20",
+   "title": "Data Annotation",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Data Annotation"
+   ],
+   "page": 22
+  },
+  {
+   "id": "s21",
+   "title": "Measure the reliability of annotations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Measure the reliability of annotations"
+   ],
+   "page": 23
+  },
+  {
+   "id": "s22",
+   "title": "Measure the reliability of annotations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Measure the reliability of annotations"
+   ],
+   "page": 24
+  },
+  {
+   "id": "s23",
+   "title": "Measure the reliability of annotations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Measure the reliability of annotations"
+   ],
+   "page": 25
+  },
+  {
+   "id": "s24",
+   "title": "Measure the reliability of annotations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Measure the reliability of annotations"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s25",
+   "title": "Measure the Reliability of Annotations",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "Measure the Reliability of Annotations"
+   ],
+   "page": 27
+  },
+  {
+   "id": "s26",
+   "title": "In a Nutshell : Importance of Data Annotation",
+   "level": 2,
+   "parent": "s0",
+   "path": [
+    "In a Nutshell : Importance of Data Annotation"
+   ],
+   "page": 28
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l3",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:2",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:3",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:4",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:5",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:6",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:7"
+   ]
+  },
+  {
+   "id": "s3:l13",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:8",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:9"
+   ]
+  },
+  {
+   "id": "s4:l16",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:10",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:11",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:12",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:13",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:14",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:15",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:16"
+   ]
+  },
+  {
+   "id": "s5:l24",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:17",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:18",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:19",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:20",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:21"
+   ]
+  },
+  {
+   "id": "s6:l31",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:23",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:24",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:25"
+   ]
+  },
+  {
+   "id": "s7:l39",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:27",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:28",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:29",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:30",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:31",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:32",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:33",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:34"
+   ]
+  },
+  {
+   "id": "s7:l51",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:39",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:40",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:41"
+   ]
+  },
+  {
+   "id": "s8:l58",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:42",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:43",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:44",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:45",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:46",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:47",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:48",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:49"
+   ]
+  },
+  {
+   "id": "s9:l70",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:51"
+   ]
+  },
+  {
+   "id": "s10:l78",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:56"
+   ]
+  },
+  {
+   "id": "s10:l82",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:59",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:60"
+   ]
+  },
+  {
+   "id": "s11:l85",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:61",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:62"
+   ]
+  },
+  {
+   "id": "s12:l88",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:63",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:64",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:65",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:66"
+   ]
+  },
+  {
+   "id": "s13:l93",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:67",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:68",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:69",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:70",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:71"
+   ]
+  },
+  {
+   "id": "s14:l99",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:72",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:73",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:74",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:75"
+   ]
+  },
+  {
+   "id": "s15:l106",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:78",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:79",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:80",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:81",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:82"
+   ]
+  },
+  {
+   "id": "s17:l119",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:86"
+   ]
+  },
+  {
+   "id": "s18:l122",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:87",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:88",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:89",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:90"
+   ]
+  },
+  {
+   "id": "s20:l133",
+   "section_id": "s20",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:93",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:94",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:95",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:96",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:97",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:98",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:99",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:100"
+   ]
+  },
+  {
+   "id": "s21:l142",
+   "section_id": "s21",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:101",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:102",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:103",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:104",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:105"
+   ]
+  },
+  {
+   "id": "s22:l148",
+   "section_id": "s22",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:106",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:107",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:108",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:109"
+   ]
+  },
+  {
+   "id": "s23:l157",
+   "section_id": "s23",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:110"
+   ]
+  },
+  {
+   "id": "s23:l159",
+   "section_id": "s23",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:112",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:113",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:114",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:115",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:116"
+   ]
+  },
+  {
+   "id": "s24:l175",
+   "section_id": "s24",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:126",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:127",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:128",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:129",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:130",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:131",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:133",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:134"
+   ]
+  },
+  {
+   "id": "s25:l185",
+   "section_id": "s25",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:135",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:136"
+   ]
+  },
+  {
+   "id": "s26:l189",
+   "section_id": "s26",
+   "ordered": false,
+   "items": [
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:137",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:138",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:139",
+    "k:25331e96-74d3-46d2-a615-c3c86f710ebe:140"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Sentiment analysis datasets",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Some advices to build an annotated dataset"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Sentiment analysis datasets"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:2",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "For basic sentiment classification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 3,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0002",
+    "text": "For basic sentiment classification"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:3",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "polarity (positive negative)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "polarity (positive negative)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:4",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "IMDB (see Tutorial/Lab) : movie reviews",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0003",
+    "text": "IMDB (see Tutorial/Lab) : movie reviews"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:5",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Emotion categories",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Emotion categories"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:6",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "SILICONE : conversations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "SILICONE : conversations"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:7",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "GoEmotions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "GoEmotions"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:8",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "GoEmotions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Examples"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "GoEmotions"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:9",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Reddit conversations labelled in 27 emotion categories (annoyance, nervousness, amusement, etc.)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Examples"
+    ],
+    "block_index": 14,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0004",
+    "text": "Reddit conversations labelled in 27 emotion categories (annoyance, nervousness, amusement, etc.)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:10",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "For ABSA",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "For ABSA"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:11",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "product reviews",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "product reviews"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:12",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Semeval 2014 Task 4",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Semeval 2014 Task 4"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:13",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Semeval 2015 Taks 12",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Semeval 2015 Taks 12"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:14",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Semeval 2016 Task 5",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Semeval 2016 Task 5"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:15",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Twitter data set",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Twitter data set"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:16",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Dong, Li, et al. \"Adaptive recursive neural network for target-dependent twitter sentiment classification.\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Examples of datasets for sentiment analysis"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Dong, Li, et al. \"Adaptive recursive neural network for target-dependent twitter sentiment classification.\""
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:17",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "The two steps",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "How to build a labelled dataset?"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "The two steps"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Data collection",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "How to build a labelled dataset?"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0009",
+    "text": "Data collection"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Data annotation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "How to build a labelled dataset?"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0049",
+    "text": "Data annotation"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:20",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Importance of data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "How to build a labelled dataset?"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Importance of data"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Quality of models learned <= sufficient quantity and quality of data and annotations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "How to build a labelled dataset?"
+    ],
+    "block_index": 28,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0008",
+    "text": "Quality of models learned <= sufficient quantity and quality of data and annotations"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:22",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Types of data:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Data collection"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Types of data:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:23",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "spoken (using transcripts)/Written : more or less noisy",
+   "subject": "spoken (using transcripts)/Written",
+   "content": "more or less noisy",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Data collection"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0010",
+    "text": "spoken (using transcripts)/Written : more or less noisy"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:24",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "w/o interactions (monologues, dialogues)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Data collection"
+    ],
+    "block_index": 32,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0011",
+    "text": "w/o interactions (monologues, dialogues)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:25",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "Natural vs. simulated/scripted/prepared",
+   "subject": "Natural",
+   "content": "simulated/scripted/prepared",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Data collection"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Natural vs. simulated/scripted/prepared"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:26",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "lol, A +, mouhahaha",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Data collection"
+    ],
+    "block_index": 37,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "lol, A +, mouhahaha"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:27",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Data collected via crowdsourcing platforms (workers)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0013",
+    "text": "Data collected via crowdsourcing platforms (workers)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:28",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Ex: Empathetic Dialogues (Rashkin et al., 2018)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0014",
+    "text": "Ex: Empathetic Dialogues (Rashkin et al., 2018)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:29",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Some workers are asked to start the conversation following an emotional prompt.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0015",
+    "text": "Some workers are asked to start the conversation following an emotional prompt."
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:30",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Others have to reply.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Others have to reply."
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:31",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Open data available on the web and on social networks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0016",
+    "text": "Open data available on the web and on social networks"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ex GoEmotions retrieved from reddit",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0017",
+    "text": "Ex GoEmotions retrieved from reddit"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Data collected within companies",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0018",
+    "text": "Data collected within companies"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:34",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex : call-center transcripts, chatbot interactions, complaint emails",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l39",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0019",
+    "text": "Ex : call-center transcripts, chatbot interactions, complaint emails"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:35",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Data collection – A large variety of linguistic",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 47,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Data collection – A large variety of linguistic"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:36",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "expressions depending on the type of source",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 48,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "expressions depending on the type of source"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:37",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "In real applications, corpora are wild [Schuller et al., 2016]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 49,
+    "block_type": "paragraph",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0021",
+    "text": "In real applications, corpora are wild [Schuller et al., 2016]"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:38",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "and contain spontaneous data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0022",
+    "text": "and contain spontaneous data"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Example 1 : transcripts of call-centre data and disfluencies",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l51",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0023",
+    "text": "Example 1 : transcripts of call-centre data and disfluencies"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:40",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Example 2: written features",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l51",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0024",
+    "text": "Example 2: written features"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:41",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "typos, chat features: lol, A +, mouhahaha",
+   "subject": "typos, chat features",
+   "content": "lol, A +, mouhahaha",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l51",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Data collection - Different types of sources"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0025",
+    "text": "typos, chat features: lol, A +, mouhahaha"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:42",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Difficulties",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Difficulties"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:43",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Positive/negative classes are too vague:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0027",
+    "text": "Positive/negative classes are too vague:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Positive emotion? « I am so happy »",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Positive emotion? « I am so happy »"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:45",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Positive opinion/sentiment? « I like this plot »",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Positive opinion/sentiment? « I like this plot »"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:46",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Emotion, opinion/sentiment, mood, attitude, interpersonal stance, personality traits, affect, judgment, appreciation, argumentation, engagement, are different phenomena",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0028",
+    "text": "Emotion, opinion/sentiment, mood, attitude, interpersonal stance, personality traits, affect, judgment, appreciation, argumentation, engagement, are different phenomena"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:47",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Opinions and emotions and other phenomena are often mixed in natural interactions (e.g. fear and anger)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Opinions and emotions and other phenomena are often mixed in natural interactions (e.g. fear and anger)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:48",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Relevant opinion/emotion phenomena depend on the applications and on the studied data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0030",
+    "text": "Relevant opinion/emotion phenomena depend on the applications and on the studied data"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:49",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex: human-agent interactions vs. opinion mining",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Data Annotation: defining labels"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ex: human-agent interactions vs. opinion mining"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:50",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Cone of Plutchik's emotions [Plutchik, 1984].",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 69,
+    "block_type": "paragraph",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0033",
+    "text": "Cone of Plutchik's emotions [Plutchik, 1984]."
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:51",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex: Emotions (short phenomenon, physiological reaction, appraisal of a major event (stimulus))",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l70",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0034",
+    "text": "Ex: Emotions (short phenomenon, physiological reaction, appraisal of a major event (stimulus))"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:52",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Call-center analytics",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 71,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Call-center analytics"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:53",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Anger, dissatisfaction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Anger, dissatisfaction"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:54",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "E-learning:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 75,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "E-learning:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:55",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Frustration, boredom…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s9",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 76,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Frustration, boredom…"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:56",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex: Mood (diffuse non-caused low-intensity long- duration change in subjective feeling)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l78",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0036",
+    "text": "Ex: Mood (diffuse non-caused low-intensity long- duration change in subjective feeling)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:57",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Companion robot at home:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 80,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Companion robot at home:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:58",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Gloomy/depressed states",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 81,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Gloomy/depressed states"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:59",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex. personality",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ex. personality"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:60",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Detect extrovert personality in job interview data => personality traits",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0037",
+    "text": "Detect extrovert personality in job interview data => personality traits"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:61",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Stance :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l85",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Stance :"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:62",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Social network analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l85",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Relevant opinion/emotion phenomena depend on the applications and studied data"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Social network analysis"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:63",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use sentiment categories (annoyance, frustration, etc.)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s12",
+    "section_path": [
+     "Categories vs. dimension"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0040",
+    "text": "Use sentiment categories (annoyance, frustration, etc.)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:64",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "OR use dimensions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s12",
+    "section_path": [
+     "Categories vs. dimension"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "OR use dimensions"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:65",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Valence (ex: -3,-2,-1,0,1,2,3)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s12",
+    "section_path": [
+     "Categories vs. dimension"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Valence (ex: -3,-2,-1,0,1,2,3)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Intensity (ex: 0,1,2,3)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s12",
+    "section_path": [
+     "Categories vs. dimension"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Intensity (ex: 0,1,2,3)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Depending on the task and on the data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s13",
+    "section_path": [
+     "Annotation unit"
+    ],
+    "block_index": 93,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0042",
+    "text": "Depending on the task and on the data"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:68",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Word",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s13",
+    "section_path": [
+     "Annotation unit"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Word"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:69",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Chunk",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s13",
+    "section_path": [
+     "Annotation unit"
+    ],
+    "block_index": 95,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Chunk"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:70",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sentence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s13",
+    "section_path": [
+     "Annotation unit"
+    ],
+    "block_index": 96,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sentence"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:71",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Inter-pausal unit for speech transcript",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s13",
+    "section_path": [
+     "Annotation unit"
+    ],
+    "block_index": 97,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0043",
+    "text": "Inter-pausal unit for speech transcript"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:72",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Standardization for emotions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 99,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Standardization for emotions"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:73",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Emotion Markup Language: http://www.w3.org/TR/2014/REC-emotionml-20140522/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 100,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0045",
+    "text": "Emotion Markup Language: http://www.w3.org/TR/2014/REC-emotionml-20140522/"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:74",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Still little about opinions and sentiments",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 101,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0046",
+    "text": "Still little about opinions and sentiments"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:75",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Models for Emotion and Sentiment Analysis Community Group http://www.w3.org/community/sentiment/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 102,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0047",
+    "text": "Models for Emotion and Sentiment Analysis Community Group http://www.w3.org/community/sentiment/"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:76",
+   "kind": "UNKNOWN",
+   "signal": "bruit : en-tête de diapositive",
+   "text": "Modèle de présentation Télécom ParisTech",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 103,
+    "block_type": "paragraph",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0048",
+    "text": "Modèle de présentation Télécom ParisTech"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:77",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s14",
+    "section_path": [
+     "Existing Annotation Schemes"
+    ],
+    "block_index": 104,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:78",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Importance of context in which the utterances were expressed. Examples:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l106",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 106,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Importance of context in which the utterances were expressed. Examples:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:79",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Societal context in twitter : Who is the writer? What is its claimed political affiliation?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l106",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 107,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Societal context in twitter : Who is the writer? What is its claimed political affiliation?"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:80",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Interaction context in conversations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l106",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 108,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0053",
+    "text": "Interaction context in conversations"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:81",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Multimodal context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l106",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 109,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Multimodal context"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:82",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "> Annotation in the context or keeping the contextual information in meta-data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l106",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 110,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0054",
+    "text": "> Annotation in the context or keeping the contextual information in meta-data"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:83",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s15",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 111,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:84",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example : difficult to annotate without context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s16",
+    "section_path": [
+     "Importance of Interaction Context in Conversations"
+    ],
+    "block_index": 113,
+    "block_type": "example",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0056",
+    "text": "Example : difficult to annotate without context"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:85",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Agent",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s16",
+    "section_path": [
+     "Importance of Interaction Context in Conversations"
+    ],
+    "block_index": 117,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Agent"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:86",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "> Annotation in the context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l119",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s17",
+    "section_path": [
+     "Importance of Interaction Context in Conversations"
+    ],
+    "block_index": 119,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0058",
+    "text": "> Annotation in the context"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:87",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Annotation in the multimodal context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l122",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s18",
+    "section_path": [
+     "Importance of Multimodal Context"
+    ],
+    "block_index": 122,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0060",
+    "text": "Annotation in the multimodal context"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:88",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Verbal content with audio and video",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l122",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s18",
+    "section_path": [
+     "Importance of Multimodal Context"
+    ],
+    "block_index": 123,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0061",
+    "text": "Verbal content with audio and video"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:89",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Audio (prosody, voice quality) and video (gesture, posture, facial expressions) influence the perception of the sentiment",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l122",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s18",
+    "section_path": [
+     "Importance of Multimodal Context"
+    ],
+    "block_index": 125,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0062",
+    "text": "Audio (prosody, voice quality) and video (gesture, posture, facial expressions) influence the perception of the sentiment"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:90",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Example of tools: ELAN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l122",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s18",
+    "section_path": [
+     "Importance of Multimodal Context"
+    ],
+    "block_index": 126,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Example of tools: ELAN"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:91",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s18",
+    "section_path": [
+     "Importance of Multimodal Context"
+    ],
+    "block_index": 128,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:92",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Fine-grained annotation at the span level for sequence labelling tasks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s19",
+    "section_path": [
+     "Other Example of Annotation Tool: GATE"
+    ],
+    "block_index": 130,
+    "block_type": "paragraph",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0064",
+    "text": "Fine-grained annotation at the span level for sequence labelling tasks"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:93",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "A few tips",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 133,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "A few tips"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:94",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Build an annotation guide",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 134,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0066",
+    "text": "Build an annotation guide"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:95",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Use of questions to guide the annotation process",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 135,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0067",
+    "text": "Use of questions to guide the annotation process"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:96",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Give examples of categories",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 136,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0068",
+    "text": "Give examples of categories"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:97",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use sufficiently-expert annotator on crowdsourcing platforms",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 137,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0069",
+    "text": "Use sufficiently-expert annotator on crowdsourcing platforms"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:98",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex. of annotation tools : Gate, ELAN (sometimes you will have to develop your own tool)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 138,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ex. of annotation tools : Gate, ELAN (sometimes you will have to develop your own tool)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:99",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex. of crowdsourcing platform : prolific.ac",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 139,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ex. of crowdsourcing platform : prolific.ac"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:100",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Measure the reliability of annotations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l133",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s20",
+    "section_path": [
+     "Data Annotation"
+    ],
+    "block_index": 140,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0072",
+    "text": "Measure the reliability of annotations"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:101",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Opinion/Emotion phenomenon = subjective phenomenon",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s21",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 142,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0074",
+    "text": "Opinion/Emotion phenomenon = subjective phenomenon"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:102",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "We do not all have the same perception of an opinion expressed by the other",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s21",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 143,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0075",
+    "text": "We do not all have the same perception of an opinion expressed by the other"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:103",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "TODO:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 23,
+    "section_id": "s21",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "TODO:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:104",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Multiple annotators",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 23,
+    "section_id": "s21",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 145,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Multiple annotators"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:105",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Assess the degree of reliability of the annotations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s21",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 146,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0076",
+    "text": "Assess the degree of reliability of the annotations"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:106",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Measures",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l148",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 24,
+    "section_id": "s22",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 148,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Measures"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:107",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Cohen’s kappa [Carletta, 1996]:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l148",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s22",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 149,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0078",
+    "text": "Cohen’s kappa [Carletta, 1996]:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:108",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "agreement corrected for what it would be under the mere fact of chance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l148",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s22",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0079",
+    "text": "agreement corrected for what it would be under the mere fact of chance"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:109",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Po is the proportion of agreement observed and Pe the probability that the annotators agree by chance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l148",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s22",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 153,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0080",
+    "text": "Po is the proportion of agreement observed and Pe the probability that the annotators agree by chance"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:110",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Kappa values ?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 157,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Kappa values ?"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:111",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "EXO",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 158,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "EXO"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:112",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "When annotators agree as much as chance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 159,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0082",
+    "text": "When annotators agree as much as chance"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:113",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "When the annotators agree totally",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0083",
+    "text": "When the annotators agree totally"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:114",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Exercice",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 161,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Exercice"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:115",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "50 text sequences annotated by 2 people (Ann1 / Ann2) in 2 categories positive / negative",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 162,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0084",
+    "text": "50 text sequences annotated by 2 people (Ann1 / Ann2) in 2 categories positive / negative"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:116",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Calculating kappa between the two annotators",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 163,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0085",
+    "text": "Calculating kappa between the two annotators"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:117",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Ann1\\Ann2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 164,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ann1\\Ann2"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:118",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Positive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 165,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Positive"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:119",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Negative",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 166,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Negative"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:120",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Positive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 167,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Positive"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:121",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "20",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 168,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "20"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:122",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "5",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 169,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "5"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:123",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Negative",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 170,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Negative"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:124",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "10",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 171,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "10"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:125",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "15",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s23",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 172,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:126",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Po = (20+15)/50 = 0,7",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 175,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Po = (20+15)/50 = 0,7"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:127",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Calculate Pe:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 176,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Calculate Pe:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:128",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Ann1 uses positive label 50% of the time",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "50",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 177,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0087",
+    "text": "Ann1 uses positive label 50% of the time"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:129",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Ann2 uses positive label 60% of the time",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "60",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 178,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0088",
+    "text": "Ann2 uses positive label 60% of the time"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:130",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Probability that Ann1 and Ann2 use the positive label: 0.5*0.6=0.3",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 179,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0089",
+    "text": "Probability that Ann1 and Ann2 use the positive label: 0.5*0.6=0.3"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:131",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Probability that Ann1 and Ann2 use the negative label : 0.5*0.4 = 0.2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 180,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0090",
+    "text": "Probability that Ann1 and Ann2 use the negative label : 0.5*0.4 = 0.2"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Probability to agree by chance : 0.2+0.3 = 0.5",
+   "subject": "Probability to agree by chance",
+   "content": "0.2+0.3 = 0.5",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 181,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0091",
+    "text": "Probability to agree by chance : 0.2+0.3 = 0.5"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:133",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Kappa computation:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 182,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Kappa computation:"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:134",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Kappa = 0.2/0.5 = 0.4",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l175",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Measure the reliability of annotations"
+    ],
+    "block_index": 183,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Kappa = 0.2/0.5 = 0.4"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:135",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Moderate agreement = standard for emotions [Landis et Koch, 1977]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l185",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Measure the Reliability of Annotations"
+    ],
+    "block_index": 185,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0093",
+    "text": "Moderate agreement = standard for emotions [Landis et Koch, 1977]"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:136",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Other measure: Cronbach's Alpha [Cronbach, 1951] for dimensions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l185",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Measure the Reliability of Annotations"
+    ],
+    "block_index": 187,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0094",
+    "text": "Other measure: Cronbach's Alpha [Cronbach, 1951] for dimensions"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:137",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Go beyond the positive/negative classification and define among the wide variety of existing Opinion/emotion types…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l189",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s26",
+    "section_path": [
+     "In a Nutshell : Importance of Data Annotation"
+    ],
+    "block_index": 189,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0096",
+    "text": "Go beyond the positive/negative classification and define among the wide variety of existing Opinion/emotion types…"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:138",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "… the types and the categories that will be relevant for your application (anger OR discontent)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l189",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s26",
+    "section_path": [
+     "In a Nutshell : Importance of Data Annotation"
+    ],
+    "block_index": 190,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0097",
+    "text": "… the types and the categories that will be relevant for your application (anger OR discontent)"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:139",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Provide reliable labelled datasets for machine learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l189",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s26",
+    "section_path": [
+     "In a Nutshell : Importance of Data Annotation"
+    ],
+    "block_index": 191,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0098",
+    "text": "Provide reliable labelled datasets for machine learning"
+   }
+  },
+  {
+   "id": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:140",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Provide a better understanding of the behavior of the ML models by accessing to finer content",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s26:l189",
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s26",
+    "section_path": [
+     "In a Nutshell : Importance of Data Annotation"
+    ],
+    "block_index": 192,
+    "block_type": "list",
+    "sentence_id": "25331e96-74d3-46d2-a615-c3c86f710ebe::0099",
+    "text": "Provide a better understanding of the behavior of the ML models by accessing to finer content"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "spoken (using transcripts)/Written",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:23",
+   "evidence": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:23"
+  },
+  {
+   "kind": "compares",
+   "a": "Natural",
+   "b": "simulated/scripted/prepared",
+   "evidence": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:25"
+  },
+  {
+   "kind": "defines",
+   "a": "typos, chat features",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:41",
+   "evidence": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:41"
+  },
+  {
+   "kind": "defines",
+   "a": "Probability to agree by chance",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132",
+   "evidence": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:2",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:3",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:3",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:4",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:4",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:5",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:5",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:6",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:6",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:7",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:8",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:9",
+   "evidence": "s3:l13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:10",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:11",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:11",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:12",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:12",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:13",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:13",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:14",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:14",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:15",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:15",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:16",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:17",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:18",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:18",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:19",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:19",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:20",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:20",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:21",
+   "evidence": "s5:l24"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:23",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:24",
+   "evidence": "s6:l31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:24",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:25",
+   "evidence": "s6:l31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:27",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:28",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:28",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:29",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:29",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:30",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:30",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:31",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:31",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:32",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:32",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:33",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:33",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:34",
+   "evidence": "s7:l39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:39",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:40",
+   "evidence": "s7:l51"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:40",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:41",
+   "evidence": "s7:l51"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:42",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:43",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:43",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:44",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:44",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:45",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:45",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:46",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:46",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:47",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:47",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:48",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:48",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:49",
+   "evidence": "s8:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:59",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:60",
+   "evidence": "s10:l82"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:61",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:62",
+   "evidence": "s11:l85"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:63",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:64",
+   "evidence": "s12:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:64",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:65",
+   "evidence": "s12:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:65",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:66",
+   "evidence": "s12:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:67",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:68",
+   "evidence": "s13:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:68",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:69",
+   "evidence": "s13:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:69",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:70",
+   "evidence": "s13:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:70",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:71",
+   "evidence": "s13:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:72",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:73",
+   "evidence": "s14:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:73",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:74",
+   "evidence": "s14:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:74",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:75",
+   "evidence": "s14:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:78",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:79",
+   "evidence": "s15:l106"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:79",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:80",
+   "evidence": "s15:l106"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:80",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:81",
+   "evidence": "s15:l106"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:81",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:82",
+   "evidence": "s15:l106"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:87",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:88",
+   "evidence": "s18:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:88",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:89",
+   "evidence": "s18:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:89",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:90",
+   "evidence": "s18:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:93",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:94",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:94",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:95",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:95",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:96",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:96",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:97",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:97",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:98",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:98",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:99",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:99",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:100",
+   "evidence": "s20:l133"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:101",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:102",
+   "evidence": "s21:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:102",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:103",
+   "evidence": "s21:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:103",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:104",
+   "evidence": "s21:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:104",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:105",
+   "evidence": "s21:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:106",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:107",
+   "evidence": "s22:l148"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:107",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:108",
+   "evidence": "s22:l148"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:108",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:109",
+   "evidence": "s22:l148"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:112",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:113",
+   "evidence": "s23:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:113",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:114",
+   "evidence": "s23:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:114",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:115",
+   "evidence": "s23:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:115",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:116",
+   "evidence": "s23:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:126",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:127",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:127",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:128",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:128",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:129",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:129",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:130",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:130",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:131",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:131",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:132",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:133",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:133",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:134",
+   "evidence": "s24:l175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:135",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:136",
+   "evidence": "s25:l185"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:137",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:138",
+   "evidence": "s26:l189"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:138",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:139",
+   "evidence": "s26:l189"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:139",
+   "b": "k:25331e96-74d3-46d2-a615-c3c86f710ebe:140",
+   "evidence": "s26:l189"
+  }
+ ],
+ "stats": {
+  "unites": 140,
+  "par_categorie": {
+   "UNKNOWN": 93,
+   "FACT": 27,
+   "DEFINITION": 3,
+   "COMPARISON": 1,
+   "PROCEDURE": 6,
+   "EXAMPLE": 8,
+   "NUMERIC": 2
+  },
+  "unknown": 93,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 52,
+   "fragment ou titre sans verbe": 17,
+   "annonce d'une liste (« … : »)": 10,
+   "référence bibliographique": 3,
+   "bruit : date": 3,
+   "bruit : adresse web": 2,
+   "question posée par le cours": 2,
+   "code": 2,
+   "bruit : mots déformés par l'OCR": 1,
+   "bruit : en-tête de diapositive": 1
+  },
+  "sections": 26,
+  "listes": 26,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 3,
+   "compares": 1,
+   "sibling": 83
+  },
+  "blocs_texte": 140,
+  "blocs_couverts": 140,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.4857142857142857,
+  "secondes": 0.0318
+ }
+}

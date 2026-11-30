@@ -44,8 +44,8 @@ _PLAN = """Rédige le résumé en Markdown, EXACTEMENT selon ce plan :
 **En bref :** 2 à 3 phrases : de quoi parle le cours et ce que l'apprenant saura faire après l'avoir suivi.
 
 ### Notions clés
-- **Terme du cours** : explication en une phrase.
-(4 à 6 puces, uniquement des notions propres à ce cours)
+- **<une notion réelle du cours, écrite telle qu'elle apparaît dans le cours>** : explication en une phrase.
+(4 à 6 puces, uniquement des notions propres à ce cours ; ne recopie jamais ce modèle tel quel)
 
 ### À retenir
 - 3 à 5 puces : règles, étapes, chiffres ou bonnes pratiques essentiels.
@@ -242,6 +242,10 @@ class SummaryGenerator:
         s = re.sub(r"(?im)^\s*(?:#{1,6}\s*|\*\*)\s*(notions clés|à retenir|a retenir|points de vigilance)\s*:?\s*(?:\*\*)?\s*:?\s*$",
                    lambda mm: "### " + canonical[mm.group(1).lower()], s)
         s = re.sub(r"(?m)^\s*[*•▪]\s+", "- ", s)
+
+        # Puces recopiées du modèle de consigne au lieu d'une vraie notion (« **Terme du cours** : … ») :
+        # constaté sur 3 résumés sur 6 lors de l'évaluation automatique -> retirées.
+        s = re.sub(r"(?im)^\s*-\s*\*\*\s*<?\s*(terme du cours|une notion r[ée]elle du cours[^*]*|notion|terme)\s*>?\s*\*\*.*$\n?", "", s)
 
         # Limite le nombre de puces par section.
         lines, out, current, count = s.split("\n"), [], "", 0

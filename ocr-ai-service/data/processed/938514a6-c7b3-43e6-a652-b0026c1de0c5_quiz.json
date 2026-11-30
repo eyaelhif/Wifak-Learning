@@ -1,0 +1,218 @@
+{
+  "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+  "source_file": "chap4_MapReduce.pdf",
+  "report": {
+    "n_generated": 7,
+    "n_valid": 6,
+    "rejections": {
+      "E6": 1
+    },
+    "warnings": {},
+    "by_template": {
+      "definition_term": 3,
+      "definition_meaning": 2,
+      "cloze_term": 1
+    },
+    "by_difficulty": {
+      "EASY": 6
+    },
+    "rejected": [
+      {
+        "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0025",
+        "template": "cloze_term",
+        "question": "Complétez (« MapReduce ») : « Gère les jobs _____ et surveille les progrès réalisés »",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "76175c7b2cdf",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme désigne : « le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées. » ?",
+      "options": [
+        "Task (Container)",
+        "Mélange",
+        "Mapping (map tasks)",
+        "Application Master"
+      ],
+      "answer": "Mapping (map tasks)",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 5, « MapReduce ») : « Mapping (map tasks) : le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées. »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0011",
+      "section_id": 5,
+      "section_title": "MapReduce",
+      "page": 5,
+      "source_text": "Mapping (map tasks) : le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées.",
+      "concept": "Mapping map tasks",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "74e05d8b7c12",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "Quelle est la définition de « Mélange » ?",
+      "options": [
+        "Rangement des piles par ordre au niveau de chaque Reducer",
+        "Aucune application ni tache ne peut être exécutée si le RM est non fonctionnel.",
+        "Sélection des piles de fiches à partir des Mappers",
+        "Si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des noeuds."
+      ],
+      "answer": "Sélection des piles de fiches à partir des Mappers",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 6, « MapReduce: Fonctionnement ») : « Mélange : Sélection des piles de fiches à partir des Mappers »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0019",
+      "section_id": 6,
+      "section_title": "MapReduce: Fonctionnement",
+      "page": 6,
+      "source_text": "Mélange : Sélection des piles de fiches à partir des Mappers",
+      "concept": "Mélange",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "56cfd810dab4",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à cette description : « Rangement des piles par ordre au niveau de chaque Reducer » ?",
+      "options": [
+        "MapReduce",
+        "Tri",
+        "Mélange",
+        "Application Master"
+      ],
+      "answer": "Tri",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 6, « MapReduce: Fonctionnement ») : « Tri: Rangement des piles par ordre au niveau de chaque Reducer »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0020",
+      "section_id": 6,
+      "section_title": "MapReduce: Fonctionnement",
+      "page": 6,
+      "source_text": "Tri: Rangement des piles par ordre au niveau de chaque Reducer",
+      "concept": "Tri",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "6f7e13e3d260",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "À quoi sert « But » ?",
+      "options": [
+        "Calculer le nombre d’occurrences des mots constituant le texte.",
+        "Aucune application ni tache ne peut être exécutée si le RM est non fonctionnel.",
+        "Rangement des piles par ordre au niveau de chaque Reducer",
+        "Si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des noeuds."
+      ],
+      "answer": "Calculer le nombre d’occurrences des mots constituant le texte.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 7, « MapReduce: Exemple ») : « But : Calculer le nombre d’occurrences des mots constituant le texte. »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0022",
+      "section_id": 7,
+      "section_title": "MapReduce: Exemple",
+      "page": 7,
+      "source_text": "But : Calculer le nombre d’occurrences des mots constituant le texte.",
+      "concept": "Calculer",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "688cc4816747",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « L’application Master essaye de re-exécuter la tache. » ?",
+      "options": [
+        "Tri",
+        "Task (Container)",
+        "Mapping (map tasks)",
+        "Mélange"
+      ],
+      "answer": "Task (Container)",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 17, « Fault Tolerance ») : « Task (Container) : L’application Master essaye de re-exécuter la tache. »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0063",
+      "section_id": 17,
+      "section_title": "Fault Tolerance",
+      "page": 17,
+      "source_text": "Task (Container) : L’application Master essaye de re-exécuter la tache.",
+      "concept": "Task Container",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "acf0b8e1d140",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« MapReduce: Fonctionnement ») : « Une étape de _____ et Tri s’ensuit »",
+      "options": [
+        "ResourceManager",
+        "MapReduce",
+        "Mélange",
+        "NodeManager"
+      ],
+      "answer": "Mélange",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 6, « MapReduce: Fonctionnement ») : « Une étape de Mélange et Tri s’ensuit »",
+      "course_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+      "sentence_id": "938514a6-c7b3-43e6-a652-b0026c1de0c5::0017",
+      "section_id": 6,
+      "section_title": "MapReduce: Fonctionnement",
+      "page": 6,
+      "source_text": "Une étape de Mélange et Tri s’ensuit",
+      "concept": "Fonctionnement",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

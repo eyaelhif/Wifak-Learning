@@ -1,0 +1,130 @@
+[
+  {
+    "question_id": "0f14c00339ab",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « Chaque VM intègre son propre système » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Exécution d'Applications",
+      "OS Intégré",
+      "Docker Daemon",
+      "Isolation des applications"
+    ],
+    "answer": "OS Intégré",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0023",
+    "page": 6
+  },
+  {
+    "question_id": "83c670fe4ec5",
+    "template": "evaluation_not_advantage",
+    "question": "Quels sont les avantages des machines virtuelles ?",
+    "question_template": "Lequel de ces éléments n'est PAS un avantage de VMs ?",
+    "rewritten": true,
+    "options": [
+      "Division d'une machine physique",
+      "Optimisation des ressources",
+      "Facilité de mise à l'échelle",
+      "Portabilité d’application n’est pas garantie"
+    ],
+    "answer": "Portabilité d’application n’est pas garantie",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::blk0073",
+    "page": 8
+  },
+  {
+    "question_id": "12f8274b8e1c",
+    "template": "definition_meaning",
+    "question": "Qu'est-ce que la conteneurisation ?",
+    "question_template": "Que désigne « conteneurisation » ?",
+    "rewritten": true,
+    "options": [
+      "Une méthode légère et agile pour gérer la virtualisation.",
+      "Isole les applications les unes des autres",
+      "Fournit tout ce dont une application a besoin",
+      "Fichier texte de description d’une image"
+    ],
+    "answer": "Une méthode légère et agile pour gérer la virtualisation.",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0038",
+    "page": 9
+  },
+  {
+    "question_id": "58e7ffae374a",
+    "template": "definition_meaning",
+    "question": "Quel est le rôle de « Isolation au niveau des conteneurs » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Fournit tout ce dont une application a besoin",
+      "Isole les applications les unes des autres",
+      "L'interface en ligne",
+      "Une méthode légère et agile pour gérer la virtualisation."
+    ],
+    "answer": "Isole les applications les unes des autres",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0041",
+    "page": 9
+  },
+  {
+    "question_id": "032788e17277",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « Chaque application est séparée des autres pour éviter les conflits. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Partage d'OS et d'espace mémoire",
+      "Isolation des applications",
+      "OS Intégré",
+      "Fourniture de services complets"
+    ],
+    "answer": "Isolation des applications",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0047",
+    "page": 10
+  },
+  {
+    "question_id": "46a6b4e93315",
+    "template": "definition_meaning",
+    "question": "Que désigne « Conteneur » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Dépôt public d’images mises à disposition par Docker",
+      "Un logiciel créé par Solomon Hykes et développé par Docker, Inc.",
+      "Une instance d’une image exécutée",
+      "Dépôt privé d’images Docker"
+    ],
+    "answer": "Une instance d’une image exécutée",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0080",
+    "page": 15
+  },
+  {
+    "question_id": "2cbd9c2bb088",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « Dépôt privé d’images Docker » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Docker Machine",
+      "Registry",
+      "Docker HUB",
+      "Conteneur"
+    ],
+    "answer": "Registry",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0088",
+    "page": 16
+  },
+  {
+    "question_id": "62ebb2d58044",
+    "template": "statement_true",
+    "question": "À propos de « Docker - Avantages », laquelle de ces affirmations est exacte ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Évolutif : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Portable : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Léger : Même les applications les plus complexes peuvent être conteneurisées."
+    ],
+    "answer": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+    "sentence_id": "60cf9c23-ebf8-411f-8f00-fe5dea97d4be::0091",
+    "page": 18
+  }
+]

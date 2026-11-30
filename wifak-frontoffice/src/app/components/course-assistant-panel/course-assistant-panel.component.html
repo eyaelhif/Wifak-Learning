@@ -1,0 +1,140 @@
+<!-- Robot flottant : ouvre / ferme l'assistant -->
+<button type="button" class="cbot-launcher" (click)="toggle()"
+        [class.is-open]="open"
+        aria-label="Ouvrir l'assistant IA des cours" title="Poser une question sur les cours">
+  <span class="cbot-circle">
+    <span class="cbot" aria-hidden="true">
+      <span class="cbot-antenna"></span>
+      <span class="cbot-head">
+        <span class="cbot-ear cbot-ear-l"></span>
+        <span class="cbot-ear cbot-ear-r"></span>
+        <span class="cbot-eye cbot-eye-l"></span>
+        <span class="cbot-eye cbot-eye-r"></span>
+        <span class="cbot-mouth"></span>
+      </span>
+    </span>
+  </span>
+</button>
+
+<div class="assistant-backdrop" *ngIf="open" (click)="close()"></div>
+
+<aside class="cbot-window" [class.is-open]="open" role="dialog" aria-label="Assistant IA des cours"
+       [attr.aria-hidden]="!open">
+  <header class="cbot-header">
+    <!-- Petit robot qui sort la tête dans l'en-tête -->
+    <span class="cbot-header-peek" aria-hidden="true">
+      <span class="cbot-mini">
+        <span class="cbot-antenna"></span>
+        <span class="cbot-head">
+          <span class="cbot-ear cbot-ear-l"></span>
+          <span class="cbot-ear cbot-ear-r"></span>
+          <span class="cbot-eye cbot-eye-l"></span>
+          <span class="cbot-eye cbot-eye-r"></span>
+          <span class="cbot-mouth"></span>
+        </span>
+      </span>
+    </span>
+    <div class="cbot-header-info">
+      <strong>Assistant Wifak</strong>
+      <span>Questions sur tous les cours</span>
+    </div>
+    <button type="button" class="icon-btn" *ngIf="chat.length" (click)="clearChat()" [disabled]="asking"
+            title="Nouvelle conversation" aria-label="Nouvelle conversation">
+      <i class="fas fa-rotate-left" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="icon-btn" (click)="close()" title="Fermer" aria-label="Fermer l'assistant">
+      <i class="fas fa-xmark" aria-hidden="true"></i>
+    </button>
+  </header>
+
+  <div class="drawer-body">
+    <!-- Conversation vide : présentation + questions proposées -->
+    <div class="drawer-empty" *ngIf="!chat.length">
+      <p>
+        Pose une question sur n'importe quel cours publié : l'assistant cherche le cours qui y répond
+        et te montre les passages utilisés.
+      </p>
+      <div class="suggestions">
+        <button type="button" *ngFor="let s of suggestions" (click)="askSuggestion(s)">{{ s }}</button>
+      </div>
+    </div>
+
+    <article class="turn" *ngFor="let turn of chat; trackBy: trackByTurn">
+      <div class="bubble-question">{{ turn.question }}</div>
+
+      <div class="bubble-answer" [class.is-error]="turn.status === 'error'" [class.not-found]="turn.status === 'done' && !turn.found">
+        <!-- Cours qui répond : affiché dès qu'il est choisi, pendant la rédaction -->
+        <a class="course-badge" *ngIf="turn.status !== 'error' && turn.course?.course_id != null" href="#"
+           (click)="go(turn.course?.course_id, null, $event)">
+          <i class="fas fa-book-open" aria-hidden="true"></i>
+          <span>D'après le cours <strong>{{ turn.course?.title }}</strong></span>
+        </a>
+
+        <div class="typing" *ngIf="turn.status === 'pending'" aria-label="L'assistant réfléchit">
+          <span></span><span></span><span></span>
+        </div>
+
+        <!-- Réponse en direct : lignes vérifiées + ligne en cours d'écriture -->
+        <div class="answer-body is-streaming" *ngIf="turn.status === 'streaming'" aria-live="polite">
+          <ng-container *ngFor="let part of turn.parts">
+            <p *ngIf="part.kind === 'p'">{{ part.text }}</p>
+            <ul *ngIf="part.kind === 'ul'">
+              <li *ngFor="let item of part.items">{{ item }}</li>
+            </ul>
+          </ng-container>
+          <p class="draft">{{ draftText(turn.draft || '') }}<span class="cursor" aria-hidden="true"></span></p>
+        </div>
+
+        <ng-container *ngIf="turn.status === 'done'">
+          <div class="answer-body">
+            <ng-container *ngFor="let part of turn.parts">
+              <p *ngIf="part.kind === 'p'">{{ part.text }}</p>
+              <ul *ngIf="part.kind === 'ul'">
+                <li *ngFor="let item of part.items">{{ item }}</li>
+              </ul>
+            </ng-container>
+          </div>
+
+          <!-- Liste de cours (question sur le catalogue) -->
+          <div class="course-chips" *ngIf="turn.mode === 'catalog' && turn.related.length">
+            <a *ngFor="let c of turn.related" href="#" (click)="go(c.course_id, null, $event)">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i> {{ c.title }}
+            </a>
+          </div>
+
+          <details class="answer-sources" *ngIf="turn.sources.length" [open]="turn.mode === 'failed'">
+            <summary>Sources ({{ turn.sources.length }})</summary>
+            <ul>
+              <li *ngFor="let src of turn.sources">
+                <a class="page-chip" href="#" (click)="go(src.course_id, src.page, $event)"
+                   title="Ouvrir le cours à cette page">
+                  {{ src.page != null ? 'Page ' + src.page : 'Ouvrir' }}
+                </a>
+                <span>{{ src.content | slice:0:140 }}{{ src.content.length > 140 ? '…' : '' }}</span>
+              </li>
+            </ul>
+          </details>
+
+          <div class="see-also" *ngIf="turn.mode !== 'catalog' && otherCourses(turn).length">
+            <span>{{ turn.found ? 'Voir aussi :' : 'Cours qui en parlent :' }}</span>
+            <a *ngFor="let c of otherCourses(turn)" href="#" (click)="go(c.course_id, null, $event)">{{ c.title }}</a>
+          </div>
+        </ng-container>
+
+        <div class="answer-error" *ngIf="turn.status === 'error'">
+          <p>{{ turn.answer }}</p>
+          <button type="button" class="retry-btn" (click)="retry(turn)">Réessayer</button>
+        </div>
+      </div>
+    </article>
+    <div #threadEnd></div>
+  </div>
+
+  <form class="drawer-composer" (ngSubmit)="ask()">
+    <textarea #questionInput name="question" rows="1" [(ngModel)]="question" (keydown)="onKeydown($event)"
+              placeholder="Pose ta question sur les cours..." [disabled]="asking" maxlength="1000"></textarea>
+    <button type="submit" [disabled]="asking || question.trim().length < 3" aria-label="Envoyer la question">
+      <i class="fas fa-paper-plane" aria-hidden="true"></i>
+    </button>
+  </form>
+</aside>

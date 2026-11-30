@@ -1,77 +1,110 @@
-<div class="wifak-bloom-page">
-  <div class="wifak-bloom-header">
+<!-- Validations — design « Icônes rondes + lignes dépliables » (charte Wifak Learning) -->
+<div class="vl-page">
+
+  <header class="vl-head">
     <div>
-      <p class="wifak-bloom-eyebrow">Contenu</p>
-      <h1 class="wifak-bloom-title">Validations des publications</h1>
-      <p class="wifak-bloom-subtitle">
-        Les formateurs demandent la publication de leurs cours après l'analyse IA.
-        Validez-les pour les rendre visibles dans le frontoffice, ou renvoyez-les avec une remarque.
-      </p>
+      <span class="lab">Contenu</span>
+      <h1>Les <em>validations</em></h1>
+      <p>Les formateurs demandent la publication de leurs cours après l'analyse IA. Validez-les ou renvoyez-les avec une remarque.</p>
     </div>
-    <button class="btn btn-neutral btn-sm" type="button" (click)="load()" [disabled]="loading">Actualiser</button>
-  </div>
+    <button class="vl-refresh" type="button" (click)="load()" [disabled]="loading"><i class="fas fa-sync-alt" [class.fa-spin]="loading"></i> Actualiser</button>
+  </header>
 
-  <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-  <div class="alert alert-success" *ngIf="success">{{ success }}</div>
+  <div class="vl-alert ko" *ngIf="error">{{ error }}</div>
+  <div class="vl-alert ok" *ngIf="success">{{ success }}</div>
 
-  <div class="pub-tabs">
-    <button type="button" *ngFor="let t of tabs" [class.active]="tab === t.key" (click)="tab = t.key; page = 1">
-      {{ t.label }} <span>{{ count(t.key) }}</span>
+  <!-- ═════════ Cartes à icônes rondes ═════════ -->
+  <div class="vl-cards">
+    <button type="button" class="vl-card" style="--c:#E0A030" (click)="selectTab('PENDING_REVIEW')">
+      <span class="vl-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg></span>
+      <div><span class="vl-k">À valider</span><b class="vl-v">{{ count('PENDING_REVIEW') }}</b></div>
+    </button>
+    <button type="button" class="vl-card" style="--c:#CE2A3D" (click)="selectTab('CHANGES_REQUESTED')">
+      <span class="vl-ico"><svg viewBox="0 0 24 24"><path d="M9 14L4 9l5-5"/><path d="M4 9h10a6 6 0 010 12h-2"/></svg></span>
+      <div><span class="vl-k">Modifications demandées</span><b class="vl-v">{{ count('CHANGES_REQUESTED') }}</b></div>
+    </button>
+    <button type="button" class="vl-card" style="--c:#1F9D55" (click)="selectTab('PUBLISHED')">
+      <span class="vl-ico"><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg></span>
+      <div><span class="vl-k">Publiés</span><b class="vl-v">{{ count('PUBLISHED') }}</b></div>
+    </button>
+    <button type="button" class="vl-card" style="--c:#7A1E2B" (click)="selectTab('REJECTED')">
+      <span class="vl-ico"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></span>
+      <div><span class="vl-k">Refusés</span><b class="vl-v">{{ count('REJECTED') }}</b></div>
     </button>
   </div>
 
-  <div class="wifak-bloom-card text-center text-muted" *ngIf="loading">Chargement...</div>
-  <div class="wifak-bloom-card empty" *ngIf="!loading && !visible.length">
-    <i class="ni ni-check-bold"></i>
-    <p>{{ tab === 'PENDING_REVIEW' ? 'Aucun cours en attente de validation.' : 'Aucun cours dans cette catégorie.' }}</p>
+  <!-- ═════════ Onglets ═════════ -->
+  <div class="vl-tabs">
+    <button type="button" *ngFor="let t of tabs" [class.on]="tab === t.key" (click)="selectTab(t.key)">
+      {{ t.label }} <em>{{ count(t.key) }}</em>
+    </button>
   </div>
 
-  <article class="pub-card" *ngFor="let s of visible | paginate:page:5" [ngClass]="'status-' + s.status">
-    <header class="pub-head">
-      <div>
-        <span class="pub-status">{{ statusLabel(s.status) }}</span>
-        <h3>{{ s.title }}</h3>
-        <p class="pub-meta">
-          {{ s.category || 'Cours' }} · par <strong>{{ s.creatorFullName || 'inconnu' }}</strong>
-          <span *ngIf="s.creatorEmail">({{ s.creatorEmail }})</span> · demandé le {{ formatDate(s.submittedAt) }}
-        </p>
-      </div>
-      <div class="pub-links">
-        <a class="btn btn-sm btn-neutral" [href]="previewUrl(s)" target="_blank" rel="noopener">Aperçu frontoffice</a>
-        <a class="btn btn-sm btn-info" [routerLink]="['/admin/courses', s.courseId, 'studio']">Studio</a>
-      </div>
-    </header>
+  <!-- ═════════ Lignes dépliables ═════════ -->
+  <div class="vl-list">
+    <div class="vl-lh"><span></span><span>Cours</span><span>Formateur</span><span>Demandé le</span><span>Contenu IA</span><span>Statut</span><span></span></div>
 
-    <p class="pub-summary" *ngIf="s.aiSummary">{{ s.aiSummary }}</p>
-    <div class="pub-metrics">
-      <span *ngIf="s.pages">{{ s.pages }} pages</span>
-      <span *ngIf="s.chapters !== null && s.chapters !== undefined">{{ s.chapters }} chapitres</span>
-      <span *ngIf="s.quizQuestions !== null && s.quizQuestions !== undefined">{{ s.quizQuestions }} questions de quiz</span>
-      <span *ngIf="s.flashcards !== null && s.flashcards !== undefined">{{ s.flashcards }} flashcards</span>
-      <span *ngIf="s.language">{{ s.language | uppercase }}</span>
-      <span *ngIf="s.confidence">{{ s.confidence | number:'1.0-0' }} % OCR</span>
+    <div class="vl-empty" *ngIf="loading">Chargement...</div>
+    <div class="vl-empty" *ngIf="!loading && !visible.length">
+      {{ tab === 'PENDING_REVIEW' ? 'Aucun cours en attente de validation.' : 'Aucun cours dans cette catégorie.' }}
     </div>
 
-    <!-- Décision déjà prise -->
-    <div class="pub-decision" *ngIf="s.status !== 'PENDING_REVIEW' && s.reviewedAt">
-      <strong>{{ statusLabel(s.status) }}</strong> par {{ s.reviewedByName || 'un administrateur' }} le {{ formatDate(s.reviewedAt) }}
-      <p *ngIf="s.comment">« {{ s.comment }} »</p>
-    </div>
+    <div class="vl-item" *ngFor="let s of visible | paginate:page:pageSize" [class.on]="openId === s.courseId">
+      <div class="vl-row" (click)="toggle(s)">
+        <span class="vl-book"><svg viewBox="0 0 24 24"><path d="M7 7h10M7 11h10M7 15h6"/></svg></span>
+        <div class="vl-title"><b [title]="s.title">{{ s.title }}</b><small>{{ s.category || 'Cours' }}</small></div>
+        <div class="vl-by"><span class="vl-av" [style.background]="avatarBg(s.creatorFullName)">{{ initials(s.creatorFullName) }}</span><span>{{ s.creatorFullName || 'inconnu' }}</span></div>
+        <span class="vl-date">{{ shortDate(s.submittedAt) }}
+          <em class="vl-age" *ngIf="waitingDays(s) !== null" [class.hot]="(waitingDays(s) || 0) >= 10">{{ waitingDays(s) }} j</em></span>
+        <span class="vl-ai"><ng-container *ngIf="hasValue(s.chapters)">{{ s.chapters }} chap.</ng-container><ng-container *ngIf="hasValue(s.chapters) && hasValue(s.quizQuestions)"> · </ng-container><ng-container *ngIf="hasValue(s.quizQuestions)">{{ s.quizQuestions }} quiz</ng-container><ng-container *ngIf="!hasValue(s.chapters) && !hasValue(s.quizQuestions)">—</ng-container></span>
+        <span class="vl-st" [style.color]="statusColor(s.status)"><i></i>{{ shortStatus(s.status) }}</span>
+        <span class="vl-chev"><i class="fas fa-chevron-down"></i></span>
+      </div>
 
-    <!-- Décision à prendre -->
-    <div class="pub-actions" *ngIf="s.status === 'PENDING_REVIEW'">
-      <label [for]="'comment-' + s.courseId">Remarque pour le formateur <small>(obligatoire pour une demande de modification ou un refus)</small></label>
-      <textarea class="form-control" rows="3" [id]="'comment-' + s.courseId" [(ngModel)]="comments[s.courseId]"
-                placeholder="Ex. : le chapitre 2 est incomplet, merci d'ajouter les schémas…"></textarea>
-      <div class="pub-buttons">
-        <button class="btn btn-approve" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'APPROVE')">Valider et publier</button>
-        <button class="btn btn-changes" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'CHANGES')">Demander des modifications</button>
-        <button class="btn btn-reject" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'REJECT')">Refuser</button>
+      <div class="vl-drop">
+        <div class="vl-exp">
+          <div>
+            <p class="vl-sum">{{ s.aiSummary || s.description || 'Résumé IA non disponible.' }}</p>
+            <div class="vl-met">
+              <span *ngIf="s.pages">{{ s.pages }} pages</span>
+              <span *ngIf="hasValue(s.chapters)">{{ s.chapters }} chapitres</span>
+              <span *ngIf="hasValue(s.quizQuestions)">{{ s.quizQuestions }} questions de quiz</span>
+              <span *ngIf="s.language">{{ s.language | uppercase }}</span>
+              <span *ngIf="s.confidence">{{ s.confidence | number:'1.0-0' }} % OCR</span>
+            </div>
+            <p class="vl-mail" *ngIf="s.creatorEmail">{{ s.creatorEmail }} · demandé le {{ formatDate(s.submittedAt) }}</p>
+            <div class="vl-links">
+              <a [href]="previewUrl(s)" target="_blank" rel="noopener"><i class="far fa-eye"></i> Aperçu frontoffice</a>
+              <a [routerLink]="['/admin/courses', s.courseId, 'studio']"><i class="fas fa-pen"></i> Studio</a>
+            </div>
+          </div>
+
+          <!-- Décision à prendre -->
+          <div class="vl-dec" *ngIf="s.status === 'PENDING_REVIEW'">
+            <label [for]="'comment-' + s.courseId">Remarque pour le formateur <small>(obligatoire pour une demande de modification ou un refus)</small></label>
+            <textarea rows="3" [id]="'comment-' + s.courseId" [(ngModel)]="comments[s.courseId]"
+                      placeholder="Ex. : le chapitre 2 est incomplet, merci d'ajouter les schémas…"></textarea>
+            <div class="vl-btns">
+              <button class="ok" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'APPROVE')"><i class="fas fa-check"></i> Valider et publier</button>
+              <button class="ch" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'CHANGES')"><i class="fas fa-undo"></i> Demander des modifications</button>
+              <button class="no" type="button" [disabled]="busyId === s.courseId" (click)="decide(s, 'REJECT')"><i class="fas fa-times"></i> Refuser</button>
+            </div>
+          </div>
+
+          <!-- Décision déjà prise -->
+          <div class="vl-past" *ngIf="s.status !== 'PENDING_REVIEW'" [style.borderLeftColor]="statusColor(s.status)">
+            <ng-container *ngIf="s.reviewedAt; else noReview">
+              <b [style.color]="statusColor(s.status)">{{ statusLabel(s.status) }}</b> par {{ s.reviewedByName || 'un administrateur' }} le {{ formatDate(s.reviewedAt) }}
+              <p *ngIf="s.comment">« {{ s.comment }} »</p>
+            </ng-container>
+            <ng-template #noReview><b [style.color]="statusColor(s.status)">{{ statusLabel(s.status) }}</b></ng-template>
+          </div>
+        </div>
       </div>
     </div>
-  </article>
 
-  <div class="pub-pager" *ngIf="visible.length > 5">
-    <app-pagination [total]="visible.length" [(page)]="page" [pageSize]="5" label="demandes"></app-pagination>
+    <div class="vl-pager" *ngIf="visible.length > pageSize">
+      <app-pagination [total]="visible.length" [(page)]="page" [pageSize]="pageSize" label="demandes"></app-pagination>
+    </div>
   </div>
 </div>

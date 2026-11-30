@@ -1,0 +1,537 @@
+{
+  "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+  "source_file": "Chapitre 2 - Spring Boot, Maven et persistance des données avec Spring Data JPA (1).pdf",
+  "report": {
+    "n_generated": 20,
+    "n_valid": 15,
+    "rejections": {
+      "E6": 5,
+      "E11": 1
+    },
+    "warnings": {
+      "W3": 2
+    },
+    "by_template": {
+      "definition_term": 8,
+      "cloze_term": 6,
+      "definition_meaning": 1
+    },
+    "by_difficulty": {
+      "EASY": 15
+    },
+    "rejected": [
+      {
+        "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0026",
+        "template": "cloze_term",
+        "question": "Complétez (« Spring Boot - Définition ») : « Les plugins _____ facilitent le développement et les tests via Maven et Gradle »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0034",
+        "template": "cloze_term",
+        "question": "Complétez (« Spring Boot – Avantages (Serveur Embarqué) ») : « Le packaging .war reste possible avec _____ pour compatibilité avec les serveurs existants. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0043",
+        "template": "cloze_term",
+        "question": "Complétez (« Spring Boot – Avantages (Gestion des… ») : « Pour établir la connexion entre _____ et la base de données MySQL. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0091",
+        "template": "cloze_term",
+        "question": "Complétez (« Stack de Persistance – JDBC : Définition &… ») : « Des pilotes _____ sont disponibles pour tous les SGBDR connus. »",
+        "errors": [
+          "E6"
+        ]
+      },
+      {
+        "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0102",
+        "template": "cloze_term",
+        "question": "Complétez (« JPA (Jakarta Persistence API) ») : « Pour normaliser le fonctionnement des ORM, _____ a été mis en place. »",
+        "errors": [
+          "E6",
+          "E11"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "5cbde13b01c9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « utilisé dans l'intégration continue (CI/CD, DevOps) » ?",
+      "options": [
+        "Modèle Relationnel",
+        "@Entity (Obligatoire)",
+        "Mode Standalone",
+        "MySQL Driver"
+      ],
+      "answer": "Mode Standalone",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 10, « Installation : ») : « Mode Standalone : utilisé dans l'intégration continue (CI/CD, DevOps) »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0053",
+      "section_id": 11,
+      "section_title": "Installation :",
+      "page": 10,
+      "source_text": "Mode Standalone : utilisé dans l'intégration continue (CI/CD, DevOps)",
+      "concept": "Mode Standalone",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "a25e9501080e",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« Installation ») : « Intégré par défaut dans IntelliJ _____ (nous utiliserons ce mode) »",
+      "options": [
+        "IDEA",
+        "CRUD",
+        "ORM",
+        "TP"
+      ],
+      "answer": "IDEA",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 10, « Installation : ») : « Mode Plugin : intégré par défaut dans IntelliJ IDEA (nous utiliserons ce mode) »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0054",
+      "section_id": 11,
+      "section_title": "Installation :",
+      "page": 10,
+      "source_text": "Mode Plugin : intégré par défaut dans IntelliJ IDEA (nous utiliserons ce mode)",
+      "concept": "Mode Plugin",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ee6e95548f5d",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« POM - Project Object Model ») : « Le fichier _____ est le fichier de configuration central de tout projet Maven. »",
+      "options": [
+        "entité",
+        "src/main/resources",
+        "pom.xml",
+        "Hibernate"
+      ],
+      "answer": "pom.xml",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 11, « POM - Project Object Model ») : « Le fichier pom.xml est le fichier de configuration central de tout projet Maven. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0057",
+      "section_id": 13,
+      "section_title": "POM - Project Object Model",
+      "page": 11,
+      "source_text": "Le fichier pom.xml est le fichier de configuration central de tout projet Maven.",
+      "concept": "Project Object Model",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "31801c29b3a5",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "Quelle est la définition de « pom.xml » ?",
+      "options": [
+        "Un Framework open source gérant la persistance des objets en base de données relationnelle.",
+        "Code source et fichiers source principaux.",
+        "Une classe dont les instances peuvent être persistantes.",
+        "Le fichier de configuration du projet."
+      ],
+      "answer": "Le fichier de configuration du projet.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 14, « Maven - Arborescence du Projet ») : « pom.xml : le fichier de configuration du projet. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0069",
+      "section_id": 16,
+      "section_title": "Maven - Arborescence du Projet",
+      "page": 14,
+      "source_text": "pom.xml : le fichier de configuration du projet.",
+      "concept": "pom.xml",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d56d2b0c0f6c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à cette description : « code source et fichiers source principaux. » ?",
+      "options": [
+        "entité",
+        "Maven",
+        "src",
+        "Lombok"
+      ],
+      "answer": "src",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 14, « Maven - Arborescence du Projet ») : « src : code source et fichiers source principaux. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0070",
+      "section_id": 16,
+      "section_title": "Maven - Arborescence du Projet",
+      "page": 14,
+      "source_text": "/src : code source et fichiers source principaux.",
+      "concept": "src",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "0581d0554cfc",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « Les systèmes de gestion de bases de données relationnels (SGBDR) sont devenus un pilier incontournable dans le développement d'applications. » ?",
+      "options": [
+        "Mode Standalone",
+        "@Entity (Obligatoire)",
+        "Modèle Relationnel",
+        "Mode Plugin"
+      ],
+      "answer": "Modèle Relationnel",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 15, « Stack de Persistance – Le problème ») : « Le Modèle Relationnel : Les systèmes de gestion de bases de données relationnels (SGBDR) sont devenus un pilier incontournable dans le développement d'applications. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0079",
+      "section_id": 17,
+      "section_title": "Stack de Persistance – Le problème",
+      "page": 15,
+      "source_text": "Le Modèle Relationnel : Les systèmes de gestion de bases de données relationnels (SGBDR) sont devenus un pilier incontournable dans le développement d'applications.",
+      "concept": "Modèle Relationnel",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "245037b2369c",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« Stack de Persistance – JDBC : Définition &… ») : « C'est une _____ pour les programmes utilisant la plateforme Java. »",
+      "options": [
+        "API",
+        "ORM",
+        "SQL",
+        "JDBC"
+      ],
+      "answer": "API",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 17, « Stack de Persistance – JDBC : Définition & Limites ») : « C'est une API pour les programmes utilisant la plateforme Java. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0089",
+      "section_id": 19,
+      "section_title": "Stack de Persistance – JDBC : Définition & Limites",
+      "page": 17,
+      "source_text": "C'est une API pour les programmes utilisant la plateforme Java.",
+      "concept": "API",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b82257c0ef96",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Permet aux applications Java d'accéder à des bases de données via des pilotes _____ (Drivers). »",
+      "options": [
+        "API",
+        "JDBC",
+        "SQL",
+        "JPA"
+      ],
+      "answer": "JDBC",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 17, « Stack de Persistance – JDBC : Définition & Limites ») : « Permet aux applications Java d'accéder à des bases de données via des pilotes JDBC (Drivers). »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0090",
+      "section_id": 19,
+      "section_title": "Stack de Persistance – JDBC : Définition & Limites",
+      "page": 17,
+      "source_text": "Permet aux applications Java d'accéder à des bases de données via des pilotes JDBC (Drivers).",
+      "concept": "JDBC",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1e0e3456eae3",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« Stack de Persistance – JDBC : Définition &… ») : « Utilisation du _____ rend la couche d'accès aux données difficilement maintenable. »",
+      "options": [
+        "JDBC",
+        "SQL",
+        "API",
+        "ORM"
+      ],
+      "answer": "SQL",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 17, « Stack de Persistance – JDBC : Définition & Limites ») : « Utilisation du SQL rend la couche d'accès aux données difficilement maintenable. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0093",
+      "section_id": 19,
+      "section_title": "Stack de Persistance – JDBC : Définition & Limites",
+      "page": 17,
+      "source_text": "Utilisation du SQL rend la couche d'accès aux données difficilement maintenable.",
+      "concept": "SQL",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "d0180ba3b9d9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est un Framework open source gérant la persistance des objets en base de données relationnelle. » ?",
+      "options": [
+        "src",
+        "entité",
+        "Lombok",
+        "Hibernate"
+      ],
+      "answer": "Hibernate",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 19, « Stack de Persistance – Hibernate & Spring Data JPA ») : « Hibernate est un Framework open source gérant la persistance des objets en base de données relationnelle. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0105",
+      "section_id": 23,
+      "section_title": "Stack de Persistance – Hibernate & Spring Data JPA",
+      "page": 19,
+      "source_text": "Hibernate est un Framework open source gérant la persistance des objets en base de données relationnelle.",
+      "concept": "Hibernate",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "225317f7ead9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est un sous-projet du projet Spring Data. » ?",
+      "options": [
+        "Spring Web",
+        "Spring Data JPA",
+        "projet Lombok",
+        "Spring Boot"
+      ],
+      "answer": "Spring Data JPA",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 19, « Stack de Persistance – Hibernate & Spring Data JPA ») : « Spring Data JPA est un sous-projet du projet Spring Data. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0111",
+      "section_id": 23,
+      "section_title": "Stack de Persistance – Hibernate & Spring Data JPA",
+      "page": 19,
+      "source_text": "Spring Data JPA est un sous-projet du projet Spring Data.",
+      "concept": "Spring Data JPA",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "9b1a7821d2cf",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est une classe dont les instances peuvent être persistantes. » ?",
+      "options": [
+        "Hibernate",
+        "entité",
+        "src",
+        "Lombok"
+      ],
+      "answer": "entité",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 21, « Entité JPA & Annotations ») : « Une entité est une classe dont les instances peuvent être persistantes. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0116",
+      "section_id": 26,
+      "section_title": "Entité JPA & Annotations",
+      "page": 21,
+      "source_text": "Une entité est une classe dont les instances peuvent être persistantes.",
+      "concept": "entité",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "db2a3d7e87e4",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est une bibliothèque Java qui génère du code en respectant de nombreuses bonnes pratiques. » ?",
+      "options": [
+        "Modèle Relationnel",
+        "projet Lombok",
+        "Spring Boot",
+        "Spring Web"
+      ],
+      "answer": "projet Lombok",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 23, « Lombok avec Spring Boot + Comparaison ») : « Le projet Lombok est une bibliothèque Java qui génère du code en respectant de nombreuses bonnes pratiques. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0128",
+      "section_id": 29,
+      "section_title": "Lombok avec Spring Boot + Comparaison",
+      "page": 23,
+      "source_text": "Le projet Lombok est une bibliothèque Java qui génère du code en respectant de nombreuses bonnes pratiques.",
+      "concept": "projet Lombok",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "360715cb0241",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme désigne : « Définition, 3 avantages (configurations, serveur embarqué, dépendances) » ?",
+      "options": [
+        "Mode Standalone",
+        "Spring Data JPA",
+        "Spring Boot",
+        "projet Lombok"
+      ],
+      "answer": "Spring Boot",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 29, « Récapitulatif ») : « Spring Boot : Définition, 3 avantages (configurations, serveur embarqué, dépendances) »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0141",
+      "section_id": 37,
+      "section_title": "Récapitulatif",
+      "page": 29,
+      "source_text": "Spring Boot : Définition, 3 avantages (configurations, serveur embarqué, dépendances)",
+      "concept": "Spring Boot",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "5f87677d11dd",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« POM - Project Object Model ») : « C'est le coeur de tout projet _____. »",
+      "options": [
+        "Arborescence du Projet",
+        "Spring Data JPA",
+        "projet Lombok",
+        "Spring Boot"
+      ],
+      "answer": "Spring Boot",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 11, « POM - Project Object Model ») : « C'est le coeur de tout projet Spring Boot. »",
+      "course_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f",
+      "sentence_id": "2b8439bf-bcd8-471f-b59d-8b13a8c2e11f::0059",
+      "section_id": 13,
+      "section_title": "POM - Project Object Model",
+      "page": 11,
+      "source_text": "C'est le cœur de tout projet Spring Boot.",
+      "concept": "Project Object Model",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

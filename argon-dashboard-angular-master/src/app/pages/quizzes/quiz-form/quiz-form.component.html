@@ -1,0 +1,105 @@
+<div class="header bg-gradient-primary pb-8 pt-5 pt-md-8">
+  <div class="container-fluid">
+    <div class="header-body">
+      <h1 class="text-white">Nouveau quiz manuel</h1>
+      <p class="text-white-50 mb-0">Écrivez vos questions, leurs options et cochez la ou les bonnes réponses.</p>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid mt--7">
+  <div class="row justify-content-center">
+    <div class="col-xl-9">
+      <div class="card shadow">
+        <div class="card-header"><h3 class="mb-0">Informations du quiz</h3></div>
+        <div class="card-body">
+          <div class="text-center py-4" *ngIf="loading">Chargement de vos cours...</div>
+
+          <ng-container *ngIf="!loading">
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label class="form-control-label" for="qf-course">Cours</label>
+                <select id="qf-course" class="form-control" [(ngModel)]="courseId" [ngModelOptions]="{ standalone: true }">
+                  <option [ngValue]="null" disabled>Choisir un cours</option>
+                  <option *ngFor="let c of courses" [ngValue]="c.id">{{ c.title }}</option>
+                </select>
+              </div>
+              <div class="col-md-6 form-group">
+                <label class="form-control-label" for="qf-title">Titre du quiz</label>
+                <input id="qf-title" class="form-control" [(ngModel)]="title" [ngModelOptions]="{ standalone: true }"
+                       placeholder="Ex. : Quiz de fin de chapitre">
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="form-control-label" for="qf-desc">Description (facultatif)</label>
+              <textarea id="qf-desc" class="form-control" rows="2" [(ngModel)]="description" [ngModelOptions]="{ standalone: true }"></textarea>
+            </div>
+            <div class="row">
+              <div class="col-md-6 form-group">
+                <label class="form-control-label" for="qf-pass">Seuil de réussite (%)</label>
+                <input id="qf-pass" type="number" min="0" max="100" class="form-control"
+                       [(ngModel)]="passingScore" [ngModelOptions]="{ standalone: true }">
+              </div>
+              <div class="col-md-6 form-group">
+                <label class="form-control-label" for="qf-time">Durée limite en minutes (facultatif)</label>
+                <input id="qf-time" type="number" min="1" class="form-control"
+                       [(ngModel)]="timeLimitMinutes" [ngModelOptions]="{ standalone: true }">
+              </div>
+            </div>
+
+            <h3 class="qf-section">Questions <span>{{ questions.length }}</span></h3>
+
+            <div class="qf-question" *ngFor="let q of questions; let i = index">
+              <div class="qf-qhead">
+                <strong>Question {{ i + 1 }}</strong>
+                <button type="button" class="btn btn-sm btn-link text-danger" (click)="removeQuestion(i)"
+                        [disabled]="questions.length === 1">Supprimer</button>
+              </div>
+              <textarea class="form-control mb-3" rows="2" placeholder="Énoncé de la question"
+                        [(ngModel)]="q.text" [ngModelOptions]="{ standalone: true }"></textarea>
+              <div class="row">
+                <div class="col-md-8 form-group">
+                  <label class="form-control-label">Type</label>
+                  <div class="qf-types">
+                    <button type="button" *ngFor="let t of types" class="qf-type" [class.active]="q.type === t.value"
+                            (click)="changeType(q, t.value)">{{ t.label }}</button>
+                  </div>
+                </div>
+                <div class="col-md-4 form-group">
+                  <label class="form-control-label">Points</label>
+                  <input type="number" min="1" class="form-control" [(ngModel)]="q.points" [ngModelOptions]="{ standalone: true }">
+                </div>
+              </div>
+
+              <label class="form-control-label">Options <small class="text-muted">
+                ({{ q.type === 'MULTIPLE_CHOICE' ? 'cochez toutes les bonnes réponses' : 'cochez la bonne réponse' }})</small></label>
+              <div class="qf-option" *ngFor="let o of q.options; let j = index">
+                <button type="button" class="qf-check" [class.on]="o.correct" (click)="markCorrect(q, j)"
+                        [attr.aria-label]="o.correct ? 'Bonne réponse' : 'Marquer comme bonne réponse'">
+                  <i class="fas" [ngClass]="o.correct ? 'fa-check' : 'fa-circle'"></i>
+                </button>
+                <input class="form-control" [placeholder]="'Option ' + (j + 1)" [(ngModel)]="o.text"
+                       [ngModelOptions]="{ standalone: true }" [readonly]="q.type === 'TRUE_FALSE'">
+                <button type="button" class="btn btn-sm btn-link text-muted" *ngIf="q.type !== 'TRUE_FALSE'"
+                        (click)="removeOption(q, j)" [disabled]="q.options.length <= 2">Retirer</button>
+              </div>
+              <button type="button" class="btn btn-sm btn-outline-primary mt-2" *ngIf="q.type !== 'TRUE_FALSE'"
+                      (click)="addOption(q)">+ Ajouter une option</button>
+            </div>
+
+            <button type="button" class="btn btn-outline-primary btn-block" (click)="addQuestion()">+ Ajouter une question</button>
+
+            <div class="alert alert-danger mt-4 mb-0" *ngIf="error">{{ error }}</div>
+
+            <div class="qf-actions">
+              <button type="button" class="btn btn-secondary" (click)="cancel()">Annuler</button>
+              <button type="button" class="btn btn-primary" (click)="save()" [disabled]="saving">
+                {{ saving ? 'Enregistrement…' : 'Enregistrer le quiz' }}
+              </button>
+            </div>
+          </ng-container>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

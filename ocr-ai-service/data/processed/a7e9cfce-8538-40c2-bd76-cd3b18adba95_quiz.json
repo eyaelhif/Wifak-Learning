@@ -1,0 +1,192 @@
+{
+  "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+  "source_file": "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+  "report": {
+    "n_generated": 6,
+    "n_valid": 5,
+    "rejections": {
+      "E10": 1
+    },
+    "warnings": {
+      "W3": 2
+    },
+    "by_template": {
+      "evaluation_advantage": 1,
+      "definition_term": 4
+    },
+    "by_difficulty": {
+      "EASY": 5
+    },
+    "rejected": [
+      {
+        "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0002",
+        "template": "evaluation_not_disadvantage",
+        "question": "Which of these is NOT a drawback?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "1e019cf0140f",
+      "template": "evaluation_advantage",
+      "target": null,
+      "question": "Which of these is a benefit?",
+      "options": [
+        "Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)",
+        "Documenting AI systems, explaining how they work, disclosing use, being open about limitations and risks",
+        "Document potential risks associated with AI systems (technical, ethical, security, societal)",
+        "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork"
+      ],
+      "answer": "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork",
+      "answer_index": 3,
+      "explanation": "From the course (p. 1, “Cloud Security Alliance (CSA) Four Pillars for AI Governance”): “Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork”",
+      "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+      "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0002",
+      "section_id": 1,
+      "section_title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+      "page": 1,
+      "source_text": "Without transparency, accountability is impossible, trust is undermined, and effective governance becomes guesswork",
+      "concept": "",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "829efe72e48a",
+      "template": "definition_term",
+      "target": null,
+      "question": "What is the name for: “Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)”?",
+      "options": [
+        "Data Sheets",
+        "Risk Cards",
+        "Scenario Planning",
+        "Model Cards"
+      ],
+      "answer": "Model Cards",
+      "answer_index": 3,
+      "explanation": "From the course (p. 1, “Cloud Security Alliance (CSA) Four Pillars for AI Governance”): “Model Cards: Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)”",
+      "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+      "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0005",
+      "section_id": 1,
+      "section_title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+      "page": 1,
+      "source_text": "Model Cards: Standardized documentation for machine learning models (intended use, training data, performance, limitations, ethical considerations)",
+      "concept": "Model Cards",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "b9b70d37686b",
+      "template": "definition_term",
+      "target": null,
+      "question": "What is the name for: “Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)”?",
+      "options": [
+        "Data Sheets",
+        "Scenario Planning",
+        "Model Cards",
+        "Risk Cards"
+      ],
+      "answer": "Data Sheets",
+      "answer_index": 0,
+      "explanation": "From the course (p. 1, “Cloud Security Alliance (CSA) Four Pillars for AI Governance”): “Data Sheets: Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)”",
+      "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+      "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0006",
+      "section_id": 1,
+      "section_title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+      "page": 1,
+      "source_text": "Data Sheets: Document datasets used for training AI models (what, how collected, preprocessing, biases, appropriate use)",
+      "concept": "Data Sheets",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "1ce0c87742ed",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term matches this description: “Document potential risks associated with AI systems (technical, ethical, security, societal)”?",
+      "options": [
+        "Scenario Planning",
+        "Risk Cards",
+        "Model Cards",
+        "Data Sheets"
+      ],
+      "answer": "Risk Cards",
+      "answer_index": 1,
+      "explanation": "From the course (p. 1, “Cloud Security Alliance (CSA) Four Pillars for AI Governance”): “Risk Cards: Document potential risks associated with AI systems (technical, ethical, security, societal)”",
+      "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+      "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0007",
+      "section_id": 1,
+      "section_title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+      "page": 1,
+      "source_text": "Risk Cards: Document potential risks associated with AI systems (technical, ethical, security, societal)",
+      "concept": "Risk Cards",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "e83007e2b47c",
+      "template": "definition_term",
+      "target": null,
+      "question": "Which term is defined as: “Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes”?",
+      "options": [
+        "Data Sheets",
+        "Risk Cards",
+        "Scenario Planning",
+        "Model Cards"
+      ],
+      "answer": "Scenario Planning",
+      "answer_index": 2,
+      "explanation": "From the course (p. 1, “Cloud Security Alliance (CSA) Four Pillars for AI Governance”): “Scenario Planning: Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes”",
+      "course_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95",
+      "sentence_id": "a7e9cfce-8538-40c2-bd76-cd3b18adba95::0008",
+      "section_id": 1,
+      "section_title": "Cloud Security Alliance (CSA) Four Pillars for AI Governance",
+      "page": 1,
+      "source_text": "Scenario Planning: Systematically thinking through how AI systems might behave in different situations, including edge cases and failure modes",
+      "concept": "Scenario Planning",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "en",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

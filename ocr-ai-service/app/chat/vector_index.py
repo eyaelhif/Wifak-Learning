@@ -225,6 +225,11 @@ def index_dir(vector_dir: Path, course_id: str, model: str, chunking: str) -> Pa
     return Path(vector_dir) / course_id / f"{_slug(model)}__{chunking}"
 
 
+# index déjà chargés en mémoire : sans ce cache, chaque question rechargeait les fichiers de l'index
+# (« Loading all indices. ») — une fois par cours pour l'assistant de la plateforme
+_LOADED: dict[str, tuple] = {}
+
+
 def course_vector_index(idx, model: str, chunking: str, base_url: str, vector_dir: Path,
                         rebuild: bool = False):
     """VectorStoreIndex du cours : rechargé depuis le disque s'il existe et que l'analyse du cours
@@ -235,11 +240,16 @@ def course_vector_index(idx, model: str, chunking: str, base_url: str, vector_di
     want = {"version": INDEX_VERSION, "model": model, "chunking": chunking,
             "analysis_mtime": getattr(idx, "source_mtime", None), "n_passages": len(idx.passages)}
     meta_path = d / "meta.json"
+    key = str(d)
+    cached = _LOADED.get(key)
+    if not rebuild and cached and cached[0] == want:
+        return cached[1], cached[2]
     if not rebuild and meta_path.exists() and (d / "docstore.json").exists():
         try:
             meta = json.loads(meta_path.read_text(encoding="utf-8"))
             if all(meta.get(k) == v for k, v in want.items()):
                 index = load_index_from_storage(StorageContext.from_defaults(persist_dir=str(d)), embed_model=embed)
+                _LOADED[key] = (want, index, {**meta, "loaded": True})
                 return index, {**meta, "loaded": True}
         except Exception:  # noqa: BLE001  (fichiers abîmés : on recalcule)
             pass
@@ -251,6 +261,7 @@ def course_vector_index(idx, model: str, chunking: str, base_url: str, vector_di
     meta = {**want, "n_chunks": len(nodes), "seconds": round(time.time() - t0, 2),
             "created": time.strftime("%Y-%m-%d %H:%M:%S")}
     meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
+    _LOADED[key] = (want, index, {**meta, "loaded": True})
     return index, {**meta, "loaded": False}
 
 

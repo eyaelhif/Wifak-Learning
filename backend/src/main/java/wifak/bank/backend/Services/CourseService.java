@@ -1,11 +1,13 @@
 package wifak.bank.backend.Services;
 
+import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 import org.springframework.web.server.ResponseStatusException;
 import wifak.bank.backend.Repositories.CourseAiAnalysisRepository;
 import wifak.bank.backend.Repositories.CourseRepository;
+import wifak.bank.backend.Repositories.EnrollmentRepository;
 import wifak.bank.backend.Repositories.UserRepository;
 import wifak.bank.backend.entities.Course;
 import wifak.bank.backend.entities.User;
@@ -19,14 +21,17 @@ public class CourseService {
     private final CourseRepository courseRepository;
     private final CurrentUserService currentUserService;
     private final CourseAiAnalysisRepository courseAiAnalysisRepository;
+    private final EnrollmentRepository enrollmentRepository;
 
 
     public CourseService(CourseRepository courseRepository,
                          CurrentUserService currentUserService,
-                         CourseAiAnalysisRepository courseAiAnalysisRepository) {
+                         CourseAiAnalysisRepository courseAiAnalysisRepository,
+                         EnrollmentRepository enrollmentRepository) {
         this.courseRepository = courseRepository;
         this.currentUserService = currentUserService;
         this.courseAiAnalysisRepository = courseAiAnalysisRepository;
+        this.enrollmentRepository = enrollmentRepository;
     }
 
     // 🔍 GET ALL : un administrateur voit tous les cours, les autres
@@ -95,6 +100,8 @@ public class CourseService {
         existing.setImage(updated.getImage());
         existing.setCategory(updated.getCategory());
         existing.setCustomCategory(updated.getCustomCategory());
+        existing.setMandatory(updated.isMandatory());
+        existing.setDeadline(updated.getDeadline());
         // stars = moyenne des avis apprenants : jamais écrasée par le formulaire.
 
         // ❌ NEVER change creator
@@ -124,7 +131,36 @@ public class CourseService {
         courseAiAnalysisRepository.findByCourseId(id).ifPresent(courseAiAnalysisRepository::delete);
         courseAiAnalysisRepository.flush();
 
-        courseRepository.delete(course);
+        // Inscriptions des apprenants (progression, réponses au quiz) : elles référencent le cours.
+        enrollmentRepository.deleteAll(enrollmentRepository.findByCourseId(id));
+
+        // Le créateur garde ses cours dans une liste en cascade (User.courses) : si le cours y figure
+        // encore, Hibernate peut annuler la suppression sans erreur (cause probable du message
+        // « supprimé » alors que le cours restait). On le retire donc de cette liste.
+        User creator = course.getCreator();
+        if (creator != null) {
+            creator.getCourses().removeIf(c -> id.equals(c.getId()));
+        }
+
+        try {
+            courseRepository.delete(course);
+            courseRepository.flush();
+        } catch (DataIntegrityViolationException ex) {
+            throw new ResponseStatusException(HttpStatus.CONFLICT,
+                    "Ce cours est encore utilisé ailleurs sur la plateforme : il n'a pas pu être supprimé.");
+        }
+        // Jamais de faux succès : si le cours existe encore, on le dit.
+        if (courseRepository.existsById(id)) {
+            throw new ResponseStatusException(HttpStatus.INTERNAL_SERVER_ERROR,
+                    "La suppression n'a pas abouti : le cours existe toujours.");
+        }
+    }
+
+    /** Vérifie que l'utilisateur connecté peut modifier ce cours (auteur, administrateur ou EDIT_COURSE). */
+    public Course assertCanEditCourse(Long courseId) {
+        Course course = getCourseById(courseId);
+        assertAdminOrCreator(currentUserService.getCurrentUser(), course, "EDIT_COURSE");
+        return course;
     }
 
     // 🔐 SECURITY METHOD

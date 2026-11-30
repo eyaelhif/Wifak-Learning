@@ -1,7 +1,9 @@
 import hashlib
 import json
 import random
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 
 import httpx
@@ -62,7 +64,40 @@ Retourne uniquement le tableau JSON valide, sans aucune phrase d'accompagnement.
 _DS_OUT = Path(__file__).resolve().parents[2] / "data" / "processed"
 
 
+def _same_stem(a: dict, b: dict) -> bool:
+    ta = set(re.findall(r"\w{3,}", str(a.get("question", "")).lower()))
+    tb = set(re.findall(r"\w{3,}", str(b.get("question", "")).lower()))
+    # phrases du cours seulement (trous, affirmations) : « À quoi sert « Actions pré-build » ? » et
+    # « … post-build » sont deux notions différentes malgré un énoncé court presque identique
+    if a.get("template") != b.get("template") or not str(a.get("template", "")).startswith(
+            ("cloze", "statement", "true_false")):
+        return False
+    return min(len(ta), len(tb)) >= 6 and len(ta & tb) >= 0.8 * min(len(ta), len(tb))
+
+
+def _gives_away(a: dict, b: dict) -> bool:
+    """L'énoncé de `a` contient la bonne réponse de `b` (une mauvaise réponse proposée ailleurs ne trahit rien)."""
+    if b.get("template") in ("true_false", "order_steps") or a.get("template") == "order_steps":
+        return False                            # « Remettez dans l'ordre les étapes de « … Jenkins » » : un intitulé
+    ans = " ".join(str(b.get("answer", "")).lower().split())
+    if len(ans) < 4:
+        return False
+    return re.search(rf"(?<!\w){re.escape(ans)}(?!\w)", str(a.get("question", "")).lower()) is not None
+
+
+def _same_knowledge(a: dict, b: dict, strict: bool = True) -> bool:
+    if a.get("sentence_id") and a.get("sentence_id") == b.get("sentence_id"):
+        return True
+    if _gives_away(a, b) or _gives_away(b, a):
+        return True
+    ca = " ".join(str(a.get("concept") or "").lower().split())
+    return strict and bool(ca) and ca == " ".join(str(b.get("concept") or "").lower().split()) \
+        and a.get("section_id") == b.get("section_id")
+
+
 def _norm_answer(q: dict) -> str:
+    if q.get("template") in ("true_false", "order_steps"):
+        return f"q:{q.get('question_id')}"      # « Vrai », « B → A → C » : réponses communes à plusieurs questions
     return " ".join(str(q.get("answer", "")).lower().split())
 
 
@@ -70,6 +105,14 @@ def _block_dict(b) -> dict:
     if hasattr(b, "model_dump"):
         return b.model_dump()
     return dict(b) if not isinstance(b, dict) else b
+
+
+def _page_number(value) -> int | None:
+    """Page source d'une question (entier) ou None si absente ou illisible."""
+    try:
+        return int(value)
+    except (TypeError, ValueError):
+        return None
 
 
 class QuizGenerator:
@@ -154,9 +197,21 @@ class QuizGenerator:
                         break
                     if sum(1 for c in chosen if page_of(c) == p) >= page_cap:
                         continue
-                    for q in by_page[p]:
+                    # difficulté la moins représentée d'abord (quiz équilibré), à priorité égale
+                    level = Counter(c.get("difficulty") for c in chosen)
+                    for q in sorted(by_page[p], key=lambda q: (q.get("priority") == "secondary",
+                                                               bool(q["validation"]["warnings"]),
+                                                               level[q.get("difficulty")])):
                         # jamais deux fois la même bonne réponse (« Ukraine » ×3 sur un premier essai)
                         if any(_norm_answer(c) == _norm_answer(q) for c in chosen):
+                            continue
+                        # une même connaissance n'est évaluée qu'une fois : même phrase source, même notion
+                        # (tant que les plafonds ne sont pas levés), ou une question qui donne la réponse d'une autre
+                        if any(_same_knowledge(c, q, strict=tpl_cap < limit) for c in chosen):
+                            continue
+                        # Quiz 1 : deux énoncés presque identiques (« Ann1 uses positive label _____ of the
+                        # time » / « Ann2 … ») ne vont pas dans le même quiz
+                        if any(_same_stem(c, q) for c in chosen):
                             continue
                         if sum(1 for c in chosen if c["template"] == q["template"]) < tpl_cap:
                             chosen.append(q)
@@ -165,7 +220,30 @@ class QuizGenerator:
                             break
             if len(chosen) >= limit:
                 break
+        chosen = QuizGenerator._diversify(chosen[:limit], ordered)
         return sorted(chosen[:limit], key=page_of)
+
+    @staticmethod
+    def _diversify(chosen: list[dict], ordered: list[dict], swaps: int = 2) -> list[dict]:
+        """Types de questions variés : si un type rare et valide (remettre dans l'ordre, vrai / faux,
+        avantages / inconvénients, association) n'est pas dans le quiz, il remplace la dernière question
+        du type le plus représenté (au moins 3 fois). Les questions remplaçantes sont déjà validées :
+        la qualité ne baisse pas, seule la variété augmente."""
+        rare = ("order_steps", "true_false", "evaluation_", "association_")
+        for _ in range(swaps):
+            used = Counter(c["template"] for c in chosen)
+            top, n = used.most_common(1)[0] if used else (None, 0)
+            if n < 3:
+                break
+            extra = next((q for q in ordered if q not in chosen and q["template"].startswith(rare)
+                          and not any(c["template"].startswith(q["template"].split("_")[0]) for c in chosen)
+                          and not any(_norm_answer(c) == _norm_answer(q) or _same_knowledge(c, q) for c in chosen)),
+                         None)
+            if extra is None:
+                break
+            out = max((i for i, c in enumerate(chosen) if c["template"] == top))
+            chosen = chosen[:out] + chosen[out + 1:] + [extra]
+        return chosen
 
     # ── Module Data Science (phases 7 à 9) ─────────────────────────────────
     def _generate_via_ds(self, structured_content: list, language: str | None, course_id: str | None,
@@ -181,18 +259,53 @@ class QuizGenerator:
         analysis = {"course_id": course_id or "course", "title": source_file or "", "language": language or "",
                     "structured_content": [_block_dict(b) for b in structured_content],
                     "metadata": {"filename": source_file or ""}}
+        from app.quiz import quality as qa
+        from app.quiz.validator import check_question
         classified = CoursePredictor.load().classify(analysis)
-        valid, report = validate_quiz(generate_questions(classified, analysis["structured_content"]))
-        try:  # sauvegarde (banque complète + relecture HTML) : ne doit jamais bloquer l'analyse
-            _write_outputs(classified, _DS_OUT)
-            write_quiz_outputs(classified, valid, report, _DS_OUT)
-        except Exception as e:  # noqa: BLE001
-            logger.warning("ds_quiz_save_failed", error=str(e))
+        sentences = classified.get("sentences", [])
+        course_words = qa.course_word_counts([x.get("text") or "" for x in sentences])
+        valid, report = validate_quiz(generate_questions(classified, analysis["structured_content"]),
+                                      course_words=course_words, n_sentences=len(sentences))
+        # sauvegardes (classification, banque complète + relecture HTML) : ne bloquent jamais l'analyse,
+        # et l'échec de l'une n'empêche pas l'autre
+        for save in (lambda: _write_outputs(classified, _DS_OUT),
+                     lambda: write_quiz_outputs(classified, valid, report, _DS_OUT)):
+            try:
+                save()
+            except Exception as e:  # noqa: BLE001
+                logger.warning("ds_quiz_save_failed", error=str(e))
 
         pool = self._pick_spread(valid, limit)
+        # reformulation des énoncés par le modèle local, contrôlée (quality.StemRewriter) : gardée
+        # seulement si les termes entre guillemets, la réponse et le sens sont conservés
+        rewriter = qa.StemRewriter(settings)
+        served = []
+        for q in pool:
+            r = rewriter.rewrite(q)
+            if r.get("rewritten"):
+                # la version reformulée repasse TOUS les contrôles (et la vérification de sens) ; sinon
+                # on garde l'énoncé d'origine
+                errors, _w = check_question(r, course_words, len(sentences))
+                if errors or not qa.rewrite_ok(q["question"], r["question"], q.get("answer", ""),
+                                               q.get("language") or "fr"):
+                    r = q
+                    rewriter.stats["refusée (contrôles)"] += 1
+            served.append(r)
+        pool = served
+        logger.info("quiz_stems", course_id=course_id, **dict(rewriter.stats))
+        try:  # questions RÉELLEMENT servies (énoncés éventuellement reformulés), à côté de la banque
+            cid = classified.get("course_id") or "course"
+            (_DS_OUT / f"{cid}_quiz_served.json").write_text(json.dumps(
+                [{k: q.get(k) for k in ("question_id", "template", "question", "question_template", "rewritten",
+                                        "options", "answer", "sentence_id", "page")} for q in pool],
+                ensure_ascii=False, indent=2), encoding="utf-8")
+        except Exception as e:  # noqa: BLE001
+            logger.warning("ds_quiz_served_save_failed", error=str(e))
         return [QuizQuestion(question=q["question"].replace("\n", " "), options=q["options"],
                              correct_answer=q["answer"], explanation=q["explanation"],
-                             difficulty=(q.get("difficulty") or "medium").lower())
+                             difficulty=(q.get("difficulty") or "medium").lower(),
+                             concept=qa.short_section(q.get("section_title") or "") or q.get("concept") or None,
+                             page=_page_number(q.get("page")))
                 for q in pool]
 
     # ── Génération extractive : texte à trous + factuelles, ancrées ────────
@@ -224,6 +337,9 @@ class QuizGenerator:
         # Validation : dédup + distracteurs sains (answerability sautée : les
         # questions extractives sont ancrées par construction).
         kept = _get_validator().filter_quiz(raw)
+        from app.quiz import quality as qa
+        kept = [it for it in kept if not qa.noise_reason(it.get("question", "")) and qa.weak_answer(it["answer"]) is None
+                and len(str(it.get("question", "")).split()) <= qa.MAX_STEM_WORDS]
 
         questions: list[QuizQuestion] = []
         for it in kept[:limit]:
@@ -280,10 +396,16 @@ class QuizGenerator:
             return questions
 
     def _generate_fallback(self, keywords: list[str], important_concepts: list[str], text: str, limit: int = 8) -> list[QuizQuestion]:
-        concepts = list(dict.fromkeys([*important_concepts, *keywords]))
+        """Dernier recours (aucun autre moteur n'a produit de question). Mêmes règles de formulation
+        que le module principal : phrase propre et courte, vraie notion comme réponse, sinon rien."""
+        from app.quiz import quality as qa
+        concepts = [c for c in dict.fromkeys([*important_concepts, *keywords]) if qa.weak_answer(c) is None]
         questions: list[QuizQuestion] = []
+        lang = "fr" if re.search(r"(?i)\b(?:le|la|les|des|est|une)\b", text[:2000]) else "en"
 
-        for concept in concepts[:limit]:
+        for concept in concepts:
+            if len(questions) >= limit:
+                break
             answer_sentence = self._sentence_for_concept(text, concept)
             if not answer_sentence:
                 continue
@@ -291,9 +413,13 @@ class QuizGenerator:
             random.shuffle(distractors)
             options = [concept, *distractors[:3]]
             random.shuffle(options)
+            desc = re.sub(rf"(?i)(?<!\w){re.escape(concept)}s?(?!\w)", "…", answer_sentence).rstrip(" .")
+            if len(desc.split()) > qa.MAX_QUOTE_WORDS or qa.noise_reason(desc) or "…" not in desc:
+                continue                        # phrase trop longue, bruitée, ou qui ne cite pas le concept
+            stem = qa.pick(lang, "def", concept).format(d=desc)
             questions.append(
                 QuizQuestion(
-                    question=f"Quel concept correspond le mieux a cette explication : {answer_sentence[:180]} ?",
+                    question=stem,
                     options=options,
                     correct_answer=concept,
                     explanation=answer_sentence,
@@ -305,7 +431,10 @@ class QuizGenerator:
 
     def _sentence_for_concept(self, text: str, concept: str) -> str | None:
         lower = concept.lower()
-        sentences = [sentence.strip() for sentence in text.replace("\n", " ").split(".") if len(sentence.strip()) > 40]
+        # mise en forme retirée (« ## Principes », « **Mot** ») avant de découper en phrases
+        clean = re.sub(r"#{1,6}\s|\*\*|__|`", " ", text.replace("\n", " "))
+        clean = re.sub(r"\s+", " ", clean)
+        sentences = [sentence.strip() for sentence in clean.split(".") if len(sentence.strip()) > 40]
         for sentence in sentences:
             if lower in sentence.lower():
                 return f"{sentence}."

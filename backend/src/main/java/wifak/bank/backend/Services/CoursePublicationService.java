@@ -58,13 +58,14 @@ public class CoursePublicationService {
                              String creatorFullName, String creatorEmail, String status, String comment,
                              LocalDateTime submittedAt, LocalDateTime reviewedAt, String reviewedByName,
                              String aiTitle, String aiSummary, String language, Double confidence,
-                             Integer pages, Integer chapters, Integer quizQuestions, Integer flashcards) {}
+                             Integer pages, Integer chapters, Integer quizQuestions) {}
 
     /** Cours publié, tel qu'affiché dans le catalogue du frontoffice. */
     public record PublishedCourse(Long id, String title, String description, String image, String category,
                                   LocalDateTime createdAt, LocalDateTime publishedAt, Double stars,
                                   Long creatorId, String creatorFullName, String summary,
-                                  String contentType, boolean hasVideo) {}
+                                  String contentType, boolean hasVideo, boolean mandatory,
+                                  java.time.LocalDate deadline) {}
 
     private final CourseRepository courseRepository;
     private final CourseAiAnalysisRepository analysisRepository;
@@ -126,7 +127,7 @@ public class CoursePublicationService {
                         // Même résumé que dans la page « Validations » du backoffice.
                         analysisRepository.findByCourseId(c.getId())
                                 .map(CourseAiAnalysis::getShortSummary).orElse(null),
-                        c.getContentType(), c.hasVideo()))
+                        c.getContentType(), c.hasVideo(), c.isMandatory(), c.getDeadline()))
                 .toList();
     }
 
@@ -431,14 +432,13 @@ public class CoursePublicationService {
 
     private Submission toSubmission(Course c) {
         Optional<CourseAiAnalysis> analysis = analysisRepository.findByCourseId(c.getId());
-        Integer pages = null, chapters = null, quiz = null, flashcards = null;
+        Integer pages = null, chapters = null, quiz = null;
         if (analysis.isPresent()) {
             try {
                 JsonNode json = objectMapper.readTree(analysis.get().getAnalysisJson());
                 pages = json.path("metadata").path("pages").isNumber() ? json.path("metadata").path("pages").asInt() : null;
                 chapters = json.path("chapters").size();
                 quiz = json.path("quiz").size();
-                flashcards = json.path("flashcards").size();
             } catch (Exception ignored) {
                 // analyse illisible : détails non affichés
             }
@@ -453,6 +453,6 @@ public class CoursePublicationService {
                 analysis.map(CourseAiAnalysis::getShortSummary).orElse(null),
                 analysis.map(CourseAiAnalysis::getLanguage).orElse(null),
                 analysis.map(CourseAiAnalysis::getConfidence).orElse(null),
-                pages, chapters, quiz, flashcards);
+                pages, chapters, quiz);
     }
 }

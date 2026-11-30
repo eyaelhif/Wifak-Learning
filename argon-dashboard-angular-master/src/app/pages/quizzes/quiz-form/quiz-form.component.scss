@@ -1,0 +1,11 @@
+.qf-section { margin: 1.75rem 0 1rem; font-size: 1.05rem; font-weight: 700; color: #0D47A1;
+  span { margin-left: .4rem; padding: .1rem .55rem; border-radius: 999px; background: #E3F2FD; font-size: .8rem; } }
+.qf-question { border: 1px solid #dfe6f0; border-radius: 12px; padding: 1.1rem 1.2rem; margin-bottom: 1rem; background: #fbfcfe; }
+.qf-qhead { display: flex; align-items: center; justify-content: space-between; margin-bottom: .6rem; strong { color: #172b4d; } }
+.qf-types { display: flex; flex-wrap: wrap; gap: .4rem; }
+.qf-type { border: 1px solid #cfd8e3; background: #fff; color: #525f7f; border-radius: 999px; padding: .35rem .9rem; font-size: .82rem; font-weight: 600;
+  &.active { background: #0D47A1; border-color: #0D47A1; color: #fff; } }
+.qf-option { display: flex; align-items: center; gap: .6rem; margin-bottom: .5rem; .form-control { flex: 1; } }
+.qf-check { width: 34px; height: 34px; flex: 0 0 34px; border-radius: 50%; border: 1.5px solid #cfd8e3; background: #fff; color: #cfd8e3; font-size: .75rem;
+  &.on { background: #2dce89; border-color: #2dce89; color: #fff; } }
+.qf-actions { display: flex; justify-content: space-between; margin-top: 1.5rem; }

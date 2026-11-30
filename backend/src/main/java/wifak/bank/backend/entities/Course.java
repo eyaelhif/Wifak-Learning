@@ -48,6 +48,14 @@ public class Course {
     @Column(name = "custom_category", length = 80)
     private String customCategory;
 
+    // Cours obligatoire pour les collaborateurs (choisi à la création) ; faux pour les cours existants.
+    @Column(nullable = false, columnDefinition = "boolean default false")
+    private boolean mandatory = false;
+
+    // Date limite pour terminer le cours (facultative) : calendrier de l'accueil et rappels.
+    @Column(name = "deadline")
+    private java.time.LocalDate deadline;
+
     @Column(nullable = false, updatable = false)
     private LocalDateTime createdAt;
 
@@ -214,6 +222,22 @@ public class Course {
 
     public String getCustomCategory() {
         return customCategory;
+    }
+
+    public boolean isMandatory() {
+        return mandatory;
+    }
+
+    public void setMandatory(boolean mandatory) {
+        this.mandatory = mandatory;
+    }
+
+    public java.time.LocalDate getDeadline() {
+        return deadline;
+    }
+
+    public void setDeadline(java.time.LocalDate deadline) {
+        this.deadline = deadline;
     }
 
     public void setCustomCategory(String customCategory) {

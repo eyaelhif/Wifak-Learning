@@ -1,0 +1,6793 @@
+{
+ "version": 1,
+ "course_id": "41528d21-45be-42a4-b7f8-f82676ba5477",
+ "source_file": "BackToDeepLearning.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Back to deep learning options",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Back to deep learning options"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Different ways of using NN for classification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Different ways of using NN for classification"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "classifier",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "classifier"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "Use pre-trained word vectors and learn a NN classifier",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Use pre-trained word vectors and learn a NN classifier"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s5",
+   "title": "Use pre-trained word vectors and learn a NN classifier",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Use pre-trained word vectors and learn a NN classifier"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s6",
+   "title": "Different ways of using NN for classification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Different ways of using NN for classification"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s7",
+   "title": "Fine-tune vectors on your data - unsupervised transfer learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Fine-tune vectors on your data - unsupervised transfer learning"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s8",
+   "title": "→ Use pre-trained word vectors",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "→ Use pre-trained word vectors"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s9",
+   "title": "→ Fine-tune (i.e., change the pre-trained weights) the pretrained model on the target data",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "→ Fine-tune (i.e., change the pre-trained weights) the pretrained model on the target data"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s10",
+   "title": "The best option when using sufficient training target data with peculiarities (domain, conversations)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "The best option when using sufficient training target data with peculiarities (domain, conversations)"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s11",
+   "title": "Fine-tune vectors on your data - unsupervised transfer learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Fine-tune vectors on your data - unsupervised transfer learning"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s12",
+   "title": "Fine-tune vectors on your data - unsupervised transfer learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Fine-tune vectors on your data - unsupervised transfer learning"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s13",
+   "title": "Different ways of using NN for classification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Different ways of using NN for classification"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s14",
+   "title": "Fine-tune vectors for your task - transfer learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Fine-tune vectors for your task - transfer learning"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s15",
+   "title": "Approach :",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "Approach :"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s16",
+   "title": "→ use a pre-trained word embeddings",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "→ use a pre-trained word embeddings"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s17",
+   "title": "→ Fine-tune the pretrained model on a specific downstream task using the small labelled dataset",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "→ Fine-tune the pretrained model on a specific downstream task using the small labelled dataset"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s18",
+   "title": "The best option when sufficient (but not massive) data with a small labelled subset",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Back to deep learning options",
+    "The best option when sufficient (but not massive) data with a small labelled subset"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s19",
+   "title": "Example for sentiment analysis",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Example for sentiment analysis"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s20",
+   "title": "Fine-tune vectors for your task -- transfer learning",
+   "level": 2,
+   "parent": "s19",
+   "path": [
+    "Example for sentiment analysis",
+    "Fine-tune vectors for your task -- transfer learning"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s21",
+   "title": "Multi-task learning",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Multi-task learning"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s22",
+   "title": "Example for sentiment analysis",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Example for sentiment analysis"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s23",
+   "title": "Other references for sentiment word embeddings",
+   "level": 2,
+   "parent": "s22",
+   "path": [
+    "Example for sentiment analysis",
+    "Other references for sentiment word embeddings"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s24",
+   "title": "Another example of multi-task learning for NLP",
+   "level": 2,
+   "parent": "s22",
+   "path": [
+    "Example for sentiment analysis",
+    "Another example of multi-task learning for NLP"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s25",
+   "title": "Another example of multi-task learning for NLP",
+   "level": 2,
+   "parent": "s22",
+   "path": [
+    "Example for sentiment analysis",
+    "Another example of multi-task learning for NLP"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s26",
+   "title": "To go further",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "To go further"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s27",
+   "title": "Example of use of NN for NLP",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Example of use of NN for NLP"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s28",
+   "title": "Convolutional Neural Networks",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Convolutional Neural Networks"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s29",
+   "title": "Convolutional Neural Networks for NLP",
+   "level": 2,
+   "parent": "s28",
+   "path": [
+    "Convolutional Neural Networks",
+    "Convolutional Neural Networks for NLP"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s30",
+   "title": "Convolutional Neural Networks for NLP",
+   "level": 2,
+   "parent": "s28",
+   "path": [
+    "Convolutional Neural Networks",
+    "Convolutional Neural Networks for NLP"
+   ],
+   "page": 22
+  },
+  {
+   "id": "s31",
+   "title": "Convolutional Neural Networks for NLP",
+   "level": 2,
+   "parent": "s28",
+   "path": [
+    "Convolutional Neural Networks",
+    "Convolutional Neural Networks for NLP"
+   ],
+   "page": 23
+  },
+  {
+   "id": "s32",
+   "title": "Convolutional networks for NLP",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Convolutional networks for NLP"
+   ],
+   "page": 24
+  },
+  {
+   "id": "s33",
+   "title": "CNN and Aspect-Based Sentiment Analysis",
+   "level": 2,
+   "parent": "s32",
+   "path": [
+    "Convolutional networks for NLP",
+    "CNN and Aspect-Based Sentiment Analysis"
+   ],
+   "page": 25
+  },
+  {
+   "id": "s34",
+   "title": "Recurrent Neural Networks",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Recurrent Neural Networks"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s35",
+   "title": "Recurrent Neural Networks for ABSA",
+   "level": 2,
+   "parent": "s34",
+   "path": [
+    "Recurrent Neural Networks",
+    "Recurrent Neural Networks for ABSA"
+   ],
+   "page": 27
+  },
+  {
+   "id": "s36",
+   "title": "Recursive tensor network",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Recursive tensor network"
+   ],
+   "page": 28
+  },
+  {
+   "id": "s37",
+   "title": "Recursive deep models",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Recursive deep models"
+   ],
+   "page": 29
+  },
+  {
+   "id": "s38",
+   "title": "Practice",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Practice"
+   ],
+   "page": 31
+  },
+  {
+   "id": "s39",
+   "title": "New trends for Data-efficient Neural Models",
+   "level": 2,
+   "parent": "s38",
+   "path": [
+    "Practice",
+    "New trends for Data-efficient Neural Models"
+   ],
+   "page": 32
+  },
+  {
+   "id": "s40",
+   "title": "Meta-learning for data-efficiency",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Meta-learning for data-efficiency"
+   ],
+   "page": 33
+  },
+  {
+   "id": "s41",
+   "title": "Meta-learning for data-efficiency",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Meta-learning for data-efficiency"
+   ],
+   "page": 34
+  },
+  {
+   "id": "s42",
+   "title": "Meta-learning process",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Meta-learning process"
+   ],
+   "page": 35
+  },
+  {
+   "id": "s43",
+   "title": "Meta-learning for data-efficiency",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Meta-learning for data-efficiency"
+   ],
+   "page": 36
+  },
+  {
+   "id": "s44",
+   "title": "Other option when missing labelled data : Data augmentation",
+   "level": 2,
+   "parent": "s43",
+   "path": [
+    "Meta-learning for data-efficiency",
+    "Other option when missing labelled data : Data augmentation"
+   ],
+   "page": 37
+  },
+  {
+   "id": "s45",
+   "title": "Explainable Neural Models",
+   "level": 2,
+   "parent": "s43",
+   "path": [
+    "Meta-learning for data-efficiency",
+    "Explainable Neural Models"
+   ],
+   "page": 38
+  },
+  {
+   "id": "s46",
+   "title": "Explainability of learned representations",
+   "level": 2,
+   "parent": "s43",
+   "path": [
+    "Meta-learning for data-efficiency",
+    "Explainability of learned representations"
+   ],
+   "page": 39
+  },
+  {
+   "id": "s47",
+   "title": "Post-modelling explainability",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Post-modelling explainability"
+   ],
+   "page": 40
+  },
+  {
+   "id": "s48",
+   "title": "Attention slices for explainability",
+   "level": 2,
+   "parent": "s47",
+   "path": [
+    "Post-modelling explainability",
+    "Attention slices for explainability"
+   ],
+   "page": 41
+  },
+  {
+   "id": "s49",
+   "title": "Attention slices for explainability",
+   "level": 2,
+   "parent": "s47",
+   "path": [
+    "Post-modelling explainability",
+    "Attention slices for explainability"
+   ],
+   "page": 42
+  },
+  {
+   "id": "s50",
+   "title": "Attention slices for explainability",
+   "level": 2,
+   "parent": "s47",
+   "path": [
+    "Post-modelling explainability",
+    "Attention slices for explainability"
+   ],
+   "page": 43
+  },
+  {
+   "id": "s51",
+   "title": "Attention slices for explainability",
+   "level": 2,
+   "parent": "s47",
+   "path": [
+    "Post-modelling explainability",
+    "Attention slices for explainability"
+   ],
+   "page": 44
+  },
+  {
+   "id": "s52",
+   "title": "References",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "References"
+   ],
+   "page": 45
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l3",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:2",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:3"
+   ]
+  },
+  {
+   "id": "s3:l6",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:4",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:5"
+   ]
+  },
+  {
+   "id": "s4:l9",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:6",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:7",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:8",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:9",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:10"
+   ]
+  },
+  {
+   "id": "s6:l21",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:16"
+   ]
+  },
+  {
+   "id": "s12:l35",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:25",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:26",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:27",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:28",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:29",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:30",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:31",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:32",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:33",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:34",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:35",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:36"
+   ]
+  },
+  {
+   "id": "s12:l48",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:38"
+   ]
+  },
+  {
+   "id": "s19:l58",
+   "section_id": "s19",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:42",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:43",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:44"
+   ]
+  },
+  {
+   "id": "s21:l72",
+   "section_id": "s21",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:52"
+   ]
+  },
+  {
+   "id": "s22:l75",
+   "section_id": "s22",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:53",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:54",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:55"
+   ]
+  },
+  {
+   "id": "s23:l81",
+   "section_id": "s23",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:56",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:57",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:58"
+   ]
+  },
+  {
+   "id": "s24:l86",
+   "section_id": "s24",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:59"
+   ]
+  },
+  {
+   "id": "s24:l88",
+   "section_id": "s24",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:61",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:62",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:63",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:64"
+   ]
+  },
+  {
+   "id": "s25:l93",
+   "section_id": "s25",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:65",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:66",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:67",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:68",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:69"
+   ]
+  },
+  {
+   "id": "s26:l99",
+   "section_id": "s26",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:70",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:71",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:72",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:73",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:74",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:75"
+   ]
+  },
+  {
+   "id": "s28:l108",
+   "section_id": "s28",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:77",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:78"
+   ]
+  },
+  {
+   "id": "s29:l112",
+   "section_id": "s29",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:79",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:80",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:81"
+   ]
+  },
+  {
+   "id": "s30:l117",
+   "section_id": "s30",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:82",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:83"
+   ]
+  },
+  {
+   "id": "s31:l122",
+   "section_id": "s31",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:84",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:85",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:86",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:87"
+   ]
+  },
+  {
+   "id": "s33:l130",
+   "section_id": "s33",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:88",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:89",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:90",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:91",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:92"
+   ]
+  },
+  {
+   "id": "s34:l138",
+   "section_id": "s34",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:93",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:94"
+   ]
+  },
+  {
+   "id": "s35:l144",
+   "section_id": "s35",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:96",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:97",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:98"
+   ]
+  },
+  {
+   "id": "s36:l148",
+   "section_id": "s36",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:99",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:100"
+   ]
+  },
+  {
+   "id": "s37:l152",
+   "section_id": "s37",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:101",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:102",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:103",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:104"
+   ]
+  },
+  {
+   "id": "s40:l166",
+   "section_id": "s40",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:114",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:115",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:116"
+   ]
+  },
+  {
+   "id": "s41:l170",
+   "section_id": "s41",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:117"
+   ]
+  },
+  {
+   "id": "s44:l192",
+   "section_id": "s44",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:133",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:134",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:135",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:136"
+   ]
+  },
+  {
+   "id": "s46:l200",
+   "section_id": "s46",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:144",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:145",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:146",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:147",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:148"
+   ]
+  },
+  {
+   "id": "s47:l208",
+   "section_id": "s47",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:155",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:156",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:157"
+   ]
+  },
+  {
+   "id": "s50:l230",
+   "section_id": "s50",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:173",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:174"
+   ]
+  },
+  {
+   "id": "s51:l233",
+   "section_id": "s51",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:175",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:176"
+   ]
+  },
+  {
+   "id": "s52:l237",
+   "section_id": "s52",
+   "ordered": false,
+   "items": [
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:177",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:178",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:179",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:180",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:181",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:182",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:183",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:184",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:185",
+    "k:41528d21-45be-42a4-b7f8-f82676ba5477:186"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "For sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Back to deep learning options"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "For sentiment analysis"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:2",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Train multilayer neural network (NN) architectures in an end-to-end fashion",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Back to deep learning options",
+     "Different ways of using NN for classification"
+    ],
+    "block_index": 3,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0002",
+    "text": "Train multilayer neural network (NN) architectures in an end-to-end fashion"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:3",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use pre-trained word vectors and learn a NN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Back to deep learning options",
+     "Different ways of using NN for classification"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0003",
+    "text": "Use pre-trained word vectors and learn a NN"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:4",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Train your own word vectors on your data",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l6",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Back to deep learning options",
+     "classifier"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0004",
+    "text": "Train your own word vectors on your data"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:5",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Re-train vectors for your task",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l6",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Back to deep learning options",
+     "classifier"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0005",
+    "text": "Re-train vectors for your task"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:6",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The best option if you have a small training dataset",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s4:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0007",
+    "text": "The best option if you have a small training dataset"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:7",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use pre-trained word vectors as input to learn a NN classifier on your data/task",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l9",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0008",
+    "text": "Use pre-trained word vectors as input to learn a NN classifier on your data/task"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "pre-trained word vectors : representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)",
+   "subject": "pre-trained word vectors",
+   "content": "representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0009",
+    "text": "pre-trained word vectors : representations learned on big unlabelled dataset, but not specific neither to the data nor to the task (ex: BERT, word2vec, glove, etc.)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:9",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "can be considered a basic transfer learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l9",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 12,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0010",
+    "text": "can be considered a basic transfer learning"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:10",
+   "kind": "DISADVANTAGE",
+   "signal": "mot évaluatif négatif",
+   "text": "drawback : pre-trained models have difficulties to deal with data that is different from the one they have been pre-trained on (ex : wikipedia data to twitter data).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s4:l9",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0011",
+    "text": "drawback : pre-trained models have difficulties to deal with data that is different from the one they have been pre-trained on (ex : wikipedia data to twitter data)."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:11",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example : data (dialogue), task (sentiment analysis)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 15,
+    "block_type": "example",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0013",
+    "text": "Example : data (dialogue), task (sentiment analysis)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:12",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "→ In Valentin Barriere, Chloé Clavel, Slim Essid : «",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 16,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0014",
+    "text": "→ In Valentin Barriere, Chloé Clavel, Slim Essid : «"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:13",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Attitude Classification in Adjacency Pairs of a Human-Agent Interaction with Hidden Conditional Random Fields », ICASSP 2018",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0015",
+    "text": "Attitude Classification in Adjacency Pairs of a Human-Agent Interaction with Hidden Conditional Random Fields », ICASSP 2018"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:14",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "→ we had about 500 utterances and we used word2vec",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "→ we had about 500 utterances and we used word2vec"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:15",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "representations learnt from a Google News corpus of 100 billions words https: //code.google.com/archive/p/word2vec/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s5",
+    "section_path": [
+     "Back to deep learning options",
+     "Use pre-trained word vectors and learn a NN classifier"
+    ],
+    "block_index": 19,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "representations learnt from a Google News corpus of 100 billions words https: //code.google.com/archive/p/word2vec/"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:16",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use pre-trained word vectors and learn a NN classifier",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l21",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s6",
+    "section_path": [
+     "Back to deep learning options",
+     "Different ways of using NN for classification"
+    ],
+    "block_index": 21,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0018",
+    "text": "Use pre-trained word vectors and learn a NN classifier"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:17",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example 1 (basic pre-training objective)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s11",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 27,
+    "block_type": "example",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0024",
+    "text": "Example 1 (basic pre-training objective)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:18",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "→ Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s11",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0025",
+    "text": "→ Data : 1,813,934 chat dialogues from EDF company → Method : word2vec using the original pre-training objective"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:19",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example 2 (specific pre-training objectives)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 31,
+    "block_type": "example",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0027",
+    "text": "Example 2 (specific pre-training objectives)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Data : 55 millions of conversations (OpenSubtitles)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0028",
+    "text": "Data : 55 millions of conversations (OpenSubtitles)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:21",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Method : transformer-based encoders using specific pre- training objectives (ex.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 33,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0029",
+    "text": "Method : transformer-based encoders using specific pre- training objectives (ex."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:22",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "identify corrupt tokens in an utterance)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 33,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0030",
+    "text": "identify corrupt tokens in an utterance)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Chapuis, E., Colombo, P., Manica, M., Labeau, M.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0031",
+    "text": "Chapuis, E., Colombo, P., Manica, M., Labeau, M."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:24",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "and Clavel, C., Hierarchical pre-training for",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0032",
+    "text": "and Clavel, C., Hierarchical pre-training for"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:25",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Can I get a beer",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Can I get a beer"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:26",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Hey",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 36,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Hey"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:27",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "did you pick a roomate",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "did you pick a roomate"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:28",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "You betcha",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "You betcha"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Is it the Italian guy",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Is it the Italian guy"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:30",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Um-m",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Um-m"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:31",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "yea right",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "yea right"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:32",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "(a) u4 is chosen to be masked.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0033",
+    "text": "(a) u4 is chosen to be masked."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Hey",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Hey"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "You betcha",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "You betcha"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "[MASK]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "[MASK]"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:36",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "[MASK] [MASK] [MASK] [MASK] [MASK]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0034",
+    "text": "[MASK] [MASK] [MASK] [MASK] [MASK]"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:37",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Um-m",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 47,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Um-m"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:38",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "yea right",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l48",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "yea right"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:39",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "(b) Corrupted tokens",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 49,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(b) Corrupted tokens"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:40",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "sequence labelling in spoken dialog.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "sequence labelling in spoken dialog."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:41",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2020",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s12",
+    "section_path": [
+     "Back to deep learning options",
+     "Fine-tune vectors on your data - unsupervised transfer learning"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2020"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:42",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Why fine-tuning representations for sentiment analysis?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s19",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 58,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0043",
+    "text": "Why fine-tuning representations for sentiment analysis?"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:43",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "happy » and « sad » will have similar representations as they occur in similar context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s19",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0044",
+    "text": "happy » and « sad » will have similar representations as they occur in similar context"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Need to learn representations able to better distinguish the two words",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s19:l58",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s19",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0045",
+    "text": "Need to learn representations able to better distinguish the two words"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:45",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Drawback of fine-tuning :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 62,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0047",
+    "text": "Drawback of fine-tuning :"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:46",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Illustration for sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 63,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0048",
+    "text": "Illustration for sentiment analysis"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:47",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Pretrained word vectors for words in the test set",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 64,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0049",
+    "text": "Pretrained word vectors for words in the test set"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:48",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Word vectors fine-tuned for sentiment analysis during the training for words in the test set",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 67,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0050",
+    "text": "Word vectors fine-tuned for sentiment analysis during the training for words in the test set"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Pre-trained vectors for words (here television)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 68,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0051",
+    "text": "Pre-trained vectors for words (here television)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:50",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "that do not appear in the training set used for",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 69,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "that do not appear in the training set used for"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:51",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "fine-tuning do not change",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s20",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Fine-tune vectors for your task -- transfer learning"
+    ],
+    "block_index": 70,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "fine-tuning do not change"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:52",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "\"learning tasks in parallel while using a shared representation ; what is learned for each task can help other tasks be learned better.\" from Caruana, R., 1997. Multitask learning. Machine learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l72",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s21",
+    "section_path": [
+     "Multi-task learning"
+    ],
+    "block_index": 72,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "\"learning tasks in parallel while using a shared representation ; what is learned for each task can help other tasks be learned better.\" from Caruana, R., 1997. Multitask learning. Machine learning"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:53",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "SSWEu : different tasks/training objectives to integrate the sentiment information of tweets.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0056",
+    "text": "SSWEu : different tasks/training objectives to integrate the sentiment information of tweets."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:54",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Syntactic : Optimize the prediction of language model score (probability of the n- gram)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0057",
+    "text": "Syntactic : Optimize the prediction of language model score (probability of the n- gram)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:55",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Sentiment : Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l75",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Example for sentiment analysis"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0058",
+    "text": "Sentiment : Optimize the prediction of sentiment score of the n-gram so that it should be consistent with the gold polarity annotation of sentence"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ameeta Agrawal, Aijun An, and Manos Papagelis. 2018. Learning emotion-enriched word representations. In COLING 2018, pages 950– 961.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s23",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Other references for sentiment word embeddings"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ameeta Agrawal, Aijun An, and Manos Papagelis. 2018. Learning emotion-enriched word representations. In COLING 2018, pages 950– 961."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:57",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Peng Xu, Andrea Madotto, Chien-Sheng Wu, Ji Ho Park, and Pascale Fung. Emo2Vec: Learning generalized emotion representation by multitask training. In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s23",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Other references for sentiment word embeddings"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Peng Xu, Andrea Madotto, Chien-Sheng Wu, Ji Ho Park, and Pascale Fung. Emo2Vec: Learning generalized emotion representation by multitask training. In Proceedings of the 9th Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis, ACL 2018."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:58",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, and Sune Lehmann. Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm. EMNLP 2017.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s23:l81",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s23",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Other references for sentiment word embeddings"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Bjarke Felbo, Alan Mislove, Anders Søgaard, Iyad Rahwan, and Sune Lehmann. Using millions of emoji occurrences to learn any-domain representations for detecting sentiment, emotion and sarcasm. EMNLP 2017."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:59",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ten tasks : question answering, machine translation,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l86",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0069",
+    "text": "Ten tasks : question answering, machine translation,"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:60",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "summarization, natural language inference, sentiment analysis, semantic role labeling, relation extraction, goal-oriented dialogue, semantic parsing, and commonsense pronoun resolution.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 87,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0070",
+    "text": "summarization, natural language inference, sentiment analysis, semantic role labeling, relation extraction, goal-oriented dialogue, semantic parsing, and commonsense pronoun resolution."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:61",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "all tasks are cast as question answering over a context.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0071",
+    "text": "all tasks are cast as question answering over a context."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:62",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Question : Is this sentence positive or negative ?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0072",
+    "text": "Question : Is this sentence positive or negative ?"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:63",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Context : A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "1930",
+   "unit": "s",
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l88",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0073",
+    "text": "Context : A stirring, funny and finally transporting re-imagining of Beauty and the Beast and 1930s horror film."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:64",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Answer : positive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s24",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Answer : positive"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "use of a multitask question answering network (MQAN) that jointly learns all tasks without any task-specific modules or parameters.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s25",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 93,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0075",
+    "text": "use of a multitask question answering network (MQAN) that jointly learns all tasks without any task-specific modules or parameters."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:66",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Inputs : question and context ; Output : answer",
+   "subject": "Inputs",
+   "content": "question and context ; Output : answer",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s25",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0076",
+    "text": "Inputs : question and context ; Output : answer"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Results",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s25",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 95,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Results"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:68",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "learn to generalize beyond the specific domains for each of the ten tasks (ex. sentiment analysis on new corpora)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s25",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 96,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "learn to generalize beyond the specific domains for each of the ten tasks (ex. sentiment analysis on new corpora)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:69",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "make learning completely new tasks easier (ex. Named Entity Recognition)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s25:l93",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s25",
+    "section_path": [
+     "Example for sentiment analysis",
+     "Another example of multi-task learning for NLP"
+    ],
+    "block_index": 97,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "make learning completely new tasks easier (ex. Named Entity Recognition)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:70",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "on fine-tuning :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 99,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "on fine-tuning :"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:71",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "https://ruder.io/ recent-advances-lm-fine-tuning/index.html",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 100,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "https://ruder.io/ recent-advances-lm-fine-tuning/index.html"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:72",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "on transfer learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 101,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "on transfer learning"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:73",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "https://ieeexplore.ieee.org/document/5288526",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 102,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "https://ieeexplore.ieee.org/document/5288526"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:74",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "on multi-task learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 103,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "on multi-task learning"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:75",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "https://www.youtube.com/watch?v=11bEQ6waefY&t= 171s&ab_channel=WASPResearchProgram (Multi Task Learning in Natural Language Processing - Barbara Plank)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "171",
+   "unit": "s",
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l99",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s26",
+    "section_path": [
+     "To go further"
+    ],
+    "block_index": 104,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0081",
+    "text": "https://www.youtube.com/watch?v=11bEQ6waefY&t= 171s&ab_channel=WASPResearchProgram (Multi Task Learning in Natural Language Processing - Barbara Plank)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:76",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Convolutional Neural Networks and Recurrent neural networks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s27",
+    "section_path": [
+     "Example of use of NN for NLP"
+    ],
+    "block_index": 106,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0083",
+    "text": "Convolutional Neural Networks and Recurrent neural networks"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:77",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Variation of multilayer perceptrons designed to require minimal preprocessing and using convolutional layers",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l108",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s28",
+    "section_path": [
+     "Convolutional Neural Networks"
+    ],
+    "block_index": 108,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0085",
+    "text": "Variation of multilayer perceptrons designed to require minimal preprocessing and using convolutional layers"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:78",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "In computer vision, the network is able to learn the filters",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l108",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s28",
+    "section_path": [
+     "Convolutional Neural Networks"
+    ],
+    "block_index": 109,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0086",
+    "text": "In computer vision, the network is able to learn the filters"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:79",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Convolution Layer : result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window",
+   "subject": "Convolution Layer",
+   "content": "result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l112",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s29",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 112,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0088",
+    "text": "Convolution Layer : result of moving a sliding window over a sentence each layer and then applying the same convolution filter to each window"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:80",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "From Johnson, R., & Zhang, T. (2014). Effective use of word order for text categorization with convolutional neural networks.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l112",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s29",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 114,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "From Johnson, R., & Zhang, T. (2014). Effective use of word order for text categorization with convolutional neural networks."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:81",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Pooling layer : to perform dimension reduction",
+   "subject": "Pooling layer",
+   "content": "to perform dimension reduction",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l112",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s29",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 115,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0091",
+    "text": "Pooling layer : to perform dimension reduction"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:82",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "CNN input for NLP : matrix representing a sentence",
+   "subject": "CNN input for NLP",
+   "content": "matrix representing a sentence",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s30:l117",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s30",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 117,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0093",
+    "text": "CNN input for NLP : matrix representing a sentence"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:83",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "(nlines = nwords,ncolumns = sizeembeddings)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s30:l117",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s30",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 118,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0094",
+    "text": "(nlines = nwords,ncolumns = sizeembeddings)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:84",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Convolutional layers extract local features around each window of the given sequence of words",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l122",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s31",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 122,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0096",
+    "text": "Convolutional layers extract local features around each window of the given sequence of words"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:85",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Pooling layer : gather representations into a global representation",
+   "subject": "Pooling layer",
+   "content": "gather representations into a global representation",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l122",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s31",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 123,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0097",
+    "text": "Pooling layer : gather representations into a global representation"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:86",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "+ CNN can model semantic clues in contextual windows",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l122",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s31",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 124,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0098",
+    "text": "+ CNN can model semantic clues in contextual windows"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:87",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "CNN have difficulty to preserve sequential orders and to model long-term contextual information",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l122",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s31",
+    "section_path": [
+     "Convolutional Neural Networks",
+     "Convolutional Neural Networks for NLP"
+    ],
+    "block_index": 125,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0099",
+    "text": "CNN have difficulty to preserve sequential orders and to model long-term contextual information"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:88",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Task : Aspect-level sentiment classification : given",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l130",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s33",
+    "section_path": [
+     "Convolutional networks for NLP",
+     "CNN and Aspect-Based Sentiment Analysis"
+    ],
+    "block_index": 130,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0102",
+    "text": "Task : Aspect-level sentiment classification : given"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:89",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "a sentence s = [w1,w2,...,wi,...,wn] and",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s33",
+    "section_path": [
+     "Convolutional networks for NLP",
+     "CNN and Aspect-Based Sentiment Analysis"
+    ],
+    "block_index": 131,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0103",
+    "text": "a sentence s = [w1,w2,...,wi,...,wn] and"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:90",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "an aspect target t = [wi , wi + 1, ..., wi + m − 1].",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s33",
+    "section_path": [
+     "Convolutional networks for NLP",
+     "CNN and Aspect-Based Sentiment Analysis"
+    ],
+    "block_index": 132,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0104",
+    "text": "an aspect target t = [wi , wi + 1, ..., wi + m − 1]."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:91",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The goal is to classify whether the sentiment towards the aspect in the sentence is positive, negative, or neutral. Here aspect terms are given.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l130",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s33",
+    "section_path": [
+     "Convolutional networks for NLP",
+     "CNN and Aspect-Based Sentiment Analysis"
+    ],
+    "block_index": 133,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "The goal is to classify whether the sentiment towards the aspect in the sentence is positive, negative, or neutral. Here aspect terms are given."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:92",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Method : Parametrizing filters using aspect terms",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l130",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s33",
+    "section_path": [
+     "Convolutional networks for NLP",
+     "CNN and Aspect-Based Sentiment Analysis"
+    ],
+    "block_index": 134,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0107",
+    "text": "Method : Parametrizing filters using aspect terms"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:93",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Read inputs xt to accumulate state ht and predict outputs yt.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l138",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s34",
+    "section_path": [
+     "Recurrent Neural Networks"
+    ],
+    "block_index": 138,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0109",
+    "text": "Read inputs xt to accumulate state ht and predict outputs yt."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:94",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Variants : LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s34:l138",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s34",
+    "section_path": [
+     "Recurrent Neural Networks"
+    ],
+    "block_index": 140,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0110",
+    "text": "Variants : LSTM networks (Long Short Term Memory Networks) in order to better control the flow of information2, RNN using gating mechanisms such as GRU (Gated Recurrent Units)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:95",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[Attention]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 27,
+    "section_id": "s35",
+    "section_path": [
+     "Recurrent Neural Networks",
+     "Recurrent Neural Networks for ABSA"
+    ],
+    "block_index": 142,
+    "block_type": "box",
+    "sentence_id": null,
+    "text": "[Attention]"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:96",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "use of bi-directional Gated Recurrent Units",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l144",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s35",
+    "section_path": [
+     "Recurrent Neural Networks",
+     "Recurrent Neural Networks for ABSA"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0112",
+    "text": "use of bi-directional Gated Recurrent Units"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:97",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "predict the sentiment polarity of a sentence or paragraph corresponding to a given aspect",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l144",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s35",
+    "section_path": [
+     "Recurrent Neural Networks",
+     "Recurrent Neural Networks for ABSA"
+    ],
+    "block_index": 145,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0113",
+    "text": "predict the sentiment polarity of a sentence or paragraph corresponding to a given aspect"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:98",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "aspect attention extracts the aspect- related information to guide the sentiment attention to better allocate aspect-specific sentiment words (aspect (ex. screen) ̸= aspect terms (ex. display, resolution))",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s35:l144",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 27,
+    "section_id": "s35",
+    "section_path": [
+     "Recurrent Neural Networks",
+     "Recurrent Neural Networks for ABSA"
+    ],
+    "block_index": 146,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "aspect attention extracts the aspect- related information to guide the sentiment attention to better allocate aspect-specific sentiment words (aspect (ex. screen) ̸= aspect terms (ex. display, resolution))"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:99",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l148",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s36",
+    "section_path": [
+     "Recursive tensor network"
+    ],
+    "block_index": 148,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0117",
+    "text": "Another generalization of recurrent networks learning deep tree structure rather than the chain-like structure of RNN"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:100",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "R. Socher, A. Perelygin, J. Wu, J. Chuang, C. D. Manning, A. Y. Ng, and C. Potts, Recursive deep models for semantic compositionality over a sentiment treebank, EMNLP 2013",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l148",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 28,
+    "section_id": "s36",
+    "section_path": [
+     "Recursive tensor network"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "R. Socher, A. Perelygin, J. Wu, J. Chuang, C. D. Manning, A. Y. Ng, and C. Potts, Recursive deep models for semantic compositionality over a sentiment treebank, EMNLP 2013"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:101",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Database : Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l152",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s37",
+    "section_path": [
+     "Recursive deep models"
+    ],
+    "block_index": 152,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0120",
+    "text": "Database : Treebank Sentiment sentences of movie reviews parsed with the Stanford parser and represented by a tree"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:102",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Each node of the tree is labelled in (-, +,0) to provide the structure that is required for the training of a recursive model",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l152",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s37",
+    "section_path": [
+     "Recursive deep models"
+    ],
+    "block_index": 153,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0121",
+    "text": "Each node of the tree is labelled in (-, +,0) to provide the structure that is required for the training of a recursive model"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:103",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Training step : learning g function that compute the upper outputs in the binary tree",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l152",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s37",
+    "section_path": [
+     "Recursive deep models"
+    ],
+    "block_index": 155,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0122",
+    "text": "Training step : learning g function that compute the upper outputs in the binary tree"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:104",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Decision step : recursively apply the activation functions :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l152",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s37",
+    "section_path": [
+     "Recursive deep models"
+    ],
+    "block_index": 156,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0123",
+    "text": "Decision step : recursively apply the activation functions :"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:105",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "A simple way to compute a distributed representation for a sentence is to add up distributed",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 158,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "A simple way to compute a distributed representation for a sentence is to add up distributed"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:106",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "representations of the words in that sentence.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 159,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "representations of the words in that sentence."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:107",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Consider a sentence s = (w1, .",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 159,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0125",
+    "text": "Consider a sentence s = (w1, ."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:108",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": ".",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 159,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:109",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": ".",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 159,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:110",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": ", wM) of M words, and a linear sentiment analysis model parametrized by the vector w in which the predicted sentiment is",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 31,
+    "section_id": "s38",
+    "section_path": [
+     "Practice"
+    ],
+    "block_index": 159,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0126",
+    "text": ", wM) of M words, and a linear sentiment analysis model parametrized by the vector w in which the predicted sentiment is"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:111",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Meta-learning and data augmentation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 32,
+    "section_id": "s39",
+    "section_path": [
+     "Practice",
+     "New trends for Data-efficient Neural Models"
+    ],
+    "block_index": 162,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0128",
+    "text": "Meta-learning and data augmentation"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:112",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Gaël Guibon, Matthieu Labeau, Hélène Flamein, Luce Lefeuvre and Chloé Clavel, Meta-learning for Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories, Workshop",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s40",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 164,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0130",
+    "text": "Gaël Guibon, Matthieu Labeau, Hélène Flamein, Luce Lefeuvre and Chloé Clavel, Meta-learning for Classifying Previously Unseen Data Source into Previously Unseen Emotional Categories, Workshop"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:113",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "MetaNLP at ACL (2021)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 33,
+    "section_id": "s40",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 165,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "MetaNLP at ACL (2021)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:114",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Motivation : our SNCF partner provides a large dataset of chat conversations without emotion labels. We want to build a model with only a few set of annotated samples.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 33,
+    "section_id": "s40",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 166,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Motivation : our SNCF partner provides a large dataset of chat conversations without emotion labels. We want to build a model with only a few set of annotated samples."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:115",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Labelled data are not in a sufficient quantity to be able to fine- tune the model for the classification of emotions.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l166",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s40",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 167,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0133",
+    "text": "Labelled data are not in a sufficient quantity to be able to fine- tune the model for the classification of emotions."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:116",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "But other data labelled in a similar (but not the same) category set are available",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 33,
+    "section_id": "s40",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 168,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0134",
+    "text": "But other data labelled in a similar (but not the same) category set are available"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:117",
+   "kind": "UNKNOWN",
+   "signal": "indices contradictoires : ADVANTAGE, PROCEDURE",
+   "text": "Idea: take advantage of the models associated with a set of emotion categories and learned on previous data to model new emotion categories for our new data.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s41:l170",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 170,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0136",
+    "text": "Idea: take advantage of the models associated with a set of emotion categories and learned on previous data to model new emotion categories for our new data."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:118",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Meta-learning",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 172,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Meta-learning"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:119",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Models meta-learnt on GoEmotions (reddit)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 174,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0137",
+    "text": "Models meta-learnt on GoEmotions (reddit)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:120",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "And tested on DailyDialog",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 175,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0138",
+    "text": "And tested on DailyDialog"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:121",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "For annoyance, nervousness, amusement, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 176,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0139",
+    "text": "For annoyance, nervousness, amusement, etc."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:122",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "For the detection of the big six (fear, anger, disgust, surprise, joy, sadne",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s41",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 177,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0140",
+    "text": "For the detection of the big six (fear, anger, disgust, surprise, joy, sadne"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:123",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Support Set Meta-information",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 181,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Support Set Meta-information"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:124",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Query set",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 182,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Query set"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:125",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Emotions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 184,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Emotions"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:126",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "For the detection of the big six (fear, anger, disgust, surprise, joy, sadness)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 185,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0143",
+    "text": "For the detection of the big six (fear, anger, disgust, surprise, joy, sadness)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:127",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "For annoyance, nervousness, amusement,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 186,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "For annoyance, nervousness, amusement,"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:128",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 36,
+    "section_id": "s43",
+    "section_path": [
+     "Meta-learning for data-efficiency"
+    ],
+    "block_index": 187,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "etc."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:129",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Jalalzai, Hamid, Pierre Colombo, Chloé Clavel, Eric Gaussier, Giovanna Varni, Emmanuel Vignon, and",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 189,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0146",
+    "text": "Jalalzai, Hamid, Pierre Colombo, Chloé Clavel, Eric Gaussier, Giovanna Varni, Emmanuel Vignon, and"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:130",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Anne Sabourin",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 190,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Anne Sabourin"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:131",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "« Heavy-tailed Representations, Text Polarity Classification and Data Augmentation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 191,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0147",
+    "text": "« Heavy-tailed Representations, Text Polarity Classification and Data Augmentation."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:132",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "» Neurips 2020",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 191,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "» Neurips 2020"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:133",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "General principle:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s44:l192",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 192,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "General principle:"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:134",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Artificial increase of the amount of data by generating new data points before training the models",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s44:l192",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 193,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0148",
+    "text": "Artificial increase of the amount of data by generating new data points before training the models"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:135",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Here:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s44:l192",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 194,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Here:"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:136",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "From data annotated in sentiments (positive/negative), generate new data conditionally to each category-> build a more relevant training set with more variabilities and « extreme » sentiments",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s44:l192",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s44",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Other option when missing labelled data : Data augmentation"
+    ],
+    "block_index": 195,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0149",
+    "text": "From data annotated in sentiments (positive/negative), generate new data conditionally to each category-> build a more relevant training set with more variabilities and « extreme » sentiments"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:137",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Dinkar, T., P.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 198,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Dinkar, T., P."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:138",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Colombo, M.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 198,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Colombo, M."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:139",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Labeau, and C.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 198,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Labeau, and C."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:140",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Clavel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 198,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Clavel."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:141",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "« The importance of fillers for text representations of",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 198,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "« The importance of fillers for text representations of"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:142",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "speech transcripts.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 199,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "speech transcripts."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:143",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "» EMNLP (2020).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 199,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "» EMNLP (2020)."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:144",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Investigating the information encoded in textual representations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s46:l200",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 200,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0153",
+    "text": "Investigating the information encoded in textual representations"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:145",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Focus on spoken transcripts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s46:l200",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 201,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0154",
+    "text": "Focus on spoken transcripts"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:146",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Bert representation : contextualized word embeddings",
+   "subject": "Bert representation",
+   "content": "contextualized word embeddings",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s46:l200",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 202,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0155",
+    "text": "Bert representation : contextualized word embeddings"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:147",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Investigate what information about fillers is encoded in such vectors A : Can I borrow that book? B : ...{Fum} ...all right.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s46:l200",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 203,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Investigate what information about fillers is encoded in such vectors A : Can I borrow that book? B : ...{Fum} ...all right."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:148",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Investigate how it impacts tasks corresponding to the detection of speaker states (level of confidence, sentiment)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s46:l200",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s46",
+    "section_path": [
+     "Meta-learning for data-efficiency",
+     "Explainability of learned representations"
+    ],
+    "block_index": 204,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0158",
+    "text": "Investigate how it impacts tasks corresponding to the detection of speaker states (level of confidence, sentiment)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:149",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Hemamou, L., Felhi, G., Martin, J.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 206,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0160",
+    "text": "Hemamou, L., Felhi, G., Martin, J."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:150",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "C., Clavel, C.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 206,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "C., Clavel, C."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:151",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "(2019).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 206,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(2019)."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:152",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Slices of Attention in Asynchronous Video Job",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 206,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0161",
+    "text": "Slices of Attention in Asynchronous Video Job"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:153",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Interviews.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 207,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Interviews."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:154",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ACII 2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 207,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ACII 2019"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:155",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "a method for analysing the attention mechanisms implemented within the different layers of a neural network...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s47:l208",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 208,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0162",
+    "text": "a method for analysing the attention mechanisms implemented within the different layers of a neural network..."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:156",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "to identify the moments of the interview that are important for the network (attention slices)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s47:l208",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 209,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0163",
+    "text": "to identify the moments of the interview that are important for the network (attention slices)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:157",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Data analysis methods for the analysis of these attention slices to characterise their content in terms of social signals (lip-smacking, speech tics, hesitations, etc.).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s47:l208",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 210,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0164",
+    "text": "Data analysis methods for the analysis of these attention slices to characterise their content in terms of social signals (lip-smacking, speech tics, hesitations, etc.)."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:158",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Hemamou et al.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 41,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 212,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Hemamou et al."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:159",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2020.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 41,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 212,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2020."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:160",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Multimodal Hierarchical Attention Neural Network: Looking for",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s47",
+    "section_path": [
+     "Post-modelling explainability"
+    ],
+    "block_index": 212,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0165",
+    "text": "Multimodal Hierarchical Attention Neural Network: Looking for"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:161",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 215,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0167",
+    "text": "Data: Asynchronous job interviews Large scale database obtained via a platform: 7095 candidates, 558 hours"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:162",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Labels : recruiter assessments of hirability on the platform",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 217,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0168",
+    "text": "Labels : recruiter assessments of hirability on the platform"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:163",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Motivation:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 218,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Motivation:"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:164",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Interpreting deep learning models to provide tracks for explaining recruiters’ decision and feedback on social signals for candidates",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 219,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0169",
+    "text": "Interpreting deep learning models to provide tracks for explaining recruiters’ decision and feedback on social signals for candidates"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:165",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Candidates Behaviour which Impact Recruiter’s Decision.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 220,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0170",
+    "text": "Candidates Behaviour which Impact Recruiter’s Decision."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:166",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "IEEE TaffC 2021",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 41,
+    "section_id": "s48",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 220,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "IEEE TaffC 2021"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:167",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "HireNet Model:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 42,
+    "section_id": "s49",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 222,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "HireNet Model:"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:168",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Gated Multimodal Units (merge text, audio, visual features)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 42,
+    "section_id": "s49",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 223,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0172",
+    "text": "Gated Multimodal Units (merge text, audio, visual features)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:169",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Sequentiality of job interview modelled via Bidirectional Gated Recurrent Units Two levels of hierarchy: answer and interview Attention mechanisms to add contextual cues (types of jobs and questions)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 42,
+    "section_id": "s49",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 224,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0173",
+    "text": "Sequentiality of job interview modelled via Bidirectional Gated Recurrent Units Two levels of hierarchy: answer and interview Attention mechanisms to add contextual cues (types of jobs and questions)"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:170",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "F1-score of HireNet: 0.69",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 42,
+    "section_id": "s49",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 225,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0174",
+    "text": "F1-score of HireNet: 0.69"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:171",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Method for explainability: analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview",
+   "subject": "Method for explainability",
+   "content": "analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 43,
+    "section_id": "s50",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 228,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0176",
+    "text": "Method for explainability: analyzing attention mechanisms to highlight the salient moments and their content in terms of social cues during the job interview"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:172",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "Results: What is impacting recruiters decision?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 43,
+    "section_id": "s50",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 229,
+    "block_type": "paragraph",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0177",
+    "text": "Results: What is impacting recruiters decision?"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:173",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Modality : Audio > Language > Video",
+   "subject": "Modality",
+   "content": "Audio > Language > Video",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s50:l230",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 43,
+    "section_id": "s50",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 230,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0178",
+    "text": "Modality : Audio > Language > Video"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:174",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Temporal explainability: Attention slices tend to occur at the beginning and at the end of an answer",
+   "subject": "Temporal explainability",
+   "content": "Attention slices tend to occur at the beginning and at the end of an answer",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s50:l230",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 43,
+    "section_id": "s50",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 231,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0179",
+    "text": "Temporal explainability: Attention slices tend to occur at the beginning and at the end of an answer"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:175",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Social cues : features characterizing the attention slices",
+   "subject": "Social cues",
+   "content": "features characterizing the attention slices",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s51:l233",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 44,
+    "section_id": "s51",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 233,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0181",
+    "text": "Social cues : features characterizing the attention slices"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:176",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "ex. breathing, fillers, activation of some action units:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s51:l233",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 44,
+    "section_id": "s51",
+    "section_path": [
+     "Post-modelling explainability",
+     "Attention slices for explainability"
+    ],
+    "block_index": 234,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ex. breathing, fillers, activation of some action units:"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:177",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. Deep learning. MIT press, 2016.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 237,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Goodfellow, Ian, Yoshua Bengio, and Aaron Courville. Deep learning. MIT press, 2016."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:178",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Mikolov, Tomas, et al. \"Distributed representations of words and phrases and their compositionality.\" Advances in neural information processing systems. 2013.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 238,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Mikolov, Tomas, et al. \"Distributed representations of words and phrases and their compositionality.\" Advances in neural information processing systems. 2013."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:179",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Lecture from Stanford http://cs224d.stanford.edu/lecture_notes/notes1.pdf",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 239,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0185",
+    "text": "Lecture from Stanford http://cs224d.stanford.edu/lecture_notes/notes1.pdf"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:180",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Collobert, R., Weston, J., Bottou, L., Karlen, M., Kavukcuoglu, K., & Kuksa, P. (2011). Natural language processing (almost) from scratch. Journal of Machine Learning Research, 12(Aug), 2493-2537.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 240,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Collobert, R., Weston, J., Bottou, L., Karlen, M., Kavukcuoglu, K., & Kuksa, P. (2011). Natural language processing (almost) from scratch. Journal of Machine Learning Research, 12(Aug), 2493-2537."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:181",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Goldberg, Yoav. \"A primer on neural network models for natural language processing.\" Journal of Artificial Intelligence Research 57 (2016) : 345-420.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 241,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Goldberg, Yoav. \"A primer on neural network models for natural language processing.\" Journal of Artificial Intelligence Research 57 (2016) : 345-420."
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:182",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Lectures from Oxford : https://github.com/oxford-cs-deepnlp-2017/lectures",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 242,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0190",
+    "text": "Lectures from Oxford : https://github.com/oxford-cs-deepnlp-2017/lectures"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:183",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Tools :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 243,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Tools :"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:184",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "word2vec from Google https://code.google.com/p/word2vec",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 244,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0191",
+    "text": "word2vec from Google https://code.google.com/p/word2vec"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:185",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "tutorial from tensorflow https://www.tensorflow.org/tutorials/word2vec",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 245,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0192",
+    "text": "tutorial from tensorflow https://www.tensorflow.org/tutorials/word2vec"
+   }
+  },
+  {
+   "id": "k:41528d21-45be-42a4-b7f8-f82676ba5477:186",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Other representation : Glove http://nlp.stanford.edu/projects/glove/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s52:l237",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 45,
+    "section_id": "s52",
+    "section_path": [
+     "References"
+    ],
+    "block_index": 246,
+    "block_type": "list",
+    "sentence_id": "41528d21-45be-42a4-b7f8-f82676ba5477::0193",
+    "text": "Other representation : Glove http://nlp.stanford.edu/projects/glove/"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "pre-trained word vectors",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8"
+  },
+  {
+   "kind": "defines",
+   "a": "Inputs",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:66",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:66"
+  },
+  {
+   "kind": "defines",
+   "a": "Convolution Layer",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:79",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:79"
+  },
+  {
+   "kind": "defines",
+   "a": "Pooling layer",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:81",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:81"
+  },
+  {
+   "kind": "defines",
+   "a": "CNN input for NLP",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:82",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:82"
+  },
+  {
+   "kind": "defines",
+   "a": "Pooling layer",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:85",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:85"
+  },
+  {
+   "kind": "defines",
+   "a": "Bert representation",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:146",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:146"
+  },
+  {
+   "kind": "defines",
+   "a": "Method for explainability",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:171",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:171"
+  },
+  {
+   "kind": "defines",
+   "a": "Modality",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:173",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:173"
+  },
+  {
+   "kind": "defines",
+   "a": "Temporal explainability",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:174",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:174"
+  },
+  {
+   "kind": "defines",
+   "a": "Social cues",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:175",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:175"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:2",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:3",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:4",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:5",
+   "evidence": "s3:l6"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:6",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:7",
+   "evidence": "s4:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:7",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8",
+   "evidence": "s4:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:9",
+   "evidence": "s4:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:9",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:10",
+   "evidence": "s4:l9"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:25",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:26",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:26",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:27",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:27",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:28",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:28",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:29",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:29",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:30",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:30",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:31",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:31",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:32",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:32",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:33",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:33",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:34",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:34",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:35",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:35",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:36",
+   "evidence": "s12:l35"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:42",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:43",
+   "evidence": "s19:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:43",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:44",
+   "evidence": "s19:l58"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:53",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:54",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:54",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:55",
+   "evidence": "s22:l75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:56",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:57",
+   "evidence": "s23:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:57",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:58",
+   "evidence": "s23:l81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:61",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:62",
+   "evidence": "s24:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:62",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:63",
+   "evidence": "s24:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:63",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:64",
+   "evidence": "s24:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:65",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:66",
+   "evidence": "s25:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:66",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:67",
+   "evidence": "s25:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:67",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:68",
+   "evidence": "s25:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:68",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:69",
+   "evidence": "s25:l93"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:70",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:71",
+   "evidence": "s26:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:71",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:72",
+   "evidence": "s26:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:72",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:73",
+   "evidence": "s26:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:73",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:74",
+   "evidence": "s26:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:74",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:75",
+   "evidence": "s26:l99"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:77",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:78",
+   "evidence": "s28:l108"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:79",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:80",
+   "evidence": "s29:l112"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:80",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:81",
+   "evidence": "s29:l112"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:82",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:83",
+   "evidence": "s30:l117"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:84",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:85",
+   "evidence": "s31:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:85",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:86",
+   "evidence": "s31:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:86",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:87",
+   "evidence": "s31:l122"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:88",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:89",
+   "evidence": "s33:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:89",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:90",
+   "evidence": "s33:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:90",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:91",
+   "evidence": "s33:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:91",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:92",
+   "evidence": "s33:l130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:93",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:94",
+   "evidence": "s34:l138"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:96",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:97",
+   "evidence": "s35:l144"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:97",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:98",
+   "evidence": "s35:l144"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:99",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:100",
+   "evidence": "s36:l148"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:101",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:102",
+   "evidence": "s37:l152"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:102",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:103",
+   "evidence": "s37:l152"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:103",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:104",
+   "evidence": "s37:l152"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:114",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:115",
+   "evidence": "s40:l166"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:115",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:116",
+   "evidence": "s40:l166"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:133",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:134",
+   "evidence": "s44:l192"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:134",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:135",
+   "evidence": "s44:l192"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:135",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:136",
+   "evidence": "s44:l192"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:144",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:145",
+   "evidence": "s46:l200"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:145",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:146",
+   "evidence": "s46:l200"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:146",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:147",
+   "evidence": "s46:l200"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:147",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:148",
+   "evidence": "s46:l200"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:155",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:156",
+   "evidence": "s47:l208"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:156",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:157",
+   "evidence": "s47:l208"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:173",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:174",
+   "evidence": "s50:l230"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:175",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:176",
+   "evidence": "s51:l233"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:177",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:178",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:178",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:179",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:179",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:180",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:180",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:181",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:181",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:182",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:182",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:183",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:183",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:184",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:184",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:185",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:41528d21-45be-42a4-b7f8-f82676ba5477:185",
+   "b": "k:41528d21-45be-42a4-b7f8-f82676ba5477:186",
+   "evidence": "s52:l237"
+  },
+  {
+   "kind": "parent",
+   "a": "pre-trained word vectors",
+   "b": "s5",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8"
+  },
+  {
+   "kind": "parent",
+   "a": "pre-trained word vectors",
+   "b": "s8",
+   "evidence": "k:41528d21-45be-42a4-b7f8-f82676ba5477:8"
+  }
+ ],
+ "stats": {
+  "unites": 186,
+  "par_categorie": {
+   "UNKNOWN": 103,
+   "PROCEDURE": 13,
+   "FACT": 53,
+   "DEFINITION": 11,
+   "DISADVANTAGE": 1,
+   "EXAMPLE": 4,
+   "NUMERIC": 1
+  },
+  "unknown": 103,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 43,
+   "élément de liste nominal, sans indice": 23,
+   "bruit : adresse web": 9,
+   "annonce d'une liste (« … : »)": 6,
+   "référence bibliographique": 6,
+   "partie méta (plan, objectifs, références)": 5,
+   "question posée par le cours": 3,
+   "citation (exemple cité)": 3,
+   "bruit : mots déformés par l'OCR": 3,
+   "indices contradictoires : ADVANTAGE, PROCEDURE": 1,
+   "code": 1
+  },
+  "sections": 52,
+  "listes": 31,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 11,
+   "sibling": 75,
+   "parent": 2
+  },
+  "blocs_texte": 166,
+  "blocs_couverts": 166,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5860215053763441,
+  "secondes": 0.057
+ }
+}

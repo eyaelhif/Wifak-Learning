@@ -186,6 +186,17 @@
 
           <div class="ai-analysis-preview" *ngIf="aiAnalysis">
             <span class="preview-label">Résultat de l'analyse</span>
+
+            <!-- Étape suivante mise en avant : relire les diapositives avant de publier -->
+            <a class="slides-cta" [routerLink]="['/admin/courses', courseId, 'slides']">
+              <span class="slides-cta-icon"><i class="ni ni-tv-2"></i></span>
+              <span class="slides-cta-text">
+                <span class="slides-cta-badge">Étape recommandée avant de publier</span>
+                <strong>Relire et corriger les diapositives</strong>
+                <small>Comparez chaque diapositive avec le PDF d'origine et corrigez ce que l'IA a mal lu.</small>
+              </span>
+              <span class="slides-cta-go">Ouvrir <i class="fas fa-arrow-right"></i></span>
+            </a>
             <div class="ai-metrics">
               <span>{{ aiAnalysis.language | uppercase }}</span>
               <span>{{ aiAnalysis.confidence }} % OCR</span>

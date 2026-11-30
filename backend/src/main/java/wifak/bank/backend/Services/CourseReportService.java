@@ -710,9 +710,7 @@ public class CourseReportService {
             }
             int chapters = json.path("chapters").size();
             int quiz = json.path("quiz").size();
-            int cards = json.path("flashcards").size();
-            return chapters + " chapitre" + plural(chapters) + " · " + quiz + " question" + plural(quiz)
-                    + " · " + cards + " fiche" + plural(cards);
+            return chapters + " chapitre" + plural(chapters) + " · " + quiz + " question" + plural(quiz);
         }
 
         private String languageText() {

@@ -1,0 +1,14 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+9c433eac-4068-42f4-a4be-109f58a8ee97::0000,1,Les principes éthiques de l’IA,NON_IMPORTANT,0.002,,,,éthiques de l’IA,Les principes éthiques de l’IA
+9c433eac-4068-42f4-a4be-109f58a8ee97::0001,2,La transparence :,NON_IMPORTANT,0.0,,,,transparence,La transparence :
+9c433eac-4068-42f4-a4be-109f58a8ee97::0002,2,La transparence :,NON_IMPORTANT,0.41,PROCESS,PROCESS,MEDIUM,transparence,Expliquer clairement le fonctionnement et les décisions de l’IA.
+9c433eac-4068-42f4-a4be-109f58a8ee97::0003,2,La responsabilité :,NON_IMPORTANT,0.0,,,,responsabilité,La responsabilité :
+9c433eac-4068-42f4-a4be-109f58a8ee97::0004,2,La responsabilité :,NON_IMPORTANT,0.41,PROCESS,PROCESS,MEDIUM,responsabilité,Savoir qui doit rendre des comptes en cas d’erreur.
+9c433eac-4068-42f4-a4be-109f58a8ee97::0005,2,La responsabilité :,IMPORTANT,0.514,FACT,FACT,EASY,responsabilité,Exemple : L’entreprise qui développe une IA de conduite autonome assume les
+9c433eac-4068-42f4-a4be-109f58a8ee97::0006,3,Le respect de la vie privée :,NON_IMPORTANT,0.001,,,,respect,Le respect de la vie privée :
+9c433eac-4068-42f4-a4be-109f58a8ee97::0007,3,Le respect de la vie privée :,NON_IMPORTANT,0.409,PROCESS,PROCESS,MEDIUM,respect,Protéger les données personnelles des utilisateurs.
+9c433eac-4068-42f4-a4be-109f58a8ee97::0008,3,Le respect de la vie privée :,IMPORTANT,0.633,FACT,APPLICATION,EASY,respect,Exemple : Une application de santé qui chiffre les données des patients et ne les vend pas.
+9c433eac-4068-42f4-a4be-109f58a8ee97::0009,3,La bienfaisance :,NON_IMPORTANT,0.0,,,,bienfaisance,La bienfaisance :
+9c433eac-4068-42f4-a4be-109f58a8ee97::0010,3,La bienfaisance :,NON_IMPORTANT,0.377,PROCESS,PROCESS,MEDIUM,bienfaisance,Chercher à faire le bien et éviter de nuire.
+9c433eac-4068-42f4-a4be-109f58a8ee97::0011,3,La bienfaisance :,NON_IMPORTANT,0.498,FACT,FACT,EASY,bienfaisance,Exemple : Une IA qui optimise la consommation d’énergie pour réduire l’impact
+9c433eac-4068-42f4-a4be-109f58a8ee97::0012,4,L’éthique de l’IA consiste à s’assurer que nos technologies respectent les valeurs humaines. En appliquant des principes,IMPORTANT,0.634,FACT,FACT,MEDIUM,L’éthique de l’IA,"L’éthique de l’IA consiste à s’assurer que nos technologies respectent les valeurs humaines. En appliquant des principes comme l’équité et la responsabilité, nous pouvons utiliser l’IA de façon juste et bénéfique pour tous."

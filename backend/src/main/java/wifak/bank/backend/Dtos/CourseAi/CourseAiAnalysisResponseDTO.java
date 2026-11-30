@@ -2,6 +2,7 @@ package wifak.bank.backend.Dtos.CourseAi;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.fasterxml.jackson.databind.node.ObjectNode;
 import wifak.bank.backend.entities.CourseAiAnalysis;
 
 import java.time.LocalDateTime;
@@ -39,6 +40,16 @@ public class CourseAiAnalysisResponseDTO {
             dto.analysis = objectMapper.readTree(entity.getAnalysisJson());
         } catch (Exception ignored) {
             dto.analysis = objectMapper.createObjectNode();
+        }
+        // Le titre du cours saisi par son créateur prime sur le titre détecté dans le PDF
+        // (souvent « Introduction », un en-tête ou une ligne bruitée par l'OCR) ;
+        // cela corrige aussi les analyses enregistrées avant ce changement.
+        String courseTitle = entity.getCourse() != null ? entity.getCourse().getTitle() : null;
+        if (courseTitle != null && !courseTitle.isBlank()) {
+            dto.title = courseTitle.trim();
+            if (dto.analysis instanceof ObjectNode node) {
+                node.put("title", courseTitle.trim());
+            }
         }
         return dto;
     }

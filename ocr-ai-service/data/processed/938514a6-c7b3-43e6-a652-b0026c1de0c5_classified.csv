@@ -1,0 +1,72 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0000,1,Chapitre 4 –Mapreduce,NON_IMPORTANT,0.003,,,,Chapitre 4 –Mapreduce,Chapitre 4 –Mapreduce
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0001,2,Plan module,NON_IMPORTANT,0.002,,,,,Plan module
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0002,2,Plan module,NON_IMPORTANT,0.435,,,,Langages de requête,"Langages de requête Hadoop :Pig, Hive"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0003,2,Plan module,NON_IMPORTANT,0.205,,,,BDNR,Différences entre une BDNR et une BD relationnelle
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0004,2,Plan module,NON_IMPORTANT,0.162,,,,BD,Typologies des BD non relationnelles
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0005,2,Plan module,NON_IMPORTANT,0.11,,,,Etude d’un SGBDNR,Etude d’un SGBDNR : HBase
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0006,4,MapReduce,NON_IMPORTANT,0.274,,,,MapReduce,Patron d’architecture de développement
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0007,4,MapReduce,IMPORTANT,0.75,DEFINITION,DEFINITION,EASY,MapReduce,Permet de traiter des données volumineuses de manière parallèle et distribuée
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0008,4,MapReduce,NON_IMPORTANT,0.409,,,,langages utilisés,"Les langages utilisés : Java, Python ou Ruby"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0009,4,MapReduce,IMPORTANT,0.913,DEFINITION,DEFINITION,EASY,MapReduce,"Au lieu de parcourir le fichier séquentiellement (beaucoup de temps), il est divisé en morceaux qui sont parcourus en parallèle."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0010,5,MapReduce,NON_IMPORTANT,0.022,,,,MapReduce,Ce modèle se base sur 2 étapes :
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0011,5,MapReduce,IMPORTANT,0.93,DEFINITION,DEFINITION,EASY,Mapping map tasks,Mapping (map tasks) : le développeur définit une fonction de mappage dont le but sera d'analyser les données brutes contenues dans les fichiers stockés sur HDFS pour en sortir les données correctement formatées.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0012,5,MapReduce,IMPORTANT,0.91,DEFINITION,DEFINITION,EASY,Réduction reduce tasks,Réduction (reduce tasks) : cette tâche récupère les données construites dans l'étape du mappage et s'occupe de les analyser dans le but d'en extraire les informations les plus importantes.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0013,6,MapReduce: Fonctionnement,NON_IMPORTANT,0.008,,,,MapReduce,MapReduce: Fonctionnement
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0014,6,MapReduce: Fonctionnement,IMPORTANT,0.947,DEFINITION,DEFINITION,EASY,Fonctionnement,Les Mappers sont de petits programmes qui commencent par traiter chacun une petite partie des données
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0015,6,MapReduce: Fonctionnement,NON_IMPORTANT,0.029,,,,Fonctionnement,Ils fonctionnent en parallèle
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0016,6,MapReduce: Fonctionnement,IMPORTANT,0.712,FACT,FACT,EASY,Fonctionnement,"Leurs sorties représentent les enregistrements intermédiaires : sous forme d’un couple (clef, valeur)"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0017,6,MapReduce: Fonctionnement,NON_IMPORTANT,0.171,,,,Fonctionnement,Une étape de Mélange et Tri s’ensuit
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0018,6,MapReduce: Fonctionnement,IMPORTANT,0.744,FACT,FACT,EASY,Fonctionnement,"Chaque Reducer traite un ensemble d’enregistrements à la fois, pour générer les résultats finaux"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0019,6,MapReduce: Fonctionnement,IMPORTANT,0.681,DEFINITION,DEFINITION,EASY,Mélange,Mélange : Sélection des piles de fiches à partir des Mappers
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0020,6,MapReduce: Fonctionnement,IMPORTANT,0.718,DEFINITION,DEFINITION,EASY,Tri,Tri: Rangement des piles par ordre au niveau de chaque Reducer
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0021,7,MapReduce: Exemple,NON_IMPORTANT,0.008,,,,MapReduce,MapReduce: Exemple
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0022,7,MapReduce: Exemple,IMPORTANT,0.87,DEFINITION,DEFINITION,EASY,Calculer,But : Calculer le nombre d’occurrences des mots constituant le texte.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0023,7,MapReduce: Exemple,NON_IMPORTANT,0.369,,,,,L’ensemble du processus est schématisé ci-dessous
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0024,8,MapReduce,NON_IMPORTANT,0.326,,,,MapReduce,Deux processus JobTracker et TaskTracker
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0025,9,MapReduce,IMPORTANT,0.644,FACT,FACT,EASY,MapReduce,Gère les jobs MapReduce et surveille les progrès réalisés
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0026,9,MapReduce,IMPORTANT,0.807,FACT,FACT,EASY,MapReduce,"Récupère les erreurs, et redémarre les tâches lentes et les taches qui ont échoué"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0027,9,MapReduce,IMPORTANT,0.919,FACT,FACT,MEDIUM,MapReduce,JobTracker du niveau de progression d’une tâche ou bien le notifie en cas d’erreur afin que celui-ci puisse reprogrammer et assigner une nouvelle tâche.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0028,9,MapReduce,IMPORTANT,0.717,FACT,FACT,EASY,MapReduce,S’exécute sur chacun des nœuds pour exécuter les vraies tâches de MapeReduce
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0029,9,MapReduce,IMPORTANT,0.599,FACT,FACT,EASY,MapReduce,Choisit en général de traiter (Map ou Reduce) un bloc sur la même machine que lui
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0030,10,Gestion des ressources,NON_IMPORTANT,0.004,,,,Gestion des ressources,Gestion des ressources
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0031,10,Gestion des ressources,IMPORTANT,0.862,FACT,FACT,EASY,Gestion des ressources,MapReduce a un modèle de gestion de mémoire inflexible basé sur les slot.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0032,10,Gestion des ressources,IMPORTANT,0.795,FACT,FACT,EASY,Gestion des ressources,"TaskTracker est configuré au démarrage pour avoir un nombre bien déterminé de slots (map slot, reduce slot) pour l’exécution des tâches"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0033,10,Gestion des ressources,NON_IMPORTANT,0.293,,,,Gestion des ressources,Une tache est exécutée dans un seul slot
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0034,10,Gestion des ressources,IMPORTANT,0.853,DEFINITION,DEFINITION,EASY,Gestion des ressources,Les slots sont configurés au démarrage pour avoir un maximum d’espace mémoire
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0035,11,Limites de MPR1,NON_IMPORTANT,0.003,,,,de MPR1,Limites de MPR1
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0036,11,Limites de MPR1,NON_IMPORTANT,0.431,,,,de MPR1,JobTracker s’exécute sur une seule machine.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0037,11,Limites de MPR1,NON_IMPORTANT,0.324,,,,de MPR1,Ordonnancement et suivi des Job
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0038,11,Limites de MPR1,NON_IMPORTANT,0.464,,,,Problème de disponibilité,Problème de disponibilité : Le
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0039,11,Limites de MPR1,NON_IMPORTANT,0.435,,,,de MPR1,"S’il est endommagé, tous les jobs doivent être redémarrés"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0040,11,Limites de MPR1,IMPORTANT,0.962,DEFINITION,DEFINITION,EASY,Problème d’utilisation,Problème d’utilisation des ressources : Il y a un nombre prédéfini de map slots et reduce slots pour chaque TaskTrackers.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0041,11,Limites de MPR1,NON_IMPORTANT,0.326,,,,de MPR1,Utilisation des applications non-MapReduce : Le
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0042,11,Limites de MPR1,NON_IMPORTANT,0.469,,,,de MPR1,JobTracker est intégré à MapReduce et ne supporte que les applications utilisant le framework de programmation MapReduce
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0043,12,Nouveautés Hadoop 2,NON_IMPORTANT,0.003,,,,Nouveautés Hadoop 2,Nouveautés Hadoop 2
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0044,12,Nouveautés Hadoop 2,IMPORTANT,0.74,FACT,APPLICATION,MEDIUM,Nouveautés Hadoop 2,YARN – Possibilité de traitement de Terabytes et Petabytes de données existants dans HDFS en utilisant des application Non-MapReduce
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0045,12,Nouveautés Hadoop 2,NON_IMPORTANT,0.346,,,,Nouveautés Hadoop 2,Resource Manager – Séparation des deux fonctionnalités essentielles du jobtracker (gestion des ressources et ordonnancement et suivi des jobs) en deux composants séparés :
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0046,12,Nouveautés Hadoop 2,NON_IMPORTANT,0.225,,,,Nouveautés Hadoop 2,Jobtracker et Tascktracker n’existent plus.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0047,13,YARN,IMPORTANT,0.899,FACT,FACT,EASY,YARN,YARN sépare la gestion des ressources/ordonnancement des job du traitement des données.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0048,13,YARN,IMPORTANT,0.69,FACT,APPLICATION,EASY,YARN,Permettant a Hadoop de supporter d’autre applications de traitement de données.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0049,13,YARN,IMPORTANT,0.891,FACT,FACT,EASY,YARN,"Par exemple, Hadoop peut maintenant exécuter des requêtes interactives et des flot de données simultanément avec des jobs mapreduce."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0050,14,Gestion des ressources,NON_IMPORTANT,0.004,,,,Gestion des ressources,Gestion des ressources
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0051,14,Gestion des ressources,IMPORTANT,0.9,DEFINITION,DEFINITION,EASY,Gestion des ressources,La nouvelle génération du framework MapReduce est une application qui s’exécute avec Yarn.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0052,14,Gestion des ressources,IMPORTANT,0.894,FACT,FACT,MEDIUM,Gestion des ressources,"Le nouveau framework MRv2 divise les deux fonctions majeurs du JobTracker, en gestion des ressources et ordonnancement/suivi des jobs avec des composants séparés."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0053,15,Gestion des ressources,NON_IMPORTANT,0.005,,,,Gestion des ressources,Gestion des ressources
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0054,15,Gestion des ressources,NON_IMPORTANT,0.278,,,,Gestion des ressources,Tourne sur le nœud master
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0055,15,Gestion des ressources,NON_IMPORTANT,0.3,,,,Gestion des ressources,Ordonnanceur de ressources global
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0056,15,Gestion des ressources,IMPORTANT,0.528,FACT,APPLICATION,EASY,Gestion des ressources,Permet l’arbitrage des ressources entre plusieurs applications
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0057,15,Gestion des ressources,NON_IMPORTANT,0.275,,,,Gestion des ressources,S’exécute sur les nœuds esclaves
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0058,15,Gestion des ressources,NON_IMPORTANT,0.068,,,,Gestion des ressources,Un seul AM par application
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0059,15,Gestion des ressources,NON_IMPORTANT,0.409,,,,Gestion des ressources,Demande plusieurs containers pour exécuter les tâches de l’application
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0060,15,Gestion des ressources,NON_IMPORTANT,0.387,,,,Gestion des ressources,Se voit allouer des ressources sur le nœud esclave
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0061,16,Exécution d’un job,NON_IMPORTANT,0.004,,,,Exécution d’un job,Exécution d’un job
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0062,17,Fault Tolerance,NON_IMPORTANT,0.004,,,,Fault Tolerance,Fault Tolerance
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0063,17,Fault Tolerance,IMPORTANT,0.831,DEFINITION,DEFINITION,EASY,Task Container,Task (Container) : L’application Master essaye de re-exécuter la tache.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0064,17,Fault Tolerance,IMPORTANT,0.902,FACT,FACT,MEDIUM,Fault Tolerance,"Si au bout de 4 tentatives aucune réponse, la tache est considérée comme failed."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0065,17,Fault Tolerance,IMPORTANT,0.973,DEFINITION,DEFINITION,HARD,Application Master,"Application Master : si AM n’envois plus de heartbeat, RM essayera de re-exécuter la totalité de l’application (2tentatives) Si la valeur de l’option Job recovery du AppMaster est false, toutes les taches seront re-exécutées."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0066,17,Fault Tolerance,IMPORTANT,0.813,FACT,FACT,EASY,Fault Tolerance,"Sinon, l’AppMaster reprend l’état des taches lors du démarrage et re- exécute les taches incomplètes"
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0067,17,Fault Tolerance,IMPORTANT,0.921,DEFINITION,DEFINITION,EASY,NodeManager,"NodeManager : si les NM n’envoient plus de heartbeats au RM, il sera supprimé de la liste des nœuds."
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0068,17,Fault Tolerance,IMPORTANT,0.689,FACT,FACT,EASY,Fault Tolerance,Les taches seront considérées comme failed par l’AppMaster.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0069,17,Fault Tolerance,IMPORTANT,0.754,DEFINITION,DEFINITION,EASY,ResourceManager,ResourceManager : aucune application ni tache ne peut être exécutée si le RM est non fonctionnel.
+938514a6-c7b3-43e6-a652-b0026c1de0c5::0070,17,Fault Tolerance,NON_IMPORTANT,0.38,,,,Fault Tolerance,(possibilité d’avoir un Resource Manager active et un Resource Manager (standby)

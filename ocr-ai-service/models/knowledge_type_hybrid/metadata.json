@@ -1,0 +1,1958 @@
+{
+ "task": "knowledge_type_hybrid",
+ "labels": [
+  "DEFINITION",
+  "FACT",
+  "PROCESS",
+  "EVALUATION"
+ ],
+ "created": "2026-11-06T20:24:05",
+ "python": "3.12.14",
+ "sklearn": "1.6.1",
+ "quick": false,
+ "data": {
+  "train": "annotation_v4_types.csv",
+  "test": "type_test_v7.csv",
+  "typed": 567,
+  "excluded_test_docs": 0,
+  "excluded_old_gold": 28,
+  "kept": 539,
+  "documents": 20,
+  "human": 267,
+  "ai": 272
+ },
+ "cv_imbrique": {
+  "regles_v1": {
+   "n": 267,
+   "accuracy": 0.5430711610486891,
+   "macro_precision": 0.5079838975187813,
+   "macro_recall": 0.417084478021978,
+   "macro_f1": 0.4031462422971857,
+   "kappa": 0.30677392581242424,
+   "per_class": {
+    "DEFINITION": {
+     "precision": 0.6046511627906976,
+     "recall": 0.8571428571428571,
+     "f1": 0.7090909090909091,
+     "support": 91
+    },
+    "FACT": {
+     "precision": 0.5225225225225225,
+     "recall": 0.5523809523809524,
+     "f1": 0.5370370370370371,
+     "support": 105
+    },
+    "PROCESS": {
+     "precision": 0.6666666666666666,
+     "recall": 0.10256410256410256,
+     "f1": 0.17777777777777778,
+     "support": 39
+    },
+    "EVALUATION": {
+     "precision": 0.23809523809523808,
+     "recall": 0.15625,
+     "f1": 0.18867924528301888,
+     "support": 32
+    }
+   },
+   "confusion": [
+    [
+     78,
+     11,
+     1,
+     1
+    ],
+    [
+     33,
+     58,
+     1,
+     13
+    ],
+    [
+     9,
+     24,
+     4,
+     2
+    ],
+    [
+     9,
+     18,
+     0,
+     5
+    ]
+   ],
+   "labels": [
+    "DEFINITION",
+    "FACT",
+    "PROCESS",
+    "EVALUATION"
+   ],
+   "f1_plis_moyenne": 0.38126916731209437,
+   "f1_plis_ecart_type": 0.0723859368706548
+  },
+  "regles_v2": {
+   "n": 267,
+   "accuracy": 0.5730337078651685,
+   "macro_precision": 0.48028380932792697,
+   "macro_recall": 0.4686069139194139,
+   "macro_f1": 0.47208867521367526,
+   "kappa": 0.37186842213875937,
+   "per_class": {
+    "DEFINITION": {
+     "precision": 0.7802197802197802,
+     "recall": 0.7802197802197802,
+     "f1": 0.7802197802197802,
+     "support": 91
+    },
+    "FACT": {
+     "precision": 0.5462184873949579,
+     "recall": 0.6190476190476191,
+     "f1": 0.5803571428571429,
+     "support": 105
+    },
+    "PROCESS": {
+     "precision": 0.30303030303030304,
+     "recall": 0.2564102564102564,
+     "f1": 0.2777777777777778,
+     "support": 39
+    },
+    "EVALUATION": {
+     "precision": 0.2916666666666667,
+     "recall": 0.21875,
+     "f1": 0.25,
+     "support": 32
+    }
+   },
+   "confusion": [
+    [
+     71,
+     14,
+     3,
+     3
+    ],
+    [
+     14,
+     65,
+     14,
+     12
+    ],
+    [
+     5,
+     22,
+     10,
+     2
+    ],
+    [
+     1,
+     18,
+     6,
+     7
+    ]
+   ],
+   "labels": [
+    "DEFINITION",
+    "FACT",
+    "PROCESS",
+    "EVALUATION"
+   ],
+   "f1_plis_moyenne": 0.44105745490387954,
+   "f1_plis_ecart_type": 0.036872448768312666
+  },
+  "regression_logistique": {
+   "n": 267,
+   "accuracy": 0.49812734082397003,
+   "macro_precision": 0.41565395388924803,
+   "macro_recall": 0.418246336996337,
+   "macro_f1": 0.4147111190370551,
+   "kappa": 0.26667896452069106,
+   "per_class": {
+    "DEFINITION": {
+     "precision": 0.6274509803921569,
+     "recall": 0.7032967032967034,
+     "f1": 0.6632124352331606,
+     "support": 91
+    },
+    "FACT": {
+     "precision": 0.4857142857142857,
+     "recall": 0.4857142857142857,
+     "f1": 0.4857142857142857,
+     "support": 105
+    },
+    "PROCESS": {
+     "precision": 0.358974358974359,
+     "recall": 0.358974358974359,
+     "f1": 0.358974358974359,
+     "support": 39
+    },
+    "EVALUATION": {
+     "precision": 0.19047619047619047,
+     "recall": 0.125,
+     "f1": 0.1509433962264151,
+     "support": 32
+    }
+   },
+   "confusion": [
+    [
+     64,
+     17,
+     7,
+     3
+    ],
+    [
+     26,
+     51,
+     16,
+     12
+    ],
+    [
+     6,
+     17,
+     14,
+     2
+    ],
+    [
+     6,
+     20,
+     2,
+     4
+    ]
+   ],
+   "labels": [
+    "DEFINITION",
+    "FACT",
+    "PROCESS",
+    "EVALUATION"
+   ],
+   "f1_plis_moyenne": 0.39102136757945377,
+   "f1_plis_ecart_type": 0.060470247085733196
+  },
+  "hybride": {
+   "n": 267,
+   "accuracy": 0.5655430711610487,
+   "macro_precision": 0.46722247489937746,
+   "macro_recall": 0.46683836996336997,
+   "macro_f1": 0.46606825293552684,
+   "kappa": 0.36662576687116566,
+   "per_class": {
+    "DEFINITION": {
+     "precision": 0.7346938775510204,
+     "recall": 0.7912087912087912,
+     "f1": 0.7619047619047619,
+     "support": 91
+    },
+    "FACT": {
+     "precision": 0.5700934579439252,
+     "recall": 0.580952380952381,
+     "f1": 0.5754716981132075,
+     "support": 105
+    },
+    "PROCESS": {
+     "precision": 0.3333333333333333,
+     "recall": 0.3076923076923077,
+     "f1": 0.32,
+     "support": 39
+    },
+    "EVALUATION": {
+     "precision": 0.23076923076923078,
+     "recall": 0.1875,
+     "f1": 0.20689655172413793,
+     "support": 32
+    }
+   },
+   "confusion": [
+    [
+     72,
+     9,
+     7,
+     3
+    ],
+    [
+     18,
+     61,
+     13,
+     13
+    ],
+    [
+     5,
+     18,
+     12,
+     4
+    ],
+    [
+     3,
+     19,
+     4,
+     6
+    ]
+   ],
+   "labels": [
+    "DEFINITION",
+    "FACT",
+    "PROCESS",
+    "EVALUATION"
+   ],
+   "coverage": 0.6891385767790262,
+   "selective_risk": 0.43478260869565216,
+   "n_abstained": 83,
+   "f1_plis_moyenne": 0.4330776096994263,
+   "f1_plis_ecart_type": 0.03995262782902111,
+   "part_ml": 0.5093632958801498
+  }
+ },
+ "choix_par_pli": [
+  {
+   "pli": 1,
+   "documents_test": [
+    "BackToDeepLearning.pdf",
+    "Chapitre 4  Architecture & Conception de logiciels.pdf",
+    "Chapitre-2-Ingénierie-des-Exigences.pdf"
+   ],
+   "lr_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 0.3,
+    "class_weight": null
+   },
+   "lr_ia_weight": 0.5,
+   "f1_validation_lr": 0.4385988383897063,
+   "ml_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": true,
+    "C": 1.0,
+    "class_weight": null
+   },
+   "ia_weight": 0.5,
+   "f1_validation_ml": 0.4883137020598612,
+   "temperature": 1.5874010519681994,
+   "ece_brut": 0.1092,
+   "ece_calibre": 0.0954,
+   "rule_precision": {
+    "T1_colon": [
+     0.754,
+     61
+    ],
+    "T1_copula": [
+     1.0,
+     11
+    ],
+    "T1_section": [
+     0.0,
+     2
+    ],
+    "T2_comparison": [
+     1.0,
+     1
+    ],
+    "T3_action": [
+     0.2,
+     20
+    ],
+    "T3_cue": [
+     0.667,
+     6
+    ],
+    "T4_section": [
+     0.167,
+     6
+    ],
+    "T4_text": [
+     0.5,
+     6
+    ],
+    "T5_section": [
+     0.667,
+     3
+    ],
+    "T5_text": [
+     0.2,
+     5
+    ],
+    "T6_section": [
+     0.75,
+     4
+    ],
+    "T6_text": [
+     0.571,
+     7
+    ],
+    "T7_default": [
+     0.543,
+     94
+    ]
+   },
+   "f1_validation": 0.4997599480358101,
+   "coverage_validation": 1.0,
+   "strong_precision": 0.7,
+   "tau_ml": 0.0,
+   "tau_override": 1.01,
+   "strong_rules": [
+    "T1_colon",
+    "T1_copula"
+   ]
+  },
+  {
+   "pli": 2,
+   "documents_test": [
+    "Chap1GL-Introduction.pdf",
+    "Chapitre 3.pdf",
+    "Clustering.pdf",
+    "DeepLearning_WordEmbeddings.pdf"
+   ],
+   "lr_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 3.0,
+    "class_weight": "balanced"
+   },
+   "lr_ia_weight": 0.5,
+   "f1_validation_lr": 0.45590364784959564,
+   "ml_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": true,
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "ia_weight": 0.5,
+   "f1_validation_ml": 0.5012197574660546,
+   "temperature": 1.2599210498948732,
+   "ece_brut": 0.1074,
+   "ece_calibre": 0.1042,
+   "rule_precision": {
+    "T1_colon": [
+     0.768,
+     69
+    ],
+    "T1_copula": [
+     0.875,
+     8
+    ],
+    "T1_section": [
+     0.0,
+     2
+    ],
+    "T2_comparison": [
+     0.0,
+     1
+    ],
+    "T3_action": [
+     0.227,
+     22
+    ],
+    "T3_cue": [
+     0.667,
+     3
+    ],
+    "T4_section": [
+     0.167,
+     6
+    ],
+    "T4_text": [
+     0.375,
+     8
+    ],
+    "T5_section": [
+     0.667,
+     3
+    ],
+    "T5_text": [
+     0.167,
+     6
+    ],
+    "T6_section": [
+     0.75,
+     4
+    ],
+    "T6_text": [
+     0.571,
+     7
+    ],
+    "T7_default": [
+     0.58,
+     88
+    ]
+   },
+   "f1_validation": 0.5012197574660546,
+   "coverage_validation": 1.0,
+   "strong_precision": 1.01,
+   "tau_ml": 0.0,
+   "tau_override": 1.01,
+   "strong_rules": []
+  },
+  {
+   "pli": 3,
+   "documents_test": [
+    "LectureSentimentAnalysis_HybridMethods.pdf",
+    "SonarQube.pdf",
+    "chap4_MapReduce.pdf",
+    "chapitre4.pdf"
+   ],
+   "lr_params": {
+    "word_ngram": [
+     1,
+     2
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "lr_ia_weight": 0.5,
+   "f1_validation_lr": 0.47996387435650945,
+   "ml_params": {
+    "word_ngram": [
+     1,
+     2
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "ia_weight": 0.5,
+   "f1_validation_ml": 0.47996387435650945,
+   "temperature": 1.0,
+   "ece_brut": 0.0723,
+   "ece_calibre": 0.0723,
+   "rule_precision": {
+    "T1_colon": [
+     0.842,
+     57
+    ],
+    "T1_copula": [
+     0.909,
+     11
+    ],
+    "T1_section": [
+     0.0,
+     2
+    ],
+    "T2_comparison": [
+     0.5,
+     2
+    ],
+    "T3_action": [
+     0.143,
+     21
+    ],
+    "T3_cue": [
+     0.6,
+     5
+    ],
+    "T4_section": [
+     0.0,
+     2
+    ],
+    "T4_text": [
+     0.286,
+     7
+    ],
+    "T5_section": [
+     0.667,
+     3
+    ],
+    "T5_text": [
+     0.143,
+     7
+    ],
+    "T6_section": [
+     0.75,
+     4
+    ],
+    "T6_text": [
+     0.333,
+     3
+    ],
+    "T7_default": [
+     0.576,
+     92
+    ]
+   },
+   "f1_validation": 0.47996387435650945,
+   "coverage_validation": 1.0,
+   "strong_precision": 1.01,
+   "tau_ml": 0.0,
+   "tau_override": 1.01,
+   "strong_rules": []
+  },
+  {
+   "pli": 4,
+   "documents_test": [
+    "AI_Regulation_Standards_and_Frameworks_Building_Guardrails_for_a_Speeding_Car_mindmap_20260312205325.pdf",
+    "Chap1_Introduction_Big_Data.pdf",
+    "Chapitre 2 - CI-Jenkins.pdf",
+    "Evaluation.pdf",
+    "Sequence_Modeling_Part1.pdf"
+   ],
+   "lr_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 1,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 0.1,
+    "class_weight": "balanced"
+   },
+   "lr_ia_weight": 0.5,
+   "f1_validation_lr": 0.41727875475833687,
+   "ml_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 1,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": true,
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "ia_weight": 0.5,
+   "f1_validation_ml": 0.455429994901867,
+   "temperature": 1.3348398541700341,
+   "ece_brut": 0.0477,
+   "ece_calibre": 0.0665,
+   "rule_precision": {
+    "T1_colon": [
+     0.792,
+     53
+    ],
+    "T1_copula": [
+     0.909,
+     11
+    ],
+    "T2_comparison": [
+     0.5,
+     2
+    ],
+    "T3_action": [
+     0.261,
+     23
+    ],
+    "T3_cue": [
+     0.75,
+     4
+    ],
+    "T4_section": [
+     0.167,
+     6
+    ],
+    "T4_text": [
+     0.286,
+     7
+    ],
+    "T5_section": [
+     0.667,
+     3
+    ],
+    "T5_text": [
+     0.167,
+     6
+    ],
+    "T6_section": [
+     1.0,
+     1
+    ],
+    "T6_text": [
+     0.571,
+     7
+    ],
+    "T7_default": [
+     0.487,
+     80
+    ]
+   },
+   "f1_validation": 0.475040970271851,
+   "coverage_validation": 0.4433497536945813,
+   "strong_precision": 0.7,
+   "tau_ml": 0.5,
+   "tau_override": 1.01,
+   "strong_rules": [
+    "T1_colon",
+    "T1_copula"
+   ]
+  },
+  {
+   "pli": 5,
+   "documents_test": [
+    "DevOps 3 - Livraison continue_Docker.pdf",
+    "LectureSentimentAnalysis_Intro.pdf",
+    "SentimentAnalysis_Data.pdf",
+    "georgieva.pdf"
+   ],
+   "lr_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": false,
+    "C": 1.0,
+    "class_weight": "balanced"
+   },
+   "lr_ia_weight": 0.5,
+   "f1_validation_lr": 0.3967590235587385,
+   "ml_params": {
+    "word_ngram": [
+     1,
+     1
+    ],
+    "word_min_df": 2,
+    "char_ngram": [
+     3,
+     5
+    ],
+    "char_min_df": 2,
+    "w_word": 1.0,
+    "w_char": 0.0,
+    "rule_feats": true,
+    "C": 0.3,
+    "class_weight": "balanced"
+   },
+   "ia_weight": 0.5,
+   "f1_validation_ml": 0.42227813088512245,
+   "temperature": 1.5874010519681994,
+   "ece_brut": 0.107,
+   "ece_calibre": 0.1189,
+   "rule_precision": {
+    "T1_colon": [
+     0.734,
+     64
+    ],
+    "T1_copula": [
+     0.909,
+     11
+    ],
+    "T1_section": [
+     0.0,
+     2
+    ],
+    "T2_comparison": [
+     0.5,
+     2
+    ],
+    "T3_action": [
+     0.273,
+     22
+    ],
+    "T3_cue": [
+     0.667,
+     6
+    ],
+    "T4_section": [
+     0.25,
+     4
+    ],
+    "T4_text": [
+     0.5,
+     4
+    ],
+    "T5_text": [
+     0.0,
+     4
+    ],
+    "T6_section": [
+     0.667,
+     3
+    ],
+    "T6_text": [
+     0.75,
+     4
+    ],
+    "T7_default": [
+     0.486,
+     70
+    ]
+   },
+   "f1_validation": 0.45379548529516484,
+   "coverage_validation": 0.4642857142857143,
+   "strong_precision": 0.6,
+   "tau_ml": 0.5,
+   "tau_override": 1.01,
+   "strong_rules": [
+    "T1_colon",
+    "T1_copula",
+    "T3_cue"
+   ]
+  }
+ ],
+ "modele_final": {
+  "lr_params": {
+   "word_ngram": [
+    1,
+    1
+   ],
+   "word_min_df": 2,
+   "char_ngram": [
+    3,
+    5
+   ],
+   "char_min_df": 2,
+   "w_word": 1.0,
+   "w_char": 0.0,
+   "rule_feats": false,
+   "C": 0.3,
+   "class_weight": null
+  },
+  "lr_ia_weight": 0.5,
+  "f1_validation_lr": 0.4599236702212658,
+  "ml_params": {
+   "word_ngram": [
+    1,
+    1
+   ],
+   "word_min_df": 2,
+   "char_ngram": [
+    3,
+    5
+   ],
+   "char_min_df": 2,
+   "w_word": 1.0,
+   "w_char": 0.0,
+   "rule_feats": false,
+   "C": 0.3,
+   "class_weight": null
+  },
+  "ia_weight": 0.5,
+  "f1_validation_ml": 0.4599236702212658,
+  "temperature": 1.1224620483093728,
+  "ece_brut": 0.0965,
+  "ece_calibre": 0.0836,
+  "rule_precision": {
+   "T1_colon": [
+    0.776,
+    76
+   ],
+   "T1_copula": [
+    0.923,
+    13
+   ],
+   "T1_section": [
+    0.0,
+    2
+   ],
+   "T2_comparison": [
+    0.5,
+    2
+   ],
+   "T3_action": [
+    0.222,
+    27
+   ],
+   "T3_cue": [
+    0.667,
+    6
+   ],
+   "T4_section": [
+    0.167,
+    6
+   ],
+   "T4_text": [
+    0.375,
+    8
+   ],
+   "T5_section": [
+    0.667,
+    3
+   ],
+   "T5_text": [
+    0.143,
+    7
+   ],
+   "T6_section": [
+    0.75,
+    4
+   ],
+   "T6_text": [
+    0.571,
+    7
+   ],
+   "T7_default": [
+    0.538,
+    106
+   ]
+  },
+  "f1_validation": 0.47833659090570524,
+  "coverage_validation": 1.0,
+  "strong_precision": 0.7,
+  "tau_ml": 0.0,
+  "tau_override": 1.01,
+  "strong_rules": [
+   "T1_colon",
+   "T1_copula"
+  ]
+ },
+ "test_humain_v7": {
+  "toutes": {
+   "regles_v1": {
+    "n": 124,
+    "accuracy": 0.5241935483870968,
+    "macro_precision": 0.3870137299771167,
+    "macro_recall": 0.44638290098648153,
+    "macro_f1": 0.3524123778653545,
+    "kappa": 0.3070657321462398,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.5217391304347826,
+      "recall": 0.8571428571428571,
+      "f1": 0.6486486486486487,
+      "support": 28
+     },
+     "FACT": {
+      "precision": 0.5263157894736842,
+      "recall": 0.8695652173913043,
+      "f1": 0.6557377049180327,
+      "support": 46
+     },
+     "PROCESS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 33
+     },
+     "EVALUATION": {
+      "precision": 0.5,
+      "recall": 0.058823529411764705,
+      "f1": 0.10526315789473684,
+      "support": 17
+     }
+    },
+    "confusion": [
+     [
+      24,
+      4,
+      0,
+      0
+     ],
+     [
+      5,
+      40,
+      0,
+      1
+     ],
+     [
+      9,
+      24,
+      0,
+      0
+     ],
+     [
+      8,
+      8,
+      0,
+      1
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "regles_v2": {
+    "n": 124,
+    "accuracy": 0.4838709677419355,
+    "macro_precision": 0.5117481203007519,
+    "macro_recall": 0.42250417953742764,
+    "macro_f1": 0.4221500044670776,
+    "kappa": 0.24180758574567685,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.75,
+      "recall": 0.6428571428571429,
+      "f1": 0.6923076923076923,
+      "support": 28
+     },
+     "FACT": {
+      "precision": 0.42857142857142855,
+      "recall": 0.717391304347826,
+      "f1": 0.5365853658536586,
+      "support": 46
+     },
+     "PROCESS": {
+      "precision": 0.3684210526315789,
+      "recall": 0.21212121212121213,
+      "f1": 0.2692307692307692,
+      "support": 33
+     },
+     "EVALUATION": {
+      "precision": 0.5,
+      "recall": 0.11764705882352941,
+      "f1": 0.19047619047619047,
+      "support": 17
+     }
+    },
+    "confusion": [
+     [
+      18,
+      9,
+      0,
+      1
+     ],
+     [
+      2,
+      33,
+      10,
+      1
+     ],
+     [
+      0,
+      26,
+      7,
+      0
+     ],
+     [
+      4,
+      9,
+      2,
+      2
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "regression_logistique": {
+    "n": 124,
+    "accuracy": 0.5483870967741935,
+    "macro_precision": 0.44273146208630076,
+    "macro_recall": 0.462203557312253,
+    "macro_f1": 0.42618764641036244,
+    "kappa": 0.33575664817294815,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.6774193548387096,
+      "recall": 0.75,
+      "f1": 0.711864406779661,
+      "support": 28
+     },
+     "FACT": {
+      "precision": 0.4935064935064935,
+      "recall": 0.8260869565217391,
+      "f1": 0.6178861788617886,
+      "support": 46
+     },
+     "PROCESS": {
+      "precision": 0.6,
+      "recall": 0.2727272727272727,
+      "f1": 0.375,
+      "support": 33
+     },
+     "EVALUATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 17
+     }
+    },
+    "confusion": [
+     [
+      21,
+      7,
+      0,
+      0
+     ],
+     [
+      2,
+      38,
+      5,
+      1
+     ],
+     [
+      2,
+      22,
+      9,
+      0
+     ],
+     [
+      6,
+      10,
+      1,
+      0
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "hybride": {
+    "n": 124,
+    "accuracy": 0.5483870967741935,
+    "macro_precision": 0.44273146208630076,
+    "macro_recall": 0.462203557312253,
+    "macro_f1": 0.42618764641036244,
+    "kappa": 0.33575664817294815,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.6774193548387096,
+      "recall": 0.75,
+      "f1": 0.711864406779661,
+      "support": 28
+     },
+     "FACT": {
+      "precision": 0.4935064935064935,
+      "recall": 0.8260869565217391,
+      "f1": 0.6178861788617886,
+      "support": 46
+     },
+     "PROCESS": {
+      "precision": 0.6,
+      "recall": 0.2727272727272727,
+      "f1": 0.375,
+      "support": 33
+     },
+     "EVALUATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 17
+     }
+    },
+    "confusion": [
+     [
+      21,
+      7,
+      0,
+      0
+     ],
+     [
+      2,
+      38,
+      5,
+      1
+     ],
+     [
+      2,
+      22,
+      9,
+      0
+     ],
+     [
+      6,
+      10,
+      1,
+      0
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ],
+    "coverage": 1.0,
+    "selective_risk": 0.45161290322580644,
+    "n_abstained": 0
+   }
+  },
+  "importantes": {
+   "regles_v1": {
+    "n": 56,
+    "accuracy": 0.5714285714285714,
+    "macro_precision": 0.2843567251461988,
+    "macro_recall": 0.40384615384615385,
+    "macro_f1": 0.3336693548387097,
+    "kappa": 0.3075734157650696,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.6111111111111112,
+      "recall": 0.8461538461538461,
+      "f1": 0.7096774193548387,
+      "support": 26
+     },
+     "FACT": {
+      "precision": 0.5263157894736842,
+      "recall": 0.7692307692307693,
+      "f1": 0.625,
+      "support": 13
+     },
+     "PROCESS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+     },
+     "EVALUATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12
+     }
+    },
+    "confusion": [
+     [
+      22,
+      4,
+      0,
+      0
+     ],
+     [
+      2,
+      10,
+      0,
+      1
+     ],
+     [
+      4,
+      1,
+      0,
+      0
+     ],
+     [
+      8,
+      4,
+      0,
+      0
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "regles_v2": {
+    "n": 56,
+    "accuracy": 0.44642857142857145,
+    "macro_precision": 0.3438228438228438,
+    "macro_recall": 0.3189102564102564,
+    "macro_f1": 0.3001602564102564,
+    "kappa": 0.19815242494226326,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.7727272727272727,
+      "recall": 0.6538461538461539,
+      "f1": 0.7083333333333334,
+      "support": 26
+     },
+     "FACT": {
+      "precision": 0.2692307692307692,
+      "recall": 0.5384615384615384,
+      "f1": 0.358974358974359,
+      "support": 13
+     },
+     "PROCESS": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 5
+     },
+     "EVALUATION": {
+      "precision": 0.3333333333333333,
+      "recall": 0.08333333333333333,
+      "f1": 0.13333333333333333,
+      "support": 12
+     }
+    },
+    "confusion": [
+     [
+      17,
+      8,
+      0,
+      1
+     ],
+     [
+      1,
+      7,
+      4,
+      1
+     ],
+     [
+      0,
+      5,
+      0,
+      0
+     ],
+     [
+      4,
+      6,
+      1,
+      1
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "regression_logistique": {
+    "n": 56,
+    "accuracy": 0.5357142857142857,
+    "macro_precision": 0.35714285714285715,
+    "macro_recall": 0.4461538461538461,
+    "macro_f1": 0.3937413349178055,
+    "kappa": 0.30434782608695654,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.7142857142857143,
+      "recall": 0.7692307692307693,
+      "f1": 0.7407407407407407,
+      "support": 26
+     },
+     "FACT": {
+      "precision": 0.38095238095238093,
+      "recall": 0.6153846153846154,
+      "f1": 0.47058823529411764,
+      "support": 13
+     },
+     "PROCESS": {
+      "precision": 0.3333333333333333,
+      "recall": 0.4,
+      "f1": 0.36363636363636365,
+      "support": 5
+     },
+     "EVALUATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12
+     }
+    },
+    "confusion": [
+     [
+      20,
+      6,
+      0,
+      0
+     ],
+     [
+      1,
+      8,
+      3,
+      1
+     ],
+     [
+      1,
+      2,
+      2,
+      0
+     ],
+     [
+      6,
+      5,
+      1,
+      0
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ]
+   },
+   "hybride": {
+    "n": 56,
+    "accuracy": 0.5357142857142857,
+    "macro_precision": 0.35714285714285715,
+    "macro_recall": 0.4461538461538461,
+    "macro_f1": 0.3937413349178055,
+    "kappa": 0.30434782608695654,
+    "per_class": {
+     "DEFINITION": {
+      "precision": 0.7142857142857143,
+      "recall": 0.7692307692307693,
+      "f1": 0.7407407407407407,
+      "support": 26
+     },
+     "FACT": {
+      "precision": 0.38095238095238093,
+      "recall": 0.6153846153846154,
+      "f1": 0.47058823529411764,
+      "support": 13
+     },
+     "PROCESS": {
+      "precision": 0.3333333333333333,
+      "recall": 0.4,
+      "f1": 0.36363636363636365,
+      "support": 5
+     },
+     "EVALUATION": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 12
+     }
+    },
+    "confusion": [
+     [
+      20,
+      6,
+      0,
+      0
+     ],
+     [
+      1,
+      8,
+      3,
+      1
+     ],
+     [
+      1,
+      2,
+      2,
+      0
+     ],
+     [
+      6,
+      5,
+      1,
+      0
+     ]
+    ],
+    "labels": [
+     "DEFINITION",
+     "FACT",
+     "PROCESS",
+     "EVALUATION"
+    ],
+    "coverage": 1.0,
+    "selective_risk": 0.4642857142857143,
+    "n_abstained": 0
+   }
+  },
+  "sources_hybride": {
+   "RULES": 23,
+   "MACHINE_LEARNING": 101
+  },
+  "a_verifier": 0,
+  "erreurs_hybride": [
+   {
+    "texte": "C'est un langage déclaratif, qui s'adresse à la fois aux utilisateurs \"novices\" et aux programmeurs confirmés.",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.44
+   },
+   {
+    "texte": "Paramètre devant être remplacé par la valeur appropriée.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.602
+   },
+   {
+    "texte": ": Les valeurs précédentes peuvent être répétées plusieurs fois",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.513
+   },
+   {
+    "texte": "L'opération de projection consiste à choisir le nom des colonnes de la (ou des) table(s) que l'on souhaite voir apparaître dans la réponse.",
+    "vrai": "PROCESS",
+    "predit": "DEFINITION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.407
+   },
+   {
+    "texte": "Si l'on veut afficher toutes les colonnes, il faut utiliser \"*\".",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.552
+   },
+   {
+    "texte": "L'opération de sélection consiste à sélectionner des lignes (n-uplets, tuples) d'une (ou plusieurs)",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.39
+   },
+   {
+    "texte": "Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL.",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.669
+   },
+   {
+    "texte": "On ne peut pas dans ce cas faire de calcul mais on peut faire des comparaisons.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.475
+   },
+   {
+    "texte": "Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.605
+   },
+   {
+    "texte": "col> : Nom de colonne ou valeur.",
+    "vrai": "FACT",
+    "predit": "DEFINITION",
+    "source": "RULES",
+    "regle": "T1_colon",
+    "confiance_ml": 0.565
+   },
+   {
+    "texte": "Il est possible, grâce à la clause ORDER BY, d'ordonner les résultats d'une requête en fonction de la valeur de certains attributs (colonnes).",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.431
+   },
+   {
+    "texte": "C'est une opération fondamentale lorsque l'on manipule des bases de données et qui permet de réunir, 2 par 2, des tables.",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.535
+   },
+   {
+    "texte": "Cette opération est utile lorsque l'on veut qu'une colonne ait un nom plus \"parlant\" ou qu'une table puisse être manipulée plus facilement notamment quand il ex",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.41
+   },
+   {
+    "texte": "Donner un nom d'alias à une table est indispensable en cas d’auto-jointure",
+    "vrai": "FACT",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.495
+   },
+   {
+    "texte": "Alias de colonne Syntaxe : Col1 AS \"Nom de la colonne\".",
+    "vrai": "FACT",
+    "predit": "DEFINITION",
+    "source": "RULES",
+    "regle": "T1_colon",
+    "confiance_ml": 0.486
+   },
+   {
+    "texte": "Dans le résultat de la requête correspondante, Col1 sera remplacée par \"Nom de la colonne\".",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.521
+   },
+   {
+    "texte": "Afficher le nombre total d'étudiants SELECT COUNT(*) FROM ETUDIANT;",
+    "vrai": "FACT",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.445
+   },
+   {
+    "texte": "Les fonctions statistiques opèrent sur un ensemble de données et renvoient une valeur unique.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.535
+   },
+   {
+    "texte": "Dans ce cas, un sous-ensemble va être créé pour chaque numéro étudiant et la moyenne sera calculée au niveau du sous-ensemble.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.734
+   },
+   {
+    "texte": "Stockage et traitement de données volumineuses",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.533
+   },
+   {
+    "texte": "La multiplication de l'espace disque ne va pas avec l'accélération de la lecture des données.",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.662
+   },
+   {
+    "texte": "La gestion des défaillances : que ce soit au niveau du stockage ou traitement, les nœuds responsables de ces opérations durant le processus de Hadoop sont autom",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "RULES",
+    "regle": "T1_colon",
+    "confiance_ml": 0.753
+   },
+   {
+    "texte": "La sécurité et persistance des données : il n’y a plus de soucis de perte de données.",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.441
+   },
+   {
+    "texte": "La montée en charge : garantie d’une montée en charge maximale.",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "RULES",
+    "regle": "T1_colon",
+    "confiance_ml": 0.542
+   },
+   {
+    "texte": "La complexité réduite : capacité d'analyse et de traitement des données à grande échelle.",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "RULES",
+    "regle": "T1_colon",
+    "confiance_ml": 0.46
+   },
+   {
+    "texte": "Le coût réduit : Hadoop est open source, et malgré leur massivité et complexité, les données sont traitées efficacement et à très faible coût",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T1_colon",
+    "confiance_ml": 0.571
+   },
+   {
+    "texte": "Hadoop est performant dans le traitement des batch hors ligne d’un grand volume de données.",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.599
+   },
+   {
+    "texte": "Les SGBDNR sont meilleures pour les transactions en ligne et de faible latence.",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.496
+   },
+   {
+    "texte": "Le projet Hadoop consiste essentiellement en deux grandes parties:",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.414
+   },
+   {
+    "texte": "Les sauvegarder sur une collection de machines, appelées cluster",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.595
+   },
+   {
+    "texte": "Traiter les données directement là où elles sont stockées, plutôt que de les copier à partir d’un serveur distribué",
+    "vrai": "EVALUATION",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.511
+   },
+   {
+    "texte": "Il est possible d’ajouter des machines au cluster, au fur et à mesure que les données augmentent",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.657
+   },
+   {
+    "texte": "Affecter automatiquement des catégories aux documents",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.437
+   },
+   {
+    "texte": "Prend les données à partir d’une base de données traditionnelle, et les met dans HDFS, comme étant des fichiers délimités, pour être traitées avec d’autres donn",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.619
+   },
+   {
+    "texte": "Les Distributions Hadoop vise a résoudre les problèmes d’incompatibilité des versions.",
+    "vrai": "FACT",
+    "predit": "EVALUATION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T4_text",
+    "confiance_ml": 0.394
+   },
+   {
+    "texte": "Cloudera Distribution for Hadoop (CDH)",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.359
+   },
+   {
+    "texte": "Hortonworks Data Platform (HDP)",
+    "vrai": "DEFINITION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.345
+   },
+   {
+    "texte": "to explain the \"philosophy\" of deep learning vs.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T2_comparison",
+    "confiance_ml": 0.427
+   },
+   {
+    "texte": "to cite other neural network architectures for NLP tasks and explain their underlying principles",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.472
+   },
+   {
+    "texte": "A two-class linear classifier computes a weighted sum of the feature vector component",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.578
+   },
+   {
+    "texte": "if the weighted sum is above a threshold → choose the class",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.544
+   },
+   {
+    "texte": "invariant to irrelevant aspects Requires engineering skill and linguistic expertise",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.462
+   },
+   {
+    "texte": "do not use linguistic expertise and build general purpose learning procedures to automatically learn representations",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.293
+   },
+   {
+    "texte": "input : try to pre-process the features as little as possible",
+    "vrai": "PROCESS",
+    "predit": "DEFINITION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.56
+   },
+   {
+    "texte": "use a multilayer neural network (NN) architecture trained in an end-to-end fashion.",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.374
+   },
+   {
+    "texte": "Multilayer stack of simple modules",
+    "vrai": "FACT",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.427
+   },
+   {
+    "texte": "that computes non-linear input-output mappings",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.478
+   },
+   {
+    "texte": "that transforms the inputs to increase both the selectivity and the invariance of the representation",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.57
+   },
+   {
+    "texte": "A multilayer neural network can distort the input space to make the classes of data linearly separable.",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.529
+   },
+   {
+    "texte": "with a depth of 5 to 20 non-linear layers, a system can implement extremely intricate functions of its inputs that are simultaneously sensitive to minutes detai",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.704
+   },
+   {
+    "texte": "If the weights are set correctly, a neural network with enough neurons and a non- linear activation function can approximate a very wide range of mathematical f",
+    "vrai": "PROCESS",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.506
+   },
+   {
+    "texte": "Advantages : The non-linearity of the network, as well as the ability to easily integrate pre-trained word embeddings, often lead to superior classification acc",
+    "vrai": "EVALUATION",
+    "predit": "DEFINITION",
+    "source": "MACHINE_LEARNING",
+    "regle": "T5_text",
+    "confiance_ml": 0.435
+   },
+   {
+    "texte": "Requires huge labelled dataset",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T7_default",
+    "confiance_ml": 0.526
+   },
+   {
+    "texte": "Use multiple layers in NN to solve complex input-output mapping",
+    "vrai": "FACT",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.454
+   },
+   {
+    "texte": "The best option if a big labelled dataset is available",
+    "vrai": "EVALUATION",
+    "predit": "FACT",
+    "source": "MACHINE_LEARNING",
+    "regle": "T5_text",
+    "confiance_ml": 0.437
+   },
+   {
+    "texte": "Use pre-trained word vectors as input to learn a NN classifier on your data/task",
+    "vrai": "FACT",
+    "predit": "PROCESS",
+    "source": "MACHINE_LEARNING",
+    "regle": "T3_action",
+    "confiance_ml": 0.441
+   }
+  ]
+ },
+ "duree_s": 668
+}

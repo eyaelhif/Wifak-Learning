@@ -1,0 +1,4954 @@
+{
+ "version": 1,
+ "course_id": "d9029464-e60a-4832-902c-dbc4a0bd2895",
+ "source_file": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Chapitre 2 : Ingénierie des exigences",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "UP GL-BD",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "UP GL-BD"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s3",
+   "title": "Objectifs du Chapitre 2",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Objectifs du Chapitre 2"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "Plan Chapitre 2",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Plan Chapitre 2"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s5",
+   "title": "Intérêt de l’ingénierie des exigences (1/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Intérêt de l’ingénierie des exigences (1/2)"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s6",
+   "title": "Ce que le Ce qui a été client a",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Ce que le Ce qui a été client a"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s7",
+   "title": "compris expliqué",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "compris expliqué"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s8",
+   "title": "Ce dont le client Ce qui a été réalisé avait réellement besoin",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Ce dont le client Ce qui a été réalisé avait réellement besoin"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s9",
+   "title": "Intérêt de l’ingénierie des exigences(2/2)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Intérêt de l’ingénierie des exigences(2/2)"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s10",
+   "title": "Langage naturel",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Langage naturel"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s11",
+   "title": "Analyse & spécification dans le cycle de vie logiciel",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Analyse & spécification dans le cycle de vie logiciel"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s12",
+   "title": "source : https://www.sciencedirect.com/topics/computer-science/cycle-requirement",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "source : https://www.sciencedirect.com/topics/computer-science/cycle-requirement"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s13",
+   "title": "Processus d’ingénierie des exigences (1/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Processus d’ingénierie des exigences (1/5)"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s14",
+   "title": "Processus d’ingénierie des exigences (2/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Processus d’ingénierie des exigences (2/5)"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s15",
+   "title": "Processus d’ingénierie des exigences (3/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Processus d’ingénierie des exigences (3/5)"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s16",
+   "title": "Processus d’ingénierie des exigences (4/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Processus d’ingénierie des exigences (4/5)"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s17",
+   "title": "Processus d’ingénierie des exigences (5/5)",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Processus d’ingénierie des exigences (5/5)"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s18",
+   "title": "Catégories des exigences",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Catégories des exigences"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s19",
+   "title": "Catégories des exigences",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Catégories des exigences"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s20",
+   "title": "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s21",
+   "title": "Besoins fonctionnels",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Besoins fonctionnels"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s22",
+   "title": "pour attirer les meilleurs talents",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "pour attirer les meilleurs talents"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s23",
+   "title": "Du besoin fonctionnel vers l’exigence fonctionnelle.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Du besoin fonctionnel vers l’exigence fonctionnelle."
+   ],
+   "page": 14
+  },
+  {
+   "id": "s24",
+   "title": "Exigences fonctionnelles",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Exigences fonctionnelles"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s25",
+   "title": "Du besoin Fonctionnel vers l’exigence non fonctionnelle.",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Du besoin Fonctionnel vers l’exigence non fonctionnelle."
+   ],
+   "page": 15
+  },
+  {
+   "id": "s26",
+   "title": "Types de documents de spécification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Types de documents de spécification"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s27",
+   "title": "Les méthodes de spécification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Les méthodes de spécification"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s28",
+   "title": "Informelle",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Informelle"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s29",
+   "title": "Avantages",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Avantages"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s30",
+   "title": "Inconvénients",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Inconvénients"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s31",
+   "title": "Contexte",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Contexte"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s32",
+   "title": "Semi -Formelle Formelle",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Semi -Formelle Formelle"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s33",
+   "title": "Exemple de spécification",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Exemple de spécification"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s34",
+   "title": "Devops & Ingénierie des exigences",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Devops & Ingénierie des exigences"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s35",
+   "title": "Devops & Ingénierie des exigences",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Chapitre 2 : Ingénierie des exigences",
+    "Devops & Ingénierie des exigences"
+   ],
+   "page": 20
+  }
+ ],
+ "lists": [
+  {
+   "id": "s3:l4",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:1",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:2",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:3",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:4",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:5"
+   ]
+  },
+  {
+   "id": "s13:l32",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:18",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:19",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:20",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:21"
+   ]
+  },
+  {
+   "id": "s14:l43",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:26",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:27",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:28",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:29"
+   ]
+  },
+  {
+   "id": "s15:l52",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:32",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:33",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:34",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:35"
+   ]
+  },
+  {
+   "id": "s18:l84",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:53"
+   ]
+  },
+  {
+   "id": "s18:l86",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:55",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:56",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:57"
+   ]
+  },
+  {
+   "id": "s18:l90",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:59",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:60"
+   ]
+  },
+  {
+   "id": "s26:l134",
+   "section_id": "s26",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:97",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:98",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:99"
+   ]
+  },
+  {
+   "id": "s29:l142",
+   "section_id": "s29",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:101",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:102",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:103"
+   ]
+  },
+  {
+   "id": "s30:l146",
+   "section_id": "s30",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:104"
+   ]
+  },
+  {
+   "id": "s31:l150",
+   "section_id": "s31",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:107",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:108"
+   ]
+  },
+  {
+   "id": "s32:l157",
+   "section_id": "s32",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:113",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:114",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:115",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:116",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:117"
+   ]
+  },
+  {
+   "id": "s32:l166",
+   "section_id": "s32",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:122",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:123",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:124",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:125"
+   ]
+  },
+  {
+   "id": "s33:l173",
+   "section_id": "s33",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:128"
+   ]
+  },
+  {
+   "id": "s34:l176",
+   "section_id": "s34",
+   "ordered": false,
+   "items": [
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:129",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:131",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:133",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:134",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:135",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:136",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:137",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:138",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:139",
+    "k:d9029464-e60a-4832-902c-dbc4a0bd2895:140"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:1",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Comprendre le processus d’ingénierie des exigences.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Objectifs du Chapitre 2"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0003",
+    "text": "Comprendre le processus d’ingénierie des exigences."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:2",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Différencier entre les différents types des besoins et exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Objectifs du Chapitre 2"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0004",
+    "text": "Différencier entre les différents types des besoins et exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Distinguer entre les différents artefacts du processus",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Objectifs du Chapitre 2"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0005",
+    "text": "Distinguer entre les différents artefacts du processus"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Distinguer entre les différentes méthodes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Objectifs du Chapitre 2"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0006",
+    "text": "Distinguer entre les différentes méthodes"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Mettre en pratique le processus d’ingénierie des exigences.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l4",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s3",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Objectifs du Chapitre 2"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0007",
+    "text": "Mettre en pratique le processus d’ingénierie des exigences."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "I.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:7",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Intérêt de l’ingénierie des exigences II.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0009",
+    "text": "Intérêt de l’ingénierie des exigences II."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Le processus de l’ingénierie des exigences III.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0010",
+    "text": "Le processus de l’ingénierie des exigences III."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:9",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Catégories des exigences IV.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0011",
+    "text": "Catégories des exigences IV."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:10",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Types de documents de spécification V.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0012",
+    "text": "Types de documents de spécification V."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:11",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Méthodes de spécification VI.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0013",
+    "text": "Méthodes de spécification VI."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:12",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Ingénierie des exigences et Devops",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Plan Chapitre 2"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0014",
+    "text": "Ingénierie des exigences et Devops"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:13",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Cahier de charges Client",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 26,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Cahier de charges Client"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:14",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Questionnaires Brainstorming",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 27,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Questionnaires Brainstorming"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:15",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Réunions Sondages",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Réunions Sondages"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:16",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Validation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Validation"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:17",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Besoins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 31,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Besoins"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:18",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Redondance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l32",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 32,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Redondance"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:19",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ambiguïté",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l32",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 33,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ambiguïté"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:20",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Incohérence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l32",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 34,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Incohérence"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:21",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l32",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:22",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Demande de modifications",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Demande de modifications"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Relecture Reformulation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 37,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Relecture Reformulation"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:24",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3.Spécification spécification des exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s13",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (1/5)"
+    ],
+    "block_index": 39,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0024",
+    "text": "3.Spécification spécification des exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:25",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Besoins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 42,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Besoins"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:26",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Redondance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Redondance"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:27",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ambiguïté",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 44,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ambiguïté"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:28",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Incohérence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Incohérence"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:30",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "1.Recueil des besoins : Collecte des besoins à travers des questionnaires, interviews, réunions, brainstorming, etc.",
+   "subject": "1.Recueil des besoins",
+   "content": "Collecte des besoins à travers des questionnaires, interviews, réunions, brainstorming, etc.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s14",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (2/5)"
+    ],
+    "block_index": 48,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0026",
+    "text": "1.Recueil des besoins : Collecte des besoins à travers des questionnaires, interviews, réunions, brainstorming, etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:31",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 51,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Redondance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Redondance"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Ambiguïté",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ambiguïté"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Incohérence",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Incohérence"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:35",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:36",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Besoins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Besoins"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:37",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "2.Analyse des besoins :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s15",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (3/5)"
+    ],
+    "block_index": 58,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2.Analyse des besoins :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:38",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s16",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (4/5)"
+    ],
+    "block_index": 61,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:39",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3.Spécification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s16",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (4/5)"
+    ],
+    "block_index": 62,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "3.Spécification"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:40",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "des exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s16",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (4/5)"
+    ],
+    "block_index": 63,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "des exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:41",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "spécification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s16",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (4/5)"
+    ],
+    "block_index": 66,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "spécification"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:42",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Cahier de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s16",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (4/5)"
+    ],
+    "block_index": 67,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Cahier de"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:43",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Validation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 71,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Validation"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:44",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:45",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Besoins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 74,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Besoins"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:46",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3.Spécification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 76,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "3.Spécification"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:47",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "des exigences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 77,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "des exigences"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:48",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "spécification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "spécification"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:49",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Relecture",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 79,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Relecture"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:50",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Reformulation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 80,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Reformulation"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:51",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Validation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 81,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Validation"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:52",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Cahier de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s17",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Processus d’ingénierie des exigences (5/5)"
+    ],
+    "block_index": 82,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Cahier de"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:53",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Trois grandes catégories d’exigences :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l84",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 84,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0032",
+    "text": "Trois grandes catégories d’exigences :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:54",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "o Fonctionnelles : définit les services du système en termes de relation entre les entrées et les sorties :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 85,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0033",
+    "text": "o Fonctionnelles : définit les services du système en termes de relation entre les entrées et les sorties :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:55",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Décrivent le quoi dans les termes du métier.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 86,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0034",
+    "text": "Décrivent le quoi dans les termes du métier."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Elles décrivent ce qui doit être fourni ou réalisé pour produire de la valeur.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0035",
+    "text": "Elles décrivent ce qui doit être fourni ou réalisé pour produire de la valeur."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:57",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Formulent les fonctionnalités que le système doit réaliser.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l86",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0036",
+    "text": "Formulent les fonctionnalités que le système doit réaliser."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:58",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "o Non Fonctionnelles : ce sont les contraintes et les propriétés remplies par le système dans son intégralité.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 89,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0037",
+    "text": "o Non Fonctionnelles : ce sont les contraintes et les propriétés remplies par le système dans son intégralité."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:59",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Contraintes de performance : efficacité, robustesse, sécurité, etc.",
+   "subject": "Contraintes de performance",
+   "content": "efficacité, robustesse, sécurité, etc.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0038",
+    "text": "Contraintes de performance : efficacité, robustesse, sécurité, etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:60",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Contraintes d’ interface : Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel.",
+   "subject": "Contraintes d’ interface",
+   "content": "Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l90",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0039",
+    "text": "Contraintes d’ interface : Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:61",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "o Liées au processus : ce sont des contraintes liées au développement du produit (coût, délai, assurance qualité), ou liées à l’exploitation future (prix de vente, marché de distribution, etc.).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s18",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Catégories des exigences"
+    ],
+    "block_index": 92,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0040",
+    "text": "o Liées au processus : ce sont des contraintes liées au développement du produit (coût, délai, assurance qualité), ou liées à l’exploitation future (prix de vente, marché de distribution, etc.)."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:62",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les exigences non fonctionnelles complètent le système SW en aidant les",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 95,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0043",
+    "text": "Les exigences non fonctionnelles complètent le système SW en aidant les"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:63",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils disent ce qu'un système devrait faire.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 96,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0044",
+    "text": "Ils disent ce qu'un système devrait faire."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:64",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils disent ce que devrait être un système.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 96,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0045",
+    "text": "Ils disent ce que devrait être un système."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils parlent du comportement de fonctionnement d'un système entier ou d'un",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 97,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0046",
+    "text": "Ils parlent du comportement de fonctionnement d'un système entier ou d'un"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:66",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Dans une application Web, combien de temps faut-il pour se connecter au site Web, l'apparence de la page de connexion, la facilité d'utilisation d'une page",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 98,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0047",
+    "text": "Dans une application Web, combien de temps faut-il pour se connecter au site Web, l'apparence de la page de connexion, la facilité d'utilisation d'une page"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:67",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Une exigence fonctionnelle peut avoir de nombreux attributs d'exigences non fonctionnelles.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 99,
+    "block_type": "example",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0048",
+    "text": "Une exigence fonctionnelle peut avoir de nombreux attributs d'exigences non fonctionnelles."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:68",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Exemple, temps de connexion (performances), aspect et convivialité de la page de profil (convivialité), nombre d'utilisateurs pouvant se",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 99,
+    "block_type": "example",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0049",
+    "text": "Exemple, temps de connexion (performances), aspect et convivialité de la page de profil (convivialité), nombre d'utilisateurs pouvant se"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:69",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Lorsque l'utilisateur transmet une entrée, les NFR peuvent répondre aux",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 100,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0050",
+    "text": "Lorsque l'utilisateur transmet une entrée, les NFR peuvent répondre aux"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:70",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Les exigences fonctionnelles forment le squelette de la mise en œuvre du système logiciel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 101,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0051",
+    "text": "Les exigences fonctionnelles forment le squelette de la mise en œuvre du système logiciel"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:71",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils sont détaillés dans le document de conception du système.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 102,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0052",
+    "text": "Ils sont détaillés dans le document de conception du système."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:72",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils parlent du comportement d'une fonction ou d'une fonctionnalité.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 103,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0053",
+    "text": "Ils parlent du comportement d'une fonction ou d'une fonctionnalité."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:73",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Dans une application Web, l'utilisateur doit pouvoir se connecter via l'authentification est FR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 104,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0054",
+    "text": "Dans une application Web, l'utilisateur doit pouvoir se connecter via l'authentification est FR"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:74",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Une exigence fonctionnelle donne des informations concrètes sur une fonctionnalité, Exemple , La photo de profil sur Facebook doit être visible lors de la connexion.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 105,
+    "block_type": "example",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0055",
+    "text": "Une exigence fonctionnelle donne des informations concrètes sur une fonctionnalité, Exemple , La photo de profil sur Facebook doit être visible lors de la connexion."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:75",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L'utilisateur passera l'entrée et vérifiera si la sortie est correctement affichée.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 106,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0056",
+    "text": "L'utilisateur passera l'entrée et vérifiera si la sortie est correctement affichée."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:76",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "exigences fonctionnelles à coller ensemble, comme un muscle.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 107,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0057",
+    "text": "exigences fonctionnelles à coller ensemble, comme un muscle."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:77",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Ils sont détaillés dans le document sur l'architecture du système.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 108,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0058",
+    "text": "Ils sont détaillés dans le document sur l'architecture du système."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:78",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "composant du système et non d'une fonction particulière.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 109,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0059",
+    "text": "composant du système et non d'une fonction particulière."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:79",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Web, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 110,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Web, etc."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:80",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "font partie de NFR",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 110,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "font partie de NFR"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:81",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "connecter à la fois (capacité, performances)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 111,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "connecter à la fois (capacité, performances)"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:82",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "questions suivantes:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 112,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "questions suivantes:"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:83",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "i) Combien de temps faut-il pour afficher la sortie?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 113,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0061",
+    "text": "i) Combien de temps faut-il pour afficher la sortie?"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:84",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "ii) La production est-elle cohérente avec le temps?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 114,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0062",
+    "text": "ii) La production est-elle cohérente avec le temps?"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:85",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "iii) Existe-t-il d'autres moyens de transmettre le paramètre d'entrée?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 115,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0063",
+    "text": "iii) Existe-t-il d'autres moyens de transmettre le paramètre d'entrée?"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:86",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "iv) Est-il facile de passer le paramètre d'entrée?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s20",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles (FR) Exigences non fonctionnelles (NFR) et liées au processus"
+    ],
+    "block_index": 116,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0064",
+    "text": "iv) Est-il facile de passer le paramètre d'entrée?"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:87",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nous souhaitons rationaliser le processus de recrutement",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s21",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Besoins fonctionnels"
+    ],
+    "block_index": 118,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0066",
+    "text": "Nous souhaitons rationaliser le processus de recrutement"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:88",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nous souhaitons augmenter la satisfaction des clients en offrant un support client en temps réel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "pour attirer les meilleurs talents"
+    ],
+    "block_index": 120,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0068",
+    "text": "Nous souhaitons augmenter la satisfaction des clients en offrant un support client en temps réel."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:89",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nous avons besoin d'une meilleure visibilité sur notre inventaire pour optimiser nos niveaux de stock.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": null,
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "pour attirer les meilleurs talents"
+    ],
+    "block_index": 121,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0069",
+    "text": "Nous avons besoin d'une meilleure visibilité sur notre inventaire pour optimiser nos niveaux de stock."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:90",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nous voulons faciliter le processus de gestion des congés pour les employés et les responsables.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "pour attirer les meilleurs talents"
+    ],
+    "block_index": 122,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0070",
+    "text": "Nous voulons faciliter le processus de gestion des congés pour les employés et les responsables."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:91",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nous avons besoin d'une solution de gestion de projet pour suivre l'avancement des tâches et respecter les délais",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s22",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "pour attirer les meilleurs talents"
+    ],
+    "block_index": 123,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0071",
+    "text": "Nous avons besoin d'une solution de gestion de projet pour suivre l'avancement des tâches et respecter les délais"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:92",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le système doit comporter un système de suivi des candidatures qui permet aux recruteurs de gérer les candidatures, de trier les CV en fonction de critères spécifiques et de programmer des entretiens directement depuis l'application.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles"
+    ],
+    "block_index": 126,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0074",
+    "text": "Le système doit comporter un système de suivi des candidatures qui permet aux recruteurs de gérer les candidatures, de trier les CV en fonction de critères spécifiques et de programmer des entretiens directement depuis l'application."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:93",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le système doit inclure une fonction de chat en direct permettant aux utilisateurs de communiquer avec les agents du service client en temps réel.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles"
+    ],
+    "block_index": 127,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0075",
+    "text": "Le système doit inclure une fonction de chat en direct permettant aux utilisateurs de communiquer avec les agents du service client en temps réel."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:94",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le système doit fournir des rapports d'inventaire actualisés en temps réel, y compris les quantités disponibles, les emplacements de stockage et les dates de réapprovisionnement prévues.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles"
+    ],
+    "block_index": 128,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0076",
+    "text": "Le système doit fournir des rapports d'inventaire actualisés en temps réel, y compris les quantités disponibles, les emplacements de stockage et les dates de réapprovisionnement prévues."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:95",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "Le système doit permettre aux employés de soumettre électroniquement leurs demandes de congé, tandis que les responsables doivent pouvoir approuver ou rejeter les demandes directement à partir de l'interface du système.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles"
+    ],
+    "block_index": 129,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0077",
+    "text": "Le système doit permettre aux employés de soumettre électroniquement leurs demandes de congé, tandis que les responsables doivent pouvoir approuver ou rejeter les demandes directement à partir de l'interface du système."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:96",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le système doit permettre aux chefs de projet de créer des tâches, d'assigner des membres d'équipe à ces tâches, de définir des échéances et de visualiser le diagramme de Gantt pour suivre l'état d'avancement du projet.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s24",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exigences fonctionnelles"
+    ],
+    "block_index": 130,
+    "block_type": "paragraph",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0078",
+    "text": "Le système doit permettre aux chefs de projet de créer des tâches, d'assigner des membres d'équipe à ces tâches, de définir des échéances et de visualiser le diagramme de Gantt pour suivre l'état d'avancement du projet."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:97",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Deux points de vue dans la description d’un système, :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l134",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Types de documents de spécification"
+    ],
+    "block_index": 134,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0081",
+    "text": "Deux points de vue dans la description d’un système, :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:98",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "interne (celui des concepteurs, des personnels techniques, etc.),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l134",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Types de documents de spécification"
+    ],
+    "block_index": 135,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0082",
+    "text": "interne (celui des concepteurs, des personnels techniques, etc.),"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:99",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "externe (celui des utilisateurs non informaticiens, des décideurs, etc.).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s26:l134",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s26",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Types de documents de spécification"
+    ],
+    "block_index": 136,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0083",
+    "text": "externe (celui des utilisateurs non informaticiens, des décideurs, etc.)."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:100",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Type de rédaction texte",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s28",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Informelle"
+    ],
+    "block_index": 140,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Type de rédaction texte"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:101",
+   "kind": "ADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "très facile à comprendre",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s29",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Avantages"
+    ],
+    "block_index": 142,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "très facile à comprendre"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:102",
+   "kind": "ADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "très facile à rédiger",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s29",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Avantages"
+    ],
+    "block_index": 143,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "très facile à rédiger"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:103",
+   "kind": "ADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "sans apprentissage préalable",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l142",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s29",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Avantages"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "sans apprentissage préalable"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:104",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "très ambiguë",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s30:l146",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s30",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Inconvénients"
+    ],
+    "block_index": 146,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "très ambiguë"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:105",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Exemples Le client déclenche le processus",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s30",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Inconvénients"
+    ],
+    "block_index": 147,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Exemples Le client déclenche le processus"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:106",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "d’achat",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s30",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Inconvénients"
+    ],
+    "block_index": 148,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "d’achat"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:107",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "petits projets",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l150",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Contexte"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "petits projets"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:108",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "projets pas complexes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s31:l150",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s31",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Contexte"
+    ],
+    "block_index": 151,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "projets pas complexes"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:109",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "graphique et de texte",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 153,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "graphique et de texte"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:110",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "pseudo-mathématiques",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 154,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "pseudo-mathématiques"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:111",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "formaté",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 155,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "formaté"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:112",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "(théories, logiques et calculs)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 156,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(théories, logiques et calculs)"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:113",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "moins d’ambigüité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 157,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "moins d’ambigüité"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:114",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "pas d’ambigüité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 158,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "pas d’ambigüité"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:115",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "facile à comprendre",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 159,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "facile à comprendre"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:116",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "nécessite un",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "nécessite un"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:117",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "nécessite un",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l157",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 161,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "nécessite un"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:118",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "apprentissage pour",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 162,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "apprentissage pour"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:119",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "rédiger",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 163,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "rédiger"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:120",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "comprendre et pour rédiger",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 164,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "comprendre et pour rédiger"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:121",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "langages formels tels que Z, VDM, B...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 165,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "langages formels tels que Z, VDM, B..."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:122",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "petits à grands projets",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 166,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "petits à grands projets"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:123",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "projets confidentiels",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 167,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "projets confidentiels"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:124",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "tous niveaux de",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 168,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "tous niveaux de"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:125",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "projets à risque et",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s32:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 169,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "projets à risque et"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:126",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "complexité",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 170,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "complexité"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:127",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "délicats",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s32",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Semi -Formelle Formelle"
+    ],
+    "block_index": 171,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "délicats"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:128",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Plan type d’un document de spécification (Cahier de charges) :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l173",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s33",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Exemple de spécification"
+    ],
+    "block_index": 173,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0090",
+    "text": "Plan type d’un document de spécification (Cahier de charges) :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:129",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Collaboration dès le début",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 176,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0092",
+    "text": "Collaboration dès le début"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Entre : le développement, l'exploitation (ops) et d'autres parties prenantes .",
+   "subject": "Entre",
+   "content": "le développement, l'exploitation (ops) et d'autres parties prenantes .",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 177,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0093",
+    "text": "Entre : le développement, l'exploitation (ops) et d'autres parties prenantes ."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:131",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "> Garantie que tous les besoins et les contraintes de toutes les parties impliquées sont pris en compte.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 178,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0094",
+    "text": "> Garantie que tous les besoins et les contraintes de toutes les parties impliquées sont pris en compte."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Automatisation : Aspect central du DevOps.",
+   "subject": "Automatisation",
+   "content": "Aspect central du DevOps.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 179,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0095",
+    "text": "Automatisation : Aspect central du DevOps."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:133",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Génération automatique des documents de spécification.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 180,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0096",
+    "text": "Génération automatique des documents de spécification."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:134",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Vérification directe des cohérences pour garantir une formulation correcte des exigences.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 181,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0097",
+    "text": "Vérification directe des cohérences pour garantir une formulation correcte des exigences."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:135",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Approche itérative :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 182,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Approche itérative :"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:136",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Evolution des exigences au fil du temps en fonction des nouvelles informations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 183,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0098",
+    "text": "Evolution des exigences au fil du temps en fonction des nouvelles informations"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:137",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Recoursaux diagrammes UML",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 184,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Recoursaux diagrammes UML"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:138",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Prise en compte des retours d'expérience et des besoins changeants des utilisateurs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 185,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0099",
+    "text": "Prise en compte des retours d'expérience et des besoins changeants des utilisateurs."
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:139",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Graphiques et schémas illustratifs",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 186,
+    "block_type": "list",
+    "sentence_id": "d9029464-e60a-4832-902c-dbc4a0bd2895::0100",
+    "text": "Graphiques et schémas illustratifs"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:140",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Maquettes logicielles",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l176",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 19,
+    "section_id": "s34",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 187,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Maquettes logicielles"
+   }
+  },
+  {
+   "id": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:141",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "source : https://www.technowingsindia.com/devops",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s35",
+    "section_path": [
+     "Chapitre 2 : Ingénierie des exigences",
+     "Devops & Ingénierie des exigences"
+    ],
+    "block_index": 190,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "source : https://www.technowingsindia.com/devops"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "1.Recueil des besoins",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:30",
+   "evidence": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:30"
+  },
+  {
+   "kind": "defines",
+   "a": "Contraintes de performance",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:59",
+   "evidence": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:59"
+  },
+  {
+   "kind": "defines",
+   "a": "Contraintes d’ interface",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:60",
+   "evidence": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:60"
+  },
+  {
+   "kind": "defines",
+   "a": "Entre",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130",
+   "evidence": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130"
+  },
+  {
+   "kind": "defines",
+   "a": "Automatisation",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132",
+   "evidence": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:1",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:2",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:2",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:3",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:3",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:4",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:4",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:5",
+   "evidence": "s3:l4"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:18",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:19",
+   "evidence": "s13:l32"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:19",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:20",
+   "evidence": "s13:l32"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:20",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:21",
+   "evidence": "s13:l32"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:26",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:27",
+   "evidence": "s14:l43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:27",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:28",
+   "evidence": "s14:l43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:28",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:29",
+   "evidence": "s14:l43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:32",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:33",
+   "evidence": "s15:l52"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:33",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:34",
+   "evidence": "s15:l52"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:34",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:35",
+   "evidence": "s15:l52"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:55",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:56",
+   "evidence": "s18:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:56",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:57",
+   "evidence": "s18:l86"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:59",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:60",
+   "evidence": "s18:l90"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:97",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:98",
+   "evidence": "s26:l134"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:98",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:99",
+   "evidence": "s26:l134"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:101",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:102",
+   "evidence": "s29:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:102",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:103",
+   "evidence": "s29:l142"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:107",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:108",
+   "evidence": "s31:l150"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:113",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:114",
+   "evidence": "s32:l157"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:114",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:115",
+   "evidence": "s32:l157"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:115",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:116",
+   "evidence": "s32:l157"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:116",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:117",
+   "evidence": "s32:l157"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:122",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:123",
+   "evidence": "s32:l166"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:123",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:124",
+   "evidence": "s32:l166"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:124",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:125",
+   "evidence": "s32:l166"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:129",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:130",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:131",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:131",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:132",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:133",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:133",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:134",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:134",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:135",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:135",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:136",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:136",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:137",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:137",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:138",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:138",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:139",
+   "evidence": "s34:l176"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:139",
+   "b": "k:d9029464-e60a-4832-902c-dbc4a0bd2895:140",
+   "evidence": "s34:l176"
+  }
+ ],
+ "stats": {
+  "unites": 141,
+  "par_categorie": {
+   "UNKNOWN": 98,
+   "DEFINITION": 5,
+   "FACT": 29,
+   "EXAMPLE": 3,
+   "COMPARISON": 1,
+   "ADVANTAGE": 3,
+   "DISADVANTAGE": 2
+  },
+  "unknown": 98,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 41,
+   "élément de liste nominal, sans indice": 33,
+   "partie méta (plan, objectifs, références)": 12,
+   "annonce d'une liste (« … : »)": 7,
+   "question posée par le cours": 4,
+   "bruit : adresse web": 1
+  },
+  "sections": 35,
+  "listes": 15,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 5,
+   "sibling": 39
+  },
+  "blocs_texte": 132,
+  "blocs_couverts": 132,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.46808510638297873,
+  "secondes": 0.0415
+ }
+}

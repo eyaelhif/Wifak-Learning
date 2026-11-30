@@ -1,0 +1,4786 @@
+{
+ "version": 1,
+ "course_id": "80cc605b-f3fc-4b2b-805b-29868889f549",
+ "source_file": "DeepLearning_WordEmbeddings.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Word Embeddings",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Word Embeddings"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Objectives of the word embeddings lecture",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Word Embeddings",
+    "Objectives of the word embeddings lecture"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Underlying principles",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Underlying principles"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Distributional semantics",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Distributional semantics"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "Distributional semantics",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Distributional semantics"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "Underlying principles",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Underlying principles"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s7",
+   "title": "Underlying principles",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Underlying principles"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s8",
+   "title": "First idea: cooccurrence matrix",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "First idea: cooccurrence matrix"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s9",
+   "title": "First idea: cooccurrence matrix",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "First idea: cooccurrence matrix"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s10",
+   "title": "First idea: cooccurrence matrix",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "First idea: cooccurrence matrix"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s11",
+   "title": "Solution to the dimensionality issue",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Solution to the dimensionality issue"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s12",
+   "title": "SVD drawback",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "SVD drawback"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s13",
+   "title": "Main Idea of word2vec",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Main Idea of word2vec"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s14",
+   "title": "Inspiration : neural probabilistic language models",
+   "level": 2,
+   "parent": "s13",
+   "path": [
+    "Main Idea of word2vec",
+    "Inspiration : neural probabilistic language models"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s15",
+   "title": "Overview: inputs/outputs",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Overview: inputs/outputs"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s16",
+   "title": "Word2vec",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Word2vec"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s17",
+   "title": "Practice - Continuous Bag Of Words",
+   "level": 2,
+   "parent": "s16",
+   "path": [
+    "Word2vec",
+    "Practice - Continuous Bag Of Words"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s18",
+   "title": "Continuous Bag Of Words",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Continuous Bag Of Words"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s19",
+   "title": "How to represent target and context words?",
+   "level": 2,
+   "parent": "s18",
+   "path": [
+    "Continuous Bag Of Words",
+    "How to represent target and context words?"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s20",
+   "title": "Training the NN for CBOW",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Training the NN for CBOW"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s21",
+   "title": "Overview",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Overview"
+   ],
+   "page": 22
+  },
+  {
+   "id": "s22",
+   "title": "Training the NN for CBOW",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Training the NN for CBOW"
+   ],
+   "page": 23
+  },
+  {
+   "id": "s23",
+   "title": "Cross-entropy loss",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Cross-entropy loss"
+   ],
+   "page": 24
+  },
+  {
+   "id": "s24",
+   "title": "Training the NN for CBOW",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Training the NN for CBOW"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s25",
+   "title": "Remark",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Remark"
+   ],
+   "page": 27
+  },
+  {
+   "id": "s26",
+   "title": "Overview",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Overview"
+   ],
+   "page": 28
+  },
+  {
+   "id": "s27",
+   "title": "Reminder : ML NN Layers",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Reminder : ML NN Layers"
+   ],
+   "page": 29
+  },
+  {
+   "id": "s28",
+   "title": "FORWARD : How to express ŷ?",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "FORWARD : How to express ŷ?"
+   ],
+   "page": 30
+  },
+  {
+   "id": "s29",
+   "title": "Overview",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Overview"
+   ],
+   "page": 31
+  },
+  {
+   "id": "s30",
+   "title": "FORWARD : How to express ŷ?",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "FORWARD : How to express ŷ?"
+   ],
+   "page": 32
+  },
+  {
+   "id": "s31",
+   "title": "How to compute the loss according to W and Wʹ ?",
+   "level": 2,
+   "parent": "s30",
+   "path": [
+    "FORWARD : How to express ŷ?",
+    "How to compute the loss according to W and Wʹ ?"
+   ],
+   "page": 33
+  },
+  {
+   "id": "s32",
+   "title": "Training and backpropagation algorithm",
+   "level": 2,
+   "parent": "s30",
+   "path": [
+    "FORWARD : How to express ŷ?",
+    "Training and backpropagation algorithm"
+   ],
+   "page": 34
+  },
+  {
+   "id": "s33",
+   "title": "Skip-gram",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Skip-gram"
+   ],
+   "page": 35
+  },
+  {
+   "id": "s34",
+   "title": "Skip-gram",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Skip-gram"
+   ],
+   "page": 36
+  },
+  {
+   "id": "s35",
+   "title": "Skip-gram",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Skip-gram"
+   ],
+   "page": 37
+  },
+  {
+   "id": "s36",
+   "title": "Word2vec limitations",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Word2vec limitations"
+   ],
+   "page": 38
+  },
+  {
+   "id": "s37",
+   "title": "FastText",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "FastText"
+   ],
+   "page": 39
+  },
+  {
+   "id": "s38",
+   "title": "BERT",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "BERT"
+   ],
+   "page": 40
+  },
+  {
+   "id": "s39",
+   "title": "Document level specific representations",
+   "level": 2,
+   "parent": "s38",
+   "path": [
+    "BERT",
+    "Document level specific representations"
+   ],
+   "page": 41
+  },
+  {
+   "id": "s40",
+   "title": "Impact of pre-processing on word embeddings",
+   "level": 2,
+   "parent": "s38",
+   "path": [
+    "BERT",
+    "Impact of pre-processing on word embeddings"
+   ],
+   "page": 42
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l3",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:2",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:3",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:4",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:5",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:6"
+   ]
+  },
+  {
+   "id": "s4:l14",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:9"
+   ]
+  },
+  {
+   "id": "s5:l17",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:10",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:11",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:12"
+   ]
+  },
+  {
+   "id": "s6:l22",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:13"
+   ]
+  },
+  {
+   "id": "s7:l25",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:14",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:15"
+   ]
+  },
+  {
+   "id": "s8:l37",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:24",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:25",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:26",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:27"
+   ]
+  },
+  {
+   "id": "s9:l42",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:28"
+   ]
+  },
+  {
+   "id": "s10:l45",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:29",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:30",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:31",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:32",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:33",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:34",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:35"
+   ]
+  },
+  {
+   "id": "s11:l53",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:36",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:37",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:38"
+   ]
+  },
+  {
+   "id": "s12:l63",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:45",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:46",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:47"
+   ]
+  },
+  {
+   "id": "s13:l67",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:48",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:49"
+   ]
+  },
+  {
+   "id": "s13:l70",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:51"
+   ]
+  },
+  {
+   "id": "s14:l73",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:57",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:58",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:59",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:60",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:61"
+   ]
+  },
+  {
+   "id": "s16:l82",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:62",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:63"
+   ]
+  },
+  {
+   "id": "s17:l88",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:66",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:67",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:68",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:69"
+   ]
+  },
+  {
+   "id": "s25:l124",
+   "section_id": "s25",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:84",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:85",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:86",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:87"
+   ]
+  },
+  {
+   "id": "s27:l132",
+   "section_id": "s27",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:89"
+   ]
+  },
+  {
+   "id": "s32:l150",
+   "section_id": "s32",
+   "ordered": true,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:97",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:99"
+   ]
+  },
+  {
+   "id": "s33:l158",
+   "section_id": "s33",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:103",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:104",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:105"
+   ]
+  },
+  {
+   "id": "s34:l166",
+   "section_id": "s34",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:108"
+   ]
+  },
+  {
+   "id": "s35:l169",
+   "section_id": "s35",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:109",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:110"
+   ]
+  },
+  {
+   "id": "s36:l173",
+   "section_id": "s36",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:111",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:112",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:113",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:114",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:115",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:116"
+   ]
+  },
+  {
+   "id": "s37:l181",
+   "section_id": "s37",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:122",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:123",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:124"
+   ]
+  },
+  {
+   "id": "s38:l186",
+   "section_id": "s38",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:125",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:126",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:127",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:128"
+   ]
+  },
+  {
+   "id": "s39:l191",
+   "section_id": "s39",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:129",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:130",
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:131"
+   ]
+  },
+  {
+   "id": "s40:l197",
+   "section_id": "s40",
+   "ordered": false,
+   "items": [
+    "k:80cc605b-f3fc-4b2b-805b-29868889f549:132"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Focus on Pre-trained representations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Word Embeddings"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0001",
+    "text": "Focus on Pre-trained representations"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:2",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "At the end of the lecture and the lab, you will master :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Word Embeddings",
+     "Objectives of the word embeddings lecture"
+    ],
+    "block_index": 3,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0003",
+    "text": "At the end of the lecture and the lab, you will master :"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:3",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the underlying principles of word embeddings",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Word Embeddings",
+     "Objectives of the word embeddings lecture"
+    ],
+    "block_index": 4,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0004",
+    "text": "the underlying principles of word embeddings"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:4",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the algorithm of the most popular word embeddings tool : word2vec",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Word Embeddings",
+     "Objectives of the word embeddings lecture"
+    ],
+    "block_index": 5,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0005",
+    "text": "the algorithm of the most popular word embeddings tool : word2vec"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:5",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "you will be able :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Word Embeddings",
+     "Objectives of the word embeddings lecture"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "you will be able :"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:6",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "to go further knowing the existing variants and tools (BERT, etc.)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l3",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Word Embeddings",
+     "Objectives of the word embeddings lecture"
+    ],
+    "block_index": 7,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0006",
+    "text": "to go further knowing the existing variants and tools (BERT, etc.)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:7",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "A vector which embeds",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 10,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "A vector which embeds"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:8",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the semantic link between words",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 11,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "the semantic link between words"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:9",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Hypothesis : 2 words occurring in a same context have a semantic proximity",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l14",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Distributional semantics"
+    ],
+    "block_index": 14,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0010",
+    "text": "Hypothesis : 2 words occurring in a same context have a semantic proximity"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:10",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Contextual information is sufficient to obtain a viable representation of words",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Distributional semantics"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0012",
+    "text": "Contextual information is sufficient to obtain a viable representation of words"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:11",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "“For a large class of cases [...] the meaning of a word is its use in the language.” Wittgenstein (Philosophical Investigations, 43 - 1953)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Distributional semantics"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0013",
+    "text": "“For a large class of cases [...] the meaning of a word is its use in the language.” Wittgenstein (Philosophical Investigations, 43 - 1953)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:12",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "“You shall know a word by the company it keeps”, Firth (\"A synopsis of linguistic theory 1930-1955.\" - 1957)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Distributional semantics"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0014",
+    "text": "“You shall know a word by the company it keeps”, Firth (\"A synopsis of linguistic theory 1930-1955.\" - 1957)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:13",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Use the many contexts of a word to build up a representation of the word",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0016",
+    "text": "Use the many contexts of a word to build up a representation of the word"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:14",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The computed representations should",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l25",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0018",
+    "text": "The computed representations should"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:15",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "can be observed when doing vector",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l25",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0019",
+    "text": "can be observed when doing vector"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:16",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "be good at encoding various dimensions of similarity",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 27,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "be good at encoding various dimensions of similarity"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:17",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "subtraction in the embedding space",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "subtraction in the embedding space"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:18",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "I syntactically : xapple −xapples ⇡xcar −xcars ⇡xfamily −xfamilies",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0021",
+    "text": "I syntactically : xapple −xapples ⇡xcar −xcars ⇡xfamily −xfamilies"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:19",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "I semantically : xshirt −xclothing ⇡xchair −xfurniture",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 31,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I semantically : xshirt −xclothing ⇡xchair −xfurniture"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:20",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "xking −xman ⇡xqueen −xwoman",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Underlying principles"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "xking −xman ⇡xqueen −xwoman"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:21",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "In order to make neighbors represent words NxN matrix where N is the size of the vocabulary",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "In order to make neighbors represent words NxN matrix where N is the size of the vocabulary"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:22",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "cooccurrenceMatrix(i, j) = number of occurences of wordi beside",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 35,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "cooccurrenceMatrix(i, j) = number of occurences of wordi beside"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:23",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "wordj (co-occurrence)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "wordj (co-occurrence)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:24",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "PRACTICE : build the co-occurrence matrix of the following example corpus",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l37",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 37,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0025",
+    "text": "PRACTICE : build the co-occurrence matrix of the following example corpus"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:25",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I like deep learning.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l37",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "I like deep learning."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:26",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "I like NLP.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l37",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "I like NLP."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:27",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "I enjoy flying.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l37",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 40,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "I enjoy flying."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:28",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "1) I like deep learning. 2) I like NLP. 3) I enjoy flying.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l42",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "1) I like deep learning. 2) I like NLP. 3) I enjoy flying."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Remarks",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Remarks"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:30",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The matrix is symmetric",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "The matrix is symmetric"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:31",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "You can augment the window for counting the co-occurrences",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0028",
+    "text": "You can augment the window for counting the co-occurrences"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:32",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "cooccurrenceMatrix(i,j) = number of cooccurrences of word_i and word_j in a window of size n (more common 5-10) ⇒ captures both syntactic and semantic information",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0029",
+    "text": "cooccurrenceMatrix(i,j) = number of cooccurrences of word_i and word_j in a window of size n (more common 5-10) ⇒ captures both syntactic and semantic information"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:33",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Other option : window = whole document ⇒ give general topics (e.g. all sport terms will have similar entries)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Other option : window = whole document ⇒ give general topics (e.g. all sport terms will have similar entries)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Increase in size with vocabulary ⇒ require a lot of storage",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 50,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0032",
+    "text": "Increase in size with vocabulary ⇒ require a lot of storage"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:35",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "sparsity for the subsequent classification models ⇒ low robustness",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "First idea: cooccurrence matrix"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0033",
+    "text": "sparsity for the subsequent classification models ⇒ low robustness"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:36",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "How to reduce the dimensionality ?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l53",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0035",
+    "text": "How to reduce the dimensionality ?"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:37",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Store most of the important information in a fixed, small number of dimensions : a dense vector (usually 25-1000 dimensions)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l53",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0036",
+    "text": "Store most of the important information in a fixed, small number of dimensions : a dense vector (usually 25-1000 dimensions)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:38",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "use SVD – Singular Value Decomposition of cooccurrence matrix",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l53",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 55,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0037",
+    "text": "use SVD – Singular Value Decomposition of cooccurrence matrix"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:39",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "SVD – Singular Value Decomposition of cooccurrence matrix",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0038",
+    "text": "SVD – Singular Value Decomposition of cooccurrence matrix"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:40",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "XNxN = UNxRSRxRV T",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 57,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "XNxN = UNxRSRxRV T"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:41",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "RxN",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 58,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "RxN"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:42",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I SRxR is the diagonal matrix storing the singular values in its diagonal.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 59,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0039",
+    "text": "I SRxR is the diagonal matrix storing the singular values in its diagonal."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:43",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I We can reduce its dimension by keeping the ﬁrst k singular values (according to the desired percentage variance captured).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "PROCESS",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 60,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0040",
+    "text": "I We can reduce its dimension by keeping the ﬁrst k singular values (according to the desired percentage variance captured)."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:44",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I word vector = the rows of UNxk (a dense vector)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s11",
+    "section_path": [
+     "Solution to the dimensionality issue"
+    ],
+    "block_index": 61,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0041",
+    "text": "I word vector = the rows of UNxk (a dense vector)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:45",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Computational cost",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l63",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s12",
+    "section_path": [
+     "SVD drawback"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Computational cost"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:46",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Bad for millions of words or documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l63",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s12",
+    "section_path": [
+     "SVD drawback"
+    ],
+    "block_index": 64,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0043",
+    "text": "Bad for millions of words or documents"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:47",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Hard to incorporate new words or documents",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s12:l63",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s12",
+    "section_path": [
+     "SVD drawback"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0044",
+    "text": "Hard to incorporate new words or documents"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:48",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Directly learn low-dimensional dense word vectors from a large corpus of text",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s13",
+    "section_path": [
+     "Main Idea of word2vec"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0046",
+    "text": "Directly learn low-dimensional dense word vectors from a large corpus of text"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Instead of computing cooccurrence counts → predict",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s13",
+    "section_path": [
+     "Main Idea of word2vec"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0047",
+    "text": "Instead of computing cooccurrence counts → predict"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:50",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "surrounding words of every word of the corpus (Inspired from neural probabilistic language models)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s13",
+    "section_path": [
+     "Main Idea of word2vec"
+    ],
+    "block_index": 69,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0048",
+    "text": "surrounding words of every word of the corpus (Inspired from neural probabilistic language models)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:51",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Faster",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l70",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s13",
+    "section_path": [
+     "Main Idea of word2vec"
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Faster"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:52",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Y.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Y."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:53",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Bengio, R.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Bengio, R."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:54",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Ducharme, P.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Ducharme, P."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:55",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Vincent.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Vincent."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "A neural probabilistic language model, 2003.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0050",
+    "text": "A neural probabilistic language model, 2003."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:57",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Neural feedforward probabilistic models:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 73,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0051",
+    "text": "Neural feedforward probabilistic models:"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:58",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the information moves in only one direction, forward, from the input nodes, through the hidden nodes and to the output nodes. There are no cycles or loops in the network such as in RNN.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "the information moves in only one direction, forward, from the input nodes, through the hidden nodes and to the output nodes. There are no cycles or loops in the network such as in RNN."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:59",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "predicting upcoming words from prior word context",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0054",
+    "text": "predicting upcoming words from prior word context"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:60",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "maximize the probability of the next word wt given the previous words h (for history) (maximum likelihood (ML) principle)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0055",
+    "text": "maximize the probability of the next word wt given the previous words h (for history) (maximum likelihood (ML) principle)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:61",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "in terms of a softmax function",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s14",
+    "section_path": [
+     "Main Idea of word2vec",
+     "Inspiration : neural probabilistic language models"
+    ],
+    "block_index": 77,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0056",
+    "text": "in terms of a softmax function"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:62",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the context of a word is the set of the C surrounding words.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s16",
+    "section_path": [
+     "Word2vec"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0058",
+    "text": "the context of a word is the set of the C surrounding words."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:63",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "y",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l82",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s16",
+    "section_path": [
+     "Word2vec"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "y"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:64",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "g",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s16",
+    "section_path": [
+     "Word2vec"
+    ],
+    "block_index": 84,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "g"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I The C = 2 left-right context of word Davis is represented as",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s16",
+    "section_path": [
+     "Word2vec"
+    ],
+    "block_index": 85,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0059",
+    "text": "I The C = 2 left-right context of word Davis is represented as"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:66",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Given",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s17",
+    "section_path": [
+     "Word2vec",
+     "Practice - Continuous Bag Of Words"
+    ],
+    "block_index": 88,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Given"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:67",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the corpus built from one sentence \"In March and April 1959, Davis recorded what many critics consider his greatest album, Kind of Blue.\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s17",
+    "section_path": [
+     "Word2vec",
+     "Practice - Continuous Bag Of Words"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0061",
+    "text": "the corpus built from one sentence \"In March and April 1959, Davis recorded what many critics consider his greatest album, Kind of Blue.\""
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:68",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "and a context of size m=1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s17",
+    "section_path": [
+     "Word2vec",
+     "Practice - Continuous Bag Of Words"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0062",
+    "text": "and a context of size m=1"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:69",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "count the number of iterations in one epoch by building the (context, target) pairs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l88",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s17",
+    "section_path": [
+     "Word2vec",
+     "Practice - Continuous Bag Of Words"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0063",
+    "text": "count the number of iterations in one epoch by building the (context, target) pairs."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:70",
+   "kind": "UNKNOWN",
+   "signal": "formula",
+   "text": "[Formule]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s19",
+    "section_path": [
+     "Continuous Bag Of Words",
+     "How to represent target and context words?"
+    ],
+    "block_index": 96,
+    "block_type": "formula",
+    "sentence_id": null,
+    "text": "[Formule]"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:71",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "I \"one-hot\" comes from digital circuit design",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s19",
+    "section_path": [
+     "Continuous Bag Of Words",
+     "How to represent target and context words?"
+    ],
+    "block_index": 98,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0066",
+    "text": "I \"one-hot\" comes from digital circuit design"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:72",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "I Input of the network : one hot vectors of the context words :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s20",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 101,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0068",
+    "text": "I Input of the network : one hot vectors of the context words :"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:73",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I Wanted outputs of the network : y one hot vector of the target I The model learns W et W 0 so that",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s20",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 103,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I Wanted outputs of the network : y one hot vector of the target I The model learns W et W 0 so that"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:74",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "the output of the NN, ˆy, matches y",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s20",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 104,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "the output of the NN, ˆy, matches y"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:75",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Focus on the loss computation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s21",
+    "section_path": [
+     "Overview"
+    ],
+    "block_index": 106,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0070",
+    "text": "Focus on the loss computation"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:76",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "from https://docs.chainer.org/en/stable/examples/ word2vec.html#main-algorithm",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s21",
+    "section_path": [
+     "Overview"
+    ],
+    "block_index": 108,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "from https://docs.chainer.org/en/stable/examples/ word2vec.html#main-algorithm"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:77",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I Compute the loss when the the prediction is bad e.g.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s23",
+    "section_path": [
+     "Cross-entropy loss"
+    ],
+    "block_index": 112,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0073",
+    "text": "I Compute the loss when the the prediction is bad e.g."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:78",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ˆyc = 0.01",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 24,
+    "section_id": "s23",
+    "section_path": [
+     "Cross-entropy loss"
+    ],
+    "block_index": 112,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ˆyc = 0.01"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:79",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "PRACTICE I Compute the loss when the prediction is correct",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s23",
+    "section_path": [
+     "Cross-entropy loss"
+    ],
+    "block_index": 113,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0074",
+    "text": "PRACTICE I Compute the loss when the prediction is correct"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:80",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "I Learning objective : update W et W 0 in order to minimize the",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 117,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I Learning objective : update W et W 0 in order to minimize the"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:81",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "loss",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 118,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "loss"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:82",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I N is the size of the embedding space",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 120,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0077",
+    "text": "I N is the size of the embedding space"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:83",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The learnt W and W’ correspond to the word embeddings I The ith row of W is the embedded vector for wordi,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s24",
+    "section_path": [
+     "Training the NN for CBOW"
+    ],
+    "block_index": 121,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0078",
+    "text": "The learnt W and W’ correspond to the word embeddings I The ith row of W is the embedded vector for wordi,"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:84",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Once the embeddings are learned, we’ll have two embeddings for each word wi (we have learnt W and W′)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l124",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Remark"
+    ],
+    "block_index": 124,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0079",
+    "text": "Once the embeddings are learned, we’ll have two embeddings for each word wi (we have learnt W and W′)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:85",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "We can choose to throw away the W’ matrix and just keep W",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l124",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Remark"
+    ],
+    "block_index": 125,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0080",
+    "text": "We can choose to throw away the W’ matrix and just keep W"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:86",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Alternatively we can add the two embeddings together, using the summed embedding as the new N- dimensional embedding,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l124",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Remark"
+    ],
+    "block_index": 126,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0081",
+    "text": "Alternatively we can add the two embeddings together, using the summed embedding as the new N- dimensional embedding,"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:87",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "or we can concatenate them into an embedding of dimensionality 2N.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l124",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s25",
+    "section_path": [
+     "Remark"
+    ],
+    "block_index": 127,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0082",
+    "text": "or we can concatenate them into an embedding of dimensionality 2N."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:88",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Focus on the computation of ŷ",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s26",
+    "section_path": [
+     "Overview"
+    ],
+    "block_index": 129,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0083",
+    "text": "Focus on the computation of ŷ"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:89",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "FORWARD : we need to compute all the outputs of the m − 1 layer to compute the outputs of the m layer.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s27:l132",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s27",
+    "section_path": [
+     "Reminder : ML NN Layers"
+    ],
+    "block_index": 132,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0085",
+    "text": "FORWARD : we need to compute all the outputs of the m − 1 layer to compute the outputs of the m layer."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:90",
+   "kind": "COMPARISON",
+   "signal": "indice de comparaison explicite",
+   "text": "ˆy (that will be compared to y = xc) is computed according to",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s28",
+    "section_path": [
+     "FORWARD : How to express ŷ?"
+    ],
+    "block_index": 134,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0087",
+    "text": "ˆy (that will be compared to y = xc) is computed according to"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:91",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Output layer",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s29",
+    "section_path": [
+     "Overview"
+    ],
+    "block_index": 139,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Output layer"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:92",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Hidden layer",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s29",
+    "section_path": [
+     "Overview"
+    ],
+    "block_index": 140,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Hidden layer"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:93",
+   "kind": "UNKNOWN",
+   "signal": "formula",
+   "text": "[Formule]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 32,
+    "section_id": "s30",
+    "section_path": [
+     "FORWARD : How to express ŷ?"
+    ],
+    "block_index": 142,
+    "block_type": "formula",
+    "sentence_id": null,
+    "text": "[Formule]"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:94",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ezj k=1 ezk",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 32,
+    "section_id": "s30",
+    "section_path": [
+     "FORWARD : How to express ŷ?"
+    ],
+    "block_index": 143,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ezj k=1 ezk"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:95",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "I H(ˆy, y) = −log(ˆyc) (the probability of target word to appear",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 33,
+    "section_id": "s31",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "How to compute the loss according to W and Wʹ ?"
+    ],
+    "block_index": 146,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "I H(ˆy, y) = −log(ˆyc) (the probability of target word to appear"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:96",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "with the context words)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 33,
+    "section_id": "s31",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "How to compute the loss according to W and Wʹ ?"
+    ],
+    "block_index": 147,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "with the context words)"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:97",
+   "kind": "PROCEDURE",
+   "signal": "élément d'une liste numérotée d'actions",
+   "text": "1. define the loss",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l150",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "1. define the loss"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+   "kind": "PROCEDURE",
+   "signal": "élément d'une liste numérotée d'actions",
+   "text": "2. compute partial derivatives",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l150",
+   "position": 2,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 151,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "2. compute partial derivatives"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:99",
+   "kind": "PROCEDURE",
+   "signal": "élément d'une liste numérotée d'actions",
+   "text": "3. Iteration on all context,target pairs of the corpus and apply gradient descent algorithm from output layers to input layers",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s32:l150",
+   "position": 3,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 152,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0092",
+    "text": "3. Iteration on all context,target pairs of the corpus and apply gradient descent algorithm from output layers to input layers"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:100",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Word2vec learns embeddings by starting with an initial set of embedding vectors and then iteratively shifting the embedding of each word w",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "PROCESS",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 153,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0093",
+    "text": "Word2vec learns embeddings by starting with an initial set of embedding vectors and then iteratively shifting the embedding of each word w"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:101",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "CBOW Model : how to ﬁnd W and W’ that minimize the loss",
+   "subject": "CBOW Model",
+   "content": "how to ﬁnd W and W’ that minimize the loss",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 154,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0094",
+    "text": "CBOW Model : how to ﬁnd W and W’ that minimize the loss"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:102",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "I use gradient descent to update W and W’",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 34,
+    "section_id": "s32",
+    "section_path": [
+     "FORWARD : How to express ŷ?",
+     "Training and backpropagation algorithm"
+    ],
+    "block_index": 156,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0095",
+    "text": "I use gradient descent to update W and W’"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:103",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Input of the network : target",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l158",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s33",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 158,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0096",
+    "text": "Input of the network : target"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:104",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Output of the network : context words",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l158",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s33",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0097",
+    "text": "Output of the network : context words"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:105",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Learn how to predict a context given a word/Predict surrounding words in a window of length m of every word.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s33:l158",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s33",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 161,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0098",
+    "text": "Learn how to predict a context given a word/Predict surrounding words in a window of length m of every word."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:106",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "INPUT = Davis, OUTPUT = {April, 1959, recorded, what}",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 35,
+    "section_id": "s33",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 163,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0099",
+    "text": "INPUT = Davis, OUTPUT = {April, 1959, recorded, what}"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:107",
+   "kind": "UNKNOWN",
+   "signal": "formula",
+   "text": "[Formule]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 35,
+    "section_id": "s33",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 164,
+    "block_type": "formula",
+    "sentence_id": null,
+    "text": "[Formule]"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:108",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "1. one hot input vector of the center word : x",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s34:l166",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 36,
+    "section_id": "s34",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 166,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0100",
+    "text": "1. one hot input vector of the center word : x"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:109",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Cross-entropy loss + Invoke Naive Bayes assumption (given the center word all output words are completely independent)+ softmax.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l169",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s35",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 169,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0101",
+    "text": "Cross-entropy loss + Invoke Naive Bayes assumption (given the center word all output words are completely independent)+ softmax."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:110",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Compute the gradients with respect to the unknown parameters and at each iteration update them via Stochastic Gradient Descent.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s35:l169",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 37,
+    "section_id": "s35",
+    "section_path": [
+     "Skip-gram"
+    ],
+    "block_index": 171,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0102",
+    "text": "Compute the gradients with respect to the unknown parameters and at each iteration update them via Stochastic Gradient Descent."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:111",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "We don’t have representations for words that did not appear in the training data.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 173,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0104",
+    "text": "We don’t have representations for words that did not appear in the training data."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:112",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Representations of polysemous words include all senses in one vector",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 174,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0105",
+    "text": "Representations of polysemous words include all senses in one vector"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:113",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "Apple, Orange, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 175,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Apple, Orange, etc."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:114",
+   "kind": "UNKNOWN",
+   "signal": "indices contradictoires : COMPARISON, DISADVANTAGE",
+   "text": "Power (EDF) vs. graphic power of a video game",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 176,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Power (EDF) vs. graphic power of a video game"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:115",
+   "kind": "DISADVANTAGE",
+   "signal": "titre de partie évaluatif",
+   "text": "If we want to have a representation at the document level we need to average the representations of the words of the document",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": "EVALUATION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 177,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0107",
+    "text": "If we want to have a representation at the document level we need to average the representations of the words of the document"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:116",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "« happy » and « sad » will have close representations as they occur in similar contexts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s36:l173",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 38,
+    "section_id": "s36",
+    "section_path": [
+     "Word2vec limitations"
+    ],
+    "block_index": 178,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0108",
+    "text": "« happy » and « sad » will have close representations as they occur in similar contexts"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:117",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "P.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 180,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "P."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:118",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Bojanowski, E.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 180,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Bojanowski, E."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:119",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Grave, A.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 180,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Grave, A."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:120",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Joulin, T.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 180,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Joulin, T."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:121",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Mikolov, Enriching Word Vectors with Subword Information",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 180,
+    "block_type": "paragraph",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0109",
+    "text": "Mikolov, Enriching Word Vectors with Subword Information"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:122",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "In order to obtain representations for words that did not appear in the training data.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l181",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 181,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0110",
+    "text": "In order to obtain representations for words that did not appear in the training data."
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:123",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "skipgram model, where each word is represented as a bag of character n-grams",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l181",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 182,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0111",
+    "text": "skipgram model, where each word is represented as a bag of character n-grams"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:124",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "integrate morphological information",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s37:l181",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 39,
+    "section_id": "s37",
+    "section_path": [
+     "FastText"
+    ],
+    "block_index": 183,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "integrate morphological information"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:125",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "State of the art model : contextualized word embeddings",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s38:l186",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s38",
+    "section_path": [
+     "BERT"
+    ],
+    "block_index": 186,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0112",
+    "text": "State of the art model : contextualized word embeddings"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:126",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "polysemous words have different representations depending on their contexts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s38:l186",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s38",
+    "section_path": [
+     "BERT"
+    ],
+    "block_index": 187,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0113",
+    "text": "polysemous words have different representations depending on their contexts"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:127",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "BERT : Bi-directional Encoder Representations from Transformers",
+   "subject": "BERT",
+   "content": "Bi-directional Encoder Representations from Transformers",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s38:l186",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s38",
+    "section_path": [
+     "BERT"
+    ],
+    "block_index": 188,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0114",
+    "text": "BERT : Bi-directional Encoder Representations from Transformers"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:128",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "pre-trained models available on Hugging Face library",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s38:l186",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 40,
+    "section_id": "s38",
+    "section_path": [
+     "BERT"
+    ],
+    "block_index": 189,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0115",
+    "text": "pre-trained models available on Hugging Face library"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:129",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Doc2vec : represents each document by a dense vector which is trained to predict words in the document",
+   "subject": "Doc2vec",
+   "content": "represents each document by a dense vector which is trained to predict words in the document",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l191",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s39",
+    "section_path": [
+     "BERT",
+     "Document level specific representations"
+    ],
+    "block_index": 191,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0117",
+    "text": "Doc2vec : represents each document by a dense vector which is trained to predict words in the document"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:130",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Sentence embeddings: A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\"",
+   "subject": "Sentence embeddings",
+   "content": "A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\"",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l191",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s39",
+    "section_path": [
+     "BERT",
+     "Document level specific representations"
+    ],
+    "block_index": 192,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0118",
+    "text": "Sentence embeddings: A systematic comparison of existing sentence or phrase representations : \"Learning Distributed Representations of Sentences from Unlabelled Data\""
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:131",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "See gensim tool : https:// radimrehurek.com/ gensim/ lrec2010_final.pdf",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s39:l191",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 41,
+    "section_id": "s39",
+    "section_path": [
+     "BERT",
+     "Document level specific representations"
+    ],
+    "block_index": 193,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0119",
+    "text": "See gensim tool : https:// radimrehurek.com/ gensim/ lrec2010_final.pdf"
+   }
+  },
+  {
+   "id": "k:80cc605b-f3fc-4b2b-805b-29868889f549:132",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Preprocessing techniques applied to word embeddings in different stages of affective systems (sentiment analysis, emotion classification, sarcasm detection)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s40:l197",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 42,
+    "section_id": "s40",
+    "section_path": [
+     "BERT",
+     "Impact of pre-processing on word embeddings"
+    ],
+    "block_index": 197,
+    "block_type": "list",
+    "sentence_id": "80cc605b-f3fc-4b2b-805b-29868889f549::0121",
+    "text": "Preprocessing techniques applied to word embeddings in different stages of affective systems (sentiment analysis, emotion classification, sarcasm detection)"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "CBOW Model",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:101",
+   "evidence": "k:80cc605b-f3fc-4b2b-805b-29868889f549:101"
+  },
+  {
+   "kind": "defines",
+   "a": "BERT",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:127",
+   "evidence": "k:80cc605b-f3fc-4b2b-805b-29868889f549:127"
+  },
+  {
+   "kind": "defines",
+   "a": "Doc2vec",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:129",
+   "evidence": "k:80cc605b-f3fc-4b2b-805b-29868889f549:129"
+  },
+  {
+   "kind": "defines",
+   "a": "Sentence embeddings",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:130",
+   "evidence": "k:80cc605b-f3fc-4b2b-805b-29868889f549:130"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:2",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:3",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:3",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:4",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:4",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:5",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:5",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:6",
+   "evidence": "s2:l3"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:10",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:11",
+   "evidence": "s5:l17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:11",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:12",
+   "evidence": "s5:l17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:14",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:15",
+   "evidence": "s7:l25"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:24",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:25",
+   "evidence": "s8:l37"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:25",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:26",
+   "evidence": "s8:l37"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:26",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:27",
+   "evidence": "s8:l37"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:29",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:30",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:30",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:31",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:31",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:32",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:32",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:33",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:33",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:34",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:34",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:35",
+   "evidence": "s10:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:36",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:37",
+   "evidence": "s11:l53"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:37",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:38",
+   "evidence": "s11:l53"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:45",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:46",
+   "evidence": "s12:l63"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:46",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:47",
+   "evidence": "s12:l63"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:48",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:49",
+   "evidence": "s13:l67"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:57",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:58",
+   "evidence": "s14:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:58",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:59",
+   "evidence": "s14:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:59",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:60",
+   "evidence": "s14:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:60",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:61",
+   "evidence": "s14:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:62",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:63",
+   "evidence": "s16:l82"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:66",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:67",
+   "evidence": "s17:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:67",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:68",
+   "evidence": "s17:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:68",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:69",
+   "evidence": "s17:l88"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:84",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:85",
+   "evidence": "s25:l124"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:85",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:86",
+   "evidence": "s25:l124"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:86",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:87",
+   "evidence": "s25:l124"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:97",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+   "evidence": "s32:l150"
+  },
+  {
+   "kind": "step_order",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:97",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+   "evidence": "s32:l150"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:99",
+   "evidence": "s32:l150"
+  },
+  {
+   "kind": "step_order",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:98",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:99",
+   "evidence": "s32:l150"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:103",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:104",
+   "evidence": "s33:l158"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:104",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:105",
+   "evidence": "s33:l158"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:109",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:110",
+   "evidence": "s35:l169"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:111",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:112",
+   "evidence": "s36:l173"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:112",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:113",
+   "evidence": "s36:l173"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:113",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:114",
+   "evidence": "s36:l173"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:114",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:115",
+   "evidence": "s36:l173"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:115",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:116",
+   "evidence": "s36:l173"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:122",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:123",
+   "evidence": "s37:l181"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:123",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:124",
+   "evidence": "s37:l181"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:125",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:126",
+   "evidence": "s38:l186"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:126",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:127",
+   "evidence": "s38:l186"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:127",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:128",
+   "evidence": "s38:l186"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:129",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:130",
+   "evidence": "s39:l191"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:80cc605b-f3fc-4b2b-805b-29868889f549:130",
+   "b": "k:80cc605b-f3fc-4b2b-805b-29868889f549:131",
+   "evidence": "s39:l191"
+  }
+ ],
+ "stats": {
+  "unites": 132,
+  "par_categorie": {
+   "UNKNOWN": 56,
+   "FACT": 52,
+   "PROCEDURE": 12,
+   "DISADVANTAGE": 7,
+   "COMPARISON": 1,
+   "DEFINITION": 4
+  },
+  "unknown": 56,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 22,
+   "élément de liste nominal, sans indice": 14,
+   "annonce d'une liste (« … : »)": 4,
+   "bruit : mots déformés par l'OCR": 4,
+   "citation (exemple cité)": 3,
+   "formula": 3,
+   "code": 2,
+   "bruit : adresse web": 2,
+   "question posée par le cours": 1,
+   "indices contradictoires : COMPARISON, DISADVANTAGE": 1
+  },
+  "sections": 40,
+  "listes": 26,
+  "listes_numerotees": 1,
+  "relations": {
+   "defines": 4,
+   "sibling": 49,
+   "step_order": 2
+  },
+  "blocs_texte": 123,
+  "blocs_couverts": 123,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.6060606060606061,
+  "secondes": 0.0379
+ }
+}

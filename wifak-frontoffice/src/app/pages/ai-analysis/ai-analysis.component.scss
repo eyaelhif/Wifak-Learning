@@ -134,6 +134,166 @@
   flex-direction: column;
   gap: 1.5rem;
   width: 100%;
+  min-width: 0;
+}
+
+// ── Sommaire de gauche (chapitres) + diapositives ──
+.slides-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+
+  @media (max-width: 1023px) { grid-template-columns: minmax(0, 1fr); }
+}
+
+.course-outline {
+  position: sticky;
+  top: 7rem;                               // sous la barre de navigation
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100vh - 8.5rem);
+  padding: 1.1rem 0.9rem 0.9rem;
+  background: #fff;
+  border: 1px solid rgba(15, 28, 63, 0.08);
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 30px rgba(15, 28, 63, 0.06);
+
+  @media (max-width: 1023px) {
+    position: static;
+    max-height: 320px;
+  }
+}
+
+.outline-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 0 0.3rem;
+
+  .outline-label {
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #98a2b3;
+  }
+
+  strong { color: #0F1C3F; font-size: 1.15rem; font-weight: 800; }
+}
+
+.outline-bar {
+  height: 6px;
+  margin: 0.55rem 0.3rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(15, 28, 63, 0.08);
+  overflow: hidden;
+
+  div {
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #1F436A, #CF293E);
+    transition: width 0.3s ease;
+  }
+}
+
+.outline-list {
+  position: relative;                      // repère pour garder le chapitre courant visible
+  list-style: none;
+  margin: 0;
+  padding: 0 0.15rem 0 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.outline-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.5rem 0.55rem;
+  border: 0;
+  border-radius: 0.8rem;
+  background: transparent;
+  color: #1F436A;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+
+  &:hover { background: rgba(28, 78, 139, 0.07); }
+  &:focus-visible { outline: 2px solid #0b4ea2; outline-offset: 2px; }
+
+  // chapitre en cours de lecture
+  &.active {
+    background: #0F1C3F;
+    color: #fff;
+
+    .outline-num { background: #CF293E; color: #fff; }
+  }
+
+  // chapitre déjà parcouru
+  &.read:not(.active) .outline-num { background: rgba(11, 78, 162, 0.12); color: #0b4ea2; }
+}
+
+.outline-num {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 28, 63, 0.07);
+  color: #1F436A;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.outline-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.outline-sections {
+  list-style: none;
+  margin: 0.3rem 0 0.4rem 1.35rem;
+  padding: 0 0 0 0.75rem;
+  border-left: 2px solid rgba(15, 28, 63, 0.08);
+
+  button {
+    width: 100%;
+    display: block;
+    padding: 0.3rem 0.5rem;
+    border: 0;
+    border-radius: 0.5rem;
+    background: transparent;
+    color: #667085;
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-align: left;
+    cursor: pointer;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    &:hover { background: rgba(28, 78, 139, 0.06); color: #1F436A; }
+
+    // section affichée
+    &.active {
+      color: #CF293E;
+      font-weight: 700;
+      background: rgba(207, 41, 62, 0.08);
+    }
+  }
 }
 
 .slides-progress {
@@ -697,89 +857,6 @@
         border-radius: 99px;
         background: #CF293E;
       }
-    }
-  }
-}
-
-// ──────────────────────────────────────────────────────────────────────
-// FLASHCARDS
-// ──────────────────────────────────────────────────────────────────────
-.cards-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-
-.flashcard {
-  height: 200px;
-  perspective: 1000px;
-  cursor: pointer;
-
-  &:hover .flashcard-inner {
-    transform: rotateY(180deg);
-  }
-
-  .flashcard-inner {
-    position: relative;
-    width: 100%;
-    height: 100%;
-    transition: transform 0.6s;
-    transform-style: preserve-3d;
-    box-shadow: 0 8px 24px rgba(15, 28, 63, 0.06);
-    border-radius: 1rem;
-  }
-
-  .flashcard-front, .flashcard-back {
-    position: absolute;
-    width: 100%;
-    height: 100%;
-    backface-visibility: hidden;
-    border-radius: 1rem;
-    padding: 1.5rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    box-sizing: border-box;
-  }
-
-  .flashcard-front {
-    background: linear-gradient(135deg, #ffffff, #f9fbfd);
-    border: 1px solid rgba(15, 28, 63, 0.08);
-    color: #0F1C3F;
-
-    .card-badge {
-      align-self: flex-start;
-      font-size: 0.65rem;
-      font-weight: 800;
-      color: #CF293E;
-      letter-spacing: 0.05em;
-    }
-
-    .question {
-      font-size: 1.05rem;
-      font-weight: 750;
-      line-height: 1.4;
-      margin: 0;
-    }
-
-    .flip-hint {
-      font-size: 0.75rem;
-      color: #667085;
-      text-align: right;
-    }
-  }
-
-  .flashcard-back {
-    background: #0F1C3F;
-    color: #ffffff;
-    transform: rotateY(180deg);
-    justify-content: center;
-
-    .answer {
-      font-size: 0.95rem;
-      line-height: 1.5;
-      text-align: center;
-      margin: 0;
     }
   }
 }
@@ -1843,6 +1920,27 @@
   }
 }
 
+// Réponse en direct : ligne en cours d'écriture (pas encore vérifiée) + curseur
+.answer-card .answer-body.is-streaming .draft {
+  color: #667085;
+  margin: 0;
+}
+
+.answer-card .cursor {
+  display: inline-block;
+  width: 0.5rem;
+  height: 1rem;
+  margin-left: 0.15rem;
+  vertical-align: text-bottom;
+  border-radius: 1px;
+  background: #0b4ea2;
+  animation: cursor-blink 1s steps(2, start) infinite;
+}
+
+@keyframes cursor-blink {
+  to { visibility: hidden; }
+}
+
 .typing {
   display: inline-flex;
   gap: 0.35rem;
@@ -1914,7 +2012,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .turn, .course-review, .typing span { animation: none; }
+  .turn, .course-review, .typing span, .answer-card .cursor { animation: none; }
 }
 
 // ──────────────────────────────────────────────────────────────────────
@@ -1977,4 +2075,416 @@
   color: #9F2834;
   font-size: 0.9rem;
   font-weight: 600;
+}
+
+
+// ──────────────────────────────────────────────────────────────────────
+// QUIZ SURVEILLÉ : confirmation, quiz en cours, résultat
+// ──────────────────────────────────────────────────────────────────────
+.quiz-gate {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.9rem;
+
+  .quiz-gate-count {
+    margin: 0;
+    font-weight: 700;
+    color: #0F1C3F;
+
+    i { margin-right: 0.4rem; color: #0b4ea2; }
+  }
+}
+
+.quiz-live {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 0.75rem;
+  background: #eef4fc;
+  color: #0b4ea2;
+  font-weight: 700;
+
+  i { margin-right: 0.4rem; }
+}
+
+.quiz-result {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.25rem;
+  border-radius: 0.9rem;
+  background: #f8fafc;
+  border: 1.5px solid rgba(15, 28, 63, 0.08);
+
+  .quiz-score {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 110px;
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.75rem;
+    background: #0b4ea2;
+    color: #fff;
+
+    strong { font-size: 1.6rem; font-weight: 850; line-height: 1.1; }
+    span { font-size: 0.85rem; opacity: 0.9; }
+  }
+
+  h3 { margin: 0 0 0.25rem; font-size: 1.05rem; color: #0F1C3F; }
+  p { margin: 0; color: #475467; font-size: 0.9rem; }
+}
+
+.quiz-card .explanation-box.unanswered {
+  border-left-color: #98a2b3;
+}
+
+.course-outline.quiz-locked {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.quiz-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(15, 28, 63, 0.45);
+}
+
+.quiz-modal {
+  width: min(520px, 100%);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 20px 50px rgba(15, 28, 63, 0.25);
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 850;
+    color: #0F1C3F;
+
+    i { margin-right: 0.4rem; color: #0b4ea2; }
+  }
+
+  p { margin: 0 0 1rem; color: #475467; line-height: 1.5; }
+}
+
+.quiz-rules {
+  list-style: none;
+  margin: 0 0 1.25rem;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  li {
+    display: flex;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #344054;
+  }
+
+  i { width: 1.1rem; margin-top: 0.15rem; color: #CF293E; text-align: center; }
+}
+
+.quiz-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+.quiz-notice {
+  position: fixed;
+  left: 50%;
+  bottom: 1.5rem;
+  z-index: 1300;
+  transform: translateX(-50%);
+  max-width: min(560px, calc(100% - 2rem));
+  padding: 0.75rem 1.1rem;
+  border-radius: 0.75rem;
+  background: #0F1C3F;
+  color: #fff;
+  font-size: 0.9rem;
+  box-shadow: 0 10px 30px rgba(15, 28, 63, 0.3);
+}
+
+// ══════════════════════════════════════════════════════════════════════
+// DESIGN « LIGNE DE PARCOURS DÉPLIÉE »
+// Présentation seulement : les chapitres deviennent les stations d'une
+// ligne, la station en cours montre ses diapositives. La diapositive, son
+// accès direct et ses boutons forment une seule carte à bandeau bleu nuit.
+// ══════════════════════════════════════════════════════════════════════
+$lp-navy: #1C4E8B;
+$lp-deep: #14355E;
+$lp-ink: #0A1A2F;
+$lp-red: #CE2A3D;
+$lp-mut: #64748B;
+$lp-line: rgba(28, 78, 139, 0.12);
+
+.ai-page {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  color: $lp-ink;
+  padding-top: 1.5rem;
+}
+
+.ai-header {
+  margin-bottom: 1.1rem;
+  padding-bottom: 0;
+  border-bottom: 0;
+
+  h1 {
+    margin: 0.25rem 0 0;
+    font-size: clamp(1.6rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    background: none;
+    -webkit-text-fill-color: $lp-ink;
+    color: $lp-ink;
+  }
+  p { display: none; }
+}
+.section-label { color: $lp-red; letter-spacing: 0.18em; font-size: 10.5px; }
+
+.status-panel {
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border-color: $lp-line;
+  box-shadow: none;
+  gap: 0.6rem;
+  > div { display: flex; align-items: baseline; gap: 0.5rem; }
+  strong { font-size: 0.8rem; color: $lp-navy; }
+  small { margin: 0; font-size: 0.72rem; }
+}
+
+.tabs {
+  width: max-content;
+  max-width: 100%;
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 1rem;
+  background: #fff;
+  border: 1px solid $lp-line;
+  border-radius: 13px;
+
+  button {
+    border: 0;
+    border-radius: 10px;
+    padding: 0.5rem 0.9rem;
+    font-size: 0.8rem;
+    color: $lp-mut;
+    &:hover { background: rgba(28, 78, 139, 0.06); color: $lp-ink; }
+    &.active { background: $lp-ink; color: #fff; border: 0; }
+  }
+}
+
+// ── La ligne et ses stations ──
+.slides-layout { grid-template-columns: 280px minmax(0, 1fr); gap: 1.1rem; }
+
+.course-outline {
+  padding: 1.2rem 1.05rem 1rem;
+  border: 1px solid $lp-line;
+  border-radius: 20px;
+  box-shadow: 0 2px 4px -2px rgba(10, 26, 47, 0.06), 0 12px 28px -12px rgba(10, 26, 47, 0.14);
+}
+.outline-head {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.1rem;
+  .outline-label { font-size: 0.88rem; letter-spacing: 0; text-transform: none; color: $lp-ink; }
+  strong { font-size: 0.74rem; font-weight: 600; color: $lp-mut; small { font-size: inherit; } }
+}
+.outline-bar {
+  background: #E3E9F1;
+  margin-bottom: 1rem;
+  div { background: linear-gradient(90deg, $lp-navy, $lp-red); }
+}
+
+.outline-list {
+  gap: 0;
+  padding-left: 0.1rem;
+
+  > li { position: relative; padding-bottom: 0.55rem; }
+  // le tronçon de ligne vers la station suivante
+  > li::before {
+    content: "";
+    position: absolute;
+    left: 9px;
+    top: 16px;
+    bottom: -4px;
+    width: 3px;
+    background: #DCE4EE;
+  }
+  > li:last-child::before { display: none; }
+  > li:has(> .outline-item.read)::before { background: $lp-navy; }
+}
+
+.outline-item {
+  position: relative;
+  align-items: flex-start;
+  gap: 0.7rem;
+  padding: 0 0.3rem 0 0.15rem;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: $lp-mut;
+  font-size: 0.8rem;
+  font-weight: 600;
+
+  &:hover { background: transparent; color: $lp-navy; }
+  &.read:not(.active) { color: $lp-deep; }
+  &.active { background: transparent; color: $lp-ink; font-weight: 800; }
+}
+
+// la station : un rond ; pleine si franchie, cerclée de rouge si en cours
+.outline-num {
+  position: relative;
+  z-index: 1;
+  width: 17px;
+  height: 17px;
+  margin-top: 1px;
+  background: #fff;
+  border: 3px solid #C9D3E0;
+  font-size: 0;
+  i { display: none; }
+}
+.outline-item.read:not(.active) .outline-num { background: $lp-navy; border-color: $lp-navy; }
+.outline-item.active .outline-num {
+  background: #fff;
+  border-color: $lp-red;
+  box-shadow: 0 0 0 5px rgba(206, 42, 61, 0.15);
+}
+// quiz et avis : un terminus carré
+.outline-num:has(i:not(.fa-check)) { border-radius: 4px; border-color: $lp-red; }
+.outline-item.read:not(.active) .outline-num:has(i:not(.fa-check)) { background: $lp-red; }
+
+// les diapositives de la station en cours
+.outline-sections {
+  margin: 0.45rem 0 0.1rem 1.75rem;
+  padding: 0;
+  border-left: 0;
+  display: grid;
+  gap: 2px;
+
+  button {
+    padding: 0.32rem 0.55rem;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: $lp-mut;
+    &.active { background: rgba(206, 42, 61, 0.08); color: $lp-red; font-weight: 800; }
+  }
+  // celles déjà passées (avant la diapositive affichée)
+  li:has(~ li > button.active) button { color: $lp-navy; }
+  li:has(~ li > button.active) button::before { content: "✓ "; font-size: 0.65rem; }
+}
+
+// ── La diapositive : une seule carte ──
+.slides-layout .slides-container {
+  gap: 0;
+  background: #fff;
+  border: 1px solid $lp-line;
+  border-radius: 20px;
+  box-shadow: 0 2px 4px -2px rgba(10, 26, 47, 0.06), 0 12px 28px -12px rgba(10, 26, 47, 0.14);
+  overflow: hidden;
+
+  .slide-jump {
+    order: -2;
+    padding: 0.8rem 1.4rem;
+    border: 0;
+    border-radius: 0;
+    background: linear-gradient(120deg, $lp-ink, $lp-navy);
+    color: #fff;
+
+    .jump-pos { font-size: 0.82rem; font-weight: 700; margin-right: auto; }
+    .jump-label { color: #C6D6EC; font-size: 0.7rem; letter-spacing: 0.04em; text-transform: none; font-weight: 700; }
+    .jump-toc { flex: 0 1 300px; }
+    .jump-toc select,
+    .jump-page input { border: 0; background: #fff; border-radius: 9px; padding: 0.4rem 0.6rem; font-size: 0.78rem; font-weight: 700; color: $lp-ink; }
+    .jump-page input { width: 3.6rem; }
+    .jump-page .jump-total { color: #C6D6EC; font-size: 0.78rem; }
+    .jump-page button { background: rgba(255, 255, 255, 0.16); border-radius: 9px; padding: 0.42rem 0.8rem; font-size: 0.76rem; &:hover { background: rgba(255, 255, 255, 0.28); } }
+  }
+
+  // la barre de progression devient un filet sous le bandeau
+  .slides-progress {
+    order: -1;
+    height: 4px;
+    padding: 0;
+    border-radius: 0;
+    background: #E3E9F1;
+    .progress-bar { border-radius: 0; background: linear-gradient(90deg, $lp-navy, $lp-red); }
+    .progress-text { display: none; }
+  }
+
+  .resume-banner { margin: 1rem 1.4rem 0; }
+
+  .slide-card {
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: #fff;
+    padding: 1.8rem 1.9rem;
+  }
+
+  .slides-controls {
+    margin: 0;
+    padding: 0.9rem 1.4rem;
+    border-top: 1px solid $lp-line;
+    gap: 0.75rem;
+
+    .btn-control {
+      padding: 0.65rem 1.1rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      border-radius: 12px;
+      background: $lp-navy;
+      &:first-child:not(:disabled) { background: #fff; color: $lp-ink; border: 1px solid $lp-line; }
+      &:disabled { background: #EEF2F7; color: #98A2B3; }
+      &:not(:disabled):hover { background: $lp-deep; color: #fff; transform: none; }
+    }
+    .slide-dots .dot { background: #D5DDE8; &.active { background: $lp-red; } }
+  }
+
+  .slides-hint { margin: 0; padding: 0 1rem 0.9rem; }
+}
+
+@media (max-width: 1023px) {
+  .slides-layout { grid-template-columns: minmax(0, 1fr); }
+}
+
+// ── Même fond et même alignement que les autres pages (accueil, cours, progression) ──
+.bp {
+  position: fixed; inset: 0; z-index: -5; pointer-events: none; background: #F3F6FA;
+  &::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(rgba(28, 78, 139, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(28, 78, 139, 0.055) 1px, transparent 1px); background-size: 54px 54px; }
+}
+.ai-page { position: relative; max-width: 1240px; padding: 0.4rem 0 60px; }
+
+.ai-header {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.9rem 1.2rem;
+  margin-bottom: 1rem;
+
+  h1 { font-size: 30px; }
+  .header-left { min-width: 0; }
+  .em { color: $lp-navy; }
+  .tabs { margin-bottom: 0; }
+  .status-panel {
+    display: inline-flex;
+    margin-top: 0.55rem;
+    padding: 0.3rem 0.75rem;
+    background: rgba(28, 78, 139, 0.08);
+    border: 0;
+    .status-dot { width: 0.45rem; height: 0.45rem; box-shadow: none; }
+  }
 }

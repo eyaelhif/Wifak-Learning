@@ -1,0 +1,461 @@
+{
+ "tag": "lay0",
+ "dpi": 300,
+ "engines": [
+  "tesseract+layout"
+ ],
+ "pages": [
+  {
+   "upload": "08ad3edc-df1d-4aa3-bf64-2e8be22fa1f2",
+   "page": 1,
+   "ref": "",
+   "engines": {
+    "tesseract+layout": {
+     "seconds": 41.88,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "Convention de Stage",
+       "level": 1
+      },
+      {
+       "text": "Entre :",
+       "level": 2
+      },
+      {
+       "text": "3- L'Étudiant (e)",
+       "level": 2
+      },
+      {
+       "text": "Il a été arrêté et convenu ce qui suit :",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 1 : Objet de la Convention",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 2 : Objet du PFE",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 3 : Programme",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 4 : Statut de l'Étudiant",
+       "level": 2
+      },
+      {
+       "text": "ARTICLE 5 : Résiliation",
+       "level": 2
+      },
+      {
+       "text": "5.1 Rupture à l'initiative du Stagiaire",
+       "level": 2
+      },
+      {
+       "text": "5.2 Suspension ou Rupture pour raisons médicales",
+       "level": 2
+      },
+      {
+       "text": "5.3 Rupture pour manquement à la discipline",
+       "level": 2
+      }
+     ],
+     "text": "# Convention de Stage\n## Entre :\n4- L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT\nReprésentée par son Directeur Fondateur Pr. Tahar Benlakhdar\nCi-après dénommée ESPRIT,\n2- La Société : Wifak Bank\nAdresse : Avenue Habib Bourguiba - 4100 Médenine Centre D'affaires: Zone d'activités Kheireddine Lac 3,2015 Tunis\nReprésenté(e) par : Ahmed Chaouachi\nAdresse Électronique : Contact@wifakbank.com\nCi-après dénommé(e) l'Entreprise,\n## 3- L'Étudiant (e)\nEya ELHIF\nInscrit(e) à ESPRIT en troisième année option : DS\nEn vue d'obtenir le Diplôme National d'Ingénieur en : Informatique\nCi-après dénommé l'Étudiant,\n## Il a été arrêté et convenu ce qui suit :\n## ARTICLE 1 : Objet de la Convention\nLa présente convention règle les rapports entre ESPRIT, l'Entreprise et l'Étudiant pour ce qui concerne le Projet de Fin d'Etudes (ci-après désigné par « PFE ») que l'Étudiant est appelé à effectuer au sein de l'Entreprise.\n## ARTICLE 2 : Objet du PFE\nLe PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à ESPRIT, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT.\n## ARTICLE 3 : Programme\nLe programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise.\n## ARTICLE 4 : Statut de l'Étudiant\nPendant la durée de son séjour en Entreprise, l'Étudiant conserve son statut d'Étudiant. Toutefois Il doit se conformer au règlement intérieur de l'Entreprise et à ses règles d'usage.\n## ARTICLE 5 : Résiliation\n## 5.1 Rupture à l'initiative du Stagiaire\nLe Stagiaire peut rompre la convention de stage après avoir obtenu l'accord express et non équivoque du maître de stage et informé le Responsable des Stages d'Esprit.\n## 5.2 Suspension ou Rupture pour raisons médicales\nLe stage peut être suspendu ou interrompu pour raisons médicales. Dans ce cas, un avenant comportant les aménagements requis où la rupture de la convention de stage sera conclu.\n## 5.3 Rupture pour manquement à la discipline\nEn cas de manquement à la discipline de l'Entreprise par le Stagiaire, le Chef d'Entreprise sg réserve le droit de\nmettre fin au stage après en avoir informé le Responsable de l'Établissement d'Enseignement.",
+     "confidence": 92.7,
+     "layout": [
+      [
+       "text",
+       0.97,
+       [
+        339,
+        1527,
+        2215,
+        1626
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        340,
+        1755,
+        2216,
+        1854
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        336,
+        2211,
+        2218,
+        2313
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        337,
+        1983,
+        2218,
+        2084
+       ]
+      ],
+      [
+       "text",
+       0.97,
+       [
+        352,
+        2679,
+        2213,
+        2780
+       ]
+      ],
+      [
+       "text",
+       0.96,
+       [
+        374,
+        2505,
+        2211,
+        2605
+       ]
+      ],
+      [
+       "text",
+       0.95,
+       [
+        358,
+        2853,
+        2214,
+        2954
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        340,
+        2399,
+        793,
+        2434
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        343,
+        1712,
+        843,
+        1748
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        341,
+        1942,
+        814,
+        1977
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.94,
+       [
+        342,
+        1484,
+        1022,
+        1520
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.93,
+       [
+        340,
+        2165,
+        955,
+        2203
+       ]
+      ],
+      [
+       "header",
+       0.93,
+       [
+        1844,
+        277,
+        2208,
+        416
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.9,
+       [
+        341,
+        1363,
+        1042,
+        1398
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.84,
+       [
+        347,
+        2461,
+        946,
+        2497
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.84,
+       [
+        351,
+        2810,
+        1085,
+        2847
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.83,
+       [
+        340,
+        527,
+        473,
+        562
+       ]
+      ],
+      [
+       "text",
+       0.66,
+       [
+        404,
+        980,
+        1199,
+        1017
+       ]
+      ],
+      [
+       "text",
+       0.64,
+       [
+        403,
+        836,
+        2022,
+        910
+       ]
+      ],
+      [
+       "text",
+       0.64,
+       [
+        406,
+        930,
+        1101,
+        967
+       ]
+      ],
+      [
+       "text",
+       0.63,
+       [
+        406,
+        1183,
+        1501,
+        1222
+       ]
+      ],
+      [
+       "text",
+       0.62,
+       [
+        408,
+        1236,
+        892,
+        1271
+       ]
+      ],
+      [
+       "text",
+       0.62,
+       [
+        401,
+        1030,
+        958,
+        1069
+       ]
+      ],
+      [
+       "text",
+       0.6,
+       [
+        406,
+        1133,
+        1356,
+        1169
+       ]
+      ],
+      [
+       "text",
+       0.56,
+       [
+        348,
+        789,
+        987,
+        824
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.55,
+       [
+        349,
+        2635,
+        1183,
+        2672
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.54,
+       [
+        349,
+        1081,
+        636,
+        1118
+       ]
+      ],
+      [
+       "text",
+       0.54,
+       [
+        398,
+        737,
+        885,
+        775
+       ]
+      ],
+      [
+       "text",
+       0.5,
+       [
+        392,
+        686,
+        1427,
+        724
+       ]
+      ]
+     ],
+     "figures": []
+    }
+   }
+  },
+  {
+   "upload": "938514a6-c7b3-43e6-a652-b0026c1de0c5",
+   "page": 7,
+   "ref": "MapReduce: Exemple\n• But : Calculer le nombre d’occurrences des mots constituant le texte.\n• L’ensemble du processus est schématisé ci-dessous\n12/10/2020\nMapReduce\n7\n",
+   "engines": {
+    "tesseract+layout": {
+     "seconds": 5.72,
+     "used": "tesseract",
+     "engine_error": "",
+     "headings": [
+      {
+       "text": "DMapReduce: Exemple",
+       "level": 2
+      }
+     ],
+     "text": "## DMapReduce: Exemple\na\n• But : Calculer le nombre d’occurrences des mots constituant le texte.\ne L'ensemble du processus est schématisé ci-dessous",
+     "confidence": 81.0,
+     "layout": [
+      [
+       "image",
+       0.98,
+       [
+        78,
+        874,
+        2920,
+        2162
+       ]
+      ],
+      [
+       "text",
+       0.91,
+       [
+        220,
+        636,
+        2626,
+        706
+       ]
+      ],
+      [
+       "text",
+       0.83,
+       [
+        223,
+        765,
+        2034,
+        841
+       ]
+      ],
+      [
+       "header",
+       0.74,
+       [
+        2410,
+        19,
+        3000,
+        399
+       ]
+      ],
+      [
+       "paragraph_title",
+       0.66,
+       [
+        278,
+        251,
+        1866,
+        416
+       ]
+      ],
+      [
+       "header",
+       0.57,
+       [
+        81,
+        218,
+        268,
+        426
+       ]
+      ]
+     ],
+     "figures": [
+      {
+       "kind": "figure",
+       "area": 0.542,
+       "label": "image",
+       "bbox": [
+        78,
+        874,
+        2920,
+        2162
+       ]
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

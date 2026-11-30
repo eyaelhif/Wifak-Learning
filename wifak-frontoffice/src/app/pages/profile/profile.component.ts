@@ -52,6 +52,13 @@ export class ProfileComponent implements OnInit {
   error = '';
 
   stats: StatCard[] = [];
+
+  /** Filtre de l'historique des activités. */
+  historyFilter: 'all' | 'course' | 'quiz' | 'community' = 'all';
+  readonly historyFilters: { key: 'all' | 'course' | 'quiz' | 'community'; label: string }[] = [
+    { key: 'all', label: 'Tout' }, { key: 'course', label: 'Cours' },
+    { key: 'quiz', label: 'Quiz' }, { key: 'community', label: 'Communauté' }
+  ];
   badges: Badge[] = [];
   domains: { name: string; count: number; completed: number }[] = [];
 
@@ -228,6 +235,83 @@ export class ProfileComponent implements OnInit {
 
   get unlockedBadges(): number {
     return this.badges.filter((b) => b.unlocked).length;
+  }
+
+  // ── Carte « Badge + chiffres » ───────────────────────────────────────
+
+  /** Chiffres clés affichés sous la carte de niveau (sans les points, déjà en grand). */
+  get keyStats(): StatCard[] {
+    return this.stats.filter((s) => s.label !== 'Points');
+  }
+
+  /** Anneau autour de la photo (charte : rouge Wifak sur bleu très clair). */
+  get badgeRingStyle(): string {
+    const pct = this.pointsToNext === null ? 100 : this.levelProgress;
+    return `conic-gradient(#CE2A3D ${pct * 3.6}deg, rgba(28, 78, 139, 0.12) 0deg)`;
+  }
+
+  // ── Historique des activités (à partir des derniers points gagnés) ───
+
+  private historyKind(type: string): 'course' | 'quiz' | 'community' | 'other' {
+    const t = (type || '').toUpperCase();
+    if (t.startsWith('QUIZ')) { return 'quiz'; }
+    if (t.startsWith('COMMUNITY')) { return 'community'; }
+    if (t.startsWith('COURSE') || t.startsWith('REVIEW')) { return 'course'; }
+    return 'other';
+  }
+
+  historyIcon(type: string): string {
+    const t = (type || '').toUpperCase();
+    if (t === 'COURSE_COMPLETED') { return 'fa-flag-checkered'; }
+    if (t === 'COURSE_STARTED') { return 'fa-book-open'; }
+    if (t.startsWith('COURSE')) { return 'fa-chalkboard-teacher'; }
+    if (t === 'QUIZ_PERFECT') { return 'fa-trophy'; }
+    if (t.startsWith('QUIZ')) { return 'fa-check'; }
+    if (t === 'COMMUNITY_POST') { return 'fa-pen'; }
+    if (t === 'COMMUNITY_REPLY') { return 'fa-comment'; }
+    if (t.startsWith('REVIEW')) { return 'fa-star'; }
+    if (t === 'STREAK') { return 'fa-fire'; }
+    return 'fa-sun';
+  }
+
+  historyTone(type: string): string {
+    const k = this.historyKind(type);
+    return k === 'quiz' ? 'ok' : k === 'community' ? 'red' : k === 'course' ? 'navy' : 'mut';
+  }
+
+  /** Titre du cours concerné, retrouvé dans la progression de l'apprenant. */
+  historyCourse(entry: PointEntry): string {
+    if (!entry.courseId) { return ''; }
+    return this.progress.find((p) => p.courseId === entry.courseId)?.courseTitle || '';
+  }
+
+  /** Derniers gains regroupés par jour (Aujourd'hui, Hier, puis la date). */
+  get historyGroups(): { day: string; items: PointEntry[] }[] {
+    const entries = (this.points?.recent || [])
+      .filter((e) => this.historyFilter === 'all' || this.historyKind(e.type) === this.historyFilter);
+    const groups: { day: string; items: PointEntry[] }[] = [];
+    for (const e of entries) {
+      const day = this.dayLabel(e.createdAt);
+      const last = groups[groups.length - 1];
+      if (last && last.day === day) { last.items.push(e); } else { groups.push({ day, items: [e] }); }
+    }
+    return groups;
+  }
+
+  private dayLabel(value: string): string {
+    const d = new Date(value);
+    if (isNaN(d.getTime())) { return ''; }
+    const start = (x: Date) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime();
+    const diff = Math.round((start(new Date()) - start(d)) / 86400000);
+    if (diff <= 0) { return "Aujourd'hui"; }
+    if (diff === 1) { return 'Hier'; }
+    const label = d.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+    return label.charAt(0).toUpperCase() + label.slice(1);
+  }
+
+  timeOf(value: string): string {
+    const d = new Date(value);
+    return isNaN(d.getTime()) ? '' : d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
   }
 
   // ── Actions ──────────────────────────────────────────────────────────

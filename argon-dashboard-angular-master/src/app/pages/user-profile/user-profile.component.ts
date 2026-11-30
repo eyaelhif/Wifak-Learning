@@ -27,6 +27,10 @@ export class UserProfileComponent implements OnInit {
   avatarError = '';
 
   coursesTab: 'created' | 'followed' = 'created';
+  /** Pagination des cours (7 par page), une page par onglet. */
+  readonly coursesPageSize = 7;
+  createdPage = 1;
+  followedPage = 1;
   points: PointsSummary | null = null;
 
   constructor(private userService: UserService, private authService: AuthService, private pointsService: PointsService) {}

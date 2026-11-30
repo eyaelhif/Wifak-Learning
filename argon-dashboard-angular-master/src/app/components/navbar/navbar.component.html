@@ -1,10 +1,13 @@
 <header class="wifak-topbar">
   <div class="wifak-topbar-inner">
-    <a class="wifak-page-title" routerLink="/admin/dashboard">{{ getTitle() }}</a>
+    <div class="wifak-crumb">
+      <span>Administration</span><i class="fas fa-chevron-right"></i>
+      <a class="wifak-page-title" routerLink="/admin/dashboard">{{ getTitle() }}</a>
+    </div>
 
     <form class="wifak-search d-none d-md-flex">
       <i class="fas fa-search"></i>
-      <input placeholder="Rechercher un cours, une compétence, un utilisateur..." type="text" (focus)="focus = true" (blur)="focus = false">
+      <input placeholder="Rechercher un cours, un utilisateur…" type="text" (focus)="focus = true" (blur)="focus = false">
     </form>
 
     <div class="wifak-actions">
@@ -16,7 +19,7 @@
       <!-- Notifications -->
       <div class="wifak-notif" ngbDropdown placement="bottom-right" [autoClose]="'outside'" (openChange)="$event && loadNotifications()">
         <button class="wifak-icon-btn" type="button" aria-label="Notifications" ngbDropdownToggle>
-          <i class="ni ni-bell-55"></i>
+          <i class="fas fa-bell"></i>
           <span class="notif-badge" *ngIf="notifications.unreadCount">{{ notifications.unreadCount > 9 ? '9+' : notifications.unreadCount }}</span>
         </button>
         <div class="dropdown-menu dropdown-menu-right notif-menu" ngbDropdownMenu>
@@ -38,7 +41,7 @@
       </div>
       <div class="wifak-user-menu" ngbDropdown placement="bottom-right">
         <button class="wifak-user-btn" type="button" ngbDropdownToggle>
-          <span class="wifak-avatar">{{ (currentUser?.fullName || 'WL').slice(0, 2).toUpperCase() }}</span>
+          <span class="wifak-avatar">{{ initials }}</span>
           <span class="wifak-user-name d-none d-lg-inline">{{ currentUser?.fullName || 'Utilisateur connecté' }}</span>
         </button>
         <div class="dropdown-menu dropdown-menu-right" ngbDropdownMenu>

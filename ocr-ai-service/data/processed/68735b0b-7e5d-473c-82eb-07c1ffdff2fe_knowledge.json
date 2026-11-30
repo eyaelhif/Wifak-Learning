@@ -1,0 +1,5815 @@
+{
+ "version": 1,
+ "course_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe",
+ "source_file": "LectureSentimentAnalysis_Intro.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Sentiment Analysis",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Sentiment Analysis"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Applications",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Applications"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Social data analysis",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Social data analysis"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Social data analysis",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Social data analysis"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "Social data analysis",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Social data analysis"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "Human-agent interaction",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Human-agent interaction"
+   ],
+   "page": 6
+  },
+  {
+   "id": "s7",
+   "title": "Human-agent interaction",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Human-agent interaction"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s8",
+   "title": "Human-agent interaction:",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Human-agent interaction:"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s9",
+   "title": "Presentation of the course. Master X",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Presentation of the course. Master X"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s10",
+   "title": "Evaluation",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Evaluation"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s11",
+   "title": "At the end of the course...",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "At the end of the course..."
+   ],
+   "page": 11
+  },
+  {
+   "id": "s12",
+   "title": "Today program",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Today program"
+   ],
+   "page": 12
+  },
+  {
+   "id": "s13",
+   "title": "Next lectures’ program",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Next lectures’ program"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s14",
+   "title": "Sentiment analysis– Tasks description",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Sentiment analysis– Tasks description"
+   ],
+   "page": 14
+  },
+  {
+   "id": "s15",
+   "title": "Task#1 : Classification of documents in sentiment categories",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Task#1 : Classification of documents in sentiment categories"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s16",
+   "title": "How to choose sentiment categories?",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "How to choose sentiment categories?"
+   ],
+   "page": 16
+  },
+  {
+   "id": "s17",
+   "title": "Emotion, mood, attitude, are different phenomena…",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Emotion, mood, attitude, are different phenomena…"
+   ],
+   "page": 17
+  },
+  {
+   "id": "s18",
+   "title": "Various types of sentiment categories",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Various types of sentiment categories"
+   ],
+   "page": 18
+  },
+  {
+   "id": "s19",
+   "title": "Task#1: Classification of documents in sentiment categories",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Task#1: Classification of documents in sentiment categories"
+   ],
+   "page": 19
+  },
+  {
+   "id": "s20",
+   "title": "Task#2: Extract sentiment spans",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Task#2: Extract sentiment spans"
+   ],
+   "page": 20
+  },
+  {
+   "id": "s21",
+   "title": "Source-target sentiment model",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Source-target sentiment model"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s22",
+   "title": "Source-target sentiment model",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Source-target sentiment model"
+   ],
+   "page": 22
+  },
+  {
+   "id": "s23",
+   "title": "Overview of sentiment analysis methods",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Overview of sentiment analysis methods"
+   ],
+   "page": 23
+  },
+  {
+   "id": "s24",
+   "title": "By hand",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "By hand"
+   ],
+   "page": 24
+  },
+  {
+   "id": "s25",
+   "title": "Rule-based",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Rule-based"
+   ],
+   "page": 25
+  },
+  {
+   "id": "s26",
+   "title": "Rule-based",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Rule-based"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s27",
+   "title": "Machine/deep learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Machine/deep learning"
+   ],
+   "page": 27
+  },
+  {
+   "id": "s28",
+   "title": "Machine/deep learning",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "Machine/deep learning"
+   ],
+   "page": 28
+  },
+  {
+   "id": "s29",
+   "title": "ML vs. Rule-based",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Sentiment Analysis",
+    "ML vs. Rule-based"
+   ],
+   "page": 30
+  }
+ ],
+ "lists": [
+  {
+   "id": "s3:l8",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:4",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:5",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:6",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:7"
+   ]
+  },
+  {
+   "id": "s4:l16",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:8",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:9",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:10",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:11",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:12"
+   ]
+  },
+  {
+   "id": "s5:l22",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:13",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:14",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:15",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:16",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:17",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:18",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:19",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:20"
+   ]
+  },
+  {
+   "id": "s6:l31",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:21",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22"
+   ]
+  },
+  {
+   "id": "s7:l41",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:25"
+   ]
+  },
+  {
+   "id": "s8:l46",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:29",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:30",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:31",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:32",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:33",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:34"
+   ]
+  },
+  {
+   "id": "s9:l59",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:39",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:40",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:41",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:42",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:43"
+   ]
+  },
+  {
+   "id": "s10:l65",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:44",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:45"
+   ]
+  },
+  {
+   "id": "s11:l68",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:46",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:47",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:48",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:49"
+   ]
+  },
+  {
+   "id": "s12:l73",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:50",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:51",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:52",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:53"
+   ]
+  },
+  {
+   "id": "s13:l80",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:56",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:57",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:58",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:59"
+   ]
+  },
+  {
+   "id": "s15:l87",
+   "section_id": "s15",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:61",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:62",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:63",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:64",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:65"
+   ]
+  },
+  {
+   "id": "s16:l94",
+   "section_id": "s16",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:66",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:67",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:68",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:69",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:70"
+   ]
+  },
+  {
+   "id": "s17:l103",
+   "section_id": "s17",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:74",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:80",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:81"
+   ]
+  },
+  {
+   "id": "s18:l113",
+   "section_id": "s18",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:83",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:84",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:85",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:86",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:87",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:88",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:89",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:90"
+   ]
+  },
+  {
+   "id": "s19:l124",
+   "section_id": "s19",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:91",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:92",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:93"
+   ]
+  },
+  {
+   "id": "s20:l129",
+   "section_id": "s20",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:95",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:96",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:98",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:99",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:100",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:101",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:102"
+   ]
+  },
+  {
+   "id": "s21:l140",
+   "section_id": "s21",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:105",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:106",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:108",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:109",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:110",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:111"
+   ]
+  },
+  {
+   "id": "s22:l149",
+   "section_id": "s22",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:113",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:114",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:115",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:116",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:117",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:118",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:119",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:120"
+   ]
+  },
+  {
+   "id": "s24:l159",
+   "section_id": "s24",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:121",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:122"
+   ]
+  },
+  {
+   "id": "s25:l165",
+   "section_id": "s25",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:124",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:125"
+   ]
+  },
+  {
+   "id": "s25:l172",
+   "section_id": "s25",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:130"
+   ]
+  },
+  {
+   "id": "s27:l180",
+   "section_id": "s27",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:133",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:134",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:135"
+   ]
+  },
+  {
+   "id": "s28:l185",
+   "section_id": "s28",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:136",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:137",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:138"
+   ]
+  },
+  {
+   "id": "s28:l190",
+   "section_id": "s28",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:141"
+   ]
+  },
+  {
+   "id": "s29:l196",
+   "section_id": "s29",
+   "ordered": false,
+   "items": [
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:148",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:149",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:150",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:151",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:152",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:153",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:154",
+    "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:155"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:1",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Chloé Clavel, enseignante et chercheuse à Telecom-Paris",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Sentiment Analysis"
+    ],
+    "block_index": 2,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0001",
+    "text": "Chloé Clavel, enseignante et chercheuse à Telecom-Paris"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Social Data analysis Human-agent interaction : ex: chatbot",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Sentiment Analysis",
+     "Applications"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0002",
+    "text": "Social Data analysis Human-agent interaction : ex: chatbot"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:3",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Sentiment Analysis",
+     "Applications"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:4",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Social data:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l8",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Social data:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:5",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Expressions of the citizens on the web",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l8",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 9,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0004",
+    "text": "Expressions of the citizens on the web"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:6",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Context :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l8",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Context :"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:7",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Renewal of opportunities for criticism and action via the Internet",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:l8",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 11,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0005",
+    "text": "Renewal of opportunities for criticism and action via the Internet"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:8",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Disciplines :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 16,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Disciplines :"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:9",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Sociology:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sociology:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:10",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "qualitative / manual / sociological analysis of small corpora selected to form a panel of studies",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 18,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0007",
+    "text": "qualitative / manual / sociological analysis of small corpora selected to form a panel of studies"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:11",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Computer science :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Computer science :"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:12",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "development of automatic large corpus analysis methods",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l16",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 20,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0008",
+    "text": "development of automatic large corpus analysis methods"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:13",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Applications:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Applications:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:14",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analysis of societal trends",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 23,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0010",
+    "text": "Analysis of societal trends"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:15",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analysis of citizens' opinions on candidates in elections",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0011",
+    "text": "Analysis of citizens' opinions on candidates in elections"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:16",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Evaluation of the success of communication campaign",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 25,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0012",
+    "text": "Evaluation of the success of communication campaign"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:17",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analysis of movie/product/restaurant reviews",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 26,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0013",
+    "text": "Analysis of movie/product/restaurant reviews"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:18",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analysis of the opinions of Internet users on a product",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0014",
+    "text": "Analysis of the opinions of Internet users on a product"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:19",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Analysis of the e-reputation of a brand, a product",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 28,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0015",
+    "text": "Analysis of the e-reputation of a brand, a product"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:20",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Identify target clients / recommendation systems",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Sentiment Analysis",
+     "Social data analysis"
+    ],
+    "block_index": 29,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0016",
+    "text": "Identify target clients / recommendation systems"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:21",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Analyze and reproduce human behaviors to interact socially with humans",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0018",
+    "text": "Analyze and reproduce human behaviors to interact socially with humans"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Agents: o Robots & \"emotional avatars\" (Embodied Conversational Agents) o Vocal assistants (google home, siri) o Chatbots",
+   "subject": "Agents",
+   "content": "o Robots & \"emotional avatars\" (Embodied Conversational Agents) o Vocal assistants (google home, siri) o Chatbots",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l31",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 32,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0019",
+    "text": "Agents: o Robots & \"emotional avatars\" (Embodied Conversational Agents) o Vocal assistants (google home, siri) o Chatbots"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:23",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[Softbank robotics]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 35,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "[Softbank robotics]"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:24",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[GRETA Platform, Pelachaud]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s6",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "[GRETA Platform, Pelachaud]"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:25",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Example of social irrelevance",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0021",
+    "text": "Example of social irrelevance"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:26",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "What’s wrong with Alexa’s answer?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 42,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0022",
+    "text": "What’s wrong with Alexa’s answer?"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:27",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "https://www.youtube.com/watch?v=TaY9zt_qx_c",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 43,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "https://www.youtube.com/watch?v=TaY9zt_qx_c"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:28",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Text mining et Opinion mining",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 7,
+    "section_id": "s7",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction"
+    ],
+    "block_index": 44,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0023",
+    "text": "Text mining et Opinion mining"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:29",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Applications",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Applications"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:30",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Customer relationship management",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Customer relationship management"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:31",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Arts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 48,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Arts"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Education",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Education"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Health",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Health"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Astronomy",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l46",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Astronomy"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:35",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Kirobo: the Japanese robot who left 18",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 54,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0025",
+    "text": "Kirobo: the Japanese robot who left 18"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:36",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Berenson: Art lover robot at Quai Branly discuss the criteria for aesthetic",
+   "subject": "Berenson",
+   "content": "Art lover robot at Quai Branly discuss the criteria for aesthetic",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 55,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Berenson: Art lover robot at Quai Branly discuss the criteria for aesthetic"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:37",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "months in space to keep an astronaut company",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "months in space to keep an astronaut company"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:38",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "appreciation with visitors",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s8",
+    "section_path": [
+     "Sentiment Analysis",
+     "Human-agent interaction:"
+    ],
+    "block_index": 57,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "appreciation with visitors"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:39",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Lectures and pedagogical team",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Sentiment Analysis",
+     "Presentation of the course. Master X"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0028",
+    "text": "Lectures and pedagogical team"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:40",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Natural Language Processing methods for sentiment analysis – Part 1&2&3 - Chloe Clavel",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Sentiment Analysis",
+     "Presentation of the course. Master X"
+    ],
+    "block_index": 60,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0029",
+    "text": "Natural Language Processing methods for sentiment analysis – Part 1&2&3 - Chloe Clavel"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:41",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Lab Sentiment analysis & embeddings – Matthieu Labeau",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Sentiment Analysis",
+     "Presentation of the course. Master X"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0030",
+    "text": "Lab Sentiment analysis & embeddings – Matthieu Labeau"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:42",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Sequential Models for NLP - Matthieu Labeau",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Sentiment Analysis",
+     "Presentation of the course. Master X"
+    ],
+    "block_index": 62,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0031",
+    "text": "Sequential Models for NLP - Matthieu Labeau"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:43",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Lab Sequential Model for NLP - Matthieu Labeau",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s9",
+    "section_path": [
+     "Sentiment Analysis",
+     "Presentation of the course. Master X"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0032",
+    "text": "Lab Sequential Model for NLP - Matthieu Labeau"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Practical session reports (50%)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "50",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Sentiment Analysis",
+     "Evaluation"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0033",
+    "text": "Practical session reports (50%)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:45",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Reading note of a research paper (50%)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "50",
+   "unit": "%",
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:l65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s10",
+    "section_path": [
+     "Sentiment Analysis",
+     "Evaluation"
+    ],
+    "block_index": 66,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0034",
+    "text": "Reading note of a research paper (50%)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:46",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "You will master the main linguistic issues for NLP and sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l68",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Sentiment Analysis",
+     "At the end of the course..."
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0036",
+    "text": "You will master the main linguistic issues for NLP and sentiment analysis"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:47",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "You will be able to describe and implement the different methods for text representation into vectors",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l68",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Sentiment Analysis",
+     "At the end of the course..."
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0037",
+    "text": "You will be able to describe and implement the different methods for text representation into vectors"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:48",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "You will be able to build a text classification framework",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l68",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Sentiment Analysis",
+     "At the end of the course..."
+    ],
+    "block_index": 70,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0038",
+    "text": "You will be able to build a text classification framework"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:49",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "You will master sequential models for NLP",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:l68",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s11",
+    "section_path": [
+     "Sentiment Analysis",
+     "At the end of the course..."
+    ],
+    "block_index": 71,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0039",
+    "text": "You will master sequential models for NLP"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:50",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Sentiment analysis – task description",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 73,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0041",
+    "text": "Sentiment analysis – task description"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:51",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Overview of sentiment analysis methods",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 74,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0042",
+    "text": "Overview of sentiment analysis methods"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:52",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Simple ML methods based on lexical affinity – Naive Bayes and basic ML classifiers",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0043",
+    "text": "Simple ML methods based on lexical affinity – Naive Bayes and basic ML classifiers"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:53",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Limitations of basic methods & how to adapt them for sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:l73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0044",
+    "text": "Limitations of basic methods & how to adapt them for sentiment analysis"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:54",
+   "kind": "UNKNOWN",
+   "signal": "bruit : en-tête de diapositive",
+   "text": "Modèle de présentation Télécom ParisTech",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 77,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0045",
+    "text": "Modèle de présentation Télécom ParisTech"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:55",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s12",
+    "section_path": [
+     "Sentiment Analysis",
+     "Today program"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:56",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Word embeddings for sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Sentiment Analysis",
+     "Next lectures’ program"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0047",
+    "text": "Word embeddings for sentiment analysis"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:57",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Deep learning for sentiment analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Sentiment Analysis",
+     "Next lectures’ program"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0048",
+    "text": "Deep learning for sentiment analysis"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:58",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "How to obtain labelled data?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Sentiment Analysis",
+     "Next lectures’ program"
+    ],
+    "block_index": 82,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0049",
+    "text": "How to obtain labelled data?"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:59",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Evaluation of detection systems",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:l80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s13",
+    "section_path": [
+     "Sentiment Analysis",
+     "Next lectures’ program"
+    ],
+    "block_index": 83,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0050",
+    "text": "Evaluation of detection systems"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:60",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s14",
+    "section_path": [
+     "Sentiment Analysis",
+     "Sentiment analysis– Tasks description"
+    ],
+    "block_index": 85,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:61",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sentiment categories",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l87",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1 : Classification of documents in sentiment categories"
+    ],
+    "block_index": 87,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sentiment categories"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:62",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Short (tweet) to long (newspaper article)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l87",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1 : Classification of documents in sentiment categories"
+    ],
+    "block_index": 89,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0053",
+    "text": "Short (tweet) to long (newspaper article)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:63",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Monologue or dialogue (call-centre, chat)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l87",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1 : Classification of documents in sentiment categories"
+    ],
+    "block_index": 90,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0054",
+    "text": "Monologue or dialogue (call-centre, chat)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:64",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Label set depending on the application",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l87",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1 : Classification of documents in sentiment categories"
+    ],
+    "block_index": 91,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0055",
+    "text": "Label set depending on the application"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:65",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Frustration, satisfaction, fear, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s15:l87",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s15",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1 : Classification of documents in sentiment categories"
+    ],
+    "block_index": 92,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0056",
+    "text": "Frustration, satisfaction, fear, etc."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:66",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Positive/negative classes are too vague:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 94,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0058",
+    "text": "Positive/negative classes are too vague:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:67",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Negative emotion? « I am sad»",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 95,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Negative emotion? « I am sad»"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:68",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Negative opinion? « I like this plot »",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 96,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Negative opinion? « I like this plot »"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:69",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Negative mood? « I am in a bad mood, today»",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l94",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 97,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Negative mood? « I am in a bad mood, today»"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:70",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Emotion, mood, attitude, are different phenomena…",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s16:l94",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 98,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0060",
+    "text": "Emotion, mood, attitude, are different phenomena…"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:71",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Linguistics and Social sciences can help !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 99,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0061",
+    "text": "Linguistics and Social sciences can help !"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:72",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 16,
+    "section_id": "s16",
+    "section_path": [
+     "Sentiment Analysis",
+     "How to choose sentiment categories?"
+    ],
+    "block_index": 100,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:73",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Social sciences can help !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 102,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0063",
+    "text": "Social sciences can help !"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:74",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example: Scherer's definitions from psychology [Scherer, 2005]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 103,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0064",
+    "text": "Example: Scherer's definitions from psychology [Scherer, 2005]"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+   "subject": "Emotion",
+   "content": "short phenomenon, physiological reaction, appraisal of a major event (stimulus)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 104,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0065",
+    "text": "Emotion: short phenomenon, physiological reaction, appraisal of a major event (stimulus)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Mood: diffuse non-caused low-intensity long-duration change in subjective feeling",
+   "subject": "Mood",
+   "content": "diffuse non-caused low-intensity long-duration change in subjective feeling",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 105,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0066",
+    "text": "Mood: diffuse non-caused low-intensity long-duration change in subjective feeling"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Interpersonal stances: affective stance toward another person in a specific interaction",
+   "subject": "Interpersonal stances",
+   "content": "affective stance toward another person in a specific interaction",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 106,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0067",
+    "text": "Interpersonal stances: affective stance toward another person in a specific interaction"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Attitudes: enduring, affectively colored beliefs, dispositions towards objects or persons",
+   "subject": "Attitudes",
+   "content": "enduring, affectively colored beliefs, dispositions towards objects or persons",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 107,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0068",
+    "text": "Attitudes: enduring, affectively colored beliefs, dispositions towards objects or persons"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Personality traits: stable personality dispositions and typical behavior tendencies",
+   "subject": "Personality traits",
+   "content": "stable personality dispositions and typical behavior tendencies",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 108,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0069",
+    "text": "Personality traits: stable personality dispositions and typical behavior tendencies"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:80",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "PRACTICE: link the following terms to the most relevant phenomenon",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 109,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0070",
+    "text": "PRACTICE: link the following terms to the most relevant phenomenon"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:81",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "liking, gloomy, contemptuous, jealous, sad",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s17:l103",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 110,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0071",
+    "text": "liking, gloomy, contemptuous, jealous, sad"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:82",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s17",
+    "section_path": [
+     "Sentiment Analysis",
+     "Emotion, mood, attitude, are different phenomena…"
+    ],
+    "block_index": 111,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:83",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Terminology found in the literature",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 113,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0073",
+    "text": "Terminology found in the literature"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:84",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "General",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 114,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "General"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:85",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "opinion mining, sentiment analysis, subjectivity analysis, stance detection, affect sensing, emotion detection, argument mining",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 115,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0074",
+    "text": "opinion mining, sentiment analysis, subjectivity analysis, stance detection, affect sensing, emotion detection, argument mining"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:86",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Specific targeted categories",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 116,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Specific targeted categories"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:87",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Hate-speech (emotion)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 117,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Hate-speech (emotion)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:88",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Condescension (interpersonal stance)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 118,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Condescension (interpersonal stance)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:89",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sarcasm detection (interpersonal stance)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 119,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0075",
+    "text": "Sarcasm detection (interpersonal stance)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:90",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Likes and dislikes (attitude)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s18:l113",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s18",
+    "section_path": [
+     "Sentiment Analysis",
+     "Various types of sentiment categories"
+    ],
+    "block_index": 120,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0076",
+    "text": "Likes and dislikes (attitude)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:91",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Binary classification (positive, negative)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l124",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s19",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1: Classification of documents in sentiment categories"
+    ],
+    "block_index": 124,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0078",
+    "text": "Binary classification (positive, negative)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:92",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Multi-class classification (fear, anger, joy)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l124",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s19",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1: Classification of documents in sentiment categories"
+    ],
+    "block_index": 125,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0079",
+    "text": "Multi-class classification (fear, anger, joy)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:93",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Multi-label classification (emotion, topic)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s19:l124",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 19,
+    "section_id": "s19",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#1: Classification of documents in sentiment categories"
+    ],
+    "block_index": 126,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0080",
+    "text": "Multi-label classification (emotion, topic)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:94",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Example: « Je suis satisfait des contacts que j’ai eus avec le service client mais pas des tarifs pratiqués »",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 128,
+    "block_type": "example",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0082",
+    "text": "Example: « Je suis satisfait des contacts que j’ai eus avec le service client mais pas des tarifs pratiqués »"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:95",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Task#1: Overall multi-label classification:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 129,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0083",
+    "text": "Task#1: Overall multi-label classification:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:96",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sentiment: satisfaction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 130,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sentiment: satisfaction"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Topics: contact and prix",
+   "subject": "Topics",
+   "content": "contact and prix",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 131,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Topics: contact and prix"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:98",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Task#2: Fine-grained analysis",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 132,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Task#2: Fine-grained analysis"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:99",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Retrieve sentiment-related units",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 133,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Retrieve sentiment-related units"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:100",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "And link sentiment to their targets and sources",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 134,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0084",
+    "text": "And link sentiment to their targets and sources"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:101",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Satisfaction of the speaker towards contact",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 135,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0085",
+    "text": "Satisfaction of the speaker towards contact"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:102",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Dissatisfaction of the speaker towards price",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s20:l129",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 136,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0086",
+    "text": "Dissatisfaction of the speaker towards price"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:103",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Also known as Aspect-based sentiment analysis (ABSA)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s20",
+    "section_path": [
+     "Sentiment Analysis",
+     "Task#2: Extract sentiment spans"
+    ],
+    "block_index": 137,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0087",
+    "text": "Also known as Aspect-based sentiment analysis (ABSA)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:104",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Linguistics can help !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 139,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Linguistics can help !"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:105",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Comes from systemic functional linguistics",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 140,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0089",
+    "text": "Comes from systemic functional linguistics"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:106",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Appraisal theory [Martin and White, 2005]:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 141,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0090",
+    "text": "Appraisal theory [Martin and White, 2005]:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "an appraisal expression is a source who evaluates a target -> 3 components.",
+   "subject": "appraisal expression",
+   "content": "is a source who evaluates a target -> 3 components.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 142,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0091",
+    "text": "an appraisal expression is a source who evaluates a target -> 3 components."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:108",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Je suis satisfait des contacts",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 143,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0092",
+    "text": "Je suis satisfait des contacts"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:109",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Source analysis: Je",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 144,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Source analysis: Je"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:110",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Target analysis: contact",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 145,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Target analysis: contact"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:111",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Evaluation: positive",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s21:l140",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 146,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Evaluation: positive"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:112",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s21",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 147,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:113",
+   "kind": "UNKNOWN",
+   "signal": "question posée par le cours",
+   "text": "PRACTICE : Source ? Target?",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 149,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "PRACTICE : Source ? Target?"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:114",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "I liked the plot of this movie.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 150,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0094",
+    "text": "I liked the plot of this movie."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:115",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "This travel was a mistake.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 151,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0095",
+    "text": "This travel was a mistake."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:116",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "It sounds like a great plot.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 152,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0096",
+    "text": "It sounds like a great plot."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:117",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "He is frightened of spiders.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 153,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0097",
+    "text": "He is frightened of spiders."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:118",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Note: identifying the source and the target can be tricky",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 154,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0098",
+    "text": "Note: identifying the source and the target can be tricky"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:119",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "“il les adore”",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 155,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "“il les adore”"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:120",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Requires anaphora solving",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s22:l149",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 22,
+    "section_id": "s22",
+    "section_path": [
+     "Sentiment Analysis",
+     "Source-target sentiment model"
+    ],
+    "block_index": 156,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Requires anaphora solving"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:121",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "The sentiment class is attributed by a human",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s24",
+    "section_path": [
+     "Sentiment Analysis",
+     "By hand"
+    ],
+    "block_index": 159,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0101",
+    "text": "The sentiment class is attributed by a human"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:122",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "E.g. Yahoo in the old days",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s24:l159",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 24,
+    "section_id": "s24",
+    "section_path": [
+     "Sentiment Analysis",
+     "By hand"
+    ],
+    "block_index": 160,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "E.g. Yahoo in the old days"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:123",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "04/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 24,
+    "section_id": "s24",
+    "section_path": [
+     "Sentiment Analysis",
+     "By hand"
+    ],
+    "block_index": 163,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "04/02/2019"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:124",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Sentiment knowledge explicitly modelled in linguistic/syntactic patterns",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l165",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 165,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0102",
+    "text": "Sentiment knowledge explicitly modelled in linguistic/syntactic patterns"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:125",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex: advanced search criteria using advanced regular expressions to retrieve sentiment expressions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l165",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 166,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0103",
+    "text": "Ex: advanced search criteria using advanced regular expressions to retrieve sentiment expressions"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:126",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "TASK#1: classification",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 167,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "TASK#1: classification"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:127",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Dissatisfaction",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 169,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Dissatisfaction"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:128",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Pattern",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 170,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Pattern"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:129",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Class",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 171,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Class"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:130",
+   "kind": "EXAMPLE",
+   "signal": "exemple",
+   "text": "Ex. syntactic structures of sentiment expressions",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s25:l172",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s25",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 172,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Ex. syntactic structures of sentiment expressions"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:131",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "sentiments, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 26,
+    "section_id": "s26",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 174,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "sentiments, etc."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:132",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "such as source-target relation, lexicons of",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 26,
+    "section_id": "s26",
+    "section_path": [
+     "Sentiment Analysis",
+     "Rule-based"
+    ],
+    "block_index": 178,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0105",
+    "text": "such as source-target relation, lexicons of"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:133",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Multi-Layer Perceptron,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s27:l180",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 27,
+    "section_id": "s27",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 180,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Multi-Layer Perceptron,"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:134",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Support Vector Machine",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s27:l180",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 27,
+    "section_id": "s27",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 181,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Support Vector Machine"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:135",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Recurrent neural networks, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s27:l180",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s27",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 183,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0107",
+    "text": "Recurrent neural networks, etc."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:136",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Task#2: Sequential annotation",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l185",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 185,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Task#2: Sequential annotation"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:137",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Conditional Random Fields, Hidden-Markov Models",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l185",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 186,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0109",
+    "text": "Conditional Random Fields, Hidden-Markov Models"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:138",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Recurrent Neural Networks, Seq2seq, etc.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l185",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 187,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0110",
+    "text": "Recurrent Neural Networks, Seq2seq, etc."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:139",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "« Je suis satisfait des contacts »",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 188,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0111",
+    "text": "« Je suis satisfait des contacts »"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:140",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "B-S /B-E I-E",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 189,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "B-S /B-E I-E"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:141",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "B-T I-T",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s28:l190",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 190,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "B-T I-T"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:142",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Source/Evaluation/Target with BIO (Beginning Inside Outside) coding",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 191,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0112",
+    "text": "Source/Evaluation/Target with BIO (Beginning Inside Outside) coding"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:143",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "OTE (Opinion Target Extraction), with BIO annotations",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 192,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0113",
+    "text": "OTE (Opinion Target Extraction), with BIO annotations"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:144",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "(ﬁgure from Agerri, R.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 194,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(ﬁgure from Agerri, R."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:145",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "and Rigau, G., 2019.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 29,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 194,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "and Rigau, G., 2019."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:146",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Language independent sequence labelling for opinion target extraction.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 194,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0114",
+    "text": "Language independent sequence labelling for opinion target extraction."
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:147",
+   "kind": "UNKNOWN",
+   "signal": "référence bibliographique",
+   "text": "Artiﬁcial Intelligence, 268, pp.85-95.)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s28",
+    "section_path": [
+     "Sentiment Analysis",
+     "Machine/deep learning"
+    ],
+    "block_index": 194,
+    "block_type": "paragraph",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0115",
+    "text": "Artiﬁcial Intelligence, 268, pp.85-95.)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:148",
+   "kind": "ADVANTAGE",
+   "signal": "mot évaluatif positif",
+   "text": "ML advantages",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 196,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ML advantages"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:149",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "few linguistic expertise is required to build the model from the annotated data,",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 197,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0117",
+    "text": "few linguistic expertise is required to build the model from the annotated data,"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:150",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "a higher interoperability of the models",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 198,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0118",
+    "text": "a higher interoperability of the models"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:151",
+   "kind": "DISADVANTAGE",
+   "signal": "mot évaluatif négatif",
+   "text": "ML drawback",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 199,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "ML drawback"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:152",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "require a labelled dataset (big dataset for deep learning approaches) while:",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 200,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0119",
+    "text": "require a labelled dataset (big dataset for deep learning approaches) while:"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:153",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "annotating data in opinions is a difficult task",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 201,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0120",
+    "text": "annotating data in opinions is a difficult task"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:154",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "difficult interpretation of trained models",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 202,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0121",
+    "text": "difficult interpretation of trained models"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:155",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "difficult to transfer models on different data (the model is corpus-dependent)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s29:l196",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 203,
+    "block_type": "list",
+    "sentence_id": "68735b0b-7e5d-473c-82eb-07c1ffdff2fe::0122",
+    "text": "difficult to transfer models on different data (the model is corpus-dependent)"
+   }
+  },
+  {
+   "id": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:156",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "15/02/2019",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 30,
+    "section_id": "s29",
+    "section_path": [
+     "Sentiment Analysis",
+     "ML vs. Rule-based"
+    ],
+    "block_index": 204,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "15/02/2019"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Agents",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22"
+  },
+  {
+   "kind": "defines",
+   "a": "Berenson",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:36",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:36"
+  },
+  {
+   "kind": "defines",
+   "a": "Emotion",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75"
+  },
+  {
+   "kind": "defines",
+   "a": "Mood",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76"
+  },
+  {
+   "kind": "defines",
+   "a": "Interpersonal stances",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77"
+  },
+  {
+   "kind": "defines",
+   "a": "Attitudes",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78"
+  },
+  {
+   "kind": "defines",
+   "a": "Personality traits",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79"
+  },
+  {
+   "kind": "defines",
+   "a": "Topics",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97"
+  },
+  {
+   "kind": "defines",
+   "a": "appraisal expression",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:4",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:5",
+   "evidence": "s3:l8"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:5",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:6",
+   "evidence": "s3:l8"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:6",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:7",
+   "evidence": "s3:l8"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:8",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:9",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:9",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:10",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:10",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:11",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:11",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:12",
+   "evidence": "s4:l16"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:13",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:14",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:14",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:15",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:15",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:16",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:16",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:17",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:17",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:18",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:18",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:19",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:19",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:20",
+   "evidence": "s5:l22"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:21",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22",
+   "evidence": "s6:l31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:29",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:30",
+   "evidence": "s8:l46"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:30",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:31",
+   "evidence": "s8:l46"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:31",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:32",
+   "evidence": "s8:l46"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:32",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:33",
+   "evidence": "s8:l46"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:33",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:34",
+   "evidence": "s8:l46"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:39",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:40",
+   "evidence": "s9:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:40",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:41",
+   "evidence": "s9:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:41",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:42",
+   "evidence": "s9:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:42",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:43",
+   "evidence": "s9:l59"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:44",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:45",
+   "evidence": "s10:l65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:46",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:47",
+   "evidence": "s11:l68"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:47",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:48",
+   "evidence": "s11:l68"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:48",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:49",
+   "evidence": "s11:l68"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:50",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:51",
+   "evidence": "s12:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:51",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:52",
+   "evidence": "s12:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:52",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:53",
+   "evidence": "s12:l73"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:56",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:57",
+   "evidence": "s13:l80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:57",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:58",
+   "evidence": "s13:l80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:58",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:59",
+   "evidence": "s13:l80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:61",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:62",
+   "evidence": "s15:l87"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:62",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:63",
+   "evidence": "s15:l87"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:63",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:64",
+   "evidence": "s15:l87"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:64",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:65",
+   "evidence": "s15:l87"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:66",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:67",
+   "evidence": "s16:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:67",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:68",
+   "evidence": "s16:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:68",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:69",
+   "evidence": "s16:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:69",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:70",
+   "evidence": "s16:l94"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:74",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:75",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:76",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:77",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:78",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:79",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:80",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:80",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:81",
+   "evidence": "s17:l103"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:83",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:84",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:84",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:85",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:85",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:86",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:86",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:87",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:87",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:88",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:88",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:89",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:89",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:90",
+   "evidence": "s18:l113"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:91",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:92",
+   "evidence": "s19:l124"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:92",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:93",
+   "evidence": "s19:l124"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:95",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:96",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:96",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:97",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:98",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:98",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:99",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:99",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:100",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:100",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:101",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:101",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:102",
+   "evidence": "s20:l129"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:105",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:106",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:106",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:107",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:108",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:108",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:109",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:109",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:110",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:110",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:111",
+   "evidence": "s21:l140"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:113",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:114",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:114",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:115",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:115",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:116",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:116",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:117",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:117",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:118",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:118",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:119",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:119",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:120",
+   "evidence": "s22:l149"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:121",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:122",
+   "evidence": "s24:l159"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:124",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:125",
+   "evidence": "s25:l165"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:133",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:134",
+   "evidence": "s27:l180"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:134",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:135",
+   "evidence": "s27:l180"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:136",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:137",
+   "evidence": "s28:l185"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:137",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:138",
+   "evidence": "s28:l185"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:148",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:149",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:149",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:150",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:150",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:151",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:151",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:152",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:152",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:153",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:153",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:154",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:154",
+   "b": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:155",
+   "evidence": "s29:l196"
+  },
+  {
+   "kind": "parent",
+   "a": "Agents",
+   "b": "s7",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22"
+  },
+  {
+   "kind": "parent",
+   "a": "Agents",
+   "b": "s8",
+   "evidence": "k:68735b0b-7e5d-473c-82eb-07c1ffdff2fe:22"
+  }
+ ],
+ "stats": {
+  "unites": 156,
+  "par_categorie": {
+   "FACT": 40,
+   "UNKNOWN": 99,
+   "PROCEDURE": 2,
+   "DEFINITION": 9,
+   "EXAMPLE": 4,
+   "ADVANTAGE": 1,
+   "DISADVANTAGE": 1
+  },
+  "unknown": 99,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 41,
+   "fragment ou titre sans verbe": 18,
+   "partie méta (plan, objectifs, références)": 13,
+   "annonce d'une liste (« … : »)": 10,
+   "bruit : date": 8,
+   "question posée par le cours": 3,
+   "bruit : adresse web": 2,
+   "citation (exemple cité)": 2,
+   "bruit : en-tête de diapositive": 1,
+   "référence bibliographique": 1
+  },
+  "sections": 29,
+  "listes": 26,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 9,
+   "sibling": 91,
+   "parent": 2
+  },
+  "blocs_texte": 153,
+  "blocs_couverts": 153,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.6089743589743589,
+  "secondes": 0.0388
+ }
+}

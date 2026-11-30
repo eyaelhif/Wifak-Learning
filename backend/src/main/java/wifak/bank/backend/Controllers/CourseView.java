@@ -12,6 +12,8 @@ public class CourseView extends CourseResponseDTO {
 
     public String customCategory;
     public String categoryLabel;
+    public boolean mandatory;
+    public java.time.LocalDate deadline;
     // EMPTY, DOCUMENT ou VIDEO ; informations sur la vidéo importée
     public String contentType;
     public boolean hasVideo;
@@ -33,6 +35,8 @@ public class CourseView extends CourseResponseDTO {
         view.creatorEmail = base.creatorEmail;
         view.customCategory = course.getCustomCategory();
         view.categoryLabel = course.getCategoryLabel();
+        view.mandatory = course.isMandatory();
+        view.deadline = course.getDeadline();
         view.contentType = course.getContentType();
         view.hasVideo = course.hasVideo();
         view.videoOriginalName = course.getVideoOriginalName();

@@ -1,0 +1,2353 @@
+{
+ "version": 1,
+ "course_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc",
+ "source_file": "1.Langage SQL.pdf",
+ "engine": "structured_content",
+ "engine_reason": "pas de document Docling",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Le langage SQL",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Le langage SQL"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Conventions syntaxiques",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Conventions syntaxiques"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "1. Projection et Sélection",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "1. Projection et Sélection"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s4",
+   "title": "Projection",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Projection"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s5",
+   "title": "Sélection",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Sélection"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s6",
+   "title": "Conversion des données et traitement des dates",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Conversion des données et traitement des dates"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s7",
+   "title": "Clause ORDER BY",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Clause ORDER BY"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s8",
+   "title": "2. Jointure",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "2. Jointure"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s9",
+   "title": "Notions d'alias",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Notions d'alias"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s10",
+   "title": "Fonctions statistiques et clause GROUP BY",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Le langage SQL",
+    "Fonctions statistiques et clause GROUP BY"
+   ],
+   "page": 6
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:l23",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:23",
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:24"
+   ]
+  },
+  {
+   "id": "s4:l29",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:27"
+   ]
+  },
+  {
+   "id": "s4:l31",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:29"
+   ]
+  },
+  {
+   "id": "s5:l35",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:32"
+   ]
+  },
+  {
+   "id": "s5:l38",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:35"
+   ]
+  },
+  {
+   "id": "s6:l41",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:38",
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:39"
+   ]
+  },
+  {
+   "id": "s6:l45",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:42",
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:43"
+   ]
+  },
+  {
+   "id": "s7:l52",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:48"
+   ]
+  },
+  {
+   "id": "s8:l57",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:53"
+   ]
+  },
+  {
+   "id": "s9:l61",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:56"
+   ]
+  },
+  {
+   "id": "s9:l63",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:58"
+   ]
+  },
+  {
+   "id": "s9:l67",
+   "section_id": "s9",
+   "ordered": false,
+   "items": [
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:61",
+    "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:62"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:1",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Note : Toutes les interrogations se rapportent à la base de données \"ETUDIANTS\" dont le schéma conceptuel est le suivant :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0001",
+    "text": "Note : Toutes les interrogations se rapportent à la base de données \"ETUDIANTS\" dont le schéma conceptuel est le suivant :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Caractéristiques du langage",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 3,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Caractéristiques du langage"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:3",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "SQL (Structured Query Language) est le langage unique qui permet de décrire, de manipuler, de contrôler l'accès et d’interroger les bases de données relationnelles.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0002",
+    "text": "SQL (Structured Query Language) est le langage unique qui permet de décrire, de manipuler, de contrôler l'accès et d’interroger les bases de données relationnelles."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:4",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "C'est un langage déclaratif, qui s'adresse à la fois aux utilisateurs \"novices\" et aux programmeurs confirmés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0003",
+    "text": "C'est un langage déclaratif, qui s'adresse à la fois aux utilisateurs \"novices\" et aux programmeurs confirmés."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:5",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Une commande SQL écrite dans un environnement Windows sous ACCESS peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 5,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0004",
+    "text": "Une commande SQL écrite dans un environnement Windows sous ACCESS peut, souvent sans modification, être utilisée directement dans un environnement ORACLE sous Unix..."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:6",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Les commandes SQL",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 6,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Les commandes SQL"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:7",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Nous ne traiterons dans ce cours que des commandes liées à l'interrogation de données :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0005",
+    "text": "Nous ne traiterons dans ce cours que des commandes liées à l'interrogation de données :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:8",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "clause SELECT.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 8,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "clause SELECT."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:9",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Syntaxe de la commande SELECT",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0006",
+    "text": "Syntaxe de la commande SELECT"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:10",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "SELECT [DISTINCT] {* | expr [AS alias], ... } FROM table [alias], ...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 10,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "SELECT [DISTINCT] {* | expr [AS alias], ... } FROM table [alias], ..."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:11",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "[WHERE { conditions | sous conditions} ] [GROUP BY expr, ...] [HAVING conditions] [ORDER BY {expr | num}{ASC | DESC}, ...];",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 11,
+    "block_type": "table",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0009",
+    "text": "[WHERE { conditions | sous conditions} ] [GROUP BY expr, ...] [HAVING conditions] [ORDER BY {expr | num}{ASC | DESC}, ...];"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:12",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Le langage SQL"
+    ],
+    "block_index": 12,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "1"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:13",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "MAJUSCULES : (SELECT ...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "MAJUSCULES : (SELECT ..."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:14",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": ")",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 14,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": ")"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:15",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "Italique : colonne, table. Paramètre devant être remplacé par la valeur appropriée.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 15,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "Italique : colonne, table. Paramètre devant être remplacé par la valeur appropriée."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:16",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "Alias : Synonyme d'un nom de table ou de colonne.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 16,
+    "block_type": "table",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0013",
+    "text": "Alias : Synonyme d'un nom de table ou de colonne."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:17",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Conditions : Expression prenant la valeur vraie ou fausse.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 17,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0014",
+    "text": "Conditions : Expression prenant la valeur vraie ou fausse."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:18",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Sous conditions : Expression contenant une sous-interrogation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 18,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0015",
+    "text": "Sous conditions : Expression contenant une sous-interrogation."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:19",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Expr : Colonne, ou attribut calculé (+, -, *, /)",
+   "subject": "Expr",
+   "content": "Colonne, ou attribut calculé (+, -, *, /)",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 19,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0016",
+    "text": "Expr : Colonne, ou attribut calculé (+, -, *, /)"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:20",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "num : Numéro de colonne { } : Ex {ON|OFF}. Une des valeurs séparées par '|' doit obligatoirement être saisie.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 20,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "num : Numéro de colonne { } : Ex {ON|OFF}. Une des valeurs séparées par '|' doit obligatoirement être saisie."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:21",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "[ ] : Valeur optionnelle.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 21,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0019",
+    "text": "[ ] : Valeur optionnelle."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:22",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "( ) : Les parenthèses et les virgules doivent être saisies comme présenté.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 22,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0020",
+    "text": "( ) : Les parenthèses et les virgules doivent être saisies comme présenté."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:23",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": ".. : Les valeurs précédentes peuvent être répétées plusieurs fois",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l23",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 23,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0021",
+    "text": ".. : Les valeurs précédentes peuvent être répétées plusieurs fois"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:24",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Souligné : Indique la valeur par défaut.",
+   "subject": "Souligné",
+   "content": "Indique la valeur par défaut.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:l23",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0022",
+    "text": "Souligné : Indique la valeur par défaut."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:25",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "[Tableau]",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Le langage SQL",
+     "Conventions syntaxiques"
+    ],
+    "block_index": 25,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "[Tableau]"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:26",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "L'opération de projection consiste à choisir le nom des colonnes de la (ou des) table(s) que l'on souhaite voir apparaître dans la réponse. Si l'on veut afficher toutes les colonnes, il faut utiliser \"*\". Les colonnes sont données après la clause SELECT.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "Le langage SQL",
+     "Projection"
+    ],
+    "block_index": 28,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "L'opération de projection consiste à choisir le nom des colonnes de la (ou des) table(s) que l'on souhaite voir apparaître dans la réponse. Si l'on veut afficher toutes les colonnes, il faut utiliser \"*\". Les colonnes sont données après la clause SELECT."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:27",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher les Numéros et les Noms des étudiants. SELECT Numetu, Nometu FROM ETUDIANT;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l29",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "Le langage SQL",
+     "Projection"
+    ],
+    "block_index": 29,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Afficher les Numéros et les Noms des étudiants. SELECT Numetu, Nometu FROM ETUDIANT;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:28",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s4",
+    "section_path": [
+     "Le langage SQL",
+     "Projection"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:29",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher le Contenu de la table ETUDIANT SELECT * FROM ETUDIANT;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:l31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s4",
+    "section_path": [
+     "Le langage SQL",
+     "Projection"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0029",
+    "text": "Afficher le Contenu de la table ETUDIANT SELECT * FROM ETUDIANT;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:30",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L'opération de sélection consiste à sélectionner des lignes (n-uplets, tuples) d'une (ou plusieurs)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 33,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0030",
+    "text": "L'opération de sélection consiste à sélectionner des lignes (n-uplets, tuples) d'une (ou plusieurs)"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:31",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "table(s) qui satisfont certaines conditions. Les conditions sont exprimées après la clause WHERE.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 34,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "table(s) qui satisfont certaines conditions. Les conditions sont exprimées après la clause WHERE."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:32",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher la liste des matières dont le coefficient est 2. SELECT * FROM MATIERE WHERE Coeff = 2;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l35",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 35,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Afficher la liste des matières dont le coefficient est 2. SELECT * FROM MATIERE WHERE Coeff = 2;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:33",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Projection et Sélection",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Projection et Sélection"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:34",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 37,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0035",
+    "text": "Les opérations de projection et de sélection peuvent évidemment être utilisées dans la même requête SQL."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:35",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "Afficher les numéros et les noms des étudiants nés en 2001 SELECT Numetu, Nometu FROM ETUDIANT WHERE Dtnaiss>='01-01-2001' AND Dtnaiss<='12-31-2001';",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:l38",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s5",
+    "section_path": [
+     "Le langage SQL",
+     "Sélection"
+    ],
+    "block_index": 38,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0036",
+    "text": "Afficher les numéros et les noms des étudiants nés en 2001 SELECT Numetu, Nometu FROM ETUDIANT WHERE Dtnaiss>='01-01-2001' AND Dtnaiss<='12-31-2001';"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:36",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Une date particulière doit être exprimée sous la forme Américaine : mm-jj-aaaa.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 40,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0038",
+    "text": "Une date particulière doit être exprimée sous la forme Américaine : mm-jj-aaaa."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:37",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "On peut la considérer soit :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 40,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0039",
+    "text": "On peut la considérer soit :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:38",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "Comme une chaîne de caractères. Par exemple '09-20-2001' (le 20 septembre 2001). On ne peut pas dans ce cas faire de calcul mais on peut faire des comparaisons.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Comme une chaîne de caractères. Par exemple '09-20-2001' (le 20 septembre 2001). On ne peut pas dans ce cas faire de calcul mais on peut faire des comparaisons."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Comme une date. Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l41",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 42,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Comme une date. Il faut alors utiliser la fonction de conversion de données \"CAST\" et l'on peut alors faire des calculs."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:40",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Syntaxe de la fonction de transtypage CAST :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 43,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0044",
+    "text": "Syntaxe de la fonction de transtypage CAST :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:41",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "CAST(<col> AS <Datatype>)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 44,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "CAST(<col> AS <Datatype>)"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:42",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "col> : Nom de colonne ou valeur.",
+   "subject": "col>",
+   "content": "Nom de colonne ou valeur.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 45,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0045",
+    "text": "col> : Nom de colonne ou valeur."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:43",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Datatype> : {Integer | Decimal | Char | Date | ...}",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:l45",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 46,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0046",
+    "text": "Datatype> : {Integer | Decimal | Char | Date | ...}"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:44",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La notation :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 47,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "La notation :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:45",
+   "kind": "UNKNOWN",
+   "signal": "bruit : date",
+   "text": "'09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser CAST('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s6",
+    "section_path": [
+     "Le langage SQL",
+     "Conversion des données et traitement des dates"
+    ],
+    "block_index": 48,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0047",
+    "text": "'09-20-2001'-Dtnaiss n'est pas autorisée, il faut donc utiliser CAST('09-20-2001' AS Date) - Dtnaiss La fonction CURRENT_DATE permet de récupérer la date système."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:46",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il est possible, grâce à la clause ORDER BY, d'ordonner les résultats d'une requête en fonction de la valeur de certains attributs (colonnes).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s7",
+    "section_path": [
+     "Le langage SQL",
+     "Clause ORDER BY"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0049",
+    "text": "Il est possible, grâce à la clause ORDER BY, d'ordonner les résultats d'une requête en fonction de la valeur de certains attributs (colonnes)."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:47",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s7",
+    "section_path": [
+     "Le langage SQL",
+     "Clause ORDER BY"
+    ],
+    "block_index": 51,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "3"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:48",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher la liste des enseignants par grade et par ordre alphabétique décroissant des noms. SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY Grade, Nomens DESC;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:l52",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Le langage SQL",
+     "Clause ORDER BY"
+    ],
+    "block_index": 52,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Afficher la liste des enseignants par grade et par ordre alphabétique décroissant des noms. SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY Grade, Nomens DESC;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La requête précédente, qui utilise les noms des colonnes, est équivalente à la requête suivante qui utilise les numéros des colonnes qui servent à ordonner les résultats.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Le langage SQL",
+     "Clause ORDER BY"
+    ],
+    "block_index": 53,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0052",
+    "text": "La requête précédente, qui utilise les noms des colonnes, est équivalente à la requête suivante qui utilise les numéros des colonnes qui servent à ordonner les résultats."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:50",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY 1, 2 DESC;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s7",
+    "section_path": [
+     "Le langage SQL",
+     "Clause ORDER BY"
+    ],
+    "block_index": 54,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0053",
+    "text": "SELECT Grade, Nomens FROM ENSEIGNANT ORDER BY 1, 2 DESC;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:51",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "C'est une opération fondamentale lorsque l'on manipule des bases de données et qui permet de réunir, 2 par 2, des tables.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Le langage SQL",
+     "2. Jointure"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0055",
+    "text": "C'est une opération fondamentale lorsque l'on manipule des bases de données et qui permet de réunir, 2 par 2, des tables."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:52",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Il faut préciser, après la clause FROM, le nom des tables qui vont intervenir et, après la clause WHERE, les conditions qui vont permettre de réaliser la jointure.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Le langage SQL",
+     "2. Jointure"
+    ],
+    "block_index": 56,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0056",
+    "text": "Il faut préciser, après la clause FROM, le nom des tables qui vont intervenir et, après la clause WHERE, les conditions qui vont permettre de réaliser la jointure."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:53",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur. SELECT Nomate FROM ENSEIGNANT, MATIERE WHERE ENSEIGNANT.Numens = MATIERE.Numens",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:l57",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Le langage SQL",
+     "2. Jointure"
+    ],
+    "block_index": 57,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur. SELECT Nomate FROM ENSEIGNANT, MATIERE WHERE ENSEIGNANT.Numens = MATIERE.Numens"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:54",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "And Grade = ‘Professeur’;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s8",
+    "section_path": [
+     "Le langage SQL",
+     "2. Jointure"
+    ],
+    "block_index": 58,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0059",
+    "text": "And Grade = ‘Professeur’;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:55",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "Un alias permet de renommer une colonne ou une table. Cette opération est utile lorsque l'on veut qu'une colonne ait un nom plus \"parlant\" ou qu'une table puisse être manipulée plus facilement notamment quand il existe différentes conditions de jointure. Donner un nom d'alias à une table est indispensable en cas d’auto-jointure",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 60,
+    "block_type": "table",
+    "sentence_id": null,
+    "text": "Un alias permet de renommer une colonne ou une table. Cette opération est utile lorsque l'on veut qu'une colonne ait un nom plus \"parlant\" ou qu'une table puisse être manipulée plus facilement notamment quand il existe différentes conditions de jointure. Donner un nom d'alias à une table est indispensable en cas d’auto-jointure"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:56",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Alias de colonne Syntaxe : Col1 AS \"Nom de la colonne\". Dans le résultat de la requête correspondante, Col1 sera remplacée par \"Nom de la colonne\". Les guillemets ne sont obligatoires que si le nom d'alias comporte des espaces.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l61",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Alias de colonne Syntaxe : Col1 AS \"Nom de la colonne\". Dans le résultat de la requête correspondante, Col1 sera remplacée par \"Nom de la colonne\". Les guillemets ne sont obligatoires que si le nom d'alias comporte des espaces."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:57",
+   "kind": "UNKNOWN",
+   "signal": "table",
+   "text": "Alias de table Syntaxe : Table1 Alias1 Dans une requête, Alias1 sera identique à Table1",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 62,
+    "block_type": "table",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0067",
+    "text": "Alias de table Syntaxe : Table1 Alias1 Dans une requête, Alias1 sera identique à Table1"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:58",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur. SELECT Nomate AS \"Matiere Ens Prof\" FROM ENSEIGNANT E, MATIERE M WHERE E.Numens = M.Numens",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l63",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Quelles sont les noms des matières enseignées par les enseignants dont le grade est professeur. SELECT Nomate AS \"Matiere Ens Prof\" FROM ENSEIGNANT E, MATIERE M WHERE E.Numens = M.Numens"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:59",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "4",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 64,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "4"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:60",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "5",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 66,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "5"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:61",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher la date de naissance de l'étudiant le plus jeune et de l'étudiant le plus âgé. SELECT MIN(Dtnaiss) AS \"Plus jeune\", MAX(Dtnaiss) AS \"Plus âgé\" FROM ETUDIANT;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 67,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Afficher la date de naissance de l'étudiant le plus jeune et de l'étudiant le plus âgé. SELECT MIN(Dtnaiss) AS \"Plus jeune\", MAX(Dtnaiss) AS \"Plus âgé\" FROM ETUDIANT;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:62",
+   "kind": "UNKNOWN",
+   "signal": "code",
+   "text": "Afficher le nombre total d'étudiants SELECT COUNT(*) FROM ETUDIANT;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s9:l67",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s9",
+    "section_path": [
+     "Le langage SQL",
+     "Notions d'alias"
+    ],
+    "block_index": 68,
+    "block_type": "list",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0072",
+    "text": "Afficher le nombre total d'étudiants SELECT COUNT(*) FROM ETUDIANT;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:63",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les fonctions statistiques opèrent sur un ensemble de données et renvoient une valeur unique.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 70,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0074",
+    "text": "Les fonctions statistiques opèrent sur un ensemble de données et renvoient une valeur unique."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:64",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "D'une manière générale, lorsqu'un attribut est sélectionné dans une clause SELECT le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 71,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0075",
+    "text": "D'une manière générale, lorsqu'un attribut est sélectionné dans une clause SELECT le résultat pourra comporter de zéro à n valeurs ce qui peut provoquer des conflits lorsque l'on utilise conjointement des fonctions statistiques qui elles ne renvoient qu'une seule valeur."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:65",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "L'ordre SELECT suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : \"Invalid column reference\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 72,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0076",
+    "text": "L'ordre SELECT suivant, supposé calculer la moyenne des notes par étudiant, est donc incorrect et va générer l'erreur d'exécution caractéristique : \"Invalid column reference\""
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:66",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "SELECT Numetu, AVG(Note)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 73,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "SELECT Numetu, AVG(Note)"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:67",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "FROM NOTES;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 74,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "FROM NOTES;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:68",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La formulation correcte est :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 75,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0077",
+    "text": "La formulation correcte est :"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:69",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "FROM NOTES GROUP BY Numetu;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 76,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0078",
+    "text": "FROM NOTES GROUP BY Numetu;"
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:70",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Dans ce cas, un sous-ensemble va être créé pour chaque numéro étudiant et la moyenne sera calculée au niveau du sous-ensemble.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 77,
+    "block_type": "paragraph",
+    "sentence_id": "94e36c53-4d2d-4897-b49d-a2f3f18e48fc::0079",
+    "text": "Dans ce cas, un sous-ensemble va être créé pour chaque numéro étudiant et la moyenne sera calculée au niveau du sous-ensemble."
+   }
+  },
+  {
+   "id": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:71",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "6",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 6,
+    "section_id": "s10",
+    "section_path": [
+     "Le langage SQL",
+     "Fonctions statistiques et clause GROUP BY"
+    ],
+    "block_index": 78,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "6"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "Expr",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:19",
+   "evidence": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:19"
+  },
+  {
+   "kind": "defines",
+   "a": "Souligné",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:24",
+   "evidence": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:24"
+  },
+  {
+   "kind": "defines",
+   "a": "col>",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:42",
+   "evidence": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:42"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:23",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:24",
+   "evidence": "s2:l23"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:38",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:39",
+   "evidence": "s6:l41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:42",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:43",
+   "evidence": "s6:l45"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:61",
+   "b": "k:94e36c53-4d2d-4897-b49d-a2f3f18e48fc:62",
+   "evidence": "s9:l67"
+  }
+ ],
+ "stats": {
+  "unites": 71,
+  "par_categorie": {
+   "UNKNOWN": 49,
+   "FACT": 17,
+   "PROCEDURE": 2,
+   "DEFINITION": 3
+  },
+  "unknown": 49,
+  "unknown_raisons": {
+   "fragment ou titre sans verbe": 19,
+   "code": 11,
+   "table": 10,
+   "annonce d'une liste (« … : »)": 5,
+   "bruit : date": 3,
+   "bruit : mots déformés par l'OCR": 1
+  },
+  "sections": 10,
+  "listes": 12,
+  "listes_numerotees": 0,
+  "relations": {
+   "defines": 3,
+   "sibling": 4
+  },
+  "blocs_texte": 67,
+  "blocs_couverts": 67,
+  "trace_page": 1.0,
+  "trace_section": 1.0,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5492957746478874,
+  "secondes": 0.5176
+ }
+}

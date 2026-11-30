@@ -1,0 +1,130 @@
+[
+  {
+    "question_id": "af971fd8e1bf",
+    "template": "definition_term",
+    "question": "Quel terme désigne : « Chaque VM intègre son propre système » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Docker Daemon",
+      "OS Intégré",
+      "Isolation des applications",
+      "Exécution d'Applications"
+    ],
+    "answer": "OS Intégré",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0023",
+    "page": 6
+  },
+  {
+    "question_id": "7f73bf4a8feb",
+    "template": "evaluation_not_advantage",
+    "question": "Quels sont les avantages des machines virtuelles ?",
+    "question_template": "Lequel de ces éléments n'est PAS un avantage de VMs ?",
+    "rewritten": true,
+    "options": [
+      "Division d'une machine physique",
+      "Facilité de mise à l'échelle",
+      "Portabilité d’application n’est pas garantie",
+      "Optimisation des ressources"
+    ],
+    "answer": "Portabilité d’application n’est pas garantie",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::blk0073",
+    "page": 8
+  },
+  {
+    "question_id": "45f62d6fc1a6",
+    "template": "definition_meaning",
+    "question": "Qu'est-ce que « conteneurisation » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Fournit tout ce dont une application a besoin",
+      "Fichier texte de description d’une image",
+      "Une méthode légère et agile pour gérer la virtualisation.",
+      "Isole les applications les unes des autres"
+    ],
+    "answer": "Une méthode légère et agile pour gérer la virtualisation.",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0038",
+    "page": 9
+  },
+  {
+    "question_id": "c7891df0f21c",
+    "template": "definition_meaning",
+    "question": "Quel est le rôle de « Isolation au niveau des conteneurs » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "L'interface en ligne",
+      "Fournit tout ce dont une application a besoin",
+      "Une méthode légère et agile pour gérer la virtualisation.",
+      "Isole les applications les unes des autres"
+    ],
+    "answer": "Isole les applications les unes des autres",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0041",
+    "page": 9
+  },
+  {
+    "question_id": "0a4936daba9e",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « Chaque application est séparée des autres pour éviter les conflits. » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Fourniture de services complets",
+      "Partage d'OS et d'espace mémoire",
+      "OS Intégré",
+      "Isolation des applications"
+    ],
+    "answer": "Isolation des applications",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0047",
+    "page": 10
+  },
+  {
+    "question_id": "cde060f1a88f",
+    "template": "definition_meaning",
+    "question": "Que désigne « Conteneur » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Un logiciel créé par Solomon Hykes et développé par Docker, Inc.",
+      "Dépôt privé d’images Docker",
+      "Dépôt public d’images mises à disposition par Docker",
+      "Une instance d’une image exécutée"
+    ],
+    "answer": "Une instance d’une image exécutée",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0080",
+    "page": 15
+  },
+  {
+    "question_id": "d6e62f09af50",
+    "template": "definition_term",
+    "question": "Quel terme correspond à cette description : « Dépôt privé d’images Docker » ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Conteneur",
+      "Registry",
+      "Docker HUB",
+      "Docker Machine"
+    ],
+    "answer": "Registry",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0088",
+    "page": 16
+  },
+  {
+    "question_id": "f37b55a6f7da",
+    "template": "statement_true",
+    "question": "À propos de « Docker - Avantages », laquelle de ces affirmations est exacte ?",
+    "question_template": null,
+    "rewritten": null,
+    "options": [
+      "Léger : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Portable : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Évolutif : Même les applications les plus complexes peuvent être conteneurisées.",
+      "Flexible : Même les applications les plus complexes peuvent être conteneurisées."
+    ],
+    "answer": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+    "sentence_id": "cd102ccb-a3dc-488e-a3fd-ddf0e6670dc0::0091",
+    "page": 18
+  }
+]

@@ -10,7 +10,7 @@
       </span>
       <span class="wifak-brand-text">
         <strong>Wifak Learning</strong>
-        <small>Le savoir, affiné</small>
+        <small>Espace de gestion</small>
       </span>
     </a>
     <button class="wifak-close d-md-none" type="button" (click)="isCollapsed = true" aria-label="Fermer le menu">
@@ -25,18 +25,19 @@
       [routerLink]="[menuItem.path]"
       class="wifak-nav-link"
       (click)="isCollapsed = true">
-      <i class="ni {{ menuItem.icon }}"></i>
+      <i class="fas {{ faIcon(menuItem.path) }}"></i>
       <span>{{ menuItem.title }}</span>
+      <em class="wifak-nav-badge" *ngIf="menuItem.path === '/admin/publications' && pendingValidations">{{ pendingValidations > 9 ? '9+' : pendingValidations }}</em>
     </a>
 
     <p class="wifak-nav-heading account-heading">Compte</p>
     <a routerLink="/admin/user-profile" routerLinkActive="active" class="wifak-nav-link" (click)="isCollapsed = true">
-      <i class="ni ni-single-02"></i>
+      <i class="fas fa-user"></i>
       <span>Mon profil</span>
     </a>
     <button class="wifak-nav-link nav-button" type="button" (click)="openFrontoffice()">
-      <i class="ni ni-world-2"></i>
-      <span>Frontoffice</span>
+      <i class="fas fa-arrow-left"></i>
+      <span>Espace apprenant</span>
     </button>
   </nav>
 
@@ -52,7 +53,7 @@
       </span>
     </a>
     <button class="wifak-logout" type="button" (click)="logout()" title="Se déconnecter" aria-label="Se déconnecter">
-      <i class="ni ni-user-run"></i>
+      <i class="fas fa-sign-out-alt"></i>
     </button>
   </div>
 </aside>

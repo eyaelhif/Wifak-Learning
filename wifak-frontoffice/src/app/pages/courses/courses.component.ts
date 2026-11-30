@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import { ActivatedRoute } from '@angular/router';
 import { finalize } from 'rxjs';
 import { API_BASE_URL } from '../../services/api.config';
 import { CourseReviewService } from '../../services/course-review.service';
@@ -24,6 +25,10 @@ export interface Course {
   photo?: string;
   /** EMPTY, DOCUMENT ou VIDEO */
   contentType?: string;
+  /** Cours obligatoire pour les collaborateurs. */
+  mandatory?: boolean;
+  /** Date limite (AAAA-MM-JJ), facultative. */
+  deadline?: string | null;
 }
 
 @Component({
@@ -36,6 +41,10 @@ export class CoursesComponent implements OnInit {
   page = 1;
   searchQuery = '';
   activeCategory = 'Tous';
+  /** Onglet « Vidéos » : seulement les cours vidéo ; onglet « Cours » : tous les autres. */
+  videoMode = false;
+  /** Filtre « Obligatoires » : seulement les cours obligatoires. */
+  onlyMandatory = false;
   loading = false;
   error = '';
 
@@ -53,8 +62,14 @@ export class CoursesComponent implements OnInit {
   constructor(
     private http: HttpClient,
     private courseReviewService: CourseReviewService,
-    private learningProgressService: LearningProgressService
-  ) {}
+    private learningProgressService: LearningProgressService,
+    private route: ActivatedRoute
+  ) {
+    this.videoMode = this.route.snapshot.data['mode'] === 'video';
+    if (this.videoMode) {
+      this.allCourses = [];
+    }
+  }
 
   ngOnInit(): void {
     this.loading = true;
@@ -77,8 +92,10 @@ export class CoursesComponent implements OnInit {
           rating: course.stars || 0,
           gradient: this.getGradient(index),
           photo: coursePhoto(course.category, index, course.image),
-          contentType: course.contentType || 'DOCUMENT'
-        }));
+          contentType: course.contentType || 'DOCUMENT',
+          mandatory: !!course.mandatory,
+          deadline: course.deadline || null
+        })).filter((c) => this.videoMode ? c.contentType === 'VIDEO' : c.contentType !== 'VIDEO');
         this.categories = ['Tous', ...Array.from(new Set(this.allCourses.map(course => course.category)))];
         this.loadRatingsAndProgress();
       },
@@ -118,9 +135,14 @@ export class CoursesComponent implements OnInit {
     });
   }
 
+  get mandatoryCount(): number {
+    return this.allCourses.filter((c) => c.mandatory).length;
+  }
+
   get filteredCourses(): Course[] {
     return this.allCourses.filter(c => {
-      const matchCategory = this.activeCategory === 'Tous' || c.category === this.activeCategory;
+      const matchCategory = (this.activeCategory === 'Tous' || c.category === this.activeCategory) &&
+                            (!this.onlyMandatory || !!c.mandatory);
       const matchSearch = c.title.toLowerCase().includes(this.searchQuery.toLowerCase()) ||
                           c.instructor.toLowerCase().includes(this.searchQuery.toLowerCase());
       return matchCategory && matchSearch;
@@ -186,5 +208,50 @@ export class CoursesComponent implements OnInit {
     ];
 
     return gradients[index % gradients.length];
+  }
+
+  // ── Cartes-livres ──
+
+  /** Icône Font Awesome de la couverture selon la catégorie (ou vidéo). */
+  coverIcon(course: Course): string {
+    if (course.contentType === 'VIDEO') { return 'fa-circle-play'; }
+    const c = (course.category || '').toLowerCase();
+    if (/(conform|compliance)/.test(c)) { return 'fa-shield-halved'; }
+    if (/(lba|kyc|aml|blanchiment)/.test(c)) { return 'fa-magnifying-glass'; }
+    if (/(risque|risk|crédit|credit)/.test(c)) { return 'fa-chart-line'; }
+    if (/(finance|islam)/.test(c)) { return 'fa-layer-group'; }
+    if (/(management|leader|client)/.test(c)) { return 'fa-user-group'; }
+    if (/(digital|sécurit|securit|cyber|informatique)/.test(c)) { return 'fa-mobile-screen'; }
+    return 'fa-book';
+  }
+
+  /** Libellé du bouton d'une carte. */
+  actionLabel(course: Course): string {
+    if (course.progress === 100) { return 'Revoir'; }
+    if (course.progress > 0) { return 'Continuer'; }
+    return this.videoMode || course.contentType === 'VIDEO' ? 'Regarder la vidéo' : 'Commencer le cours';
+  }
+
+  /** Nombre de cours obligatoires pas encore terminés. */
+  get mandatoryLeft(): number {
+    return this.allCourses.filter((c) => c.mandatory && c.progress < 100).length;
+  }
+
+  get inProgressCount(): number {
+    return this.allCourses.filter((c) => c.progress > 0 && c.progress < 100).length;
+  }
+
+  /** Nombre de cours d'une catégorie (sommaire de l'en-tête). */
+  countFor(category: string): number {
+    return this.allCourses.filter((c) => c.category === category).length;
+  }
+
+  /** Vidéos : la dernière vidéo commencée et pas terminée (affichée dans l'écran de l'en-tête). */
+  get resumeVideo(): Course | null {
+    return this.allCourses.find((c) => c.progress > 0 && c.progress < 100) || null;
+  }
+
+  trackCourse(_: number, c: Course): string {
+    return String(c.id ?? c.title);
   }
 }

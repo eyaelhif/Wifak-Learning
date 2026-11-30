@@ -28,6 +28,8 @@
           <i class="ni ni-single-copy-04"></i> {{ exporting ? 'Export…' : 'Rapport PDF' }}
         </button>
         <a class="cd-btn ghost" [routerLink]="['/admin/courses', courseId, 'studio']"><i class="ni ni-palette"></i> Studio</a>
+        <a class="cd-btn ghost" [routerLink]="['/admin/quizzes/new']" [queryParams]="{ courseId: courseId }"
+           *appHasPermission="['CREATE_QUIZ', 'MANAGE_USERS']"><i class="ni ni-bullet-list-67"></i> Quiz manuel</a>
         <a class="cd-btn ghost" [routerLink]="['/admin/courses', courseId, 'edit']"><i class="ni ni-ruler-pencil"></i> Modifier</a>
       </div>
     </div>
@@ -131,7 +133,128 @@
       <button type="button" role="tab" *ngIf="insights.quizzes.length" [class.active]="tab === 'manual'" (click)="tab = 'manual'">
         <i class="ni ni-archive-2"></i> Quiz du backoffice <span>{{ insights.quizzes.length }}</span>
       </button>
+      <button type="button" role="tab" [class.active]="tab === 'attention'" (click)="tab = 'attention'">
+        <i class="ni ni-sound-wave"></i> Attention <span>{{ slides.length }}</span>
+      </button>
     </div>
+
+
+    <!-- ── Attention diapositive par diapositive ── -->
+    <ng-container *ngIf="tab === 'attention'">
+      <section class="cd-card cd-att">
+        <div class="cd-att-head">
+          <div>
+            <h3>Attention diapositive par diapositive</h3>
+            <p class="cd-muted">Part des apprenants distraits sur chaque diapositive, calculée par le modèle d'attention (HMM)
+              à partir du temps passé comparé au temps de lecture attendu, des changements d'onglet et de l'inactivité.</p>
+          </div>
+          <div class="cd-att-legend">
+            <span><i style="background:#1F9D55"></i> attentifs</span>
+            <span><i style="background:#E0A030"></i> 30 à 50 % distraits</span>
+            <span><i style="background:#CE2A3D"></i> plus de la moitié distraits</span>
+          </div>
+        </div>
+
+        <p class="cd-loading" *ngIf="attentionLoading">Chargement de l'analyse d'attention...</p>
+        <p class="cd-muted cd-att-empty" *ngIf="!attentionLoading && attentionMissing">
+          Pas encore d'analyse d'attention pour ce cours. Elle apparaît après le calcul de la page Engagement,
+          dès que des apprenants ont parcouru les diapositives.</p>
+
+        <ng-container *ngIf="!attentionLoading && slides.length">
+          <div class="cd-att-kpis">
+            <div><b>{{ slides.length }}</b><span>diapositives analysées</span></div>
+            <div><b>{{ pctRate(averageDistraction) }}</b><span>distraction moyenne</span></div>
+            <div><b [class.red]="slidesToReview.length">{{ slidesToReview.length }}</b><span>diapositive{{ slidesToReview.length > 1 ? 's' : '' }} à revoir</span></div>
+          </div>
+
+          <div class="cd-att-chart" (mouseleave)="hoveredSlide = null">
+            <div class="cd-att-grid"><i></i><i></i><i></i></div>
+            <div class="cd-att-bars">
+              <div class="cd-att-col" *ngFor="let d of slides" [class.review]="isToReview(d)"
+                   (mouseenter)="hoveredSlide = d" (focus)="hoveredSlide = d" tabindex="0"
+                   [attr.aria-label]="'Diapositive ' + d.slide_index + ' : ' + pctRate(d.taux_distrait) + ' distraits'">
+                <span class="cd-att-flag" *ngIf="isToReview(d)">!</span>
+                <div class="cd-att-track">
+                  <div class="cd-att-bar" [style.height.%]="Math.max(4, 100 * d.taux_distrait)" [style.background]="slideColor(d.taux_distrait)"></div>
+                </div>
+                <span class="cd-att-num">{{ d.slide_index }}</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="cd-att-tip" *ngIf="hoveredSlide as h; else hint">
+            <strong>Diapositive {{ h.slide_index }}</strong>
+            <span [style.color]="slideColor(h.taux_distrait)">{{ pctRate(h.taux_distrait) }} distraits</span>
+            <span>{{ h.mots ?? '—' }} mots</span>
+            <span>lue en {{ slideSeconds(h.temps_median_s) }} (médiane)</span>
+            <span>{{ h.n_vues }} vue{{ h.n_vues > 1 ? 's' : '' }}</span>
+          </div>
+          <ng-template #hint><p class="cd-muted cd-att-hint">Survolez une barre pour voir le détail de la diapositive.</p></ng-template>
+
+          <div class="cd-att-review" *ngIf="slidesToReview.length">
+            <h4>Diapositives à revoir</h4>
+            <div class="cd-att-item" *ngFor="let d of slidesToReview">
+              <span class="cd-att-book"><em>{{ d.slide_index }}</em></span>
+              <div>
+                <strong>Diapositive {{ d.slide_index }}</strong>
+                <small>{{ d.mots ?? '—' }} mots · lue en {{ slideSeconds(d.temps_median_s) }} en médiane · {{ d.n_vues }} vues</small>
+              </div>
+              <span class="cd-att-pct"><s><i [style.width.%]="100 * d.taux_distrait"></i></s><b>{{ pctRate(d.taux_distrait) }}</b></span>
+            </div>
+          </div>
+
+          <!-- Séances du cours -->
+          <div class="cd-att-sec">
+            <h4>Séances du cours <small *ngIf="averageConcentration !== null">· concentration moyenne {{ averageConcentration }} %</small></h4>
+            <p class="cd-muted" *ngIf="!sessions.length">Aucune séance analysée.</p>
+            <ng-container *ngIf="sessions.length">
+              <div class="cd-ses-h"><span>Apprenant</span><span>Date</span><span>Durée</span><span>Diapos</span><span>Concentration</span><span>Perte d'attention</span><span>Profil</span><span>Quiz</span></div>
+              <div class="cd-ses" *ngFor="let r of sessions | paginate:sessionsPage:sessionsPageSize; trackBy: trackSession"
+                   [class.on]="r.session_id === selectedSessionId" (click)="openSession(r)" (keydown.enter)="openSession(r)" tabindex="0">
+                <b>{{ r.user_name }} <span class="cd-demo" *ngIf="isDemo(r.session_id)">démo</span></b>
+                <span>{{ sessionDate(r.start) }}</span>
+                <span>{{ slideSeconds(60 * r.duree_min) }}</span>
+                <span>{{ r.nb_diapos }}</span>
+                <span class="cd-con" *ngIf="r.concentration !== null && r.concentration !== undefined; else noCon">
+                  <s><i [style.width.%]="r.concentration" [style.background]="concentrationColor(r.concentration)"></i></s><b>{{ r.concentration | number:'1.0-0' }} %</b></span>
+                <ng-template #noCon><span>—</span></ng-template>
+                <span>{{ r.decrochage_diapo !== null && r.decrochage_diapo !== undefined ? 'diapo ' + r.decrochage_diapo : 'aucune' }}</span>
+                <span>{{ r.profil || '—' }}</span>
+                <span>{{ r.score_quiz !== null ? pctRate(r.score_quiz) : '—' }}</span>
+              </div>
+              <app-pagination [total]="sessions.length" [(page)]="sessionsPage" [pageSize]="sessionsPageSize" label="séances"></app-pagination>
+            </ng-container>
+          </div>
+
+          <!-- Frise d'attention de la séance choisie -->
+          <div class="cd-att-sec cd-frise" *ngIf="sessionAttention as a">
+            <h4>Frise d'attention — {{ a.session.user_name || 'apprenant' }}
+              <small>séance du {{ sessionDate(a.session.start) }}<ng-container *ngIf="a.session.decrochage_diapo !== null && a.session.decrochage_diapo !== undefined"> · perd l'attention à la diapositive {{ a.session.decrochage_diapo }}</ng-container></small></h4>
+            <div class="cd-steps" (mouseleave)="hoveredStep = null">
+              <span *ngFor="let st of a.diapositives" [style.background]="stepColor(st)" (mouseenter)="hoveredStep = st" tabindex="0"
+                    [attr.aria-label]="'Diapositive ' + st.slide_index + ' : ' + st.etat_detail">{{ st.slide_index }}</span>
+            </div>
+            <div class="cd-att-legend">
+              <span><i style="background:#1F9D55"></i> attentif</span><span><i style="background:#86AEDD"></i> survol</span>
+              <span><i style="background:#E0A030"></i> autre onglet</span><span><i style="background:#CE2A3D"></i> inactif</span><span><i style="background:#3B7AC4"></i> lent</span>
+            </div>
+            <div class="cd-att-tip" *ngIf="hoveredStep as h">
+              <strong>Diapositive {{ h.slide_index }}</strong><span>{{ h.etat_detail }}</span>
+              <span>{{ slideSeconds(h.duration_s) }} passées pour {{ slideSeconds(h.expected_s) }} attendues</span>
+              <span>probabilité d'être distrait {{ pctRate(h.p_distrait) }}</span>
+            </div>
+          </div>
+
+          <!-- Profils des séances de ce cours (K-means) -->
+          <div class="cd-att-sec" *ngIf="profileRows.length">
+            <h4>Profils des séances de ce cours</h4>
+            <div class="cd-prof" *ngFor="let p of profileRows">
+              <span>{{ p.name }}</span><s><i [style.width.%]="p.pct"></i></s><b>{{ p.pct }} % <small>({{ p.count }})</small></b>
+            </div>
+          </div>
+        </ng-container>
+      </section>
+    </ng-container>
 
     <!-- ── Apprenants ── -->
     <ng-container *ngIf="tab === 'learners'">

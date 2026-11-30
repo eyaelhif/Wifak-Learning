@@ -7,7 +7,6 @@ import { ClipboardModule } from 'ngx-clipboard';
 
 import { AdminLayoutRoutes } from './admin-layout.routing';
 import { DashboardComponent } from '../../pages/dashboard/dashboard.component';
-import { IconsComponent } from '../../pages/icons/icons.component';
 import { UserProfileComponent } from '../../pages/user-profile/user-profile.component';
 import { TablesComponent } from '../../pages/tables/tables.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
@@ -25,6 +24,9 @@ import { CourseDetailsComponent } from '../../pages/courses/course-details/cours
 import { PublicationsComponent } from '../../pages/publications/publications.component';
 import { BarChartComponent } from '../../pages/statistics/bar-chart/bar-chart.component';
 import { UserStatisticsComponent } from '../../pages/statistics/user-statistics/user-statistics.component';
+import { EngagementComponent } from '../../pages/engagement/engagement.component';
+import { SlidesEditorComponent } from '../../pages/courses/slides-editor/slides-editor.component';
+import { QuizFormComponent } from '../../pages/quizzes/quiz-form/quiz-form.component';
 import { PaginatePipe, PaginationComponent } from '../../components/pagination/pagination.component';
 // import { ToastrModule } from 'ngx-toastr';
 
@@ -42,7 +44,6 @@ import { PaginatePipe, PaginationComponent } from '../../components/pagination/p
     DashboardComponent,
     UserProfileComponent,
     TablesComponent,
-    IconsComponent,
     HasPermissionDirective,
     UserListComponent,
     UserFormComponent,
@@ -54,9 +55,12 @@ import { PaginatePipe, PaginationComponent } from '../../components/pagination/p
     CourseFormComponent,
     CourseStudioComponent,
     CourseDetailsComponent,
+    QuizFormComponent,
+    SlidesEditorComponent,
     PublicationsComponent,
     BarChartComponent,
     UserStatisticsComponent,
+    EngagementComponent,
     PaginationComponent,
     PaginatePipe
   ]

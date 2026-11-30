@@ -26,3 +26,6 @@ class ExtractedDocument:
     language: str
     improved_text: str | None = None
     created_at: datetime = field(default_factory=datetime.utcnow)
+    # Faits PyMuPDF relevés pendant l'extraction (document du lecteur) ; à
+    # libérer par `close()` après usage. Jamais sérialisé.
+    pdf_facts: object | None = field(default=None, repr=False, compare=False)

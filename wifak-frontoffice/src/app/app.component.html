@@ -9,4 +9,7 @@
   <main class="main-content">
     <router-outlet></router-outlet>
   </main>
+
+  <!-- Assistant IA des cours : bouton à droite + panneau vertical (catalogue et pages des cours) ; masqué pendant un quiz -->
+  <app-course-assistant-panel *ngIf="showCourseAssistant && !quizActive"></app-course-assistant-panel>
 </div>

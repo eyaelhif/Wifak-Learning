@@ -1,0 +1,61 @@
+{
+  "course_id": "5bbeaff6-04b7-4319-9f6f-6bead5e3bcce",
+  "source_file": "Capture d'écran 2026-10-21 133124.png",
+  "report": {
+    "n_generated": 2,
+    "n_valid": 1,
+    "rejections": {
+      "E6": 1
+    },
+    "warnings": {},
+    "by_template": {
+      "cloze_term": 1
+    },
+    "by_difficulty": {
+      "MEDIUM": 1
+    },
+    "rejected": [
+      {
+        "sentence_id": "5bbeaff6-04b7-4319-9f6f-6bead5e3bcce::0014",
+        "template": "cloze_term",
+        "question": "Complétez : « Le PFE a pour objet essentiel l'application pratique de l'enseignement dispensé à _____, il s'effectue sous la direction d'un Encadrant Technique de l'Entreprise et d'un Encadrant Pédagogique d'ESPRIT. »",
+        "errors": [
+          "E6"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "670082b264b9",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez : « Le programme du PFE, fera l'objet d'une étude par le comité de validation d'_____ en concertation avec l'Encadrant de l'Entreprise. »",
+      "options": [
+        "ELHIF",
+        "DS",
+        "PRIVEE",
+        "ESPRIT"
+      ],
+      "answer": "ESPRIT",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 1, « ARTICLE 3 : Programme ») : « Le programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise. »",
+      "course_id": "5bbeaff6-04b7-4319-9f6f-6bead5e3bcce",
+      "sentence_id": "5bbeaff6-04b7-4319-9f6f-6bead5e3bcce::0016",
+      "section_id": 4,
+      "section_title": "ARTICLE 3 : Programme",
+      "page": 1,
+      "source_text": "Le programme du PFE, fera l'objet d'une étude par le comité de validation d'ESPRIT en concertation avec l'Encadrant de l'Entreprise.",
+      "concept": "ARTICLE 3",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": "FACT",
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

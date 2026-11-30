@@ -65,6 +65,37 @@
               <input class="form-control" name="image" [(ngModel)]="form.image" placeholder="https://...">
             </div>
 
+            <!-- Cours obligatoire : badge et filtre dans le catalogue, rappel dans « Progression » -->
+            <div class="form-group mandatory-field">
+              <label class="form-control-label d-block">Ce cours est-il obligatoire ?</label>
+              <div class="mandatory-choice" role="radiogroup" aria-label="Cours obligatoire">
+                <button type="button" class="btn btn-sm" [class.btn-primary]="!form.mandatory" [class.btn-outline-primary]="form.mandatory"
+                        (click)="form.mandatory = false" [attr.aria-pressed]="!form.mandatory">Facultatif</button>
+                <button type="button" class="btn btn-sm" [class.btn-danger]="form.mandatory" [class.btn-outline-danger]="!form.mandatory"
+                        (click)="form.mandatory = true" [attr.aria-pressed]="form.mandatory">Obligatoire</button>
+              </div>
+              <small class="text-muted d-block mt-1">
+                {{ form.mandatory
+                  ? 'Les apprenants le verront marqué « Obligatoire » et il leur sera rappelé tant qu\'ils ne l\'ont pas terminé.'
+                  : 'Les apprenants le suivent s\'ils le souhaitent.' }}
+              </small>
+            </div>
+
+            <!-- Date limite (facultative) : calendrier de l'accueil et rappels aux apprenants -->
+            <div class="form-group deadline-field">
+              <label class="form-control-label" for="deadline">Date limite <span class="text-muted font-weight-normal">(facultative)</span></label>
+              <div class="deadline-row">
+                <input class="form-control" type="date" id="deadline" name="deadline" [(ngModel)]="form.deadline"
+                       [min]="courseId ? null : today">
+                <button type="button" class="btn btn-sm btn-link" *ngIf="form.deadline" (click)="form.deadline = ''">Retirer</button>
+              </div>
+              <small class="text-muted d-block mt-1">
+                {{ form.deadline
+                  ? 'Elle apparaîtra dans le calendrier des apprenants, avec des rappels avant l\'échéance.'
+                  : 'Sans date limite, le cours se suit à son rythme.' }}
+              </small>
+            </div>
+
             <!-- Cours « Vidéo » : envoi du fichier -->
             <div class="form-group" *ngIf="contentType === 'VIDEO'">
               <label class="form-control-label">Vidéo du cours</label>

@@ -1,0 +1,604 @@
+{
+ "11c736f9-2dee-4d62-95a9-e5bdcbe461a3": {
+  "tier_calls": [
+   {
+    "page": 8,
+    "text": "(a) u4 is chosen to be masked.",
+    "size": 14.37,
+    "body": 17.0,
+    "ratio": 0.85,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 8,
+    "text": "[MASK]",
+    "size": 6.11,
+    "body": 17.0,
+    "ratio": 0.36,
+    "marker": null,
+    "all_bold": true,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 8,
+    "text": "[MASK] [MASK] [MASK] [MASK] [MASK]",
+    "size": 6.11,
+    "body": 17.0,
+    "ratio": 0.36,
+    "marker": null,
+    "all_bold": true,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 8,
+    "text": "(a) u4 is chosen to be masked.",
+    "size": 14.37,
+    "body": 17.0,
+    "ratio": 0.85,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 8,
+    "text": "[MASK]",
+    "size": 6.11,
+    "body": 17.0,
+    "ratio": 0.36,
+    "marker": null,
+    "all_bold": true,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 8,
+    "text": "[MASK] [MASK] [MASK] [MASK] [MASK]",
+    "size": 6.11,
+    "body": 17.0,
+    "ratio": 0.36,
+    "marker": null,
+    "all_bold": true,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 39,
+    "text": "Explainability of learned representations",
+    "size": 35.89,
+    "body": 17.0,
+    "ratio": 2.11,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 39,
+    "text": "Explainability of learned representations",
+    "size": 35.89,
+    "body": 17.0,
+    "ratio": 2.11,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 40,
+    "text": "Post-modelling explainability",
+    "size": 40.79,
+    "body": 17.0,
+    "ratio": 2.4,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 40,
+    "text": "to identify the moments of the interview that are important for the network (attention slices)",
+    "size": 11.54,
+    "body": 17.0,
+    "ratio": 0.68,
+    "marker": "❖",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 40,
+    "text": "Data analysis methods for the analysis of these attention slices to characterise their content in te",
+    "size": 11.54,
+    "body": 17.0,
+    "ratio": 0.68,
+    "marker": "❖",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 40,
+    "text": "Post-modelling explainability",
+    "size": 40.79,
+    "body": 17.0,
+    "ratio": 2.4,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 40,
+    "text": "to identify the moments of the interview that are important for the network (attention slices)",
+    "size": 11.54,
+    "body": 17.0,
+    "ratio": 0.68,
+    "marker": "❖",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 40,
+    "text": "Data analysis methods for the analysis of these attention slices to characterise their content in te",
+    "size": 11.54,
+    "body": 17.0,
+    "ratio": 0.68,
+    "marker": "❖",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 41,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 41,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 41,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 41,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 41,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 41,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 42,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 42,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 42,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 42,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 42,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "Method for explainability:  analyzing attention mechanisms to highlight the salient moments and thei",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 0
+   },
+   {
+    "page": 43,
+    "text": "Temporal explainability: Attention slices  tend to occur at the beginning and at the end of an answe",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": "✤",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 0
+   },
+   {
+    "page": 43,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 1
+   },
+   {
+    "page": 43,
+    "text": "Method for explainability:  analyzing attention mechanisms to highlight the salient moments and thei",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 0
+   },
+   {
+    "page": 43,
+    "text": "Temporal explainability: Attention slices  tend to occur at the beginning and at the end of an answe",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": "✤",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": false,
+    "tier": 0
+   },
+   {
+    "page": 44,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 44,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 44,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 44,
+    "text": "Social cues : features characterizing the attention slices",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": "✤",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   },
+   {
+    "page": 44,
+    "text": "Attention slices",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": true,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 44,
+    "text": "for explainability",
+    "size": 35.43,
+    "body": 17.0,
+    "ratio": 2.08,
+    "marker": null,
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 1
+   },
+   {
+    "page": 44,
+    "text": "Social cues : features characterizing the attention slices",
+    "size": 17.48,
+    "body": 17.0,
+    "ratio": 1.03,
+    "marker": "✤",
+    "all_bold": false,
+    "all_italic": false,
+    "bold_reliable": true,
+    "tier": 0
+   }
+  ],
+  "final": {
+   "8": [
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "(a) u4 is chosen to be masked."
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "[MASK]"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "[MASK] [MASK] [MASK] [MASK] [MASK]"
+    }
+   ],
+   "39": [
+    {
+     "kind": "heading",
+     "level": 2,
+     "text": "Explainability of learned representations"
+    }
+   ],
+   "40": [
+    {
+     "kind": "heading",
+     "level": 1,
+     "text": "Post-modelling explainability"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "to identify the moments of the interview that are important for the network (att"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "Data analysis methods for the analysis of these attention slices to characterise"
+    }
+   ],
+   "41": [
+    {
+     "kind": "heading",
+     "level": 2,
+     "text": "Attention slices"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "for explainability"
+    }
+   ],
+   "42": [
+    {
+     "kind": "heading",
+     "level": 2,
+     "text": "Attention slices"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "for explainability"
+    }
+   ],
+   "43": [
+    {
+     "kind": "heading",
+     "level": 2,
+     "text": "Attention slices"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "for explainability"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "Method for explainability:  analyzing attention mechanisms to highlight the sali"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "Temporal explainability: Attention slices  tend to occur at the beginning and at"
+    }
+   ],
+   "44": [
+    {
+     "kind": "heading",
+     "level": 2,
+     "text": "Attention slices"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "for explainability"
+    },
+    {
+     "kind": "text",
+     "level": 0,
+     "text": "Social cues : features characterizing the attention slices"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,546 @@
+{
+  "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+  "source_file": "DevOps 3 - Livraison continue_Docker.pdf",
+  "report": {
+    "n_generated": 15,
+    "n_valid": 14,
+    "rejections": {
+      "E10": 1
+    },
+    "warnings": {
+      "W3": 5
+    },
+    "by_template": {
+      "definition_term": 7,
+      "definition_meaning": 3,
+      "statement_true": 2,
+      "evaluation_not_advantage": 1,
+      "evaluation_disadvantage": 1
+    },
+    "by_difficulty": {
+      "EASY": 14
+    },
+    "rejected": [
+      {
+        "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::blk0073",
+        "template": "evaluation_disadvantage",
+        "question": "Parmi ces propositions, laquelle est une limite de VMs ?",
+        "errors": [
+          "E10"
+        ]
+      }
+    ]
+  },
+  "questions": [
+    {
+      "question_id": "c20917b145b2",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « Chaque VM intègre son propre système » ?",
+      "options": [
+        "Docker Daemon",
+        "Exécution d'Applications",
+        "Isolation des applications",
+        "OS Intégré"
+      ],
+      "answer": "OS Intégré",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 6, « La Virtualisation lourde ») : « OS Intégré : Chaque VM intègre son propre système »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0023",
+      "section_id": 7,
+      "section_title": "La Virtualisation lourde",
+      "page": 6,
+      "source_text": "OS Intégré : Chaque VM intègre son propre système",
+      "concept": "OS Intégré",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "d34e1ae6d73f",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "Quelle est la définition de « conteneurisation » ?",
+      "options": [
+        "Une méthode légère et agile pour gérer la virtualisation.",
+        "Fournit tout ce dont une application a besoin",
+        "Isole les applications les unes des autres",
+        "Fichier texte de description d’une image"
+      ],
+      "answer": "Une méthode légère et agile pour gérer la virtualisation.",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 9, « La virtualisation légère : la conteneurisation ») : « La conteneurisation est une méthode légère et agile pour gérer la virtualisation. »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0038",
+      "section_id": 11,
+      "section_title": "La virtualisation légère : la conteneurisation",
+      "page": 9,
+      "source_text": "La conteneurisation est une méthode légère et agile pour gérer la virtualisation.",
+      "concept": "conteneurisation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "65be35c304cf",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme désigne : « Fournit tout ce dont une application a besoin » ?",
+      "options": [
+        "Isolation au niveau des conteneurs",
+        "Fourniture de services complets",
+        "Isolation des applications",
+        "Exécution d'Applications"
+      ],
+      "answer": "Fourniture de services complets",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 9, « La virtualisation légère : la conteneurisation ») : « Fourniture de services complets : Fournit tout ce dont une application a besoin »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0039",
+      "section_id": 11,
+      "section_title": "La virtualisation légère : la conteneurisation",
+      "page": 9,
+      "source_text": "Fourniture de services complets : Fournit tout ce dont une application a besoin",
+      "concept": "Fourniture de services",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "60ac6f22cd60",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "À quoi sert « Isolation au niveau des conteneurs » ?",
+      "options": [
+        "L'interface en ligne",
+        "Isole les applications les unes des autres",
+        "Une méthode légère et agile pour gérer la virtualisation.",
+        "Fournit tout ce dont une application a besoin"
+      ],
+      "answer": "Isole les applications les unes des autres",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 9, « La virtualisation légère : la conteneurisation ») : « Isolation au niveau des conteneurs : Isole les applications les unes des autres, »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0041",
+      "section_id": 11,
+      "section_title": "La virtualisation légère : la conteneurisation",
+      "page": 9,
+      "source_text": "Isolation au niveau des conteneurs : Isole les applications les unes des autres,",
+      "concept": "Isolation au niveau",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "11e62d2b2625",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme désigne : « Chaque application est séparée des autres pour éviter les conflits. » ?",
+      "options": [
+        "Isolation des applications",
+        "Fourniture de services complets",
+        "Partage d'OS et d'espace mémoire",
+        "OS Intégré"
+      ],
+      "answer": "Isolation des applications",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 10, « Qu’est ce qu’un Conteneur ? ») : « Isolation des applications : Chaque application est séparée des autres pour éviter les conflits. »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0047",
+      "section_id": 12,
+      "section_title": "Qu’est ce qu’un Conteneur ?",
+      "page": 10,
+      "source_text": "Isolation des applications : Chaque application est séparée des autres pour éviter les conflits.",
+      "concept": "Isolation des applications",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "5a648aaeb140",
+      "template": "definition_meaning",
+      "target": null,
+      "question": "Qu'est-ce que « Conteneur » ?",
+      "options": [
+        "Un logiciel créé par Solomon Hykes et développé par Docker, Inc.",
+        "Dépôt public d’images mises à disposition par Docker",
+        "Dépôt privé d’images Docker",
+        "Une instance d’une image exécutée"
+      ],
+      "answer": "Une instance d’une image exécutée",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 15, « Docker - Lexique ») : « Conteneur : Image exécutable d’un environnement complet incluant code, »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0080",
+      "section_id": 20,
+      "section_title": "Docker - Lexique",
+      "page": 15,
+      "source_text": "Conteneur : Image exécutable d’un environnement complet incluant code,",
+      "concept": "Conteneur",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "ff68f1af3d31",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme complète cette définition : « … est une instance d’une image exécutée » ?",
+      "options": [
+        "Exécution d'Applications",
+        "Registry",
+        "conteneur",
+        "Docker"
+      ],
+      "answer": "conteneur",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 15, « Docker - Lexique ») : « Un conteneur est une instance d’une image exécutée »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0082",
+      "section_id": 20,
+      "section_title": "Docker - Lexique",
+      "page": 15,
+      "source_text": "→Un conteneur est une instance d’une image exécutée",
+      "concept": "conteneur",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "b7c07bb1695f",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme désigne : « Dépôt public d’images mises à disposition par Docker » ?",
+      "options": [
+        "Docker CLI (Command Line Interface)",
+        "Exécution d'Applications",
+        "Registry",
+        "Docker HUB"
+      ],
+      "answer": "Docker HUB",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 15, « Docker - Lexique ») : « Docker HUB : Dépôt public d’images mises à disposition par Docker »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0083",
+      "section_id": 20,
+      "section_title": "Docker - Lexique",
+      "page": 15,
+      "source_text": "Docker HUB : Dépôt public d’images mises à disposition par Docker",
+      "concept": "Docker HUB",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "988d2f927b1d",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à cette description : « Dépôt privé d’images Docker » ?",
+      "options": [
+        "Conteneur",
+        "Registry",
+        "Docker HUB",
+        "Docker Machine"
+      ],
+      "answer": "Registry",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 16, « Docker - Lexique ») : « Registry : Dépôt privé d’images Docker »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0088",
+      "section_id": 21,
+      "section_title": "Docker - Lexique",
+      "page": 16,
+      "source_text": "Registry : Dépôt privé d’images Docker",
+      "concept": "Registry",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "4de4d384fac1",
+      "template": "statement_true",
+      "target": null,
+      "question": "À propos de « Docker - Avantages », laquelle de ces affirmations est exacte ?",
+      "options": [
+        "Léger : Même les applications les plus complexes peuvent être conteneurisées.",
+        "Évolutif : Même les applications les plus complexes peuvent être conteneurisées.",
+        "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+        "Portable : Même les applications les plus complexes peuvent être conteneurisées."
+      ],
+      "answer": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 18, « Docker - Avantages ») : « Flexible : Même les applications les plus complexes peuvent être conteneurisées. »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0091",
+      "section_id": 23,
+      "section_title": "Docker - Avantages",
+      "page": 18,
+      "source_text": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+      "concept": "Flexible",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "Flexible",
+      "falsity_evidence": [
+        {
+          "kind": "definition",
+          "swapped": [
+            "Flexible",
+            "Léger"
+          ],
+          "contradicted_by": "Léger : Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0092",
+          "page": 18
+        },
+        {
+          "kind": "definition",
+          "swapped": [
+            "Flexible",
+            "Portable"
+          ],
+          "contradicted_by": "Portable : Moins de dépendances avec la machine hôte.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0093",
+          "page": 18
+        },
+        {
+          "kind": "definition",
+          "swapped": [
+            "Flexible",
+            "Évolutif"
+          ],
+          "contradicted_by": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0095",
+          "page": 18
+        }
+      ],
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "220f301ea670",
+      "template": "statement_true",
+      "target": null,
+      "question": "Quelle affirmation est vraie ?",
+      "options": [
+        "Léger : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+        "Portable : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+        "Flexible : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+        "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données."
+      ],
+      "answer": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 18, « Docker - Avantages ») : « Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données. »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0095",
+      "section_id": 23,
+      "section_title": "Docker - Avantages",
+      "page": 18,
+      "source_text": "Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.",
+      "concept": "Évolutif",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "ADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "swapped_term": "Évolutif",
+      "falsity_evidence": [
+        {
+          "kind": "definition",
+          "swapped": [
+            "Évolutif",
+            "Léger"
+          ],
+          "contradicted_by": "Léger : Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0092",
+          "page": 18
+        },
+        {
+          "kind": "definition",
+          "swapped": [
+            "Évolutif",
+            "Flexible"
+          ],
+          "contradicted_by": "Flexible : Même les applications les plus complexes peuvent être conteneurisées.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0091",
+          "page": 18
+        },
+        {
+          "kind": "definition",
+          "swapped": [
+            "Évolutif",
+            "Portable"
+          ],
+          "contradicted_by": "Portable : Moins de dépendances avec la machine hôte.",
+          "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0093",
+          "page": 18
+        }
+      ],
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "cbc054217ab2",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à cette description : « L'interface en ligne » ?",
+      "options": [
+        "Docker HUB",
+        "Docker CLI (Command Line Interface)",
+        "Docker Machine",
+        "Partage d'OS et d'espace mémoire"
+      ],
+      "answer": "Docker CLI (Command Line Interface)",
+      "answer_index": 1,
+      "explanation": "D'après le cours (p. 20, « Docker Engine ») : « Docker CLI (Command Line Interface) : L'interface en ligne »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::0104",
+      "section_id": 25,
+      "section_title": "Docker Engine",
+      "page": 20,
+      "source_text": "Docker CLI (Command Line Interface) : L'interface en ligne",
+      "concept": "Docker CLI Command",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": [
+          "W3"
+        ]
+      }
+    },
+    {
+      "question_id": "7bc72cacea4c",
+      "template": "evaluation_not_advantage",
+      "target": "not_adv",
+      "question": "Lequel de ces éléments n'est PAS un avantage de VMs ?",
+      "options": [
+        "Facilité de mise à l'échelle",
+        "Optimisation des ressources",
+        "Portabilité d’application n’est pas garantie",
+        "Division d'une machine physique"
+      ],
+      "answer": "Portabilité d’application n’est pas garantie",
+      "answer_index": 2,
+      "explanation": "« Portabilité d’application n’est pas garantie » est un inconvénient, pas un avantage. D'après le cours (p. 8, « Limites des VMs : ») : « Portabilité d’application n’est pas garantie »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::blk0073",
+      "section_id": "blk10",
+      "section_title": "Limites des VMs :",
+      "page": 8,
+      "source_text": "Portabilité d’application n’est pas garantie",
+      "concept": "VMs",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "2eeaf0ddb605",
+      "template": "evaluation_disadvantage",
+      "target": null,
+      "question": "Parmi ces propositions, laquelle est une limite de VMs ?",
+      "options": [
+        "Division d'une machine physique",
+        "Optimisation des ressources",
+        "Chaque OS invité alloue ses propres ressources",
+        "Facilité de mise à l'échelle"
+      ],
+      "answer": "Chaque OS invité alloue ses propres ressources",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 8, « Limites des VMs : ») : « Chaque OS invité alloue ses propres ressources »",
+      "course_id": "1865e8a7-cb36-4f11-9980-ec529fae3539",
+      "sentence_id": "1865e8a7-cb36-4f11-9980-ec529fae3539::blk0074",
+      "section_id": "blk10",
+      "section_title": "Limites des VMs :",
+      "page": 8,
+      "source_text": "Chaque OS invité alloue ses propres ressources",
+      "concept": "VMs",
+      "knowledge_type": "EVALUATION",
+      "knowledge_subtype": "DISADVANTAGE",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

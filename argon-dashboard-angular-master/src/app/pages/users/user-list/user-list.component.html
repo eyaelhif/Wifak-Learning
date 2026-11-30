@@ -1,100 +1,162 @@
-<div class="header bg-gradient-danger pb-8 pt-5 pt-md-8">
-  <div class="container-fluid">
-    <div class="header-body"></div>
-  </div>
-</div>
+<!-- Utilisateurs — design « Orbite + lignes dépliables » (charte Wifak Learning) -->
+<div class="us-page">
 
-<div class="container-fluid mt--7">
-  <div class="row">
-    <div class="col">
-      <div class="card shadow">
-        <div class="card-header border-0 d-flex align-items-center justify-content-between">
-          <div>
-            <h3 class="mb-0">Utilisateurs</h3>
-            <small class="text-muted">Gérez les comptes des apprenants, formateurs et administrateurs selon leur profil.</small>
-          </div>
-          <a class="btn btn-sm btn-primary" routerLink="/admin/users/new">
-            <i class="ni ni-fat-add"></i>
-            Nouvel utilisateur
-          </a>
-        </div>
+  <!-- ═════════ En-tête ═════════ -->
+  <header class="us-head">
+    <div>
+      <span class="lab">Administration</span>
+      <h1>Les <em>utilisateurs</em></h1>
+      <p>Gérez les comptes des apprenants, formateurs et administrateurs selon leur profil.</p>
+    </div>
+    <a class="us-btn red" routerLink="/admin/users/new"><i class="fas fa-plus"></i> Nouvel utilisateur</a>
+  </header>
 
-        <div class="px-4" *ngIf="message || error">
-          <div class="alert alert-success" *ngIf="message">{{ message }}</div>
-          <div class="alert alert-danger" *ngIf="error">{{ error }}</div>
-        </div>
+  <div class="us-alert ok" *ngIf="message">{{ message }}</div>
+  <div class="us-alert ko" *ngIf="error">{{ error }}</div>
 
-        <div class="table-responsive">
-          <table class="table align-items-center table-flush">
-            <thead class="thead-light">
-              <tr>
-                <th scope="col">Nom</th>
-                <th scope="col">E-mail</th>
-                <th scope="col">Statut</th>
-                <th scope="col">Profils</th>
-                <th scope="col" class="text-center">Cours mis en ligne</th>
-                <th scope="col">Points</th>
-                <th scope="col">Créé le</th>
-                <th scope="col">Dernière connexion</th>
-                <th scope="col" class="text-right">Actions</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr *ngIf="loading">
-                <td colspan="9" class="text-center py-5">Chargement des utilisateurs...</td>
-              </tr>
-              <tr *ngIf="!loading && users.length === 0">
-                <td colspan="9" class="text-center py-5">Aucun utilisateur trouvé.</td>
-              </tr>
-              <tr *ngFor="let user of users | paginate:page">
-                <th scope="row">{{ user.fullName }}</th>
-                <td>{{ user.email }}</td>
-                <td>
-                  <span class="badge badge-dot mr-4">
-                    <i [class]="user.active ? 'bg-success' : 'bg-warning'"></i>
-                    {{ user.active ? 'Actif' : 'Inactif' }}
-                  </span>
-                </td>
-                <td>
-                  <span class="badge badge-info mr-1 mb-1" *ngFor="let profil of user.profils">
-                    {{ profil }}
-                  </span>
-                </td>
-                <td class="text-center">
-                  <span class="course-count" [class.zero]="!courseCountOf(user).total">{{ courseCountOf(user).total }}</span>
-                  <small class="d-block text-muted" *ngIf="courseCountOf(user).total">
-                    {{ courseCountOf(user).published }} publié{{ courseCountOf(user).published > 1 ? 's' : '' }}<span *ngIf="courseCountOf(user).pending"> · {{ courseCountOf(user).pending }} en attente</span>
-                  </small>
-                </td>
-                <td>
-                  <span class="points-badge" [title]="'Niveau ' + levelOf(user)">★ {{ pointsOf(user) }}</span>
-                  <small class="d-block text-muted">{{ levelOf(user) }}</small>
-                </td>
-                <td>{{ formatDate(user.createdAt) }}</td>
-                <td>
-                  <ng-container *ngIf="user.lastLoginAt; else neverLogged">
-                    <span class="d-block">{{ formatDate(user.lastLoginAt) }}</span>
-                    <small class="text-muted">{{ relativeDate(user.lastLoginAt) }}</small>
-                  </ng-container>
-                  <ng-template #neverLogged><span class="text-muted">Jamais connecté</span></ng-template>
-                </td>
-                <td class="text-right actions-cell">
-                  <a class="btn btn-sm btn-primary" [routerLink]="['/admin/users', user.id, 'statistics']"
-                     title="Connexions, temps de formation, cours, quiz, points">
-                    <i class="ni ni-chart-bar-32"></i> Statistiques
-                  </a>
-                  <a class="btn btn-sm btn-neutral" [routerLink]="['/admin/users', user.id, 'edit']">Modifier</a>
-                  <a class="btn btn-sm btn-info" [routerLink]="['/admin/users', user.id, 'profils']">Profils</a>
-                  <button class="btn btn-sm btn-danger" type="button" (click)="deleteUser(user)" [disabled]="loading">
-                    Supprimer
-                  </button>
-                </td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-        <app-pagination [total]="users.length" [(page)]="page" label="utilisateurs"></app-pagination>
+  <!-- Avatar réutilisable : photo si disponible, sinon initiales -->
+  <ng-template #avatar let-u let-cls="cls">
+    <span class="avt" [ngClass]="cls" [style.background]="'linear-gradient(135deg,' + avatarBg(u) + ',#0A1A2F)'" [title]="u.fullName">
+      <img *ngIf="avatarSrc(u) as src" [src]="src" alt="" (error)="brokenAvatars.add(u.id)">
+      <ng-container *ngIf="!avatarSrc(u)">{{ initials(u.fullName) }}</ng-container>
+    </span>
+  </ng-template>
+
+  <!-- ═════════ Mosaïque ═════════ -->
+  <section class="us-mos" *ngIf="users.length">
+
+    <!-- Orbite : toute l'équipe -->
+    <div class="tile t-orb">
+      <span class="tl">Toute l'équipe</span>
+      <div class="orbw">
+        <i class="o1"></i><i class="o2"></i><i class="o3" *ngIf="orbitDust.length"></i>
+        <div class="core"><b>{{ counts.total }}</b><span>compte{{ counts.total > 1 ? 's' : '' }}</span></div>
+        <ng-container *ngFor="let it of orbitInner">
+          <span class="ob ri" [attr.style]="it.style" [class.more]="it.more">
+            <ng-container *ngIf="it.user as u"><ng-container *ngTemplateOutlet="avatar; context: { $implicit: u, cls: 's' }"></ng-container></ng-container>
+            <b *ngIf="it.more" [title]="it.more + ' autres comptes'">+{{ it.more }}</b>
+          </span>
+        </ng-container>
+        <ng-container *ngFor="let it of orbitOuter">
+          <span class="ob ro" [attr.style]="it.style" [class.more]="it.more">
+            <ng-container *ngIf="it.user as u"><ng-container *ngTemplateOutlet="avatar; context: { $implicit: u, cls: 's' }"></ng-container></ng-container>
+            <b *ngIf="it.more" [title]="it.more + ' autres comptes'">+{{ it.more }}</b>
+          </span>
+        </ng-container>
+        <i class="dust" *ngFor="let d of orbitDust" [attr.style]="d.style"></i>
+      </div>
+      <div class="ol">
+        <ng-container *ngFor="let k of kinds">
+          <span *ngIf="countKind(k)"><i [style.background]="kindColor[k]"></i>{{ kindLabel[k] }} {{ countKind(k) }}</span>
+        </ng-container>
       </div>
     </div>
-  </div>
+
+    <!-- Formateurs -->
+    <div class="tile t-red" (click)="setFilter('formateur')">
+      <span class="tl">Formateurs</span>
+      <b>{{ counts.formateurs }}</b>
+      <small>{{ totalCourses }} cours mis en ligne · {{ pendingCourses }} en attente</small>
+      <i class="orb"></i>
+    </div>
+
+    <!-- Connectés aujourd'hui -->
+    <div class="tile t-sky">
+      <span class="tl">Connectés aujourd'hui</span>
+      <b>{{ connectedToday.length }}</b>
+      <small>sur {{ counts.active }} actif{{ counts.active > 1 ? 's' : '' }}</small>
+      <div class="dots">
+        <ng-container *ngFor="let u of connectedToday.slice(0, 5)">
+          <ng-container *ngTemplateOutlet="avatar; context: { $implicit: u, cls: 's' }"></ng-container>
+        </ng-container>
+        <em *ngIf="connectedToday.length > 5">+{{ connectedToday.length - 5 }}</em>
+      </div>
+    </div>
+
+    <!-- À surveiller -->
+    <div class="tile t-pad">
+      <div class="spir"><i *ngFor="let s of [1,2,3,4,5,6]"></i></div>
+      <span class="k">À surveiller</span>
+      <div class="td" [class.hot]="counts.never" (click)="setFilter('never')"><span class="bxk"></span><span class="tx">Jamais connectés</span><b>{{ counts.never }}</b></div>
+      <div class="td" [class.hot]="counts.inactive && !counts.never" (click)="setFilter('off')"><span class="bxk"></span><span class="tx">Comptes désactivés</span><b>{{ counts.inactive }}</b></div>
+      <div class="td" (click)="setFilter('sleep')"><span class="bxk"></span><span class="tx">Sans connexion 30 j</span><b>{{ counts.sleeping }}</b></div>
+      <div class="td" (click)="setFilter('formateur')"><span class="bxk"></span><span class="tx">Cours en attente</span><b>{{ pendingCourses }}</b></div>
+      <a class="us-btn red sm" routerLink="/admin/users/new"><i class="fas fa-plus"></i> Nouvel utilisateur</a>
+    </div>
+
+    <!-- Nouveaux comptes -->
+    <div class="tile t-new">
+      <span class="tl">Nouveaux comptes</span>
+      <b>{{ newAccounts }}</b>
+      <small>sur les 6 derniers mois</small>
+      <div class="mbar">
+        <div *ngFor="let m of months" [title]="m.count + ' compte(s)'"><i [style.height.%]="m.height"></i><span>{{ m.label }}</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═════════ Tous les comptes : lignes dépliables ═════════ -->
+  <section class="us-card">
+    <div class="us-cardh">
+      <h3>Tous les comptes</h3>
+      <span class="cc">Cliquez une ligne pour la déplier</span>
+    </div>
+
+    <div class="fl">
+      <label class="srch"><i class="fas fa-search"></i>
+        <input type="text" placeholder="Rechercher un nom, un e-mail…" [(ngModel)]="search" (ngModelChange)="applyFilters()">
+      </label>
+      <button type="button" *ngFor="let f of filters" [class.on]="filter === f.key" (click)="setFilter(f.key)">
+        {{ f.label }} <em>{{ f.count }}</em>
+      </button>
+      <button type="button" class="on" *ngIf="filter === 'sleep'" (click)="setFilter('all')">Sans connexion 30 j <em>✕</em></button>
+    </div>
+
+    <div class="us-empty" *ngIf="loading">Chargement des utilisateurs...</div>
+    <div class="us-empty" *ngIf="!loading && filtered.length === 0">Aucun utilisateur trouvé.</div>
+
+    <div class="xl">
+      <div class="xr" *ngFor="let user of filtered | paginate:page; trackBy: trackById" [class.on]="openId === user.id">
+        <div class="xh" (click)="toggle(user)" [attr.style]="'--pc:' + colorOf(user)">
+          <i class="psp"></i>
+          <ng-container *ngTemplateOutlet="avatar; context: { $implicit: user, cls: 's' }"></ng-container>
+          <div class="un"><b>{{ user.fullName }}</b><small>{{ user.email }}</small></div>
+          <div class="pc">
+            <span class="pchip" *ngFor="let profil of user.profils" [attr.style]="'--c:' + profileColor(profil)">{{ profil }}</span>
+          </div>
+          <span class="stt" [class.on]="user.active" [class.off]="!user.active"><i></i>{{ user.active ? 'Actif' : 'Inactif' }}</span>
+          <span class="pt3" [title]="'Niveau ' + levelOf(user)">★ {{ pointsOf(user) }}</span>
+          <span class="ll2"><i [style.background]="freshColor(user)"></i>{{ lastLoginLabel(user) }}</span>
+          <span class="chev"><i class="fas fa-chevron-down"></i></span>
+        </div>
+
+        <div class="xd">
+          <div class="xg">
+            <div class="xc">
+              <span class="rg" [attr.style]="ringStyle(user)"><i>{{ levelProgress(user) }}%</i></span>
+              <div><b>★ {{ pointsOf(user) }}</b><span>{{ levelOf(user) }} · {{ levelProgress(user) }} % vers le niveau suivant</span></div>
+            </div>
+            <div class="xc">
+              <span class="big2">{{ courseCountOf(user).total }}</span>
+              <div><b>Cours mis en ligne</b>
+                <span>{{ courseCountOf(user).published }} publié{{ courseCountOf(user).published > 1 ? 's' : '' }} · {{ courseCountOf(user).pending }} en attente</span></div>
+            </div>
+            <div class="xc">
+              <div class="fr"><i [style.width.%]="freshPercent(user)" [style.background]="freshColor(user)"></i></div>
+              <div><b>{{ user.lastLoginAt ? formatDate(user.lastLoginAt) : 'Jamais connecté' }}</b><span>Créé le {{ formatDate(user.createdAt) }}</span></div>
+            </div>
+            <div class="acts">
+              <a class="ab pri" [routerLink]="['/admin/users', user.id, 'statistics']" title="Connexions, temps de formation, cours, quiz, points">
+                <i class="fas fa-chart-bar"></i> Statistiques</a>
+              <a class="ab" [routerLink]="['/admin/users', user.id, 'edit']"><i class="fas fa-pen"></i> Modifier</a>
+              <a class="ab" [routerLink]="['/admin/users', user.id, 'profils']"><i class="fas fa-id-badge"></i> Profils</a>
+              <button class="ab dg" type="button" (click)="deleteUser(user)" [disabled]="loading" title="Supprimer"><i class="fas fa-trash"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <app-pagination [total]="filtered.length" [(page)]="page" label="utilisateurs"></app-pagination>
+  </section>
 </div>

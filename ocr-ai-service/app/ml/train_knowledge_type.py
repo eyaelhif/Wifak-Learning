@@ -106,6 +106,10 @@ def main() -> None:
                                                    "data/datasets/gold_test_v3.csv"])
     ap.add_argument("--out", default="models/knowledge_type")
     ap.add_argument("--folds", type=int, default=5)
+    # round 7 : le type ne dépend pas de l'importance -> on peut apprendre / tester sur toutes les
+    # phrases typées (app/nlp/type_round7.py). Sans ces options : comportement d'origine.
+    ap.add_argument("--train-all-typed", action="store_true", help="entraîner sur toutes les phrases typées")
+    ap.add_argument("--gold-all-typed", action="store_true", help="tester sur toutes les phrases typées du test")
     args = ap.parse_args()
     t0 = time.time()
     out = Path(args.out)
@@ -121,8 +125,8 @@ def main() -> None:
             print(f"[type] test humain absent : {g}")
     gold_ids = {r["row_id"] for r in gold_all}
     ai = {r["row_id"]: r for r in rows}
-    data = [r for r in rows if r.get("importance") == "IMPORTANT" and r.get("knowledge_type") in SCHEME
-            and r["row_id"] not in gold_ids]
+    data = [r for r in rows if (args.train_all_typed or r.get("importance") == "IMPORTANT")
+            and r.get("knowledge_type") in SCHEME and r["row_id"] not in gold_ids]
     fine = np.array([r["knowledge_type"] for r in data])
     counts = {lab: int((fine == lab).sum()) for lab in FINE_LABELS}
     merged: dict[str, int] = {}
@@ -133,7 +137,8 @@ def main() -> None:
     assert all(n >= MIN_EXAMPLES for n in merged.values()), merged
     y = np.array([to_scheme(v) for v in fine])
     groups = np.array([r["source_file"] for r in data])
-    gold = [g for g in gold_all if g.get("importance") == "IMPORTANT" and g.get("knowledge_type") in SCHEME]
+    gold = [g for g in gold_all if (args.gold_all_typed or g.get("importance") == "IMPORTANT")
+            and g.get("knowledge_type") in SCHEME]
     print(f"[type] {len(data)} phrases IMPORTANT, {len(set(groups))} documents ; {class_distribution(y)}")
     print(f"[type] test humain : {len(gold)} phrases jugées IMPORTANT par l'humaine")
 

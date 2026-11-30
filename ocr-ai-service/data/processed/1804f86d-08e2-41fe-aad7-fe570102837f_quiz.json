@@ -1,0 +1,14 @@
+{
+  "course_id": "1804f86d-08e2-41fe-aad7-fe570102837f",
+  "source_file": "images.jpg",
+  "report": {
+    "n_generated": 0,
+    "n_valid": 0,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {},
+    "by_difficulty": {},
+    "rejected": []
+  },
+  "questions": []
+}

@@ -635,3 +635,24 @@
 
   &:hover, &.drag { background: #eef3fa; border-color: #1c4e8b; }
 }
+
+// Bouton « Relire les diapositives » mis en avant dans le résultat de l'analyse
+.slides-cta { display: flex; align-items: center; gap: 1rem; margin: .8rem 0 1rem; padding: 1rem 1.1rem; border-radius: 14px;
+  background: linear-gradient(135deg, #0D47A1 0%, #1565C0 100%); color: #fff; text-decoration: none;
+  box-shadow: 0 10px 24px rgba(13, 71, 161, .28); transition: transform .15s, box-shadow .15s;
+  &:hover { color: #fff; transform: translateY(-2px); box-shadow: 0 14px 30px rgba(13, 71, 161, .36); }
+  &:hover .slides-cta-go i { transform: translateX(4px); } }
+.slides-cta-icon { flex: 0 0 48px; width: 48px; height: 48px; border-radius: 12px; background: rgba(255, 255, 255, .16);
+  display: flex; align-items: center; justify-content: center; font-size: 1.3rem; position: relative;
+  &::after { content: ''; position: absolute; inset: -4px; border-radius: 15px; border: 2px solid rgba(255, 255, 255, .45);
+    animation: slides-cta-pulse 2s ease-out infinite; } }
+@keyframes slides-cta-pulse { 0% { opacity: .9; transform: scale(.92); } 100% { opacity: 0; transform: scale(1.18); } }
+.slides-cta-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: .15rem;
+  strong { font-size: 1rem; }
+  small { color: rgba(255, 255, 255, .8); font-size: .8rem; line-height: 1.35; } }
+.slides-cta-badge { align-self: flex-start; font-size: .64rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em;
+  background: #fff; color: #0D47A1; border-radius: 10px; padding: .1rem .5rem; margin-bottom: .2rem; }
+.slides-cta-go { flex: 0 0 auto; background: #fff; color: #0D47A1; font-weight: 700; font-size: .85rem; border-radius: 10px;
+  padding: .5rem .9rem; white-space: nowrap;
+  i { margin-left: .3rem; transition: transform .15s; } }
+@media (max-width: 575px) { .slides-cta { flex-wrap: wrap; } .slides-cta-go { width: 100%; text-align: center; } }

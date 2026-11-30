@@ -1,0 +1,50 @@
+{
+  "course_id": "bcdb5aaa-c59f-4afa-bb6f-e145bfdc0df1",
+  "source_file": "Capture d'écran 2026-10-21 133124.png",
+  "report": {
+    "n_generated": 1,
+    "n_valid": 1,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "cloze_term": 1
+    },
+    "by_difficulty": {
+      "EASY": 1
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "9f766e5c9610",
+      "template": "cloze_term",
+      "target": null,
+      "question": "Complétez (« L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE… ») : « La présente convention règle les rapports entre _____. »",
+      "options": [
+        "PFE",
+        "DS",
+        "ESPRIT",
+        "ELHIF"
+      ],
+      "answer": "ESPRIT",
+      "answer_index": 2,
+      "explanation": "D'après le cours (p. 1, « 41. L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT ») : « La présente convention règle les rapports entre ESPRIT. »",
+      "course_id": "bcdb5aaa-c59f-4afa-bb6f-e145bfdc0df1",
+      "sentence_id": "bcdb5aaa-c59f-4afa-bb6f-e145bfdc0df1::0011",
+      "section_id": 1,
+      "section_title": "41. L'ÉCOLE SUPERIEURE PRIVÉE D'INGENIERIE ET DE TECHNOLOGIES , ESPRIT",
+      "page": 1,
+      "source_text": "La présente convention règle les rapports entre ESPRIT.",
+      "concept": "ESPRIT",
+      "knowledge_type": "FACT",
+      "knowledge_subtype": null,
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

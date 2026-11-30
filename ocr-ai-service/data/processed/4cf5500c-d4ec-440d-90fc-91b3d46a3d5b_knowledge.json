@@ -1,0 +1,3899 @@
+{
+ "version": 1,
+ "course_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b",
+ "source_file": "Chapitre 2 - CI-Jenkins.pdf",
+ "engine": "docling",
+ "engine_reason": "document Docling exploitable (17 titres, 107% des mots)",
+ "sections": [
+  {
+   "id": "s0",
+   "title": "Chapitre 2: Intégration Continue (CI)",
+   "level": 0,
+   "parent": null,
+   "path": [],
+   "page": null
+  },
+  {
+   "id": "s1",
+   "title": "Module DevOps",
+   "level": 1,
+   "parent": "s0",
+   "path": [
+    "Module DevOps"
+   ],
+   "page": 1
+  },
+  {
+   "id": "s2",
+   "title": "Plan du cours",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Plan du cours"
+   ],
+   "page": 2
+  },
+  {
+   "id": "s3",
+   "title": "Qu'est-ce que l'intégration continue ?",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Qu'est-ce que l'intégration continue ?"
+   ],
+   "page": 3
+  },
+  {
+   "id": "s4",
+   "title": "Besoin de l'intégration continue ?",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Besoin de l'intégration continue ?"
+   ],
+   "page": 4
+  },
+  {
+   "id": "s5",
+   "title": "Jenkins - Définition",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Jenkins - Définition"
+   ],
+   "page": 5
+  },
+  {
+   "id": "s6",
+   "title": "Jenkins - Pipeline",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Jenkins - Pipeline"
+   ],
+   "page": 7
+  },
+  {
+   "id": "s7",
+   "title": "Jenkins - Installation et configuration",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Jenkins - Installation et configuration"
+   ],
+   "page": 8
+  },
+  {
+   "id": "s8",
+   "title": "Jenkins - Plugins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Jenkins - Plugins"
+   ],
+   "page": 9
+  },
+  {
+   "id": "s9",
+   "title": "Installation et configuration de Jenkins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Installation et configuration de Jenkins"
+   ],
+   "page": 10
+  },
+  {
+   "id": "s10",
+   "title": "Création d'un projet - Job Jenkins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Création d'un projet - Job Jenkins"
+   ],
+   "page": 11
+  },
+  {
+   "id": "s11",
+   "title": "Configuration d'un projet - Job Jenkins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Configuration d'un projet - Job Jenkins"
+   ],
+   "page": 13
+  },
+  {
+   "id": "s12",
+   "title": "Configuration d'un projet - Freestyle",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Configuration d'un projet - Freestyle"
+   ],
+   "page": 15
+  },
+  {
+   "id": "s13",
+   "title": "Configuration d'un projet - Pipeline",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Configuration d'un projet - Pipeline"
+   ],
+   "page": 21
+  },
+  {
+   "id": "s14",
+   "title": "Résultat du build - Job Jenkins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Résultat du build - Job Jenkins"
+   ],
+   "page": 26
+  },
+  {
+   "id": "s15",
+   "title": "Construction et configuration de Jobs Jenkins",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Construction et configuration de Jobs Jenkins"
+   ],
+   "page": 28
+  },
+  {
+   "id": "s16",
+   "title": "Travail à faire !",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "Travail à faire !"
+   ],
+   "page": 29
+  },
+  {
+   "id": "s17",
+   "title": "La suite …",
+   "level": 2,
+   "parent": "s1",
+   "path": [
+    "Module DevOps",
+    "La suite …"
+   ],
+   "page": 30
+  }
+ ],
+ "lists": [
+  {
+   "id": "s2:d6",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:3",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:4"
+   ]
+  },
+  {
+   "id": "s2:d8",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:6"
+   ]
+  },
+  {
+   "id": "s2:d10",
+   "section_id": "s2",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:8"
+   ]
+  },
+  {
+   "id": "s3:d13",
+   "section_id": "s3",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:9",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:10",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:11",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:12"
+   ]
+  },
+  {
+   "id": "s4:d15",
+   "section_id": "s4",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:13",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:14",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:15",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:16"
+   ]
+  },
+  {
+   "id": "s5:d17",
+   "section_id": "s5",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:19",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:20",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:21"
+   ]
+  },
+  {
+   "id": "s6:d19",
+   "section_id": "s6",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:22"
+   ]
+  },
+  {
+   "id": "s7:d22",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:23"
+   ]
+  },
+  {
+   "id": "s7:d24",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:25"
+   ]
+  },
+  {
+   "id": "s7:d27",
+   "section_id": "s7",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:28"
+   ]
+  },
+  {
+   "id": "s8:d31",
+   "section_id": "s8",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:31",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:32",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:33",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:34"
+   ]
+  },
+  {
+   "id": "s10:d39",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:39",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:40",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:41"
+   ]
+  },
+  {
+   "id": "s10:d41",
+   "section_id": "s10",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:44",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:45",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:46"
+   ]
+  },
+  {
+   "id": "s10:d43",
+   "section_id": "s10",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:49",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:50",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:51",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:52",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:53"
+   ]
+  },
+  {
+   "id": "s11:d47",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:55",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:56"
+   ]
+  },
+  {
+   "id": "s11:d49",
+   "section_id": "s11",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:59",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:60"
+   ]
+  },
+  {
+   "id": "s11:d51",
+   "section_id": "s11",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:63",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:64",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:65"
+   ]
+  },
+  {
+   "id": "s11:d53",
+   "section_id": "s11",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:68"
+   ]
+  },
+  {
+   "id": "s11:d54",
+   "section_id": "s11",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:69",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:71"
+   ]
+  },
+  {
+   "id": "s12:d56",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:72"
+   ]
+  },
+  {
+   "id": "s12:d59",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:73"
+   ]
+  },
+  {
+   "id": "s12:d61",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:75",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:76"
+   ]
+  },
+  {
+   "id": "s12:d63",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:77"
+   ]
+  },
+  {
+   "id": "s12:d65",
+   "section_id": "s12",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:78",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:79",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:80"
+   ]
+  },
+  {
+   "id": "s13:d69",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:81",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:82",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:83"
+   ]
+  },
+  {
+   "id": "s13:d73",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:85"
+   ]
+  },
+  {
+   "id": "s13:d75",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:86",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:87",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:88"
+   ]
+  },
+  {
+   "id": "s13:d76",
+   "section_id": "s13",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:89"
+   ]
+  },
+  {
+   "id": "s13:d78",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:90"
+   ]
+  },
+  {
+   "id": "s13:d80",
+   "section_id": "s13",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:91",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:92",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:93"
+   ]
+  },
+  {
+   "id": "s13:d81",
+   "section_id": "s13",
+   "ordered": true,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:94"
+   ]
+  },
+  {
+   "id": "s14:d85",
+   "section_id": "s14",
+   "ordered": false,
+   "items": [
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:95",
+    "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:96"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:1",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "ESPRIT - UP ASI (Architecture des Systèmes d'Information) Bureau E204",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s0",
+    "section_path": [],
+    "block_index": 1,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "ESPRIT - UP ASI (Architecture des Systèmes d'Information) Bureau E204"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:2",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 1,
+    "section_id": "s1",
+    "section_path": [
+     "Module DevOps"
+    ],
+    "block_index": 4,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:3",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Intégration Continue (Continuous Integration : CI)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d6",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0004",
+    "text": "Intégration Continue (Continuous Integration : CI)"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:4",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Définition de Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d6",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 6,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Définition de Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:5",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Atelier 1 : Installation et configuration de Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 7,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0005",
+    "text": "Atelier 1 : Installation et configuration de Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:6",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Gestion de construction de projets (builds) avec Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d8",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 8,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0006",
+    "text": "Gestion de construction de projets (builds) avec Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:7",
+   "kind": "UNKNOWN",
+   "signal": "bruit : mots déformés par l'OCR",
+   "text": "Atelier 2 : Construction et configuartion de projets/jobs Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 9,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0007",
+    "text": "Atelier 2 : Construction et configuartion de projets/jobs Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:8",
+   "kind": "UNKNOWN",
+   "signal": "partie méta (plan, objectifs, références)",
+   "text": "Travail à faire !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s2:d10",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 2,
+    "section_id": "s2",
+    "section_path": [
+     "Module DevOps",
+     "Plan du cours"
+    ],
+    "block_index": 10,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0113",
+    "text": "Travail à faire !"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:9",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Les développeurs soumettent régulièrement leur code à un référentiel partagé.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Module DevOps",
+     "Qu'est-ce que l'intégration continue ?"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Les développeurs soumettent régulièrement leur code à un référentiel partagé."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:10",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Le système de contrôle de version est surveillé.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Module DevOps",
+     "Qu'est-ce que l'intégration continue ?"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0010",
+    "text": "Le système de contrôle de version est surveillé."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:11",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Lorsqu'une soumission est détectée, une construction sera déclenchée automatiquement.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Module DevOps",
+     "Qu'est-ce que l'intégration continue ?"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Lorsqu'une soumission est détectée, une construction sera déclenchée automatiquement."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:12",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Si la construction échoue, les développeurs seront immédiatement notifiés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s3:d13",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 3,
+    "section_id": "s3",
+    "section_path": [
+     "Module DevOps",
+     "Qu'est-ce que l'intégration continue ?"
+    ],
+    "block_index": 13,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Si la construction échoue, les développeurs seront immédiatement notifiés."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:13",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Détecter les problèmes ou les bugs le plus tôt possible dans le cycle de développement.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s4:d15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Module DevOps",
+     "Besoin de l'intégration continue ?"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Détecter les problèmes ou les bugs le plus tôt possible dans le cycle de développement."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:14",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Intégrer l'ensemble de la base de code, la construire et la tester en permanence pour attraper les erreurs potentielles plus tôt dans le cycle de vie, ce qui résulte en un logiciel de meilleure qualité.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s4:d15",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Module DevOps",
+     "Besoin de l'intégration continue ?"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Intégrer l'ensemble de la base de code, la construire et la tester en permanence pour attraper les erreurs potentielles plus tôt dans le cycle de vie, ce qui résulte en un logiciel de meilleure qualité."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:15",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "→Ensemble de pratiques vérifiant de manière automatique et régulière que chaque modification de code n'engendre pas de régression.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d15",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Module DevOps",
+     "Besoin de l'intégration continue ?"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0019",
+    "text": "→Ensemble de pratiques vérifiant de manière automatique et régulière que chaque modification de code n'engendre pas de régression."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:16",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Les outils leaders : Jenkins, Travis-CI, Gitlab-CI, ...",
+   "subject": "outils leaders",
+   "content": "Jenkins, Travis-CI, Gitlab-CI, ...",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s4:d15",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 4,
+    "section_id": "s4",
+    "section_path": [
+     "Module DevOps",
+     "Besoin de l'intégration continue ?"
+    ],
+    "block_index": 15,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0020",
+    "text": "Les outils leaders : Jenkins, Travis-CI, Gitlab-CI, ..."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Jenkins : Un serveur open source écrit en Java qui automatise l'intégration continue.",
+   "subject": "Jenkins",
+   "content": "Un serveur open source écrit en Java qui automatise l'intégration continue.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d17",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Définition"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0022",
+    "text": "Jenkins : Un serveur open source écrit en Java qui automatise l'intégration continue."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Interface Web : Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir une interface web conviviale.",
+   "subject": "Interface Web",
+   "content": "Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir une interface web conviviale.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Définition"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Interface Web : Utilise un serveur web (comme Apache-Tomcat ou Jetty) pour fournir une interface web conviviale."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:19",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Intégration avec les Gestionnaires de Version : S'interface avec des systèmes de gestion de versions (CVS, Git, Subversion SVN) et exécute des scripts (Groovy, Yaml, etc.).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Définition"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Intégration avec les Gestionnaires de Version : S'interface avec des systèmes de gestion de versions (CVS, Git, Subversion SVN) et exécute des scripts (Groovy, Yaml, etc.)."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:20",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Automatisation de la Construction, des Tests et du Déploiement : Automatise les étapes de construction, de tests et de déploiement, facilitant ainsi l'intégration continue et la livraison continue.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Définition"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Automatisation de la Construction, des Tests et du Déploiement : Automatise les étapes de construction, de tests et de déploiement, facilitant ainsi l'intégration continue et la livraison continue."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:21",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Amélioration Continue : Permet aux développeurs d'intégrer rapidement des modifications au projet, accélérant ainsi l'amélioration continue du produit.",
+   "subject": "Amélioration Continue",
+   "content": "Permet aux développeurs d'intégrer rapidement des modifications au projet, accélérant ainsi l'amélioration continue du produit.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s5:d17",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 5,
+    "section_id": "s5",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Définition"
+    ],
+    "block_index": 17,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Amélioration Continue : Permet aux développeurs d'intégrer rapidement des modifications au projet, accélérant ainsi l'amélioration continue du produit."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:22",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Un Pipeline est une combinaison de plugins qui permettent de soutenir l'intégration et la mise en place de pipelines de livraison continue en utilisant Jenkins.",
+   "subject": "Pipeline",
+   "content": "est une combinaison de plugins qui permettent de soutenir l'intégration et la mise en place de pipelines de livraison continue en utilisant Jenkins.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s6:d19",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 7,
+    "section_id": "s6",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Pipeline"
+    ],
+    "block_index": 19,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Un Pipeline est une combinaison de plugins qui permettent de soutenir l'intégration et la mise en place de pipelines de livraison continue en utilisant Jenkins."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:23",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Installation des outils pour le build d'un projet Maven",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d22",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 22,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0036",
+    "text": "Installation des outils pour le build d'un projet Maven"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:24",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "JDK, MAVEN et GIT",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 23,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JDK, MAVEN et GIT"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:25",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Installation et configuration de Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d24",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 24,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0037",
+    "text": "Installation et configuration de Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:26",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "JENKINS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 25,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "JENKINS"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:27",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "(différents types d'installation: .war, distribution linux, conteneurs, ...)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 26,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "(différents types d'installation: .war, distribution linux, conteneurs, ...)"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:28",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Installation de Plugins + Configuration d'outils dans Jenkins",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s7:d27",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 27,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0039",
+    "text": "Installation de Plugins + Configuration d'outils dans Jenkins"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:29",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "PLUGINS",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 8,
+    "section_id": "s7",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Installation et configuration"
+    ],
+    "block_index": 28,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "PLUGINS"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:30",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Une variété de plugins en tout genre :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 30,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0041",
+    "text": "Une variété de plugins en tout genre :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:31",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Plugins de constructions (Maven Integration, Pipeline Integration),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0042",
+    "text": "Plugins de constructions (Maven Integration, Pipeline Integration),"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:32",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Plugins d'analyse de code (Sonargraph Integration, SonarQube Scanner),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0043",
+    "text": "Plugins d'analyse de code (Sonargraph Integration, SonarQube Scanner),"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:33",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Plugins de gestion de sources (Git plugin),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0044",
+    "text": "Plugins de gestion de sources (Git plugin),"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:34",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Plugins de gestion de configurations (Prometheus metrics), de VM, de conteneurs (Docker Pipeline),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s8:d31",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 31,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0045",
+    "text": "Plugins de gestion de configurations (Prometheus metrics), de VM, de conteneurs (Docker Pipeline),"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:35",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "· ...",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 32,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "· ..."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:36",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Base de plugins très importante (>1500 plugins)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 9,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 33,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0046",
+    "text": "Base de plugins très importante (>1500 plugins)"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:37",
+   "kind": "UNKNOWN",
+   "signal": "bruit : en-tête de diapositive",
+   "text": "© 2024-2025",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 10,
+    "section_id": "s8",
+    "section_path": [
+     "Module DevOps",
+     "Jenkins - Plugins"
+    ],
+    "block_index": 34,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "© 2024-2025"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:38",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Atelier -1-",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 10,
+    "section_id": "s9",
+    "section_path": [
+     "Module DevOps",
+     "Installation et configuration de Jenkins"
+    ],
+    "block_index": 36,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0048",
+    "text": "Atelier -1-"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:39",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La construction (build) d'un projet est assurée par un Job dans Jenkins.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d39",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0050",
+    "text": "La construction (build) d'un projet est assurée par un Job dans Jenkins."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:40",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Un projet dans Jenkins est symbolisé par un \"job\" qui englobe plusieurs étapes du processus de build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d39",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0051",
+    "text": "Un projet dans Jenkins est symbolisé par un \"job\" qui englobe plusieurs étapes du processus de build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:41",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Tous les projets dans Jenkins suivent ces trois étapes :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d39",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 39,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0052",
+    "text": "Tous les projets dans Jenkins suivent ces trois étapes :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:42",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "1.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 40,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "1."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:43",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Création du job.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 40,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Création du job."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:44",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Création du job.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d41",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Création du job."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:45",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Configuration du job, notamment la configuration des étapes du build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d41",
+   "position": 2,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0053",
+    "text": "Configuration du job, notamment la configuration des étapes du build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:46",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Lancement du build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d41",
+   "position": 3,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 41,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Lancement du build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:47",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "3.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 42,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "3."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:48",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Lancement du build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 42,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Lancement du build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:49",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Toutes les étapes du build dans les jobs sont gérées directement grâce à des plugins.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d43",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0054",
+    "text": "Toutes les étapes du build dans les jobs sont gérées directement grâce à des plugins."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:50",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Il existe plusieurs types de job :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0056",
+    "text": "Il existe plusieurs types de job :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:51",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Free-style",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Free-style"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:52",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Projet Maven",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Projet Maven"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:53",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Pipeline et multibranche pipeline (les plus utilisés pour des projets Git)",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s10:d43",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 11,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 43,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0057",
+    "text": "Pipeline et multibranche pipeline (les plus utilisés pour des projets Git)"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:54",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "▪ …",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 12,
+    "section_id": "s10",
+    "section_path": [
+     "Module DevOps",
+     "Création d'un projet - Job Jenkins"
+    ],
+    "block_index": 44,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "▪ …"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:55",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "La configuration du Job détermine comment le projet sera construit.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d47",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0059",
+    "text": "La configuration du Job détermine comment le projet sera construit."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:56",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Les étapes de construction d'un projet sont les suivantes :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d47",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 47,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0060",
+    "text": "Les étapes de construction d'un projet sont les suivantes :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:57",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "1.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 48,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "1."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:58",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Récupération du projet.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 48,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Récupération du projet."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:59",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Récupération du projet.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d49",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Récupération du projet."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:60",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Compilation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d49",
+   "position": 2,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 49,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Compilation."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:61",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "2.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "2."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:62",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Compilation.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 50,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "Compilation."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:63",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Exécution des tests unitaires automatiques (JUnit).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d51",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0061",
+    "text": "Exécution des tests unitaires automatiques (JUnit)."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:64",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Exécution des tests de qualité (Sonar).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d51",
+   "position": 2,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0062",
+    "text": "Exécution des tests de qualité (Sonar)."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:65",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Préparation de la version à distribuer.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d51",
+   "position": 3,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 51,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0063",
+    "text": "Préparation de la version à distribuer."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:66",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "6.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 52,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "6."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:67",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Distribution de la version (Nexus).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 52,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0064",
+    "text": "Distribution de la version (Nexus)."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:68",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Distribution de la version (Nexus).",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d53",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 13,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 53,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0064",
+    "text": "Distribution de la version (Nexus)."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:69",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "Il y a deux façons de configurer la compilation d'un projet :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0066",
+    "text": "Il y a deux façons de configurer la compilation d'un projet :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Méthode formulaire (freestyle): Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+   "subject": "Méthode formulaire (freestyle)",
+   "content": "Vous pouvez configurer le projet en utilisant un formulaire à remplir.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d54",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 14,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0067",
+    "text": "Méthode formulaire (freestyle): Vous pouvez configurer le projet en utilisant un formulaire à remplir."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:71",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Méthode pipeline : L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy). Cette approche permet également de paralléliser les étapes du projet et offre une interface plus conviviale pour lire les logs.",
+   "subject": "Méthode pipeline",
+   "content": "L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy). Cette approche permet également de paralléliser les étapes du projet et offre une interface plus conviviale pour lire les logs.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s11:d54",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 14,
+    "section_id": "s11",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Job Jenkins"
+    ],
+    "block_index": 54,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Méthode pipeline : L'alternative est d'utiliser un pipeline, qui configure le projet à l'aide de scripts (en utilisant Groovy). Cette approche permet également de paralléliser les étapes du projet et offre une interface plus conviviale pour lire les logs."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:72",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La configuration du Job Jenkins comporte les éléments suivants :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d56",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 15,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 56,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0071",
+    "text": "La configuration du Job Jenkins comporte les éléments suivants :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:73",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Déclencheurs du build : cette section permet de configurer l'élément déclencheur de construction.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d59",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 17,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 59,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Déclencheurs du build : cette section permet de configurer l'élément déclencheur de construction."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:74",
+   "kind": "NUMERIC",
+   "signal": "valeur et unité dans une phrase complète",
+   "text": "Un build est programmé toutes les 5 minutes",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": "5",
+   "unit": "minutes",
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 17,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 60,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0077",
+    "text": "Un build est programmé toutes les 5 minutes"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:75",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Environnement du build : permet de configurer l'environnement du build.",
+   "subject": "Environnement du build",
+   "content": "permet de configurer l'environnement du build.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d61",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0079",
+    "text": "Environnement du build : permet de configurer l'environnement du build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:76",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Actions pré-build : permet de configurer les étapes de construction Maven.",
+   "subject": "Actions pré-build",
+   "content": "permet de configurer les étapes de construction Maven.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d61",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 18,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 61,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0080",
+    "text": "Actions pré-build : permet de configurer les étapes de construction Maven."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:77",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "Étapes du build : permet de gérer nombreux outils de build pour plusieurs langages, Java (Maven, Gradle), .net (MSBuild), scripts Shell, batch Windows, ..",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d63",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 19,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 63,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Étapes du build : permet de gérer nombreux outils de build pour plusieurs langages, Java (Maven, Gradle), .net (MSBuild), scripts Shell, batch Windows, .."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:78",
+   "kind": "DEFINITION",
+   "signal": "« terme : explication »",
+   "text": "Actions post-build : configurer les actions à la suite du build.",
+   "subject": "Actions post-build",
+   "content": "configurer les actions à la suite du build.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d65",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0086",
+    "text": "Actions post-build : configurer les actions à la suite du build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:79",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nombreux mécanismes de notification (Slack, SMS, Email),",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0087",
+    "text": "Nombreux mécanismes de notification (Slack, SMS, Email),"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:80",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Nombreux types de rapports générés.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s12:d65",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 20,
+    "section_id": "s12",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Freestyle"
+    ],
+    "block_index": 65,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0088",
+    "text": "Nombreux types de rapports générés."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:81",
+   "kind": "DEFINITION",
+   "signal": "« terme est un… » en tête de phrase",
+   "text": "Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+   "subject": "pipeline Jenkins",
+   "content": "est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative.",
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d69",
+   "position": null,
+   "predictor_type": "DEFINITION",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0090",
+    "text": "Le pipeline Jenkins est un code qui permet à plusieurs utilisateurs de modifier et d'exécuter un processus de manière collaborative."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:82",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "Il résout ce problème en introduisant un nouveau langage basé sur Groovy pour configurer les tâches.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": "mot évaluatif faible (« risque », « meilleur »…)",
+   "list_id": "s13:d69",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0091",
+    "text": "Il résout ce problème en introduisant un nouveau langage basé sur Groovy pour configurer les tâches."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:83",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Vous pouvez enregistrer le pipeline dans un fichier (pour la gestion de version) et il peut gérer divers scénarios.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d69",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 21,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 69,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0092",
+    "text": "Vous pouvez enregistrer le pipeline dans un fichier (pour la gestion de version) et il peut gérer divers scénarios."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:84",
+   "kind": "UNKNOWN",
+   "signal": "bruit : adresse web",
+   "text": "https://www.jenkins.io/doc/book/pipeline/getting-started/",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 21,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 71,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "https://www.jenkins.io/doc/book/pipeline/getting-started/"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:85",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La configuration d'un projet Pipeline comporte les éléments suivants :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d73",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 22,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 73,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0094",
+    "text": "La configuration d'un projet Pipeline comporte les éléments suivants :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:86",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La configuration d'un projet pipeline sur Jenkins :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d75",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0097",
+    "text": "La configuration d'un projet pipeline sur Jenkins :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:87",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "1.Créer un \"pipeline\" en tant que type de projet;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d75",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0098",
+    "text": "1.Créer un \"pipeline\" en tant que type de projet;"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:88",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "2.Définir le script du pipeline;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d75",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 23,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 75,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0099",
+    "text": "2.Définir le script du pipeline;"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:89",
+   "kind": "PROCEDURE",
+   "signal": "élément d'une liste numérotée d'actions",
+   "text": "Sauvegarder la configuration, puis lancer le build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d76",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 23,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 76,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sauvegarder la configuration, puis lancer le build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:90",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Pour suivre les meilleures pratiques, il est recommandé d'utiliser un fichier appelé \"Jenkinsfile\" stocké dans le référentiel de code (Git) pour définir le pipeline.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d78",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 24,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 78,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0102",
+    "text": "Pour suivre les meilleures pratiques, il est recommandé d'utiliser un fichier appelé \"Jenkinsfile\" stocké dans le référentiel de code (Git) pour définir le pipeline."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:91",
+   "kind": "UNKNOWN",
+   "signal": "annonce d'une liste (« … : »)",
+   "text": "La configuration d'un projet pipeline sur Jenkins à partir du ficher Jenkinsfile :",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0104",
+    "text": "La configuration d'un projet pipeline sur Jenkins à partir du ficher Jenkinsfile :"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:92",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "1.Pointer vers le fichier Jenkinsfile;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0105",
+    "text": "1.Pointer vers le fichier Jenkinsfile;"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:93",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "2.Préciser l'URL, la branche, le nom du fichier et les credentials si le dépôt Git est privé;",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d80",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 25,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 80,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0106",
+    "text": "2.Préciser l'URL, la branche, le nom du fichier et les credentials si le dépôt Git est privé;"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:94",
+   "kind": "PROCEDURE",
+   "signal": "élément d'une liste numérotée d'actions",
+   "text": "Sauvegarder la configuration, puis lancer le build.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s13:d81",
+   "position": 1,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 25,
+    "section_id": "s13",
+    "section_path": [
+     "Module DevOps",
+     "Configuration d'un projet - Pipeline"
+    ],
+    "block_index": 81,
+    "block_type": "list",
+    "sentence_id": null,
+    "text": "Sauvegarder la configuration, puis lancer le build."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:95",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "Si la construction est réussie, l'icône s'affiche.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:d85",
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s14",
+    "section_path": [
+     "Module DevOps",
+     "Résultat du build - Job Jenkins"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0109",
+    "text": "Si la construction est réussie, l'icône s'affiche."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:96",
+   "kind": "UNKNOWN",
+   "signal": "élément de liste nominal, sans indice",
+   "text": "En cas d'échec de build, l'icône d'avertissement apparaît à côté du nom du projet sur le tableau de bord.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": "s14:d85",
+   "position": null,
+   "predictor_type": "FACT",
+   "predictor_importance": "IMPORTANT",
+   "source": {
+    "page": 27,
+    "section_id": "s14",
+    "section_path": [
+     "Module DevOps",
+     "Résultat du build - Job Jenkins"
+    ],
+    "block_index": 85,
+    "block_type": "list",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0110",
+    "text": "En cas d'échec de build, l'icône d'avertissement apparaît à côté du nom du projet sur le tableau de bord."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:97",
+   "kind": "UNKNOWN",
+   "signal": "bruit : en-tête de diapositive",
+   "text": "© 2024-2025",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 28,
+    "section_id": "s14",
+    "section_path": [
+     "Module DevOps",
+     "Résultat du build - Job Jenkins"
+    ],
+    "block_index": 88,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "© 2024-2025"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:98",
+   "kind": "PROCEDURE",
+   "signal": "consigne en tête de phrase",
+   "text": "Atelier -2-",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 28,
+    "section_id": "s15",
+    "section_path": [
+     "Module DevOps",
+     "Construction et configuration de Jobs Jenkins"
+    ],
+    "block_index": 90,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0112",
+    "text": "Atelier -2-"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:99",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Activité 1 : Intégration continue appliquée à un projet MAVEN.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s16",
+    "section_path": [
+     "Module DevOps",
+     "Travail à faire !"
+    ],
+    "block_index": 94,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0114",
+    "text": "Activité 1 : Intégration continue appliquée à un projet MAVEN."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:100",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Activité 2 : Construction d'un projet Pipeline à partir d'un fichier Jenkinsfile.",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 29,
+    "section_id": "s16",
+    "section_path": [
+     "Module DevOps",
+     "Travail à faire !"
+    ],
+    "block_index": 95,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0115",
+    "text": "Activité 2 : Construction d'un projet Pipeline à partir d'un fichier Jenkinsfile."
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:101",
+   "kind": "UNKNOWN",
+   "signal": "fragment ou titre sans verbe",
+   "text": "Jobs/builds distribués !",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 30,
+    "section_id": "s17",
+    "section_path": [
+     "Module DevOps",
+     "La suite …"
+    ],
+    "block_index": 97,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0117",
+    "text": "Jobs/builds distribués !"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:102",
+   "kind": "UNKNOWN",
+   "signal": "bruit : en-tête de diapositive",
+   "text": "© 2024-2025",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": null,
+   "source": {
+    "page": 31,
+    "section_id": "s17",
+    "section_path": [
+     "Module DevOps",
+     "La suite …"
+    ],
+    "block_index": 98,
+    "block_type": "paragraph",
+    "sentence_id": null,
+    "text": "© 2024-2025"
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:103",
+   "kind": "UNKNOWN",
+   "signal": "citation (exemple cité)",
+   "text": "\"Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.\"",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 31,
+    "section_id": "s17",
+    "section_path": [
+     "Module DevOps",
+     "La suite …"
+    ],
+    "block_index": 99,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0118",
+    "text": "\"Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.\""
+   }
+  },
+  {
+   "id": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:104",
+   "kind": "FACT",
+   "signal": "phrase complète sans autre indice",
+   "text": "nous supportons les objectifs de développement durable",
+   "subject": null,
+   "content": null,
+   "polarity": null,
+   "value": null,
+   "unit": null,
+   "approx": false,
+   "hint": null,
+   "list_id": null,
+   "position": null,
+   "predictor_type": null,
+   "predictor_importance": "NON_IMPORTANT",
+   "source": {
+    "page": 31,
+    "section_id": "s17",
+    "section_path": [
+     "Module DevOps",
+     "La suite …"
+    ],
+    "block_index": 101,
+    "block_type": "paragraph",
+    "sentence_id": "4cf5500c-d4ec-440d-90fc-91b3d46a3d5b::0119",
+    "text": "nous supportons les objectifs de développement durable"
+   }
+  }
+ ],
+ "relations": [
+  {
+   "kind": "defines",
+   "a": "outils leaders",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:16",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:16"
+  },
+  {
+   "kind": "defines",
+   "a": "Jenkins",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "defines",
+   "a": "Interface Web",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18"
+  },
+  {
+   "kind": "defines",
+   "a": "Amélioration Continue",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:21",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:21"
+  },
+  {
+   "kind": "defines",
+   "a": "Pipeline",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:22",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:22"
+  },
+  {
+   "kind": "defines",
+   "a": "Méthode formulaire (freestyle)",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70"
+  },
+  {
+   "kind": "defines",
+   "a": "Méthode pipeline",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:71",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:71"
+  },
+  {
+   "kind": "defines",
+   "a": "Environnement du build",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:75",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:75"
+  },
+  {
+   "kind": "defines",
+   "a": "Actions pré-build",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:76",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:76"
+  },
+  {
+   "kind": "defines",
+   "a": "Actions post-build",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:78",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:78"
+  },
+  {
+   "kind": "defines",
+   "a": "pipeline Jenkins",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:81",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:81"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:3",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:4",
+   "evidence": "s2:d6"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:9",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:10",
+   "evidence": "s3:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:10",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:11",
+   "evidence": "s3:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:11",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:12",
+   "evidence": "s3:d13"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:13",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:14",
+   "evidence": "s4:d15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:14",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:15",
+   "evidence": "s4:d15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:15",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:16",
+   "evidence": "s4:d15"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18",
+   "evidence": "s5:d17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:18",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:19",
+   "evidence": "s5:d17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:19",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:20",
+   "evidence": "s5:d17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:20",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:21",
+   "evidence": "s5:d17"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:31",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:32",
+   "evidence": "s8:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:32",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:33",
+   "evidence": "s8:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:33",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:34",
+   "evidence": "s8:d31"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:39",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:40",
+   "evidence": "s10:d39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:40",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:41",
+   "evidence": "s10:d39"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:44",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:45",
+   "evidence": "s10:d41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:45",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:46",
+   "evidence": "s10:d41"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:49",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:50",
+   "evidence": "s10:d43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:50",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:51",
+   "evidence": "s10:d43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:51",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:52",
+   "evidence": "s10:d43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:52",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:53",
+   "evidence": "s10:d43"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:55",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:56",
+   "evidence": "s11:d47"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:59",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:60",
+   "evidence": "s11:d49"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:63",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:64",
+   "evidence": "s11:d51"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:64",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:65",
+   "evidence": "s11:d51"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:69",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70",
+   "evidence": "s11:d54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:70",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:71",
+   "evidence": "s11:d54"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:75",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:76",
+   "evidence": "s12:d61"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:78",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:79",
+   "evidence": "s12:d65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:79",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:80",
+   "evidence": "s12:d65"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:81",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:82",
+   "evidence": "s13:d69"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:82",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:83",
+   "evidence": "s13:d69"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:86",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:87",
+   "evidence": "s13:d75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:87",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:88",
+   "evidence": "s13:d75"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:91",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:92",
+   "evidence": "s13:d80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:92",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:93",
+   "evidence": "s13:d80"
+  },
+  {
+   "kind": "sibling",
+   "a": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:95",
+   "b": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:96",
+   "evidence": "s14:d85"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s6",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s7",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s8",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s9",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s10",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s11",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Pipeline",
+   "b": "s13",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:22"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s14",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  },
+  {
+   "kind": "parent",
+   "a": "Jenkins",
+   "b": "s15",
+   "evidence": "k:4cf5500c-d4ec-440d-90fc-91b3d46a3d5b:17"
+  }
+ ],
+ "stats": {
+  "unites": 104,
+  "par_categorie": {
+   "UNKNOWN": 63,
+   "FACT": 19,
+   "PROCEDURE": 10,
+   "DEFINITION": 11,
+   "NUMERIC": 1
+  },
+  "unknown": 63,
+  "unknown_raisons": {
+   "élément de liste nominal, sans indice": 22,
+   "fragment ou titre sans verbe": 20,
+   "annonce d'une liste (« … : »)": 9,
+   "partie méta (plan, objectifs, références)": 5,
+   "bruit : en-tête de diapositive": 3,
+   "bruit : adresse web": 2,
+   "bruit : mots déformés par l'OCR": 1,
+   "citation (exemple cité)": 1
+  },
+  "sections": 17,
+  "listes": 32,
+  "listes_numerotees": 6,
+  "relations": {
+   "defines": 11,
+   "sibling": 38,
+   "parent": 9
+  },
+  "blocs_texte": 62,
+  "blocs_couverts": 61,
+  "trace_page": 1.0,
+  "trace_section": 0.9903846153846154,
+  "trace_texte_exact": 1.0,
+  "trace_phrase_classee": 0.5865384615384616,
+  "secondes": 0.0347
+ }
+}

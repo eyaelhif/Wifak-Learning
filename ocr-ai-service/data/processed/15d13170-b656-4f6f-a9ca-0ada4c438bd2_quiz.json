@@ -1,0 +1,112 @@
+{
+  "course_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2",
+  "source_file": "Chapitre-2-Ingénierie-des-Exigences.pdf",
+  "report": {
+    "n_generated": 3,
+    "n_valid": 3,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "definition_term": 3
+    },
+    "by_difficulty": {
+      "EASY": 3
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "4c6670504e24",
+      "template": "definition_term",
+      "target": null,
+      "question": "Quel terme correspond à cette description : « Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible: Logiciel & matériel. » ?",
+      "options": [
+        "Contraintes d’ interface",
+        "Automatisation",
+        "Contraintes de performance",
+        "Recueil des besoins"
+      ],
+      "answer": "Contraintes d’ interface",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 12, « Catégories des exigences ») : « Contraintes d’ interface : Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel. »",
+      "course_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2",
+      "sentence_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2::0039",
+      "section_id": 18,
+      "section_title": "Catégories des exigences",
+      "page": 12,
+      "source_text": "Contraintes d’ interface : Sert à décrire le comportement du logiciel dans son environnement d’exploitation cible : Logiciel & matériel.",
+      "concept": "Contraintes d’ interface",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "43d07d899dd9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « le développement, l'exploitation (ops) et d'autres parties prenantes. » ?",
+      "options": [
+        "Entre",
+        "Contraintes d’ interface",
+        "Automatisation",
+        "Contraintes de performance"
+      ],
+      "answer": "Entre",
+      "answer_index": 0,
+      "explanation": "D'après le cours (p. 19, « Devops & Ingénierie des exigences ») : « Entre : le développement, l'exploitation (ops) et d'autres parties prenantes . »",
+      "course_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2",
+      "sentence_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2::0093",
+      "section_id": 34,
+      "section_title": "Devops & Ingénierie des exigences",
+      "page": 19,
+      "source_text": "Entre : le développement, l'exploitation (ops) et d'autres parties prenantes .",
+      "concept": "Entre",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    },
+    {
+      "question_id": "44cc82ce19c9",
+      "template": "definition_term",
+      "target": null,
+      "question": "Comment appelle-t-on : « Aspect central du DevOps. » ?",
+      "options": [
+        "Contraintes d’ interface",
+        "Recueil des besoins",
+        "Contraintes de performance",
+        "Automatisation"
+      ],
+      "answer": "Automatisation",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 19, « Devops & Ingénierie des exigences ») : « Automatisation : Aspect central du DevOps. »",
+      "course_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2",
+      "sentence_id": "15d13170-b656-4f6f-a9ca-0ada4c438bd2::0095",
+      "section_id": 34,
+      "section_title": "Devops & Ingénierie des exigences",
+      "page": 19,
+      "source_text": "Automatisation : Aspect central du DevOps.",
+      "concept": "Automatisation",
+      "knowledge_type": "DEFINITION",
+      "knowledge_subtype": "DEFINITION",
+      "difficulty": "EASY",
+      "language": "fr",
+      "priority": "primary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

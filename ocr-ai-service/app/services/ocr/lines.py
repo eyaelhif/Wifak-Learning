@@ -162,7 +162,14 @@ class LineAnalysisMixin:
                 marker: str | None = None
                 is_list = False
                 first_text, first_bold = tokens[0]
-                if first_text and self._is_bullet_glyph(first_text[0]):
+                # Une vraie puce est un signe de puce usuel, ou un signe suivi
+                # d'une espace ; « @GET », « // commentaire », « #include »
+                # commencent un mot ou du code, ce ne sont pas des puces.
+                lead = first_text[0] if first_text else ""
+                usual_bullet = lead in "•▪■●◦‣⁃–—-*❖➢✓►▸○□◆♦➤"
+                spaced = len(first_text) == 1 or first_text[1:2].isspace()
+                if (first_text and self._is_bullet_glyph(lead) and lead not in "@#$€£%&/\\<>=~^_|"
+                        and (usual_bullet or spaced)):
                     marker = first_text[0]
                     rest = first_text[1:].lstrip()
                     if rest:
@@ -324,7 +331,19 @@ class LineAnalysisMixin:
                 # titre qui wrap) garde toujours une taille quasi identique
                 # d'une ligne à l'autre.
                 size_ratio_ok = max(size, p_size) <= min(size, p_size) * 1.8 + 0.01
-                if not merge and (
+                if self._titles_v2():
+                    # Une vraie ligne de continuation garde quasiment la même
+                    # taille : sans ce garde-fou, le « } » (10,6 pt) qui ferme
+                    # un exemple de code se collait au titre suivant (18 pt) :
+                    # « } @Consumes ».
+                    size_ratio_ok = max(size, p_size) <= min(size, p_size) * 1.3 + 0.01
+                # Un intitulé (italique seul, ou nettement plus grand) suivi de
+                # son paragraphe n'est pas une ligne qui continue : on ne colle
+                # pas « Auditor Focus Under Sarbanes-Oxley » (italique, 11 pt)
+                # au paragraphe (10 pt) qui commence juste dessous.
+                heading_then_body = self._titles_v2() and not p_is_list and self._looks_like_heading_text(p_text) and (
+                    (p_all_italic and not all_italic) or p_size >= size * 1.08)
+                if not merge and not heading_then_body and (
                     p_bbox is not None and p_all_bold == all_bold and size_ratio_ok
                     and (p_is_list or self._ends_mid_sentence(p_text))
                 ):
@@ -435,6 +454,14 @@ class LineAnalysisMixin:
                 p_text, p_size, p_bold, p_bbox, p_marker, p_is_list, p_bold_ranges, p_all_bold, p_all_italic = merged_raw[-1]
                 p_tier = self._line_tier(p_size, body, p_marker, p_all_bold, bold_reliable, p_text, p_all_italic)
                 same_tier = p_tier >= 1 and tier == p_tier
+                # Titre droit suivi d'un sous-titre en ITALIQUE (« L'annotation
+                # @PATH » / « URL Décomposée ») : deux titres, pas un titre
+                # sur deux lignes. Mais une ligne qui commence par une
+                # minuscule continue le titre (« Attention slices » en
+                # italique / « for explainability »).
+                if (same_tier and self._titles_v2() and p_all_italic != all_italic
+                        and not text.lstrip()[:1].islower()):
+                    same_tier = False
                 # Même garde-fou que la fusion géométrique : deux lignes du
                 # même palier de titre peuvent en théorie avoir des tailles
                 # très différentes (ex. 15pt et 50pt dépassent toutes deux le
@@ -555,6 +582,10 @@ class LineAnalysisMixin:
             # DÉJÀ reconnues comme titres, jamais du corps de texte.
             if level >= 1 and heading_levels:
                 level = heading_levels.get(round(size), level)
+            # Un sous-titre ne commence pas par une minuscule : c'est la suite
+            # d'une phrase coupée (« and sentiment analysis », « framework »).
+            if level == 2 and text[:1].islower():
+                level = 0
             result.append({"kind": "heading" if level else "text",
                            "text": text, "level": level, "y": y, "x": x,
                            "indent": indent, "width": width, "bold": bool(bold),
@@ -575,7 +606,25 @@ class LineAnalysisMixin:
         # que de renvoyer une slide explosée en dizaines de faux sous-titres
         # vides (le bug observé à plusieurs reprises).
         heading_idxs = [i for i, ln in enumerate(result) if ln.get("level", 0) >= 1]
-        if len(result) >= 6 and len(heading_idxs) > max(2, int(len(result) * 0.3)):
+        limit = max(4, int(len(result) * 0.3))
+        if len(result) >= 6 and len(heading_idxs) > limit:
+            # Titres suivis chacun de leur texte (règlement, notice bilingue) :
+            # c'est une vraie structure, pas une page explosée.
+            stacked = sum(1 for i in heading_idxs if i + 1 in heading_idxs)
+            if stacked < 0.5 * len(heading_idxs):
+                heading_idxs = []
+        if len(result) >= 6 and len(heading_idxs) > limit:
+            # D'abord retirer les titres « en gras seulement » (même taille que
+            # le texte) : s'il reste un nombre raisonnable de titres repérés par
+            # la TAILLE, ce sont eux les vrais intertitres (« Les commandes SQL »).
+            sized = [i for i in heading_idxs if result[i].get("size", 0.0) >= body * 1.15]
+            if 0 < len(sized) <= limit:
+                for i in heading_idxs:
+                    if i not in sized:
+                        result[i]["level"] = 0
+                        result[i]["kind"] = "text"
+                heading_idxs = []
+        if len(result) >= 6 and len(heading_idxs) > limit:
             best_i = max(heading_idxs, key=lambda i: raw[i][1])
             for i in heading_idxs:
                 if i == best_i:
@@ -593,6 +642,24 @@ class LineAnalysisMixin:
                 else:
                     result[i]["level"] = 0
                     result[i]["kind"] = "text"
+
+        if getattr(page, "number", None) == 0 and result and not any(
+            ln.get("level", 0) == 1 for ln in result
+        ):
+            texts = [ln for ln in result if ln.get("kind") != "math" and (ln.get("text") or "").strip()]
+            if texts:
+                top = max(ln.get("size", 0.0) for ln in texts)
+                biggest = [ln for ln in texts if ln.get("size", 0.0) >= top - 0.5]
+                others = sorted(ln.get("size", 0.0) for ln in texts if ln.get("size", 0.0) < top - 0.5)
+                ref = others[len(others) // 2] if others else 0.0
+                title_text = " ".join(ln["text"] for ln in biggest)
+                if (
+                    ref > 0 and top >= 1.4 * ref and len(biggest) <= 3
+                    and len(title_text) <= 150 and not title_text.rstrip().endswith((".", ",", ";"))
+                ):
+                    for ln in biggest:
+                        ln["level"], ln["kind"] = 1, "heading"
+                        ln["marker"], ln["is_list"], ln["bold_ranges"] = None, False, []
 
         # Ordre de lecture réel : colonne par colonne (si multi-colonnes détecté),
         # sinon haut -> bas / gauche -> droite. Sans ce tri, l'ordre brut renvoyé
@@ -822,6 +889,11 @@ class LineAnalysisMixin:
                     # justification que d'étirer les espaces. Le garde-fou
                     # réel est l'appartenance au même bloc, pas l'écart.
                     gap_ok = -ref * 0.3 <= gap <= ref * 8.0
+                    # Les fragments d'une ligne justifiée sont des mots isolés ;
+                    # deux morceaux de plusieurs mots séparés par un large
+                    # espace sont deux colonnes (texte bilingue côte à côte).
+                    if gap > ref * 2.5 and len(p_text.split()) >= 3 and len(text.split()) >= 3:
+                        gap_ok = False
                     if same_baseline and size_ok and gap_ok:
                         # Deux glyphes réellement accolés (césure, mot coupé
                         # par un changement de police) ne prennent pas

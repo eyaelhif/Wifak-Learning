@@ -1,0 +1,112 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+144c3c0f-3860-405e-975f-53a3a15c25ad::0000,1,Chapitre 3 : La livraison continue - Docker,NON_IMPORTANT,0.011,,,,Chapitre 3,Chapitre 3 : La livraison continue - Docker
+144c3c0f-3860-405e-975f-53a3a15c25ad::0001,1,Chapitre 3 : La livraison continue - Docker,NON_IMPORTANT,0.078,,,,Docker,ESPRIT – UP ASI (Architecture des Systèmes d’Information)
+144c3c0f-3860-405e-975f-53a3a15c25ad::0002,2,Plan du cours,NON_IMPORTANT,0.001,,,,,Plan du cours
+144c3c0f-3860-405e-975f-53a3a15c25ad::0003,2,Plan du cours,NON_IMPORTANT,0.137,,,,,Evolution de la machine de production
+144c3c0f-3860-405e-975f-53a3a15c25ad::0004,2,Plan du cours,NON_IMPORTANT,0.105,,,,,"La virtualisation, la conteneurisation"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0005,2,Plan du cours,NON_IMPORTANT,0.036,,,,,La virtualisation Vs la conteneurisation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0006,2,Plan du cours,NON_IMPORTANT,0.118,,,,Docker File,"Docker Hub, Docker File, commandes de base"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0007,3,Evolution de la machine de production,NON_IMPORTANT,0.004,,,,machine de production,Evolution de la machine de production
+144c3c0f-3860-405e-975f-53a3a15c25ad::0008,3,Evolution de la machine de production,NON_IMPORTANT,0.346,,,,machine de production,Une seule application dans un seul serveur physique.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0009,3,Evolution de la machine de production,NON_IMPORTANT,0.076,,,,machine de production,Difficultés de mise à l'échelle
+144c3c0f-3860-405e-975f-53a3a15c25ad::0010,4,Evolution de la machine de production,NON_IMPORTANT,0.004,,,,machine de production,Evolution de la machine de production
+144c3c0f-3860-405e-975f-53a3a15c25ad::0011,4,Evolution de la machine de production,NON_IMPORTANT,0.207,,,,machine de production,Virtualisation à base d’hyperviseur.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0012,4,Evolution de la machine de production,IMPORTANT,0.764,DEFINITION,DEFINITION,EASY,machine de production,C’est une technologie qui permet d’exécuter plusieurs
+144c3c0f-3860-405e-975f-53a3a15c25ad::0013,4,Evolution de la machine de production,NON_IMPORTANT,0.245,,,,machine de production,La popularité de la virtualisation a été grandement amplifiée
+144c3c0f-3860-405e-975f-53a3a15c25ad::0014,4,Evolution de la machine de production,NON_IMPORTANT,0.212,,,,machine de production,systèmes d'exploitation et applications sur un même serveur physique.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0015,4,Evolution de la machine de production,NON_IMPORTANT,0.26,,,,machine de production,Architecture virtuelle grâce à l'émergence du cloud computing.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0016,5,La virtualisation,NON_IMPORTANT,0.001,,,,virtualisation,La virtualisation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0017,6,La Virtualisation lourde,NON_IMPORTANT,0.002,,,,Virtualisation lourde,La Virtualisation lourde
+144c3c0f-3860-405e-975f-53a3a15c25ad::0018,6,La Virtualisation lourde,NON_IMPORTANT,0.039,,,,Virtualisation lourde,"La virtualisation lourde, appelée aussi virtualisation à base d'hyperviseur :"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0019,6,La Virtualisation lourde,IMPORTANT,0.881,DEFINITION,DEFINITION,EASY,Simulation de Machines,Simulation de Machines Physiques : Elle permet de
+144c3c0f-3860-405e-975f-53a3a15c25ad::0020,6,La Virtualisation lourde,NON_IMPORTANT,0.085,,,,Virtualisation lourde,simuler une ou plusieurs machines physiques.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0021,6,La Virtualisation lourde,IMPORTANT,0.631,DEFINITION,DEFINITION,EASY,Exécution sous forme,Exécution sous forme de VM : Ces machines virtuelles
+144c3c0f-3860-405e-975f-53a3a15c25ad::0022,6,La Virtualisation lourde,NON_IMPORTANT,0.075,,,,Virtualisation lourde,(VM) s'exécutent sur un serveur.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0023,6,La Virtualisation lourde,IMPORTANT,0.626,DEFINITION,DEFINITION,EASY,OS Intégré,OS Intégré : Chaque VM intègre son propre système
+144c3c0f-3860-405e-975f-53a3a15c25ad::0024,6,La Virtualisation lourde,NON_IMPORTANT,0.101,,,,Virtualisation lourde,exécutées à l'intérieur de ces machines virtuelles.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0025,7,La Virtualisation lourde,NON_IMPORTANT,0.002,,,,Virtualisation lourde,La Virtualisation lourde
+144c3c0f-3860-405e-975f-53a3a15c25ad::0026,7,La Virtualisation lourde,NON_IMPORTANT,0.104,,,,Virtualisation lourde,Division d'une machine physique
+144c3c0f-3860-405e-975f-53a3a15c25ad::0027,7,La Virtualisation lourde,NON_IMPORTANT,0.101,,,,Virtualisation lourde,Facilité de mise à l'échelle
+144c3c0f-3860-405e-975f-53a3a15c25ad::0028,7,La Virtualisation lourde,NON_IMPORTANT,0.181,,,,Virtualisation lourde,"VMs dans le Cloud (Azure, Amazon Web Services (AWS), VMware)"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0029,8,La Virtualisation lourde,NON_IMPORTANT,0.002,,,,Virtualisation lourde,La Virtualisation lourde
+144c3c0f-3860-405e-975f-53a3a15c25ad::0030,8,Limites des VMs :,NON_IMPORTANT,0.001,,,,Limites des VMs,Limites des VMs :
+144c3c0f-3860-405e-975f-53a3a15c25ad::0031,8,Limites des VMs :,NON_IMPORTANT,0.493,,,,VMs,"Chaque VM a besoin des ressources (CPU, Stockage"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0032,8,Limites des VMs :,NON_IMPORTANT,0.394,,,,VMs,"En augmentant les VMs, on demande plus de"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0033,8,Limites des VMs :,NON_IMPORTANT,0.084,,,,VMs,"(Disque), RAM ,Un OS invité)"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0034,8,Limites des VMs :,NON_IMPORTANT,0.334,,,,VMs,Portabilité d’application n’est pas garantie
+144c3c0f-3860-405e-975f-53a3a15c25ad::0035,8,Limites des VMs :,NON_IMPORTANT,0.407,,,,VMs,Chaque OS invité alloue ses propres ressources
+144c3c0f-3860-405e-975f-53a3a15c25ad::0036,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.042,,,,virtualisation légère,La virtualisation légère : la conteneurisation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0037,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.904,DEFINITION,DEFINITION,EASY,conteneurisation,La conteneurisation est une méthode légère et agile pour gérer la virtualisation.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0038,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.87,DEFINITION,DEFINITION,EASY,Fourniture de services,Fourniture de services complets : Fournit tout ce dont une application a besoin
+144c3c0f-3860-405e-975f-53a3a15c25ad::0039,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.374,,,,conteneurisation,"(les services, scripts, API, librairies) afin d'économiser les ressources."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0040,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.832,DEFINITION,DEFINITION,EASY,Isolation au niveau,"Isolation au niveau des conteneurs : Isole les applications les unes des autres,"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0041,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.09,,,,conteneurisation,mais partage le même système d'exploitation (OS).
+144c3c0f-3860-405e-975f-53a3a15c25ad::0042,9,La virtualisation légère : la conteneurisation,IMPORTANT,0.808,DEFINITION,DEFINITION,EASY,Partage d'OS,Partage d'OS et d'espace mémoire : Permet aux applications de coexister sur le
+144c3c0f-3860-405e-975f-53a3a15c25ad::0043,9,La virtualisation légère : la conteneurisation,NON_IMPORTANT,0.228,,,,conteneurisation,même OS et de partager la mémoire pour économiser les ressources.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0044,10,Qu’est ce qu’un Conteneur ?,NON_IMPORTANT,0.001,,,,Conteneur,Qu’est ce qu’un Conteneur ?
+144c3c0f-3860-405e-975f-53a3a15c25ad::0045,10,Qu’est ce qu’un Conteneur ?,IMPORTANT,0.545,FACT,APPLICATION,EASY,,Enveloppe (emballage) standardisé des applications et leurs dépendances.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0046,10,Qu’est ce qu’un Conteneur ?,IMPORTANT,0.888,DEFINITION,DEFINITION,EASY,Isolation des applications,Isolation des applications : Chaque application est séparée des autres pour éviter les conflits.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0047,10,Qu’est ce qu’un Conteneur ?,IMPORTANT,0.927,DEFINITION,DEFINITION,EASY,Partage du noyau,Partage du noyau OS : Il partage le noyau du système d'exploitation avec le système hôte pour économiser des ressources.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0048,10,Qu’est ce qu’un Conteneur ?,IMPORTANT,0.895,DEFINITION,DEFINITION,EASY,Windows Server,"Compatible avec Linux et Windows Server : Il fonctionne sur tous les systèmes Linux et Windows Server, ce qui le rend largement pris en charge."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0049,11,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.002,,,,Conteneurisation Vs Virtualisation,Conteneurisation Vs Virtualisation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0050,11,Machines Virtuelles (VMs) :,NON_IMPORTANT,0.0,,,,Machines Virtuelles VMs,Machines Virtuelles (VMs) :
+144c3c0f-3860-405e-975f-53a3a15c25ad::0051,11,Machines Virtuelles (VMs) :,IMPORTANT,0.739,FACT,APPLICATION,EASY,VMs,"Recréent un serveur complet pour chaque application, y compris son propre système d'exploitation."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0052,11,Machines Virtuelles (VMs) :,IMPORTANT,0.631,FACT,APPLICATION,EASY,VMs,"Isolent chaque application, mais partagent le même système d'exploitation de l'ordinateur hôte."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0053,11,Machines Virtuelles (VMs) :,IMPORTANT,0.58,FACT,FACT,EASY,VMs,Plusieurs conteneurs peuvent partager le même système d'exploitation pour différentes tâches.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0054,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.002,,,,Conteneurisation Vs Virtualisation,Conteneurisation Vs Virtualisation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0055,12,Conteneurisation Vs Virtualisation,NON_IMPORTANT,0.209,,,,Conteneurisation Vs Virtualisation,Machine invité (machine virtuelle) Conteneur
+144c3c0f-3860-405e-975f-53a3a15c25ad::0056,12,Virtualisation,NON_IMPORTANT,0.357,,,,Virtualisation,Une virtualisation lourde À base d’hyperviseur
+144c3c0f-3860-405e-975f-53a3a15c25ad::0057,12,Virtualisation,NON_IMPORTANT,0.382,,,,Virtualisation,"Virtualisation des ressources hardware (CPU, RAM, disque, …)"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0058,12,Virtualisation,NON_IMPORTANT,0.183,,,,Virtualisation,Entièrement isolé et donc plus sécurisé
+144c3c0f-3860-405e-975f-53a3a15c25ad::0059,12,Conteneurisation,NON_IMPORTANT,0.355,,,,Conteneurisation,Une virtualisation légère À base des conteneurs
+144c3c0f-3860-405e-975f-53a3a15c25ad::0060,12,Conteneurisation,NON_IMPORTANT,0.338,,,,Conteneurisation,Virtualisation au niveau du système d’exploitation
+144c3c0f-3860-405e-975f-53a3a15c25ad::0061,12,Conteneurisation,NON_IMPORTANT,0.17,,,,Conteneurisation,Librairies nécessaires Moteur de conteneur
+144c3c0f-3860-405e-975f-53a3a15c25ad::0062,12,Conteneurisation,NON_IMPORTANT,0.092,,,,Conteneurisation,Démarrage en quelques secondes
+144c3c0f-3860-405e-975f-53a3a15c25ad::0063,12,Conteneurisation,NON_IMPORTANT,0.241,,,,Conteneurisation,Isolation au niveau du processus et donc moins sécurisée
+144c3c0f-3860-405e-975f-53a3a15c25ad::0064,13,Docker - Définition,NON_IMPORTANT,0.003,,,,Docker,Docker - Définition
+144c3c0f-3860-405e-975f-53a3a15c25ad::0065,13,Docker - Définition,IMPORTANT,0.949,DEFINITION,DEFINITION,EASY,Docker,"Docker est un logiciel créé par Solomon Hykes et développé par Docker, Inc."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0066,13,Docker - Définition,IMPORTANT,0.796,DEFINITION,DEFINITION,EASY,Docker,permet de créer des environnements – appelés « Containers » – permettant d’isoler des applications.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0067,13,Docker - Définition,NON_IMPORTANT,0.085,,,,Docker,"Il permet d’embarquer une application dans un ou plusieurs conteneurs logiciels, ce"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0068,13,Docker - Définition,IMPORTANT,0.579,DEFINITION,DEFINITION,EASY,Docker,"qui lui permet de s'exécuter sur n'importe quel serveur, qu'il soit physique ou virtuel."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0069,14,Docker - Editions,NON_IMPORTANT,0.002,,,,Editions,Docker - Editions
+144c3c0f-3860-405e-975f-53a3a15c25ad::0070,14,Docker - Editions,IMPORTANT,0.655,FACT,FACT,EASY,Editions,"Docker propose deux éditions distinctes, qui offrent des fonctionnalités adaptées à"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0071,14,Docker - Editions,NON_IMPORTANT,0.023,,,,Version Communauté Community,Version Communauté (Community Edition : CE) :
+144c3c0f-3860-405e-975f-53a3a15c25ad::0072,14,Docker - Editions,NON_IMPORTANT,0.308,,,,Editions,Pour les utilisateurs individuels et les petites équipes.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0073,14,Docker - Editions,NON_IMPORTANT,0.008,,,,Editions,Elle offre les bases de Docker.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0074,14,Docker - Editions,IMPORTANT,0.553,DEFINITION,DEFINITION,EASY,Version Entreprise Entreprise,Version Entreprise (Entreprise Edition : EE) : Pour
+144c3c0f-3860-405e-975f-53a3a15c25ad::0075,14,Docker - Editions,NON_IMPORTANT,0.029,,,,Editions,Elle inclut des fonctionnalités avancées et un support technique.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0076,15,Docker - Lexique,NON_IMPORTANT,0.003,,,,Docker,Docker - Lexique
+144c3c0f-3860-405e-975f-53a3a15c25ad::0077,15,Docker - Lexique,IMPORTANT,0.912,DEFINITION,DEFINITION,EASY,Image,Image : template de conteneur en read-only contenant un système de base et une
+144c3c0f-3860-405e-975f-53a3a15c25ad::0078,15,Docker - Lexique,NON_IMPORTANT,0.19,,,,Docker,Il contient tous les fichiers et dépendances nécessaires à l'exécution d'une application.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0079,15,Docker - Lexique,IMPORTANT,0.889,DEFINITION,DEFINITION,EASY,Conteneur,"Conteneur : Image exécutable d’un environnement complet incluant code,"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0080,15,Docker - Lexique,NON_IMPORTANT,0.096,,,,Docker,"librairies, outils et configuration."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0081,15,Docker - Lexique,IMPORTANT,0.662,DEFINITION,DEFINITION,EASY,conteneur,→Un conteneur est une instance d’une image exécutée
+144c3c0f-3860-405e-975f-53a3a15c25ad::0082,15,Docker - Lexique,IMPORTANT,0.853,DEFINITION,DEFINITION,EASY,Docker HUB,Docker HUB : Dépôt public d’images mises à disposition par Docker
+144c3c0f-3860-405e-975f-53a3a15c25ad::0083,16,Docker - Lexique,NON_IMPORTANT,0.003,,,,Docker,Docker - Lexique
+144c3c0f-3860-405e-975f-53a3a15c25ad::0084,16,Docker - Lexique,IMPORTANT,0.848,DEFINITION,DEFINITION,EASY,Dockerfile,Dockerfile : fichier texte de description d’une image
+144c3c0f-3860-405e-975f-53a3a15c25ad::0085,16,Docker - Lexique,IMPORTANT,0.877,DEFINITION,DEFINITION,EASY,Docker Machine,Docker Machine : Outil de déploiement des hôtes Docker sur différentes
+144c3c0f-3860-405e-975f-53a3a15c25ad::0086,16,Docker - Lexique,NON_IMPORTANT,0.016,,,,"plateformes Mac, Windows","plateformes (Mac, Windows) : https://docs.docker.com/machine/overview/"
+144c3c0f-3860-405e-975f-53a3a15c25ad::0087,16,Docker - Lexique,IMPORTANT,0.691,DEFINITION,DEFINITION,EASY,Registry,Registry : Dépôt privé d’images Docker
+144c3c0f-3860-405e-975f-53a3a15c25ad::0088,17,Docker - Statistiques,NON_IMPORTANT,0.002,,,,Statistiques,Docker - Statistiques
+144c3c0f-3860-405e-975f-53a3a15c25ad::0089,18,Docker - Avantages,NON_IMPORTANT,0.002,,,,Docker,Docker - Avantages
+144c3c0f-3860-405e-975f-53a3a15c25ad::0090,18,Docker - Avantages,IMPORTANT,0.84,DEFINITION,DEFINITION,EASY,Flexible,Flexible : Même les applications les plus complexes peuvent être conteneurisées.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0091,18,Docker - Avantages,IMPORTANT,0.95,DEFINITION,DEFINITION,EASY,Léger,"Léger : Les conteneurs exploitent et partagent l’OS hôte, ce qui les rend beaucoup plus efficaces en termes de ressources système que les machines virtuelles."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0092,18,Docker - Avantages,IMPORTANT,0.694,DEFINITION,DEFINITION,EASY,Portable,Portable : Moins de dépendances avec la machine hôte.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0093,18,Docker - Avantages,IMPORTANT,0.968,DEFINITION,DEFINITION,EASY,Faiblement couplé,"Faiblement couplé : Les conteneurs sont hautement autonomes et encapsulés, ce qui vous permet de remplacer ou de mettre à niveau l’un sans en perturber les autres."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0094,18,Docker - Avantages,IMPORTANT,0.879,DEFINITION,DEFINITION,EASY,Évolutif,Évolutif : Vous pouvez augmenter et distribuer automatiquement les répliques de conteneurs dans un centre de données.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0095,19,Docker - Inconvénients,NON_IMPORTANT,0.007,,,,Docker,Docker - Inconvénients
+144c3c0f-3860-405e-975f-53a3a15c25ad::0096,19,Docker - Inconvénients,NON_IMPORTANT,0.06,,,,Docker,Docker présente quelques inconvénients parmi lesquelles nous pouvons citer :
+144c3c0f-3860-405e-975f-53a3a15c25ad::0097,19,Docker - Inconvénients,NON_IMPORTANT,0.427,,,,Docker,La difficulté de gérer plusieurs conteneurs simultanément
+144c3c0f-3860-405e-975f-53a3a15c25ad::0098,19,Docker - Inconvénients,NON_IMPORTANT,0.359,,,,Docker,Possible failles de sécurité (conteneurs partagent le même système
+144c3c0f-3860-405e-975f-53a3a15c25ad::0099,20,Docker Engine,NON_IMPORTANT,0.002,,,,Docker Engine,Docker Engine
+144c3c0f-3860-405e-975f-53a3a15c25ad::0100,20,Docker Engine,IMPORTANT,0.773,FACT,FACT,EASY,Docker Engine,"Docker Engine est le cœur de Docker, responsable de l'exécution des conteneurs."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0101,20,Docker Engine,IMPORTANT,0.791,DEFINITION,DEFINITION,EASY,Docker Daemon,Docker Daemon : Le service en arrière-plan qui gère les
+144c3c0f-3860-405e-975f-53a3a15c25ad::0102,20,Docker Engine,NON_IMPORTANT,0.129,,,,Docker Engine,opérations de conteneurisation sur le système hôte.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0103,20,Docker Engine,IMPORTANT,0.669,DEFINITION,DEFINITION,EASY,Docker CLI Command,Docker CLI (Command Line Interface) : L'interface en ligne
+144c3c0f-3860-405e-975f-53a3a15c25ad::0104,20,Docker Engine,NON_IMPORTANT,0.395,,,,Docker Engine,"de commande permettant aux utilisateurs d'interagir avec le démon Docker pour créer, gérer et exécuter des conteneurs."
+144c3c0f-3860-405e-975f-53a3a15c25ad::0105,20,Docker Engine,IMPORTANT,0.703,DEFINITION,DEFINITION,EASY,Docker API,Docker API : Une interface de programmation permettant
+144c3c0f-3860-405e-975f-53a3a15c25ad::0106,20,Docker Engine,NON_IMPORTANT,0.106,,,,Docker Engine,aux applications de communiquer avec le démon Docker.
+144c3c0f-3860-405e-975f-53a3a15c25ad::0107,21,Docker - Architecture,NON_IMPORTANT,0.002,,,,Architecture,Docker - Architecture
+144c3c0f-3860-405e-975f-53a3a15c25ad::0108,22,Docker - Workflow et Commandes,NON_IMPORTANT,0.001,,,,Workflow et Commandes,Docker - Workflow et Commandes
+144c3c0f-3860-405e-975f-53a3a15c25ad::0109,23,Docker - Workflow et Commandes,NON_IMPORTANT,0.073,,,,Workflow et Commandes,nous supportons les objectifs de développement durable
+144c3c0f-3860-405e-975f-53a3a15c25ad::0110,23,"""Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance.""",NON_IMPORTANT,0.055,,,,Apprendre,"""Apprendre par le projet, c'est découvrir par l'action, créer par la compréhension, et réussir par la persévérance."""

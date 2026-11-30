@@ -1,0 +1,271 @@
+{
+  "source": "skill_builder_data_corrected_collapsed.csv",
+  "synthetique": false,
+  "donnees": {
+    "lignes_brutes": 346860,
+    "sans_competence": 63755,
+    "correct_non_binaire": 0,
+    "doublons_retires": 0,
+    "lignes": 283105,
+    "eleves": 4163,
+    "competences": 149,
+    "questions": 17751,
+    "sequences": 42995,
+    "taux_reussite": 0.658
+  },
+  "split": {
+    "eleves_apprentissage": 3330,
+    "eleves_test": 833,
+    "reponses_apprentissage": 228627,
+    "reponses_test": 54478
+  },
+  "scores": {
+    "moyenne_competence": {
+      "AUC": 0.6274934605512754,
+      "RMSE": 0.4665453165480131,
+      "logloss": 0.6258480600759005,
+      "ECE": 0.017533027414553523
+    },
+    "taux_lisse": {
+      "AUC": 0.7102167326898734,
+      "RMSE": 0.45892723367817867,
+      "logloss": 0.6084467150295318,
+      "ECE": 0.11140161965051174
+    },
+    "bkt": {
+      "AUC": 0.7329616295970827,
+      "RMSE": 0.43701275402594575,
+      "logloss": 0.5650185146477696,
+      "ECE": 0.008961246617409623
+    },
+    "pfa": {
+      "AUC": 0.7211327975240873,
+      "RMSE": 0.4432896274748834,
+      "logloss": 0.580832686711042,
+      "ECE": 0.02256142343499609
+    },
+    "rasch_plateforme": {
+      "AUC": 0.7462313643300174,
+      "RMSE": 0.43897168953973553,
+      "logloss": 0.5680115562949501,
+      "ECE": 0.05521941000695589
+    },
+    "rasch_regle": {
+      "AUC": 0.7655366190979974,
+      "RMSE": 0.42789310756139126,
+      "logloss": 0.544378689767967,
+      "ECE": 0.031758430226864635
+    }
+  },
+  "parametres_regles": {
+    "guess": 0.05,
+    "mu": 0.5,
+    "sd": 1.5,
+    "half_life": 3,
+    "btype": "continue"
+  },
+  "trace_reglage": [
+    [
+      "plateforme",
+      0.5458557860324711
+    ],
+    [
+      "half_life",
+      0.5453706151125982
+    ],
+    [
+      "mu",
+      0.5402530959743707
+    ],
+    [
+      "sd",
+      0.5390132665640915
+    ],
+    [
+      "guess",
+      0.5358834016638155
+    ],
+    [
+      "btype",
+      0.5216107753697667
+    ],
+    [
+      "half_life",
+      0.5182797273926436
+    ],
+    [
+      "mu",
+      0.5182797273926436
+    ],
+    [
+      "sd",
+      0.5182797273926436
+    ],
+    [
+      "guess",
+      0.5157129399456768
+    ],
+    [
+      "btype",
+      0.5157129399456768
+    ]
+  ],
+  "bootstrap": {
+    "ic": {
+      "moyenne_competence": {
+        "AUC": [
+          0.6164520522956977,
+          0.6400516448158515
+        ],
+        "RMSE": [
+          0.45993652283936165,
+          0.4735111768200924
+        ]
+      },
+      "taux_lisse": {
+        "AUC": [
+          0.6964252660757582,
+          0.7263307047057131
+        ],
+        "RMSE": [
+          0.45404742807128184,
+          0.4626868157084082
+        ]
+      },
+      "bkt": {
+        "AUC": [
+          0.7196776760038761,
+          0.7478393436779147
+        ],
+        "RMSE": [
+          0.43117597327230195,
+          0.4416293080141649
+        ]
+      },
+      "pfa": {
+        "AUC": [
+          0.7096338007640234,
+          0.7343778130786416
+        ],
+        "RMSE": [
+          0.4379139318670567,
+          0.4476694375582241
+        ]
+      },
+      "rasch_plateforme": {
+        "AUC": [
+          0.7373556917639901,
+          0.7560691430149802
+        ],
+        "RMSE": [
+          0.4341953627947944,
+          0.44265118868744335
+        ]
+      },
+      "rasch_regle": {
+        "AUC": [
+          0.7562987495336255,
+          0.7762268797063817
+        ],
+        "RMSE": [
+          0.42280958669788365,
+          0.4325113845604899
+        ]
+      }
+    },
+    "diff_auc": {
+      "moyenne_competence": {
+        "moyenne": 0.13806103424279773,
+        "ic": [
+          0.12341979382149422,
+          0.15415030524810494
+        ]
+      },
+      "taux_lisse": {
+        "moyenne": 0.055123992224548043,
+        "ic": [
+          0.046808279758422694,
+          0.06467712165468888
+        ]
+      },
+      "bkt": {
+        "moyenne": 0.03233388418989825,
+        "ic": [
+          0.025582241832285184,
+          0.038093836719717944
+        ]
+      },
+      "pfa": {
+        "moyenne": 0.04419796330918548,
+        "ic": [
+          0.03830761594657097,
+          0.05023766120583841
+        ]
+      },
+      "rasch_plateforme": {
+        "moyenne": 0.019277578348478944,
+        "ic": [
+          0.016036240224911846,
+          0.022203079439792647
+        ]
+      }
+    }
+  },
+  "maitrise": {
+    "critere_tuteur_test": {
+      "part_sequences_atteignant": 0.43841955386805886,
+      "reponses_pour_atteindre_mediane": 4.0,
+      "reussite_reponse_suivante": 0.8018205954864404,
+      "n_reponses_suivantes": 10546
+    },
+    "plateforme_tel_quel_test": {
+      "seuil": 0.8,
+      "min_reponses": 2.0,
+      "part_sequences_atteignant": 0.013289036544850499,
+      "reponses_pour_atteindre_mediane": 9.0,
+      "reussite_reponse_suivante": 0.8754266211604096,
+      "n_reponses_suivantes": 586,
+      "accord_si_tuteur_maitrise": 0.03031123139377537,
+      "maitrise_sans_critere_tuteur": 0.0,
+      "youden": 0.03031123139377537
+    },
+    "modele_regle_seuils_actuels_test": {
+      "seuil": 0.8,
+      "min_reponses": 2.0,
+      "part_sequences_atteignant": 0.16765543426672994,
+      "reponses_pour_atteindre_mediane": 4.0,
+      "reussite_reponse_suivante": 0.8353403141361256,
+      "n_reponses_suivantes": 3820,
+      "accord_si_tuteur_maitrise": 0.3783491204330176,
+      "maitrise_sans_critere_tuteur": 0.003169237270230298,
+      "youden": 0.37517988316278733
+    },
+    "regle_choisie": {
+      "seuil": 0.6,
+      "min_reponses": 2.0,
+      "youden_apprentissage": 0.8574549629210496
+    },
+    "modele_regle_regle_choisie_test": {
+      "seuil": 0.6,
+      "min_reponses": 2.0,
+      "part_sequences_atteignant": 0.4831514000949217,
+      "reponses_pour_atteindre_mediane": 3.0,
+      "reussite_reponse_suivante": 0.781210067225957,
+      "n_reponses_suivantes": 17999,
+      "accord_si_tuteur_maitrise": 0.957510148849797,
+      "maitrise_sans_critere_tuteur": 0.11282484682019861,
+      "youden": 0.8446853020295984
+    },
+    "bonnes_reponses_moyennes_pour_maitriser": {
+      "plateforme_actuelle": 10,
+      "modele_regle_regle_choisie": 3
+    }
+  },
+  "bkt_parametres_medians": {
+    "L0": 0.6439057091547007,
+    "T": 0.13340960053524067,
+    "G": 0.18725604254037878,
+    "S": 0.2051020197846445
+  },
+  "duree_s": 62.6
+}

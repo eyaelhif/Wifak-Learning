@@ -1,0 +1,45 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0000,3,,NON_IMPORTANT,0.159,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 3
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0001,4,,NON_IMPORTANT,0.119,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0002,5,,NON_IMPORTANT,0.079,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 5
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0003,7,,NON_IMPORTANT,0.069,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 7
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0004,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.005,,,,Spring Boot,e€spr - D Spring Boot — Avantages (Gestion des dépendances)
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0005,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.454,EVALUATION,ADVANTAGE,MEDIUM,Spring Security Core,spring-security-core 6.2.x spring-boot-starter-security spring-security-web 6.2.x Spring Security Core : Web : Config junit-jupiter 5.10.x spring-boot-starter-test mockito assert) JUnit - Mockito : AssertJ - Spring Test
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0006,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.029,,,,,Lors de la création du notre projet on va utiliser les 4 starters :
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0007,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),IMPORTANT,0.79,EVALUATION,ADVANTAGE,EASY,Spring Data JPA,Spring Data JPA: pour gérer la persistance des données et le mapping objet-relationnel avec MySQL.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0008,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),IMPORTANT,0.771,EVALUATION,ADVANTAGE,EASY,MySQL Driver,MySQL Driver : pour établir la connexion entre Spring Boot et la base de données MySQL.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0009,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),IMPORTANT,0.803,EVALUATION,ADVANTAGE,EASY,Lombok,"Lombok: pour éliminer le code boilerplate (getters, setters, constructeurs...) (détaillé dans la suite du chapitre)."
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0010,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),IMPORTANT,0.763,EVALUATION,ADVANTAGE,MEDIUM,Spring Web,Spring Web: pour créer les APIs REST et exposer les endpoints de l'application.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0011,9,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.163,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 9
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0012,10,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.126,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 10
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0013,11,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.124,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 11
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0014,13,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.12,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 13
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0015,15,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.119,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 15
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0016,16,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.117,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 16
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0017,17,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.115,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 17
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0018,18,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.121,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 18
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0019,19,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.12,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 19
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0020,20,e€spr - D Spring Boot — Avantages (Gestion des dépendances),NON_IMPORTANT,0.118,,,,ESPRIT,ESPRIT — UP ASI — Module Architecture des SI 20
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0021,21,e€spr ” > Entité JPA & Annotations,NON_IMPORTANT,0.001,,,,e€spr > Entité,e€spr ” > Entité JPA & Annotations
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0022,21,e€spr ” > Entité JPA & Annotations,IMPORTANT,0.769,DEFINITION,DEFINITION,EASY,entité,Une entité est une classe dont les instances peuvent être persistantes.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0023,21,e€spr ” > Entité JPA & Annotations,NON_IMPORTANT,0.124,,,,e€spr > Entité,Elle est déclarée avec l'annotation @Entity et possède au moins une propriété déclarée comme identité avec @ld.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0024,21,Annotations essentielles :,NON_IMPORTANT,0.0,,,,Annotations essentielles,Annotations essentielles :
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0025,21,Annotations essentielles :,IMPORTANT,0.732,PROCESS,PROCESS,MEDIUM,@Entity Obligatoire,@Entity (Obligatoire): Déclare la classe comme persistante et associée à une table
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0026,21,Annotations essentielles :,IMPORTANT,0.781,DEFINITION,DEFINITION,EASY,@Table name= nomTable,"@Table(name=""nomTable"") (Optionnel): Permet de redéfinir le nom de la table."
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0027,21,Annotations essentielles :,NON_IMPORTANT,0.284,,,,Annotations essentielles,"Si omis, la table prend le nom de la classe"
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0028,21,*__ Sur les attributs :,NON_IMPORTANT,0.0,,,,__,*__ Sur les attributs :
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0029,21,*__ Sur les attributs :,NON_IMPORTANT,0.382,,,,@ld Obligatoire,@ld (Obligatoire): Déclare la clé primaire
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0030,21,*__ Sur les attributs :,NON_IMPORTANT,0.022,,,,__,@GeneratedValue(strategy=...) (Optionnel): Définit la stratégie de génération de la clé primaire :
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0031,21,*__ Sur les attributs :,NON_IMPORTANT,0.058,,,,__,> AUTO > géré par Hibernate (séquence globale)
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0032,21,*__ Sur les attributs :,NON_IMPORTANT,0.278,,,,__,> IDENTITY > AUTO_INCREMENT Hibernate s'appuie alors sur le mécanisme propre au SGBD pour la production de l'identifiant.
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0033,21,*__ Sur les attributs :,NON_IMPORTANT,0.051,,,,__,> SEQUENCE > séquence définie manuellement
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0034,21,*__ Sur les attributs :,NON_IMPORTANT,0.078,,,,__,> TABLE > table dédiée aux séquences
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0035,21,*__ Sur les attributs :,NON_IMPORTANT,0.188,,,,__,"@Column(name=""..."") (Optionnel) Redéfinit le nom de la colonne"
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0036,21,*__ Sur les attributs :,NON_IMPORTANT,0.175,,,,__,@Enumerated(EnumType.STRING) Pour les attributs de type Enum
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0037,21,*__ Sur les attributs :,NON_IMPORTANT,0.165,,,,__,ESPRIT — UP ASI — Module Architecture des SI 21
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0038,22,*__ Sur les attributs :,NON_IMPORTANT,0.162,,,,__,ESPRIT — UP ASI — Module Architecture des SI 22
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0039,25,*__ Sur les attributs :,NON_IMPORTANT,0.159,,,,__,ESPRIT — UP ASI — Module Architecture des SI 25
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0040,26,*__ Sur les attributs :,NON_IMPORTANT,0.149,,,,__,ESPRIT — UP ASI — Module Architecture des SI 26
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0041,28,*__ Sur les attributs :,NON_IMPORTANT,0.146,,,,__,ESPRIT — UP ASI — Module Architecture des SI 28
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0042,29,*__ Sur les attributs :,NON_IMPORTANT,0.142,,,,__,ESPRIT — UP ASI — Module Architecture des SI 29
+0a5688f9-8dc9-4d91-a10d-e08c6cfb4836::0043,30,*__ Sur les attributs :,NON_IMPORTANT,0.136,,,,__,ESPRIT — UP ASI — Module Architecture des SI 30

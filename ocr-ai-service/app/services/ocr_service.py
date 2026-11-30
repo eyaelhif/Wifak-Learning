@@ -20,9 +20,11 @@ from app.services.ocr.layout import LayoutMixin
 from app.services.ocr.lines import LineAnalysisMixin
 from app.services.ocr.ocr_fallback import OcrFallbackMixin
 from app.services.ocr.headers import HeaderFooterMixin
+from app.services.ocr.template_mask import TemplateMaskMixin
 
 
-class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixin, VisualRegionMixin, ImageMixin, LayoutMixin, LineAnalysisMixin, OcrFallbackMixin, HeaderFooterMixin):
+class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixin, VisualRegionMixin, ImageMixin, LayoutMixin, LineAnalysisMixin, OcrFallbackMixin, HeaderFooterMixin,
+                 TemplateMaskMixin):
     """Extraction du texte et des images d'un document.
 
     Stratégie (par ordre de priorité) :
@@ -48,13 +50,19 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
         self.language_service = LanguageService()
 
     # ── API publique ──────────────────────────────────────────────────
-    def extract_document(self, file_path: Path, mime_type: str = "") -> ExtractedDocument:
+    def extract_document(self, file_path: Path, mime_type: str = "",
+                         keep_pdf_facts: bool = False) -> ExtractedDocument:
+        """`keep_pdf_facts=True` : relève aussi, PENDANT la même lecture du PDF,
+        les faits PyMuPDF utilisés par le document du lecteur (polices,
+        positions, images d'origine). Ils sont rendus dans `pdf_facts` et le
+        PDF n'a pas à être rouvert ; l'appelant les libère (`close()`)."""
+        facts_out: list | None = [] if keep_pdf_facts else None
         try:
             course_id = file_path.parent.name
             if file_path.suffix.lower() == ".pdf":
-                pages = self._process_pdf(file_path, course_id)
+                pages = self._process_pdf(file_path, course_id, facts_out)
             else:
-                pages = self._process_image(file_path)
+                pages = self._process_image(file_path, course_id)
 
             # Retrait des en-têtes / pieds de page répétés (source de répétitions)
             self._strip_repeated_headers_footers(pages)
@@ -75,16 +83,28 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
                 raw_text=raw_text,
                 cleaned_text=cleaned_text,
                 language=language,
+                pdf_facts=facts_out[0] if facts_out else None,
             )
         except Exception as exc:
+            for facts in facts_out or []:
+                facts.close()
             raise OcrProcessingError(str(exc)) from exc
 
     # ── Traitement PDF ────────────────────────────────────────────────
-    def _process_pdf(self, file_path: Path, course_id: str) -> list[OcrPage]:
+    def _process_pdf(self, file_path: Path, course_id: str, facts_out: list | None = None) -> list[OcrPage]:
         import fitz  # PyMuPDF
 
         pages: list[OcrPage] = []
-        doc = fitz.open(file_path)
+        facts = None
+        if facts_out is not None:
+            # Le PDF est lu en mémoire : le document peut rester ouvert pour le
+            # document du lecteur sans verrouiller le fichier sur le disque.
+            from app.services.course_document import PdfFacts
+
+            doc = fitz.open(stream=Path(file_path).read_bytes(), filetype="pdf")
+            facts = PdfFacts.collecting(doc, file_path)
+        else:
+            doc = fitz.open(file_path)
         img_dir = settings.results_dir / "images" / course_id
         img_dir.mkdir(parents=True, exist_ok=True)
 
@@ -103,11 +123,23 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
         # Empreintes des images déjà extraites (tout le document) : une image
         # identique n'est enregistrée/affichée QU'UNE SEULE fois -> plus de doublons.
         seen_hashes: dict[str, str] = {}
+        # Pages lues par OCR : leurs titres sont classés après la boucle,
+        # en comparant les tailles sur TOUTES les pages (voir
+        # `_finish_ocr_pages`), comme la couche native le fait déjà.
+        pending_ocr: list = []
+        # Pages scannées (sans couche texte) : gabarit répété (logo, décors, pied de page)
+        # repéré une fois pour tout le document et effacé avant l'OCR (template_mask.py).
+        template = self._compute_template_mask(
+            doc, [i for i in range(len(doc)) if len((doc[i].get_text() or "").strip()) < 10])
 
+        handed_over = False
         try:
             for page_index in range(len(doc)):
                 page = doc[page_index]
                 page_num = page_index + 1
+                if facts is not None:
+                    # Faits du document du lecteur, relevés pendant CETTE lecture.
+                    facts.add_page(page_index, page)
                 # Progression affichée dans le backoffice (« page X sur N »).
                 progress_tracker.report_page(page_num, len(doc))
                 page_rect = page.rect
@@ -323,10 +355,21 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
                         page_width, render_sizes,
                     )
                 else:
-                    text, confidence = self._ocr_image(page_pil, page_num)
-                    # Pas de positions fiables en OCR : chaque élément garde
-                    # néanmoins son VRAI type (image / encadré / tableau / formule),
-                    # simplement sans ordre garanti dans le flux.
+                    # Page sans couche texte (scannée) : lecture OCR ligne par
+                    # ligne, avec la taille et la graisse de chaque ligne. Le
+                    # texte et les titres sont posés après la boucle.
+                    ocr_result = self._ocr_page_lines(self._apply_template_mask(page_pil, template, page_index))
+                    ocr_result["unit"] = page_width / max(ocr_result["size"][0], 1.0)
+                    ocr_result["page_area"] = page_width * float(page_rect.height or 1.0)
+                    # Pour enregistrer les vraies images de la page (schémas,
+                    # photos) découpées dans la page lue ; les logos sont écartés.
+                    ocr_result.update({"img_dir": img_dir, "course_id": course_id,
+                                       "page_number": page_num, "seen_hashes": seen_hashes})
+                    text, confidence = "", ocr_result["confidence"]
+                    pending_ocr.append((len(pages), ocr_result, render_sizes))
+                    # Chaque visuel garde son VRAI type (image / encadré /
+                    # tableau / formule) et sa position : il sera replacé entre
+                    # les lignes lues.
                     elements = []
                     for p, y, x, _role in raster_items:
                         elements.append({"kind": "image", "image": p, "y": y, "x": x})
@@ -352,9 +395,14 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
                         elements=elements,
                     )
                 )
+            if facts is not None:
+                facts_out.append(facts.finish())
+                handed_over = True  # le document reste ouvert pour l'étape 8
         finally:
-            doc.close()
+            if not handed_over:
+                doc.close()
 
+        self._finish_ocr_pages(pages, pending_ocr)
         return pages
 
 
@@ -364,10 +412,15 @@ class OCRService(MetricsMixin, TypographyMixin, RegionGeometryMixin, FormulaMixi
 
 
 
-    def _process_image(self, file_path: Path) -> list[OcrPage]:
+    def _process_image(self, file_path: Path, course_id: str = "") -> list[OcrPage]:
         image = Image.open(file_path).convert("RGB")
-        text, confidence = self._ocr_image(image, 1)
-        return [OcrPage(page_number=1, text=text, confidence=round(confidence, 2), images=[])]
+        # Les titres sont retrouvés sur l'image (taille, gras, « ARTICLE 1 »,
+        # « 5.1 »…) et transmis comme éléments, comme pour un PDF.
+        course_id = course_id or file_path.parent.name
+        img_dir = settings.results_dir / "images" / course_id
+        text, confidence, elements, images = self._ocr_single_image(image, img_dir, course_id)
+        return [OcrPage(page_number=1, text=text, confidence=round(confidence, 2),
+                        images=images, elements=elements)]
 
     def _render_page(self, page, dpi: int) -> Image.Image:
         """Rend une page PDF en image PIL via PyMuPDF (pas de dépendance poppler)."""

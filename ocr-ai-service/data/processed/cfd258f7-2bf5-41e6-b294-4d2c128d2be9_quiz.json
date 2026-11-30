@@ -1,0 +1,50 @@
+{
+  "course_id": "cfd258f7-2bf5-41e6-b294-4d2c128d2be9",
+  "source_file": "Design sans titre (1).pdf",
+  "report": {
+    "n_generated": 1,
+    "n_valid": 1,
+    "rejections": {},
+    "warnings": {},
+    "by_template": {
+      "order_steps": 1
+    },
+    "by_difficulty": {
+      "MEDIUM": 1
+    },
+    "rejected": []
+  },
+  "questions": [
+    {
+      "question_id": "cb7757d6a167",
+      "template": "order_steps",
+      "target": null,
+      "question": "Remettez dans l'ordre les étapes de « Configuration d'un projet - Pipeline » : (A) Définir le script du pipeline ; (B) Sauvegarder la configuration, puis lancer le build. Definition ; (C) Créer un \"pipeline’ en tant que type de projet",
+      "options": [
+        "C → B → A",
+        "A → C → B",
+        "B → A → C",
+        "C → A → B"
+      ],
+      "answer": "C → A → B",
+      "answer_index": 3,
+      "explanation": "D'après le cours (p. 5, « Configuration d'un projet - Pipeline ») : 1. Créer un \"pipeline’ en tant que type de projet ; 2. Définir le script du pipeline ; 3. Sauvegarder la configuration, puis lancer le build. Definition",
+      "course_id": "cfd258f7-2bf5-41e6-b294-4d2c128d2be9",
+      "sentence_id": "cfd258f7-2bf5-41e6-b294-4d2c128d2be9::blk0027",
+      "section_id": "blk7",
+      "section_title": "Configuration d'un projet - Pipeline",
+      "page": 5,
+      "source_text": "Créer un \"pipeline’ en tant que type de projet ; Définir le script du pipeline ; Sauvegarder la configuration, puis lancer le build. Definition",
+      "concept": "Pipeline",
+      "knowledge_type": "PROCESS",
+      "knowledge_subtype": null,
+      "difficulty": "MEDIUM",
+      "language": "fr",
+      "priority": "secondary",
+      "validation": {
+        "errors": [],
+        "warnings": []
+      }
+    }
+  ]
+}

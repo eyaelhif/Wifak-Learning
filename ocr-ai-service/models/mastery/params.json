@@ -1,0 +1,15 @@
+{
+  "rasch": {
+    "guess": 0.05,
+    "mu": 0.5,
+    "sd": 1.5,
+    "half_life": 3,
+    "btype": "continue"
+  },
+  "maitrise": {
+    "seuil": 0.6,
+    "min_reponses": 2.0,
+    "youden_apprentissage": 0.8574549629210496
+  },
+  "attention": "réglé sur ASSISTments ; demi-vie en NOMBRE DE RÉPONSES, pas en jours"
+}

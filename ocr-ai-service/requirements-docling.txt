@@ -1,0 +1,19 @@
+# Document hiérarchique du lecteur de cours (app/services/course_document.py) : Docling.
+# À installer APRÈS requirements.txt, de préférence avec le script qui protège les autres paquets :
+#     .venv\Scripts\python -m scripts.install_docling
+#     .venv\Scripts\python -m scripts.prepare_docling      (télécharge les modèles, une seule fois)
+#     .venv\Scripts\python -m scripts.check_env            (13 vérifications attendues)
+#
+# Docling 2.125.0 est la version la plus récente compatible avec pydantic 2.9.2
+# (les suivantes utilisent des champs que pydantic 2.9 ne sait pas construire).
+# Docling installe aussi opencv-python-headless : le retirer ensuite, sinon il
+# remplace l'OpenCV 4.10 utilisé par l'OCR (le script install_docling le fait).
+
+docling==2.125.0
+docling-core==2.105.0
+docling-ibm-models==4.0.4
+docling-parse==7.24.2
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.22.1
+huggingface_hub==1.33.0

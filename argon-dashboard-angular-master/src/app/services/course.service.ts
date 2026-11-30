@@ -22,6 +22,21 @@ export interface AnalysisProgress {
   error?: string | null;
 }
 
+/** Type d'une question de quiz (énumération QuestionType côté Spring). */
+export type QuestionType = 'SINGLE_CHOICE' | 'MULTIPLE_CHOICE' | 'TRUE_FALSE';
+
+/** Quiz saisi à la main par le formateur (POST /api/quizzes). */
+export interface ManualQuizPayload {
+  title: string;
+  description?: string;
+  courseId: number;
+  passingScore: number;
+  timeLimitMinutes?: number | null;
+  active: boolean;
+  questions: { text: string; type: QuestionType; points: number; orderIndex: number;
+               options: { text: string; correct: boolean }[] }[];
+}
+
 /** Note moyenne d'un cours, calculée à partir des avis des apprenants. */
 export interface CourseRating {
   courseId: number;
@@ -118,7 +133,6 @@ export interface PublicationSubmission {
   pages?: number | null;
   chapters?: number | null;
   quizQuestions?: number | null;
-  flashcards?: number | null;
 }
 
 export interface CourseReviewSummary {
@@ -141,8 +155,14 @@ export class CourseService {
   private readonly chaptersUrl = `${API_BASE_URL}/chapters`;
   private readonly lessonsUrl = `${API_BASE_URL}/lessons`;
   private readonly courseAiUrl = `${API_BASE_URL}/course-ai`;
+  private readonly quizzesUrl = `${API_BASE_URL}/quizzes`;
 
   constructor(private http: HttpClient, private authService: AuthService) {}
+
+  /** Crée un quiz manuel (questions et options comprises). */
+  createManualQuiz(payload: ManualQuizPayload): Observable<unknown> {
+    return this.http.post(this.quizzesUrl, payload);
+  }
 
   getCourses(): Observable<Course[]> {
     return this.http.get<Course[]>(this.coursesUrl);
@@ -322,6 +342,11 @@ export class CourseService {
 
   getCourseReviews(courseId: number): Observable<CourseReviewSummary> {
     return this.http.get<CourseReviewSummary>(`${this.coursesUrl}/${courseId}/reviews`);
+  }
+
+  /** Diapositives corrigées par le tuteur (contenu structuré de l'analyse). */
+  updateStructuredContent(courseId: number, blocks: unknown[]): Observable<CourseAiAnalysisRecord> {
+    return this.http.put<CourseAiAnalysisRecord>(`${this.courseAiUrl}/course/${courseId}/structured-content`, blocks);
   }
 
   getCourseAnalysis(courseId: number): Observable<CourseAiAnalysisRecord> {

@@ -1,99 +1,185 @@
-<div class="page-container">
-  <div class="page-header">
-    <div>
-      <div class="section-label">DÉCOUVRIR</div>
-      <h1 class="page-title">
-        Catalogue des <span class="text-gold">cours</span>
-      </h1>
-      <p class="page-subtitle">
-        Parcourez {{ allCourses.length }} cours sélectionnés : conformité, gestion des risques et banque digitale.
-      </p>
+<!-- Catalogue des cours — design « Cartes-livres » (charte de l'accueil) -->
+<div class="cat-v3">
+  <div class="bp" aria-hidden="true"></div>
+
+  <!-- En-tête : titre, chiffres et livre ouvert « sommaire » -->
+  <header class="ph">
+    <div class="ph-txt">
+      <div class="eyebrow"><i></i>Découvrir</div>
+      <h1>Catalogue des <em>{{ videoMode ? 'vidéos' : 'cours' }}<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M6 13C70 4 200 3 294 9"/></svg></em></h1>
+      <p *ngIf="!videoMode">Parcourez <b>{{ allCourses.length }} cours</b> : conformité, gestion des risques, finance et banque digitale. Les cours <b>obligatoires</b> ont une couverture bleu clair et une pastille rouge.</p>
+      <p *ngIf="videoMode"><b>{{ allCourses.length }} formation{{ allCourses.length > 1 ? 's' : '' }}</b> en vidéo, à regarder à votre rythme.</p>
+      <div class="kpis">
+        <div><b>{{ allCourses.length }}</b><span>{{ videoMode ? 'Vidéos' : 'Cours publiés' }}</span></div>
+        <div><b>{{ mandatoryLeft }}</b><span>Obligatoires à faire</span></div>
+        <div><b>{{ inProgressCount }}</b><span>En cours</span></div>
+      </div>
     </div>
-    <div class="search-box">
-      <span class="search-icon">Rechercher</span>
-      <input
-        [(ngModel)]="searchQuery"
-        (ngModelChange)="page = 1"
-        placeholder="Rechercher un cours, une compétence, un formateur..."
-        class="search-input" />
+    <div class="hb" aria-hidden="true" *ngIf="!videoMode">
+      <div class="hb-bk">
+        <div class="hb-pg l">
+          <span class="k">Sommaire</span>
+          <div class="toc">
+            <div *ngFor="let cat of categories.slice(1); let k = index" [style.animationDelay]="(0.8 + k * 0.1) + 's'">{{ cat }}<i></i><b>{{ countFor(cat) }}</b></div>
+          </div>
+        </div>
+        <div class="hb-pg r"><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i><i></i><i></i></div>
+        <div class="hb-leaf"></div>
+        <span class="rib"></span><span class="rib b"></span>
+      </div>
+      <span class="tag t1">● {{ mandatoryCount }} obligatoire{{ mandatoryCount > 1 ? 's' : '' }}</span>
     </div>
+    <!-- Vidéos : écran plat avec le sommaire des catégories et la dernière vidéo -->
+    <div class="ftv" *ngIf="videoMode">
+      <span class="tag t1">● {{ mandatoryCount }} obligatoire{{ mandatoryCount > 1 ? 's' : '' }}</span>
+      <div class="frame">
+        <div class="scr">
+          <div class="menu">
+            <span class="lg"><i></i>Wifak Learning · Vidéos</span>
+            <button type="button" class="it" *ngFor="let cat of categories.slice(1); let k = index" [class.on]="activeCategory === cat"
+                    [style.animationDelay]="(0.5 + k * 0.1) + 's'" (click)="activeCategory = activeCategory === cat ? 'Tous' : cat; page = 1">
+              <span>{{ cat }}</span><b>{{ countFor(cat) }}</b>
+            </button>
+          </div>
+          <a class="last" *ngIf="resumeVideo as r; else noResume" [routerLink]="r.id ? ['/frontoffice/courses', r.id, 'video'] : null">
+            <span class="big"><i class="fas" [ngClass]="coverIcon(r)"></i></span>
+            <span class="ply"><i class="fas fa-play"></i></span>
+            <small>Reprendre · {{ r.category }}</small>
+            <b>{{ r.title }}</b>
+            <span class="pr"><span><i [style.width.%]="r.progress"></i></span>{{ r.progress }} % vu</span>
+          </a>
+          <ng-template #noResume>
+            <div class="last">
+              <span class="big"><i class="fas fa-circle-play"></i></span>
+              <span class="ply"><i class="fas fa-play"></i></span>
+              <small>Vidéos</small>
+              <b>Choisissez une vidéo dans le catalogue</b>
+            </div>
+          </ng-template>
+        </div>
+        <span class="logo">WIFAK</span>
+      </div>
+      <div class="stand"></div>
+    </div>
+  </header>
+
+  <!-- Barre d'outils : recherche, catégories, filtre « Obligatoires » -->
+  <div class="tools">
+    <label class="search">
+      <i class="fas fa-magnifying-glass"></i>
+      <input [(ngModel)]="searchQuery" (ngModelChange)="page = 1"
+             [placeholder]="videoMode ? 'Rechercher une vidéo, un formateur…' : 'Rechercher un cours, une compétence, un formateur…'"
+             aria-label="Rechercher" />
+    </label>
+    <div class="chips">
+      <button type="button" *ngFor="let cat of categories" class="chip" [class.on]="activeCategory === cat"
+              (click)="activeCategory = cat; page = 1">{{ cat }}</button>
+      <button *ngIf="mandatoryCount" type="button" class="chip ob" [class.on]="onlyMandatory"
+              (click)="onlyMandatory = !onlyMandatory; page = 1" [attr.aria-pressed]="onlyMandatory">
+        <i>!</i>Obligatoires ({{ mandatoryCount }})
+      </button>
+    </div>
+    <span class="count">{{ filteredCourses.length }} {{ videoMode ? 'vidéo' : 'cours' }}{{ videoMode && filteredCourses.length > 1 ? 's' : '' }}</span>
   </div>
 
-  <div class="categories">
-    <button
-      *ngFor="let cat of categories"
-      (click)="activeCategory = cat; page = 1"
-      class="cat-btn"
-      [class.active]="activeCategory === cat">
-      {{ cat }}
-    </button>
-  </div>
-
-  <div *ngIf="loading" class="no-results">Chargement des cours...</div>
+  <div *ngIf="loading" class="no-results">Chargement des cours…</div>
   <div *ngIf="error && !loading" class="no-results">{{ error }}</div>
 
-  <section class="featured-card" *ngIf="!loading && filteredCourses.length > 0">
-    <div class="featured-bg" [style.backgroundImage]="featuredImage(filteredCourses[0])"></div>
-    <div class="featured-glow"></div>
-    <div class="featured-content">
-      <div class="featured-badge">COURS À LA UNE</div>
-      <h2 class="featured-title">{{ filteredCourses[0].title }}</h2>
-      <p class="featured-desc">
-        {{ filteredCourses[0].summary || filteredCourses[0].description || 'Découvrez ce parcours bancaire et continuez à développer vos compétences.' }}
-      </p>
-      <div class="featured-actions">
-        <button class="enroll-btn" [routerLink]="filteredCourses[0].id ? ['/frontoffice/courses', filteredCourses[0].id, 'ai'] : null">{{ filteredCourses[0].progress > 0 ? 'Continuer' : 'Commencer' }}</button>
-        <span class="featured-meta">{{ filteredCourses[0].instructor }} - {{ filteredCourses[0].duration }}</span>
+  <!-- Cours à la une : livre ouvert qui tourne ses pages -->
+  <section class="feat" *ngIf="!videoMode && !loading && filteredCourses.length > 0">
+    <ng-container *ngIf="filteredCourses[0] as f">
+      <div class="open" aria-hidden="true">
+        <div class="pgx l">
+          <span class="fpill">{{ f.mandatory ? '● Obligatoire' : f.category }}</span>
+          <b>{{ f.title }}</b>
+          <i></i><i></i><i class="s"></i><i></i>
+          <div class="fprog" *ngIf="f.progress > 0"><span><i [style.width.%]="f.progress"></i></span><em>{{ f.progress }} %</em></div>
+        </div>
+        <div class="pgx r"><i></i><i></i><i class="s"></i><i></i><i></i><i class="s"></i></div>
+        <div class="leaf"></div>
       </div>
-    </div>
+      <div class="feat-txt">
+        <span class="k">{{ videoMode ? 'Vidéo à la une' : 'Cours à la une' }} · {{ f.category }}</span>
+        <h2>{{ f.title }}</h2>
+        <p>{{ f.summary || f.description || 'Découvrez ce parcours bancaire et continuez à développer vos compétences.' }}</p>
+        <div class="feat-acts">
+          <button class="btn btn-p" type="button" [routerLink]="f.id ? ['/frontoffice/courses', f.id, 'ai'] : null">{{ f.progress > 0 ? 'Continuer' : 'Commencer' }}</button>
+          <span class="feat-meta">{{ f.instructor }} · {{ f.duration }}</span>
+        </div>
+      </div>
+    </ng-container>
   </section>
 
-  <div class="courses-grid" *ngIf="!loading">
-    <div *ngFor="let course of filteredCourses | paginate:page:9" class="course-card">
-      <div class="course-thumb" [style.background]="thumbBackground(course)">
-        <span class="course-video" *ngIf="course.contentType === 'VIDEO'"><i class="fas fa-play"></i> Vidéo</span>
-        <div class="course-difficulty"
-          [style.color]="getDifficultyColor(course.difficulty)"
-          [style.borderColor]="getDifficultyColor(course.difficulty)">
-          {{ course.difficulty }}
-        </div>
-        <div class="course-rating" [attr.title]="course.ratingCount ? ('Note moyenne de ' + course.ratingCount + ' apprenant(s)') : 'Pas encore noté'">
-          <ng-container *ngIf="course.ratingCount; else newCourse">★ {{ course.rating | number:'1.1-1' }} <small>({{ course.ratingCount }})</small></ng-container>
-          <ng-template #newCourse>Nouveau</ng-template>
-        </div>
-      </div>
-      <div class="course-body">
-        <div class="course-category">{{ course.category }}</div>
-        <h3 class="course-title">{{ course.title }}</h3>
-        <p class="course-instructor">{{ course.instructor }}</p>
-        <!-- Résumé du cours : le même que dans la page « Validations » du backoffice -->
-        <div class="course-summary" *ngIf="course.summary || course.description">
-          <span class="summary-label">Résumé</span>
-          <p [class.expanded]="isExpanded(course)">{{ course.summary || course.description }}</p>
-          <button type="button" class="summary-toggle" *ngIf="(course.summary || course.description || '').length > 150"
-                  (click)="toggleSummary(course, $event)">
-            {{ isExpanded(course) ? 'Réduire' : 'Lire la suite' }}
-          </button>
-        </div>
-        <div class="course-meta">
-          <span>{{ course.duration }}</span>
-        </div>
-        <div class="course-progress" *ngIf="course.progress > 0">
-          <div class="progress-bar">
-            <div class="progress-fill" [style.width.%]="course.progress"></div>
+  <!-- Grille de cartes-livres -->
+  <div class="grid" *ngIf="!loading">
+    <article *ngFor="let course of filteredCourses | paginate:page:9; let i = index; trackBy: trackCourse"
+             class="cb" [class.ob]="course.mandatory" [style.animationDelay]="(i * 0.05) + 's'">
+      <div class="top" [class.top-v]="videoMode">
+        <!-- Vidéos : petit écran plat -->
+        <div class="mtv" *ngIf="videoMode" aria-hidden="true">
+          <span class="seal" *ngIf="course.mandatory">!</span>
+          <div class="set" [class.ob]="course.mandatory">
+            <div class="mscr">
+              <span class="ic"><i class="fas" [ngClass]="coverIcon(course)"></i></span>
+              <span class="pl"><i class="fas fa-play"></i></span>
+              <span class="bar" *ngIf="course.progress > 0 && course.progress < 100"><i [style.width.%]="course.progress"></i></span>
+            </div>
+            <span class="logo">WIFAK</span>
           </div>
-          <span class="progress-pct">{{ course.progress }} %</span>
+          <div class="stand"></div>
         </div>
-        <button class="course-btn" *ngIf="course.progress === 0" [routerLink]="['/frontoffice/courses', course.id, 'ai']">Commencer le cours</button>
-        <button class="course-btn continue" *ngIf="course.progress > 0 && course.progress < 100" [routerLink]="['/frontoffice/courses', course.id, 'ai']">Continuer</button>
-        <button class="course-btn done" *ngIf="course.progress === 100" [routerLink]="['/frontoffice/courses', course.id, 'ai']">Terminé</button>
+        <div class="b3d" aria-hidden="true" *ngIf="!videoMode">
+          <div class="cv" [class.ob]="course.mandatory">
+            <span class="tg">{{ course.mandatory ? 'Obligatoire' : course.category }}</span>
+            <i class="fas" [ngClass]="coverIcon(course)"></i>
+            <b>{{ course.title }}</b>
+            <span class="wbar"><i [style.width.%]="course.progress"></i></span>
+            <small>{{ course.progress === 100 ? 'Terminé' : course.progress > 0 ? course.progress + ' %' : (course.contentType === 'VIDEO' ? 'Vidéo' : 'Document') }}</small>
+            <span class="seal" *ngIf="course.mandatory">!</span>
+          </div>
+          <i class="pg"></i>
+        </div>
+        <div class="tt">
+          <span class="cat">{{ course.category }}</span>
+          <h3 [title]="course.title">{{ course.title }}</h3>
+          <small>{{ course.instructor }}</small>
+          <small class="rating" [attr.title]="course.ratingCount ? ('Note moyenne de ' + course.ratingCount + ' apprenant(s)') : 'Pas encore noté'">
+            <ng-container *ngIf="course.ratingCount; else newCourse"><span class="stars">★ {{ course.rating | number:'1.1-1' }}</span> ({{ course.ratingCount }})</ng-container>
+            <ng-template #newCourse>Nouveau</ng-template>
+          </small>
+        </div>
       </div>
-    </div>
+
+      <div class="meta">
+        <span class="pill ob" *ngIf="course.mandatory">● Obligatoire</span>
+        <span class="pill no" *ngIf="!course.mandatory">Facultatif</span>
+        <span class="pill vid" *ngIf="course.contentType === 'VIDEO'"><i class="fas fa-play"></i> Vidéo</span>
+        <span class="pill dl" *ngIf="course.deadline && course.progress < 100">Avant le {{ course.deadline | date:'dd/MM/yyyy' }}</span>
+        <span class="pill done" *ngIf="course.progress === 100">✓ Terminé</span>
+      </div>
+
+      <!-- Résumé du cours : le même que dans la page « Validations » du backoffice -->
+      <ng-container *ngIf="course.summary || course.description">
+        <p class="sum" [class.expanded]="isExpanded(course)">{{ course.summary || course.description }}</p>
+        <button type="button" class="more" *ngIf="(course.summary || course.description || '').length > 150"
+                (click)="toggleSummary(course, $event)">{{ isExpanded(course) ? 'Réduire' : 'Lire la suite' }}</button>
+      </ng-container>
+
+      <div class="foot">
+        <div class="prow" *ngIf="course.progress > 0">
+          <span class="pbx" [class.c]="course.mandatory"><i [style.width.%]="course.progress"></i></span>
+          <em>{{ course.progress }} %</em>
+        </div>
+        <span class="dur" *ngIf="course.progress === 0">{{ course.duration }}</span>
+        <button type="button" class="btn btn-sm" [class.btn-p]="course.progress === 0" [class.btn-o]="course.progress > 0"
+                [routerLink]="course.id ? ['/frontoffice/courses', course.id, videoMode && course.progress > 0 ? 'video' : 'ai'] : null">{{ actionLabel(course) }}</button>
+      </div>
+    </article>
 
     <div *ngIf="filteredCourses.length === 0" class="no-results">
-      Aucun cours trouvé{{ searchQuery ? ' pour « ' + searchQuery + ' »' : '' }}.
+      {{ videoMode ? 'Aucune vidéo trouvée' : 'Aucun cours trouvé' }}{{ searchQuery ? ' pour « ' + searchQuery + ' »' : '' }}.
     </div>
   </div>
 
-  <app-pagination *ngIf="!loading" [total]="filteredCourses.length" [(page)]="page" [pageSize]="9" label="cours"></app-pagination>
+  <app-pagination *ngIf="!loading" [total]="filteredCourses.length" [(page)]="page" [pageSize]="9" [label]="videoMode ? 'vidéos' : 'cours'"></app-pagination>
 </div>

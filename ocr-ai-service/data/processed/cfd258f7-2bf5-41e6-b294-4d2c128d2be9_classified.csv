@@ -1,0 +1,22 @@
+﻿sentence_id,page,section_title,importance,importance_score,knowledge_type,knowledge_subtype,difficulty,concept,text
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0000,1,Module DevOps,NON_IMPORTANT,0.001,,,,Module DevOps,Module DevOps
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0001,1,Chapitre 2: Intégration Continue (Cl),NON_IMPORTANT,0.005,,,,Chapitre 2,Chapitre 2: Intégration Continue (Cl)
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0002,2,Plan du cours,NON_IMPORTANT,0.001,,,,,Plan du cours
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0003,2,Plan du cours,NON_IMPORTANT,0.145,,,,Continuous Integration,Intégration Continue (Continuous Integration : Cl)
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0004,2,Plan du cours,NON_IMPORTANT,0.407,,,,Atelier 1,Atelier 1 : Installation et configuration de Jenkins
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0005,2,Plan du cours,NON_IMPORTANT,0.605,,,,Jenkins Atelier,Gestion de construction de projets (builds) avec Jenkins Atelier 2 : Construction et configuartion de projets/jobs Jenkins
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0006,3,Besoin de l'intégration continue ?,NON_IMPORTANT,0.0,,,,,Besoin de l'intégration continue ?
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0007,3,Besoin de l'intégration continue ?,IMPORTANT,0.781,PROCESS,PROCESS,MEDIUM,,Détecter les problèmes ou les bugs le plus tôt possible dans le cycle de développement.
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0008,3,Besoin de l'intégration continue ?,IMPORTANT,0.886,PROCESS,PROCESS,HARD,,"Intégrer l'ensemble de la base de code, la construire et la tester en permanence pour attraper les erreurs potentielles plus tôt dans le cycle de vie, ce qui résulte"
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0009,3,Besoin de l'intégration continue ?,NON_IMPORTANT,0.061,,,,,en un logiciel de meilleure qualité.
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0010,3,Besoin de l'intégration continue ?,IMPORTANT,0.512,FACT,FACT,MEDIUM,Ensemble,> Ensemble de pratiques vérifiant de manière automatique et régulière que chaque modification de code n’engendre pas de régression.
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0011,3,Besoin de l'intégration continue ?,IMPORTANT,0.632,DEFINITION,DEFINITION,EASY,outils leaders,"Les outils leaders : Jenkins, Travis-Cl, Gitlab-Cl, ..."
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0012,4,Configuration d'un projet - Freestyle,NON_IMPORTANT,0.005,,,,Freestyle,Configuration d'un projet - Freestyle
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0013,4,Configuration d'un projet - Freestyle,IMPORTANT,0.936,DEFINITION,DEFINITION,EASY,Étapes du build,"Étapes du build : permet de gérer nombreux outils de build pour plusieurs langages,"
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0014,4,Configuration d'un projet - Freestyle,NON_IMPORTANT,0.318,FACT,FACT,EASY,Freestyle,"Java (Maven, Gradle), .net (MSBuild), scripts Shell, batch Windows, .."
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0015,4,Configuration d'un projet - Freestyle,NON_IMPORTANT,0.193,PROCESS,PROCESS,MEDIUM,Freestyle,Indiquer le nom du fichier de construction
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0016,5,Configuration d'un projet - Pipeline,NON_IMPORTANT,0.004,,,,Pipeline,Configuration d'un projet - Pipeline
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0017,5,Configuration d'un projet - Pipeline,NON_IMPORTANT,0.024,,,,Pipeline,La configuration d’un projet pipeline sur Jenkins :
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0018,5,Configuration d'un projet - Pipeline,NON_IMPORTANT,0.135,,,,Pipeline,"1.Créer un ""pipeline’ en tant que type de projet;"
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0019,5,Configuration d'un projet - Pipeline,NON_IMPORTANT,0.039,,,,Pipeline,2.Définir le script du pipeline;
+cfd258f7-2bf5-41e6-b294-4d2c128d2be9::0020,5,Configuration d'un projet - Pipeline,NON_IMPORTANT,0.414,PROCESS,PROCESS,MEDIUM,Pipeline,"Sauvegarder la configuration, puis lancer le build."

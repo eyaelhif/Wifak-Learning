@@ -1,12 +1,17 @@
 import { Component, ElementRef, HostListener, OnDestroy, ViewChild } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { finalize } from 'rxjs';
-import { CourseAnalysis, SearchResponse, TextBlock } from '../../models/course-analysis.model';
+import {
+  AskResponse, ChatStreamEvent, CourseAnalysis, SearchResponse, TextBlock
+} from '../../models/course-analysis.model';
 import { CourseAiService } from '../../services/course-ai.service';
 import { CourseReview, CourseReviewService, CourseReviewSummary } from '../../services/course-review.service';
-import { CourseProgress, LearningProgressService } from '../../services/learning-progress.service';
+import { CourseProgress, LearningProgressService, QuizEndReason } from '../../services/learning-progress.service';
 import { PointsService } from '../../services/points.service';
 import { AuthService } from '../../services/auth.service';
+import { EngagementTrackerService } from '../../services/engagement-tracker.service';
+import { ReaderPosition } from '../../components/course-reader/course-reader.component';
+import { QuizLockService } from '../../services/quiz-lock.service';
 
 /** Morceau de réponse mis en forme : paragraphe ou liste à puces. */
 export interface AnswerPart {
@@ -18,9 +23,15 @@ export interface AnswerPart {
 /** Un échange de la conversation avec l'assistant (question + réponse). */
 export interface ChatTurn {
   question: string;
-  status: 'pending' | 'done' | 'error';
+  /** pending : en attente ; streaming : la réponse s'écrit ; done : réponse finale vérifiée. */
+  status: 'pending' | 'streaming' | 'done' | 'error';
   answer?: string;
   parts?: AnswerPart[];
+  /** Réponse en direct : lignes déjà vérifiées et ligne en cours d'écriture. */
+  lines?: string[];
+  draft?: string;
+  /** Réponse non vérifiée : l'agent ne l'affiche pas et renvoie aux passages du cours. */
+  failed?: boolean;
   sources: TextBlock[];
   askedAt: number;
 }
@@ -93,6 +104,19 @@ export interface CourseSlide {
   pageNumber?: number;
 }
 
+/** Entrée du sommaire de gauche : un chapitre (et ses sections), l'accueil, le quiz ou l'avis. */
+export interface OutlineEntry {
+  /** Première et dernière diapositive couvertes par l'entrée. */
+  index: number;
+  end: number;
+  title: string;
+  /** Numéro du chapitre (1, 2, 3…) ; absent pour l'accueil, le quiz et l'avis. */
+  number?: number;
+  /** Icône Font Awesome de l'accueil, du quiz et de l'avis. */
+  icon?: string;
+  sections: { index: number; title: string }[];
+}
+
 @Component({
   selector: 'app-ai-analysis',
   templateUrl: './ai-analysis.component.html',
@@ -115,13 +139,20 @@ export class AiAnalysisComponent implements OnDestroy {
   question = '';
   
   // Tabs for additional tools
-  activeTab: 'slides' | 'flashcards' | 'assistant' | 'search' = 'slides';
+  // « Lecture du cours » (lecteur continu, par défaut) ; les diapositives
+  // restent disponibles et portent le quiz et l'avis de fin de cours.
+  activeTab: 'reader' | 'slides' | 'assistant' | 'search' = 'reader';
   
   // Slides navigation
   slides: CourseSlide[] = [];
+  /** Sommaire affiché à gauche des diapositives (chapitres et sections). */
+  outline: OutlineEntry[] = [];
+  @ViewChild('outlineList') private outlineList?: ElementRef<HTMLElement>;
   /** Résumé structuré (En bref, Notions clés, À retenir, Points de vigilance). */
   summaryBlocks: SummaryBlock[] = [];
   currentSlideIndex = 0;
+  /** Le suivi d'engagement a démarré (diapositives prêtes et progression chargée). */
+  private trackingStarted = false;
   
   selectedAnswers: Record<number, string> = {};
   courseId?: number;
@@ -148,6 +179,21 @@ export class AiAnalysisComponent implements OnDestroy {
   private lastProgressSentAt = Date.now();
   private quizSaveTimer?: ReturnType<typeof setTimeout>;
 
+  // ── Quiz surveillé ─────────────────────────────────────────────────────
+  // Le quiz ne commence qu'après confirmation (fenêtre « Commencer le quiz ? »).
+  // Pendant le quiz : pas d'assistant ni de recherche, pas de retour aux
+  // diapositives ; changer d'onglet ou quitter la page termine le quiz.
+  // La note est celle obtenue au moment où le quiz se termine.
+  showQuizConfirm = false;
+  showQuizFinishConfirm = false;
+  quizInProgress = false;
+  startingQuiz = false;
+  quizNotice = '';
+  private quizNoticeTimer?: ReturnType<typeof setTimeout>;
+  private finishingQuiz = false;
+  private localQuizFinished = false;
+  private localEndReason: QuizEndReason | null = null;
+
   // Affichage COMPACT : reproduire au pixel près la position/largeur de chaque
   // bloc dans le PDF laissait de grands espaces vides (un paragraphe cantonné à
   // 45 % à gauche, une petite image isolée en haut à droite occupant toute une
@@ -163,6 +209,8 @@ export class AiAnalysisComponent implements OnDestroy {
     private learningProgressService: LearningProgressService,
     private pointsService: PointsService,
     private authService: AuthService,
+    private tracker: EngagementTrackerService,
+    private quizLock: QuizLockService,
     private route: ActivatedRoute,
     private router: Router
   ) {
@@ -190,6 +238,11 @@ export class AiAnalysisComponent implements OnDestroy {
   }
 
   ngOnDestroy(): void {
+    // Quitter la page pendant le quiz le termine (la note est figée).
+    if (this.quizInProgress) { this.finishQuiz('QUITTE'); }
+    this.quizLock.set(false);
+    if (this.quizNoticeTimer) { clearTimeout(this.quizNoticeTimer); }
+    this.tracker.endCourse();
     if (this.heartbeatTimer) { clearInterval(this.heartbeatTimer); }
     if (this.progressSaveTimer) { clearTimeout(this.progressSaveTimer); }
     if (this.quizSaveTimer) {
@@ -351,6 +404,72 @@ export class AiAnalysisComponent implements OnDestroy {
       content: '',
       important_points: [],
       images: []
+    });
+
+    this.outline = this.buildOutline();
+  }
+
+  // ────────────────────────────────────────────────────────────────────
+  // SOMMAIRE DE GAUCHE : chapitres du cours, chapitre courant mis en avant
+  // ────────────────────────────────────────────────────────────────────
+
+  /**
+   * Une entrée par chapitre (ses sections regroupées dessous), plus l'accueil,
+   * le quiz et l'avis. Chaque entrée couvre ses diapositives jusqu'à l'entrée
+   * suivante : on sait ainsi dans quel chapitre se trouve la page affichée.
+   */
+  private buildOutline(): OutlineEntry[] {
+    const entries: OutlineEntry[] = [];
+    let chapterNumber = 0;
+    this.slides.forEach((slide, index) => {
+      const last = entries[entries.length - 1];
+      if (slide.type === 'subchapter' && last && last.number !== undefined) {
+        last.sections.push({ index, title: slide.title || 'Section' });
+        return;
+      }
+      const entry: OutlineEntry = { index, end: index, title: slide.title || 'Sans titre', sections: [] };
+      if (slide.type === 'intro') {
+        entry.title = 'Accueil';
+        entry.icon = 'fa-house';
+      } else if (slide.type === 'quiz') {
+        entry.title = 'Quiz';
+        entry.icon = 'fa-circle-question';
+      } else if (slide.type === 'review') {
+        entry.title = 'Ton avis';
+        entry.icon = 'fa-star';
+      } else {
+        chapterNumber += 1;
+        entry.number = chapterNumber;
+      }
+      entries.push(entry);
+    });
+    entries.forEach((entry, k) => {
+      entry.end = k + 1 < entries.length ? entries[k + 1].index - 1 : this.slides.length - 1;
+    });
+    return entries;
+  }
+
+  /** Le chapitre qui contient la page affichée. */
+  isEntryActive(entry: OutlineEntry): boolean {
+    return this.currentSlideIndex >= entry.index && this.currentSlideIndex <= entry.end;
+  }
+
+  /** Chapitre déjà parcouru en entier (pendant cette visite ou une précédente). */
+  isEntryRead(entry: OutlineEntry): boolean {
+    const reached = Math.max(this.currentSlideIndex, this.myProgress?.maxSlideIndex ?? -1);
+    return !this.isEntryActive(entry) && entry.end <= reached;
+  }
+
+  /** Garde le chapitre courant visible dans le sommaire quand on change de page. */
+  private revealActiveChapter(): void {
+    setTimeout(() => {
+      const list = this.outlineList?.nativeElement;
+      const item = list?.querySelector<HTMLElement>('.outline-item.active');
+      if (!list || !item) { return; }
+      const top = item.offsetTop;
+      if (top < list.scrollTop || top + item.offsetHeight > list.scrollTop + list.clientHeight) {
+        list.scrollTop = Math.max(0, top - list.clientHeight / 3);
+      }
     });
   }
 
@@ -632,12 +751,26 @@ export class AiAnalysisComponent implements OnDestroy {
         });
       } else if (type === 'definition') {
         if (img) {
+          // Vrai encadré du PDF (recadré en image) : affiché tel quel.
           addBlock({ kind: 'box', image: img, title: b.title });
         } else {
-          addBlock({
-            kind: 'definition', content: text, title: b.title, isBold: !!b.is_bold,
-            segments: this.segmentsFromRanges(text, b.bold_ranges),
-          });
+          // « Définition » devinée par l'analyse à partir d'un mot de la ligne (« Maven - Définition
+          // et Cycle de Build ») : ce n'est pas un encadré du cours. Plus de cadre rouge : la ligne
+          // est affichée comme dans le document (puce de liste ou texte normal).
+          const bullet = /^\s*([-•▪■●◦–—*+])\s+/.exec(text);
+          if (bullet) {
+            const item = text.slice(bullet[0].length);
+            addBlock({
+              kind: 'list', content: item, indentLevel: b.indent_level || 1, isBold: !!b.is_bold,
+              isNumbered: false, marker: '•',
+              segments: this.segmentsFromRanges(item, []),
+            });
+          } else {
+            addBlock({
+              kind: 'text', content: text, isBold: !!b.is_bold,
+              segments: this.segmentsFromRanges(text, b.bold_ranges),
+            });
+          }
         }
       } else if (type === 'example') {
         if (img) {
@@ -694,11 +827,24 @@ export class AiAnalysisComponent implements OnDestroy {
 
   goToSlide(index: number): void {
     if (index >= 0 && index < this.slides.length) {
+      const quiz = this.quizIndex;
+      // Pendant le quiz, impossible de revenir aux diapositives.
+      if (this.quizInProgress && index !== quiz) {
+        this.flashQuizNotice('Pendant le quiz, tu ne peux pas revenir aux diapositives. Termine le quiz d\'abord.');
+        return;
+      }
+      // Avant d'entrer dans le quiz : fenêtre de confirmation.
+      if (quiz >= 0 && index === quiz && index !== this.currentSlideIndex && !this.quizInProgress && !this.quizFinished) {
+        this.showQuizConfirm = true;
+        return;
+      }
       const changed = index !== this.currentSlideIndex;
       this.currentSlideIndex = index;
       if (changed) {
         this.resumedAtSlide = null;
+        this.trackSlide();
         this.scheduleProgressSave();
+        this.revealActiveChapter();
       }
     }
   }
@@ -806,26 +952,79 @@ export class AiAnalysisComponent implements OnDestroy {
     this.asking = true;
     this.scrollChatToEnd();
 
-    this.courseAiService.ask(this.courseId, question).pipe(
-      finalize(() => {
-        this.asking = false;
-        this.saveChat();
-        this.scrollChatToEnd();
-      })
-    ).subscribe({
-      next: (response) => {
-        turn.status = 'done';
-        turn.answer = response.answer;
-        turn.parts = this.formatAnswer(response.answer);
-        turn.sources = response.sources || [];
-        this.chat = [...this.chat];
-      },
-      error: () => {
-        turn.status = 'error';
-        turn.answer = "L'assistant est indisponible pour le moment. Réessaie dans un instant.";
-        this.chat = [...this.chat];
-      }
+    // Agent conversationnel (LangGraph), limité à ce cours : il se souvient de la conversation
+    // (threadId) ; la réponse s'affiche pendant sa rédaction, puis la réponse vérifiée la remplace.
+    this.courseAiService.agentStream(question, this.agentThread(), this.courseId, (event) => this.onStreamEvent(turn, event))
+      .catch(() => {
+        if (turn.status !== 'done') { this.setChatError(turn); }
+      }).finally(() => {
+      this.asking = false;
+      this.chat = [...this.chat];
+      this.saveChat();
+      this.scrollChatToEnd();
     });
+  }
+
+  /** Un événement de la réponse en direct (voir CourseAiService.askStream). */
+  private onStreamEvent(turn: ChatTurn, event: ChatStreamEvent): void {
+    switch (event.type) {
+      case 'reset':
+        turn.lines = [];
+        turn.parts = [];
+        turn.draft = '';
+        break;
+      case 'draft':
+        turn.status = 'streaming';
+        turn.draft = event.text || '';
+        break;
+      case 'line':
+        turn.status = 'streaming';
+        turn.lines = [...(turn.lines || []), event.text || ''];
+        turn.parts = this.formatAnswer(turn.lines.join('\n'));
+        turn.draft = '';
+        this.scrollChatToEnd();
+        break;
+      case 'drop':
+        turn.draft = '';     // ligne non fondée sur le cours : retirée
+        break;
+      case 'final':
+        this.applyAnswer(turn, {
+          course_id: '',
+          question: turn.question,
+          answer: event.answer || '',
+          sources: event.sources || []
+        });
+        turn.failed = event.mode === 'failed';
+        break;
+      case 'error':
+        this.setChatError(turn);
+        break;
+      default:
+        break;
+    }
+  }
+
+  /** Réponse finale vérifiée : remplace le texte affiché pendant la rédaction. */
+  private applyAnswer(turn: ChatTurn, response: AskResponse): void {
+    turn.status = 'done';
+    turn.answer = response.answer;
+    turn.parts = this.formatAnswer(response.answer);
+    turn.sources = response.sources || [];
+    turn.lines = undefined;
+    turn.draft = undefined;
+    this.chat = [...this.chat];
+  }
+
+  private setChatError(turn: ChatTurn): void {
+    turn.status = 'error';
+    turn.answer = "L'assistant est indisponible pour le moment. Réessaie dans un instant.";
+    turn.draft = undefined;
+    this.chat = [...this.chat];
+  }
+
+  /** Ligne en cours d'écriture : une ligne de liste « - … » s'affiche avec sa puce. */
+  draftText(draft: string): string {
+    return draft.replace(/^[-*•]\s*/, '• ');
   }
 
   /** Repose une question restée sans réponse (erreur réseau…). */
@@ -835,9 +1034,25 @@ export class AiAnalysisComponent implements OnDestroy {
     this.ask();
   }
 
+  /** Nouvelle conversation : l'agent repart d'une mémoire vide. */
   clearChat(): void {
     this.chat = [];
     this.saveChat();
+    this.agentThread(true);
+  }
+
+  /** Conversation de l'agent pour ce cours (sa mémoire), gardée pendant la session du navigateur. */
+  private agentThread(renew = false): string {
+    const key = `wifak-agent-thread-${this.courseId}`;
+    try {
+      const saved = sessionStorage.getItem(key);
+      if (!renew && saved && /^[A-Za-z0-9_-]{6,64}$/.test(saved)) { return saved; }
+      const id = CourseAiService.newThreadId();
+      sessionStorage.setItem(key, id);
+      return id;
+    } catch {
+      return CourseAiService.newThreadId();
+    }
   }
 
   trackByTurn(_: number, turn: ChatTurn): number {
@@ -884,7 +1099,7 @@ export class AiAnalysisComponent implements OnDestroy {
 
   private saveChat(): void {
     try {
-      const done = this.chat.filter((t) => t.status !== 'pending');
+      const done = this.chat.filter((t) => t.status === 'done' || t.status === 'error');
       sessionStorage.setItem(this.chatKey(), JSON.stringify(done.slice(-50)));
     } catch {
       // Stockage indisponible (navigation privée…) : la conversation reste en mémoire.
@@ -895,7 +1110,9 @@ export class AiAnalysisComponent implements OnDestroy {
     try {
       const raw = sessionStorage.getItem(this.chatKey());
       const turns = raw ? JSON.parse(raw) as ChatTurn[] : [];
-      return Array.isArray(turns) ? turns.filter((t) => t && t.question) : [];
+      return Array.isArray(turns)
+        ? turns.filter((t) => t && t.question && (t.status === 'done' || t.status === 'error'))
+        : [];
     } catch {
       return [];
     }
@@ -964,6 +1181,52 @@ export class AiAnalysisComponent implements OnDestroy {
   // SUIVI DE LECTURE (page « Progress »)
   // ────────────────────────────────────────────────────────────────────
 
+  // ────────────────────────────────────────────────────────────────────
+  // LECTEUR DE COURS (onglet « Lecture du cours »)
+  // ────────────────────────────────────────────────────────────────────
+
+  /** Positions des diapositives de contenu (hors titre, quiz et avis). */
+  private get contentSlideIndexes(): number[] {
+    return this.slides
+      .map((s, i) => ({ s, i }))
+      .filter((x) => x.s.type === 'chapter' || x.s.type === 'subchapter')
+      .map((x) => x.i);
+  }
+
+  /**
+   * La section lue dans le lecteur fait avancer la MÊME progression que les
+   * diapositives (position équivalente dans le cours), pour que la page
+   * « Progress », la reprise de lecture et le suivi d'engagement restent
+   * cohérents quel que soit le mode de lecture.
+   */
+  onReaderSection(pos: ReaderPosition): void {
+    if (this.quizInProgress || !this.slides.length) { return; }
+    const content = this.contentSlideIndexes;
+    if (!content.length) { return; }
+    const fraction = pos.total > 1 ? pos.index / (pos.total - 1) : 1;
+    const target = content[Math.min(content.length - 1, Math.round(fraction * (content.length - 1)))];
+    if (target !== this.currentSlideIndex) {
+      this.currentSlideIndex = target;
+      this.resumedAtSlide = null;
+      this.trackSlide();
+      this.scheduleProgressSave();
+    }
+  }
+
+  /** Reprise de lecture dans le lecteur : position (0 à 1) de la dernière page vue. */
+  get readerStartFraction(): number {
+    const content = this.contentSlideIndexes;
+    const at = content.indexOf(this.currentSlideIndex);
+    return at > 0 && content.length > 1 ? at / (content.length - 1) : 0;
+  }
+
+  /** Fin du support : on passe au quiz (avec la confirmation habituelle). */
+  openQuizFromReader(): void {
+    this.activeTab = 'slides';
+    const quiz = this.quizIndex;
+    if (quiz >= 0) { this.goToSlide(quiz); }
+  }
+
   /** Pourcentage du cours parcouru (page la plus avancée atteinte). */
   get readingPercent(): number {
     if (!this.slides.length) { return 0; }
@@ -980,6 +1243,14 @@ export class AiAnalysisComponent implements OnDestroy {
     this.learningProgressService.getCourseProgress(this.courseId).subscribe({
       next: (progress) => {
         this.myProgress = progress;
+        // Quiz commencé lors d'une visite précédente puis page quittée sans le terminer :
+        // il est terminé maintenant, avec la note obtenue à ce moment-là.
+        if (progress?.quizStartedAt && !progress?.quizFinishedAt && this.courseId) {
+          this.learningProgressService.finishQuiz(this.courseId, 'QUITTE', {}).subscribe({
+            next: (p) => (this.myProgress = p),
+            error: () => undefined
+          });
+        }
         // Réponses déjà données au quiz lors d'une visite précédente.
         if (progress?.quizAnswers) {
           Object.keys(progress.quizAnswers).forEach((key) => {
@@ -994,14 +1265,55 @@ export class AiAnalysisComponent implements OnDestroy {
           this.currentSlideIndex = last;
           this.resumedAtSlide = last;
         }
+        this.openRequestedPage();
         this.progressLoaded = true;
+        this.startTracking();
         this.saveProgress(); // enregistre la visite (inscription automatique)
       },
       error: () => {
+        this.openRequestedPage();
         this.progressLoaded = true;
+        this.startTracking();
         this.saveProgress();
       }
     });
+  }
+
+  /**
+   * Lien « Page N » d'une source de l'assistant du catalogue (…/ai?src=N) :
+   * ouvre directement la diapositive qui contient cette page du cours.
+   */
+  private openRequestedPage(): void {
+    const page = Number(this.route.snapshot.queryParamMap.get('src'));
+    if (Number.isInteger(page) && page > 0) {
+      this.openSourcePage(page);
+    }
+  }
+
+  /**
+   * Traces de navigation (module « engagement ») : le cours est ouvert, puis chaque
+   * changement de diapositive est enregistré avec son nombre de mots (temps de lecture attendu).
+   */
+  private startTracking(): void {
+    if (!this.courseId || !this.slides.length || this.trackingStarted) { return; }
+    this.trackingStarted = true;
+    this.tracker.startCourse(this.courseId, this.slides.length);
+    this.trackSlide();
+  }
+
+  private trackSlide(): void {
+    if (!this.trackingStarted) { return; }
+    const slide = this.slides[this.currentSlideIndex];
+    if (slide) {
+      this.tracker.slide(this.currentSlideIndex, this.slideWords(slide), slide.type);
+    }
+  }
+
+  /** Nombre de mots affichés sur une diapositive (texte, blocs et points importants). */
+  private slideWords(slide: CourseSlide): number {
+    const parts = [slide.title, slide.content, ...(slide.important_points || []),
+      ...(slide.blocks || []).map((b) => `${b.title || ''} ${b.content || ''}`)];
+    return parts.join(' ').split(/\s+/).filter((w) => /[A-Za-z\u00C0-\u024F0-9]/.test(w)).length;
   }
 
   /** Regroupe les changements de page rapprochés en un seul envoi. */
@@ -1030,11 +1342,188 @@ export class AiAnalysisComponent implements OnDestroy {
 
   /** Une réponse choisie est définitive : impossible de la modifier ensuite. */
   chooseAnswer(index: number, option: string): void {
-    if (this.isAnswered(index)) {
+    if (!this.quizInProgress || this.isAnswered(index)) {
       return;
     }
     this.selectedAnswers[index] = option;
-    this.scheduleQuizSave();
+    this.tracker.quizAnswer(this.currentSlideIndex, index, this.isCorrect(index, option));
+    if (this.quizAnsweredCount >= this.quizTotal) {
+      this.finishQuiz('TERMINE');          // toutes les questions ont une réponse : le quiz est fini
+    } else {
+      this.scheduleQuizSave();
+    }
+  }
+
+  // ────────────────────────────────────────────────────────────────────
+  // QUIZ SURVEILLÉ
+  // ────────────────────────────────────────────────────────────────────
+
+  /** Position de la diapositive du quiz (-1 si le cours n'a pas de quiz). */
+  get quizIndex(): number {
+    return this.slides.findIndex((s) => s.type === 'quiz');
+  }
+
+  get quizTotal(): number {
+    return this.analysis?.quiz?.length || this.myProgress?.quizTotal || 0;
+  }
+
+  get quizFinished(): boolean {
+    return this.localQuizFinished || !!this.myProgress?.quizFinishedAt;
+  }
+
+  get quizEndReason(): QuizEndReason | null {
+    return this.localEndReason || this.myProgress?.quizEndReason || null;
+  }
+
+  get quizAnsweredCount(): number {
+    return Object.keys(this.selectedAnswers).length;
+  }
+
+  get quizCorrectCount(): number {
+    return Object.keys(this.selectedAnswers)
+      .filter((k) => this.isCorrect(Number(k), this.selectedAnswers[Number(k)])).length;
+  }
+
+  /** Note du quiz : bonnes réponses / nombre total de questions (sans réponse = fausse). */
+  get quizScorePercent(): number {
+    return this.quizTotal ? Math.round((100 * this.quizCorrectCount) / this.quizTotal) : 0;
+  }
+
+  get quizEndMessage(): string {
+    switch (this.quizEndReason) {
+      case 'ONGLET': return "Le quiz s'est terminé parce que tu as quitté l'onglet du quiz.";
+      case 'QUITTE': return "Le quiz s'est terminé parce que tu as quitté la page.";
+      default: return this.quizAnsweredCount >= this.quizTotal
+        ? 'Tu as répondu à toutes les questions.'
+        : 'Tu as terminé le quiz avant la fin : les questions sans réponse comptent comme fausses.';
+    }
+  }
+
+  /** Bouton « Commencer le quiz » de la diapositive du quiz. */
+  requestStartQuiz(): void {
+    if (!this.quizInProgress && !this.quizFinished) { this.showQuizConfirm = true; }
+  }
+
+  cancelStartQuiz(): void {
+    this.showQuizConfirm = false;
+  }
+
+  confirmStartQuiz(): void {
+    if (!this.courseId || this.startingQuiz) { return; }
+    this.startingQuiz = true;
+    this.learningProgressService.startQuiz(this.courseId).pipe(
+      finalize(() => (this.startingQuiz = false))
+    ).subscribe({
+      next: (progress) => {
+        this.myProgress = progress;
+        this.showQuizConfirm = false;
+        if (progress.quizFinishedAt) {         // déjà passé : on affiche le résultat
+          this.enterQuizSlide();
+          return;
+        }
+        this.quizInProgress = true;
+        this.quizLock.set(true);
+        this.activeTab = 'slides';
+        this.enterQuizSlide();
+        this.tracker.quizStart(this.quizIndex, this.quizTotal);
+      },
+      error: () => {
+        this.showQuizConfirm = false;
+        this.flashQuizNotice('Impossible de démarrer le quiz pour le moment. Réessaie dans un instant.');
+      }
+    });
+  }
+
+  /** Bouton « Terminer le quiz » : fenêtre de confirmation s'il reste des questions. */
+  requestFinishQuiz(): void {
+    if (!this.quizInProgress) { return; }
+    if (this.quizAnsweredCount >= this.quizTotal) {
+      this.finishQuiz('TERMINE');
+    } else {
+      this.showQuizFinishConfirm = true;
+    }
+  }
+
+  /**
+   * Fin définitive du quiz. `unload` : la page se ferme ou l'onglet est quitté,
+   * la requête part en « keepalive » pour arriver même si la page disparaît.
+   */
+  finishQuiz(reason: QuizEndReason, unload = false): void {
+    if (!this.quizInProgress || this.finishingQuiz || !this.courseId) { return; }
+    this.finishingQuiz = true;
+    this.quizInProgress = false;
+    this.localQuizFinished = true;
+    this.localEndReason = reason;
+    this.showQuizFinishConfirm = false;
+    this.quizLock.set(false);
+    if (this.quizSaveTimer) {
+      clearTimeout(this.quizSaveTimer);
+      this.quizSaveTimer = undefined;
+    }
+    this.tracker.quizEnd(this.quizIndex, reason, this.quizAnsweredCount, this.quizCorrectCount, this.quizTotal);
+    if (unload) {
+      this.learningProgressService.finishQuizOnUnload(this.courseId, reason, this.answersPayload(), this.authService.getToken());
+      this.finishingQuiz = false;
+      return;
+    }
+    this.learningProgressService.finishQuiz(this.courseId, reason, this.answersPayload()).pipe(
+      finalize(() => (this.finishingQuiz = false))
+    ).subscribe({
+      next: (progress) => {
+        this.myProgress = progress;
+        this.announcePoints(progress);
+      },
+      error: () => { /* la fin est aussi enregistrée dans les traces (quiz_end) */ }
+    });
+  }
+
+  /** Changer d'onglet (ou fermer l'onglet) pendant le quiz le termine. */
+  @HostListener('document:visibilitychange')
+  onVisibilityChange(): void {
+    if (typeof document === 'undefined') { return; }
+    if (document.visibilityState === 'hidden' && this.quizInProgress) {
+      this.finishQuiz('ONGLET', true);
+    } else if (document.visibilityState === 'visible' && this.localQuizFinished && !this.myProgress?.quizFinishedAt) {
+      this.refreshProgress();                 // récupère la note enregistrée par le serveur
+    }
+  }
+
+  @HostListener('window:pagehide')
+  onPageHide(): void {
+    if (this.quizInProgress) { this.finishQuiz('QUITTE', true); }
+  }
+
+  private enterQuizSlide(): void {
+    const q = this.quizIndex;
+    if (q < 0) { return; }
+    const changed = q !== this.currentSlideIndex;
+    this.currentSlideIndex = q;
+    if (changed) {
+      this.resumedAtSlide = null;
+      this.trackSlide();
+      this.scheduleProgressSave();
+      this.revealActiveChapter();
+    }
+  }
+
+  private answersPayload(): { [index: string]: string } {
+    const answers: { [index: string]: string } = {};
+    Object.keys(this.selectedAnswers).forEach((key) => (answers[key] = this.selectedAnswers[Number(key)]));
+    return answers;
+  }
+
+  private refreshProgress(): void {
+    if (!this.courseId) { return; }
+    this.learningProgressService.getCourseProgress(this.courseId).subscribe({
+      next: (progress) => { if (progress) { this.myProgress = progress; } },
+      error: () => undefined
+    });
+  }
+
+  private flashQuizNotice(message: string): void {
+    this.quizNotice = message;
+    if (this.quizNoticeTimer) { clearTimeout(this.quizNoticeTimer); }
+    this.quizNoticeTimer = setTimeout(() => (this.quizNotice = ''), 4000);
   }
 
   isAnswered(index: number): boolean {
@@ -1052,8 +1541,7 @@ export class AiAnalysisComponent implements OnDestroy {
 
   private saveQuizAnswers(): void {
     if (!this.courseId) { return; }
-    const answers: { [index: string]: string } = {};
-    Object.keys(this.selectedAnswers).forEach((key) => (answers[key] = this.selectedAnswers[Number(key)]));
+    const answers = this.answersPayload();
     this.learningProgressService.saveQuizAnswers(this.courseId, answers).subscribe({
       next: (progress) => {
         this.myProgress = progress;

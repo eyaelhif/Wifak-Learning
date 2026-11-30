@@ -1,0 +1,17 @@
+﻿participant;formation;scenario;user_id;course_id;fait;remarque
+P01;1;honnete;;;;
+P01;2;sauteur;;;;
+P02;1;honnete;;;;
+P02;2;sauteur;;;;
+P03;1;honnete;;;;
+P03;2;honnete;;;;
+P04;1;rapide;;;;
+P04;2;rapide;;;;
+P05;1;sauteur;;;;
+P05;2;cocheur;;;;
+P06;1;absent;;;;
+P06;2;honnete;;;;
+P07;1;absent;;;;
+P07;2;absent;;;;
+P08;1;cocheur;;;;
+P08;2;cocheur;;;;

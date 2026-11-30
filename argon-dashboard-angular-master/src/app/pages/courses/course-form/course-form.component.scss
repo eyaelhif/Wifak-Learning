@@ -104,3 +104,20 @@ textarea {
 
   i { margin-top: .15rem; }
 }
+
+// Choix « obligatoire / facultatif »
+.mandatory-choice {
+  display: inline-flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+
+  .btn { margin: 0; }
+}
+
+// Date limite
+.deadline-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  max-width: 20rem;
+}

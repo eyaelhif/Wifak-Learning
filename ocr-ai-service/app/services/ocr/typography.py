@@ -29,7 +29,19 @@ class TypographyMixin:
             return False
         if ch in cls._ARROW_CHARS or ch in cls._SENTENCE_OPENERS:
             return False
+        # Ponctuation de FIN (« } » qui ferme un bloc de code, « ) », « ; »…) :
+        # jamais une puce. Sans cela, le « } » seul d'un exemple de code était
+        # retiré du texte et collé comme puce au titre suivant (« @GET… »).
+        if ch in cls._CLOSING_CHARS and cls._titles_v2():
+            return False
         return True
+
+    _CLOSING_CHARS = set("})];:,.!?")
+
+    @staticmethod
+    def _titles_v2() -> bool:
+        from app.core.config import settings
+        return bool(getattr(settings, "title_fixes_v2", True))
 
     @staticmethod
     def _dominant_span_size(spans: list) -> float:
@@ -209,16 +221,32 @@ class TypographyMixin:
             return 0
         if len(text.strip()) <= 1:
             return 0
+        v2 = self._titles_v2()
+        if v2:
+            # « [MASK] [MASK] » (exemple de texte masqué) : sans vrai mot, une
+            # ligne n'est jamais un titre, quelle que soit sa taille.
+            import re as _re_mod
+            if sum(ch.isalnum() for ch in _re_mod.sub(r"\[[^\]]*\]", " ", text)) < 2:
+                return 0
         if size >= body * 1.45:
             return 1
         is_byline = self._looks_like_byline(text)
         if size >= body * 1.15:
             if all_italic and not all_bold:
-                return 0
+                # Chapô en italique (long) : jamais un sous-titre. Un intitulé
+                # COURT en italique (« @GET », « Auditor Focus Under
+                # Sarbanes-Oxley ») en est un.
+                if not (v2 and self._looks_like_heading_text(text)):
+                    return 0
             if is_byline:
                 return 0
             return 2
         if bold_reliable and all_bold and self._looks_like_heading_text(text) and not is_byline:
+            return 2
+        # Intitulé en italique à peine plus grand que le texte (rapport SOX :
+        # 11 pt pour un corps de 10 pt) : sous-titre s'il a la forme d'un titre.
+        if (v2 and all_italic and not all_bold and size >= body * 1.05
+                and self._looks_like_heading_text(text) and not is_byline):
             return 2
         return 0
 
@@ -231,7 +259,7 @@ class TypographyMixin:
         fin) en gras — pour reproduire fidèlement un MOT ou une EXPRESSION en
         gras À L'INTÉRIEUR d'une phrase, sans jamais toucher au texte lui-même
         (le contenu retourné reste du texte pur, sans aucun marqueur inséré :
-        `page.text`, les résumés, quiz et flashcards ne doivent jamais voir de
+        `page.text`, les résumés et les quiz ne doivent jamais voir de
         balisage, seul l'affichage Slide Studio exploite `bold_ranges`).
         """
         parts: list[str] = []
